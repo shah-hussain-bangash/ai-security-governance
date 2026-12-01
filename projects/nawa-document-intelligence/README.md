@@ -1,8 +1,13 @@
 # NAWA Document Intelligence security and governance
 
+[Public project portfolio](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) · [Live demo](https://nawa-document-intelligence-demo.onrender.com/)
+
+The application source repository is private. Pinned source, CI, and report links that point to it require repository access. Historical revision references are preserved.
+
+
 [All projects](../../README.md#development-projects) · [Review method](../../docs/review-method.md)
 
-**Reviewed 1 December 2026, Asia/Dubai.** The reviewed public NAWA commit is [`102f1ab2`](https://github.com/shah-hussain-bangash/nawa-document-intelligence/commit/102f1ab2a67eb818044829b33d439a71cf6f23f2). This commit contains the Python demo and the VB.NET/WPF application with its own FastAPI service and browser review client. The current local **v0.6.6 full portal** was inspected separately. Its source directory has no Git checkout. The public [`6ab697b` portal snapshot](https://github.com/shah-hussain-bangash/nawa-document-intelligence/tree/6ab697bf155ee9ef61deae7cecf81382718c846e/portal) is a reference for shared controls and the baseline used by the cited rehearsals.
+**Reviewed 1 December 2026, Asia/Dubai.** The reviewed NAWA commit is [`102f1ab2`](https://github.com/shah-hussain-bangash/nawa-document-intelligence/commit/102f1ab2a67eb818044829b33d439a71cf6f23f2). This commit contains the Python demo and the VB.NET/WPF application with its own FastAPI service and browser review client. The current local **v0.6.6 full portal** was inspected separately. Its source directory has no Git checkout. The pinned [`6ab697b` portal snapshot](https://github.com/shah-hussain-bangash/nawa-document-intelligence/tree/6ab697bf155ee9ef61deae7cecf81382718c846e/portal) is a reference for shared controls and the baseline used by the cited rehearsals.
 
 ### What this review verified
 
@@ -13,7 +18,7 @@
 
 ### Portfolio portal verification — 1 December 2026
 
-A subsequent verification exercised portal v0.6.6 at [`b461012`](https://github.com/shah-hussain-bangash/nawa-document-intelligence/commit/b461012d556b52504f212a1a750b2e2e8929836e), derived from `6ab697b), using a new local Compose project with synthetic demo identities and PostgreSQL. This runtime evidence is separate from the original static security review.
+A subsequent verification exercised portal v0.6.6 at [`b461012`](https://github.com/shah-hussain-bangash/nawa-document-intelligence/commit/b461012d556b52504f212a1a750b2e2e8929836e), derived from `6ab697b`, using a new local Compose project with synthetic demo identities and PostgreSQL. This runtime evidence is separate from the original static security review.
 
 - The [dated rehearsal](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/7da11e21fc778430e557db4fb3fc0a0c5d5d0194/portal/PORTFOLIO-VERIFICATION-20261201.md) observed anonymous access rejection, a denied cross-tenant original download, invalid-file rejection, analyst approval rejection, rejected stale document and decision revisions, and a successful independent reviewer decision. The simulation remained pinned to the two original version hashes after replacement and restart.
 - The local [backup and restore rehearsal](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/7da11e21fc778430e557db4fb3fc0a0c5d5d0194/portal/RECOVERY-REHEARSAL.md) used a quiesced SQL dump and evidence archive. A fresh reviewer could read both pinned originals and could not access a document withdrawn before capture. Changes made after the snapshot, group revocation, encryption and offsite handling need separate validation.
