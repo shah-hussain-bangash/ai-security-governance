@@ -1,58 +1,574 @@
 # nexus-ai-control: Security and Governance
 
-[All projects](../../README.md#development-projects) · [Review method](../../docs/review-method.md)
+[All projects](../../README.md#development-projects) · [Review method](../../docs/review-method.md) · [Original repository](https://github.com/shah-hussain-bangash/nexus-ai-control)
 
-**Reviewed:** 1 December 2026. **Source revision:** `573a059b0f2d5390cf6b7659c9306c0c9a7fb948`.
+**Review date:** 1 December 2026 (Asia/Dubai). **Primary reviewed source:** clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`; tree `2cfa32ec0f61a703341665772c5ce860c85c57d0`. This is source inspection plus the narrowly scoped new verification R1, not a deployed security assessment or compliance certification.
 
-## Scope
+## Revision and evidence boundaries
 
-Policy-controlled AI tool requests, independent approval, worker execution and document access.
+| Lane | Exact identity | Meaning |
+| --- | --- | --- |
+| Current development source inspected | `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4` | Comprehensive control inventory below. Local review checkout; GitHub publication, merge and deployment of this commit are not established. Source paths/manifest refer to this lane unless marked otherwise. |
+| Published source, checked through GitHub | [573a059b0f2d5390cf6b7659c9306c0c9a7fb948](https://github.com/shah-hussain-bangash/nexus-ai-control/commit/573a059b0f2d5390cf6b7659c9306c0c9a7fb948) | Different published snapshot used by the initial four-source review. Its historical evidence is preserved below; do not treat published and local branches as interchangeable. |
+| Existing Cursor checkout, preserved | `c89707b7812c9d92ee3de93d2c2863921b1955bd` | Two pre-existing dashboard-file modifications were left untouched. It differs from the reviewed development source. This review does not promote new controls into that app or inspect its private runtime settings. |
 
-This is a focused review of the sources listed below, not an exhaustive security audit. No application security tests were executed for this inventory. A source or test being present does not establish deployed enforcement or a passing run.
+No production data, credentials, private configuration or deployed security settings were opened or changed. The selected development scope remains a local pilot/reference business gateway with synthetic recovery exercises; that scope is not organizational authorization to process sensitive customer data. No screenshot was captured or published: no screenshot with a verified matching revision/scope was needed for these findings.
 
-## Security controls
+**Status vocabulary:** **Implemented** means a concrete control exists in the reviewed source, not that it is deployed. **Partially implemented** means a limited software path exists with missing integration/operational governance. **Planned** means a stated future control without an implementation established here. **Unverified** means the review has no adequate evidence of enforcement or approval. Tests referenced as present are not automatically passing; only R1 below was executed in this review.
 
-| Control | Purpose and implementation detail | Evidence status | Sources |
+## New verification R1 — executed during this review
+
+**165 passed, 1 skipped, 0 failures, 0 errors; 62.847 seconds.** All tests used disposable SQLite fixtures and mocked protocol boundaries at `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`. No live provider, customer system or active application database was used.
+
+From the reviewed source's `backend` directory, with its configured Python test environment:
+
+```text
+python -m pytest tests/test_oidc_security.py tests/test_control_plane.py tests/test_secret_inputs.py tests/test_membership.py tests/test_session_context.py tests/test_plan_proposals.py tests/test_signed_audit.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>
+```
+
+`PYTHONDONTWRITEBYTECODE=1` and disabled pytest cache kept source artifacts unchanged. The disposable directory and JUnit destination were outside the application checkout. The placeholders above replace private machine paths; choose new disposable locations when reproducing. [Sanitized results and reviewed source blob manifest](evidence/security-review-2026-12-01.json) contain per-file counts, exact source identity and historical scope. Raw logs/JUnit were retained privately rather than copied into this public repository.
+
+| Selected test file | Passed | Skipped | Scope |
+| --- | ---: | ---: | --- |
+| `backend/tests/test_control_plane.py` | 52 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
+| `backend/tests/test_membership.py` | 8 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
+| `backend/tests/test_oidc_security.py` | 21 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
+| `backend/tests/test_plan_proposals.py` | 28 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
+| `backend/tests/test_secret_inputs.py` | 19 | 1 | Disposable application/protocol checks; no deployed enforcement claim. |
+| `backend/tests/test_session_context.py` | 14 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
+| `backend/tests/test_signed_audit.py` | 23 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
+
+The skipped case was `test_secret_inputs.py::test_symlink_is_not_accepted`: this Windows identity could not create symlinks. That rejection case is **not verified by this run**. Existing Starlette TestClient/httpx deprecation warning remains. No other test suite, service-dependent integration, dependency rescan or browser test is claimed as newly passed.
+
+## Control inventory
+
+Source references S01–S19 resolve to exact repository paths and Git blob IDs below. Verification references T01–T11 identify existing test locations and reproducible commands; compare with R1 for the seven files actually executed here. Historical references H1–H5 are explicitly separate.
+
+### Authentication, MFA and identity lifecycle
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| Local password authentication — verify local users | PBKDF2-HMAC-SHA256 with a random salt and 310,000 iterations; constant-time hash comparison. Local login checks active membership, returns generic credential errors and performs dummy password work for an unknown user. Local password reset revokes sessions. | [S01](#s01) [S02](#s02) | T01 | **Implemented** | Local mode only; no native MFA, passwordless/passkey, recovery-code or distributed credential-abuse service is established. |
+| OIDC code flow — establish trusted external identity | Server-side single-use state, browser-binding hash, nonce and S256 PKCE; verifier encrypted with AES-GCM. Discovery endpoints must remain on the configured issuer origin. RS256/JWKS key selection, issuer/audience/expiry/nonce, verified email and authorized party are checked. | [S01](#s01) | T01 | **Implemented** | Focused tests mock protocol boundaries. A working deployed IdP, its operational security and current token/key rotation were not exercised. |
+| MFA authentication-context requirement — delegate factor assurance | Pilot configuration requires OIDC_REQUIRED_ACR; requests that context and rejects an ID token whose acr does not match. Local password authentication is disabled in pilot mode. | [S01](#s01) | T01 | **Partially implemented** | MFA is performed by the IdP, not by a built-in second-factor engine. No live MFA challenge, factor enrollment, recovery or phishing-resistance evidence was obtained. |
+| Membership provisioning and identity binding — control account access | Owner-reviewed membership and binding operations use revisions, reasons and scoped intent receipts. Identity rebinding deactivates the target and revokes sessions; activation is separate. Pilot SSO requires the configured issuer/subject binding. | [S02](#s02) | T01 | **Implemented** | No evidence of SCIM/IdP-side provisioning or offboarding, verified invitations or automatic external identity lifecycle synchronization. Owner/self changes have special protections, not a full ownership-transfer service. |
+
+### Sessions, roles and tenant isolation
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| Opaque scoped sessions — keep browser identity server-side | Random session token; database stores its SHA-256 identifier. Default configured lifetime is eight hours. HttpOnly and SameSite=Lax cookies, Secure outside local mode; CSRF token required for writes. Expiry, active user and membership are rechecked. | [S01](#s01) [S03](#s03) | T01 | **Implemented** | No claim of idle timeout, device binding, global session administration, or live session revocation acceptance. Local HTTP cookies intentionally lack Secure. |
+| Role-based permission checks — separate operational authority | Server-side permit/human checks use fixed owner, security, engineer, approver and auditor permissions. Owner is not automatically an approver. Unknown permissions/roles fail closed; UI visibility is not the authorization boundary. | [S01](#s01) | T01 | **Implemented** | Roles are application roles, not named organizational appointments. Different accounts do not establish different people or approved segregation-of-duties arrangements. |
+| Session context revisions — reject stale workspace/environment operations | Server binds session context to user/workspace/environment, revision and binding ID. Conflicting selectors and stale revisions are rejected. Browser context snapshots fence late responses; successful delivery is rechecked after access changes. | [S01](#s01) [S03](#s03) [S12](#s12) | T01 T02 | **Implemented** | A legacy initial staging-context compatibility path exists. This is application context enforcement, not a separate physical tenant infrastructure boundary. |
+| Scoped persistence and relationships — prevent cross-tenant access | Scoped row selectors, runtime ORM loader criteria, write guards, explicit worker predicates and composite foreign keys bind records to workspace/environment. Persisted bound-session scope cannot silently be changed. | [S03](#s03) [S04](#s04) | T02 T04 | **Implemented** | Core/raw SQL and administrative paths require explicit scoping and review. No PostgreSQL row-level security policy or tenant-specific database encryption is established by this review. |
+| Environment assignments and retirement — govern local runtime access | Inventory state, explicit assignments, owner protections and reviewed activation/retirement checks restrict switching. Background workers check author/owner access; design copying and reference-policy promotion are separate scoped operations. | [S03](#s03) [S05](#s05) | T02 T04 | **Partially implemented** | Non-staging switching/promotion is bounded local behavior. This does not implement arbitrary infrastructure promotion, secret copying or approved production environment ownership. |
+| Workload identity and revocation — restrict machine principals | Five-minute HS256 workload tokens carry issuer/audience, agent, workspace/environment and credential generation. Authentication rechecks active agent and owner membership; suspend/contain or credential-generation changes invalidate admission. | [S01](#s01) [S04](#s04) | T01 T04 | **Implemented** | Static shared server signing secret and application-managed credentials remain. No workload federation, hardware-backed identity or live key-rotation proof. |
+
+### Data protection, privacy and secret handling
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| Protected response projections — minimize routine exposure | Public database projection excludes password/credential hashes, CSRF, request/intent hashes, vectors, original upload bytes, extracted drafts and lease tokens. Other handlers use explicit allowlists; protected API responses are no-store. | [S01](#s01) [S03](#s03) [S08](#s08) | T01 T05 | **Implemented** | Persisted answers, source documents, business arguments, notes and identity records can contain sensitive information. Projection is not encryption, anonymization or universal data minimization. |
+| Encryption in transit and at rest — distinguish implemented layers | Pilot validation requires HTTPS origin/issuer and PostgreSQL sslmode=verify-full. OIDC PKCE verifier and optional backup archives have application encryption; deployment uses configurable trusted CAs. | [S01](#s01) [S06](#s06) [S07](#s07) [S15](#s15) | T01 T04 T10 | **Partially implemented** | No general application/database/volume encryption-at-rest implementation is established. Local SQLite/plain backups and temporary decrypted snapshots need OS/storage controls. No live TLS, certificate or disk-custody check was run. |
+| Server-side secret resolution — keep credentials out of request bodies | Distinct startup secrets are required. Named environment or absolute mounted-file inputs reject ambiguous direct/file settings, unsafe paths, invalid size/content and changed file identity. Provider/business credentials are resolved through server-owned names; diagnostic views avoid values/paths. | [S01](#s01) [S19](#s19) | T03 | **Implemented** | No automatic vault integration or credential rotation. Startup credentials require restart; dynamic inputs have their own dispatch timing. Windows file protections need separate ACL/custody verification; one symlink test was skipped in this review. |
+| Repository exclusions and auto-sync boundary — reduce accidental publication | Git ignores .env variants, private key extensions, database files, runtime data, backup directories and generated logs. The opt-in auto-sync script stages all nonignored changes and pushes them. | [S17](#s17) | T03 | **Partially implemented** | Ignore rules do not protect already-tracked secrets or arbitrary newly named files. The inspected sync script is not a secret scanner, approval gate or branch-protection mechanism; no scan or credential-rotation action was performed here. |
+| Hosted AI disclosure controls — limit unintended transmissions | Live hosted inference is opt-in; server-side route/credential controls apply. Requests set store=false and place reference text in an explicitly untrusted context. Strictly local Ollama paths use fixed loopback and require local-weight metadata before sending a question. | [S09](#s09) [S10](#s10) | T06 T07 | **Partially implemented** | store=false is a request option, not proof of provider retention, jurisdiction or contractual privacy terms. Local model metadata does not replace OS/process/network trust. No customer data-use consent or processing agreement was evidenced. |
+
+### API, network and deployment controls
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| Strict schemas and request bounds — constrain input | Pydantic models reject extra fields and constrain identifiers, enums and sizes. Request middleware bounds streamed/declared body size, assigns request IDs and emits route/status/timing events without request bodies. Intake has a distinct larger API limit. | [S01](#s01) [S07](#s07) | T01 T05 | **Implemented** | Not all error responses are a universal redaction guarantee. Reverse-proxy default 64KB limit can reject intake that the API alone permits; deployment overrides were not reviewed live. |
+| Browser hardening — constrain active content and caching | CSP restricts scripts/connects to self and forbids framing; nosniff, DENY frame header, referrer policy and no-store are set. HSTS is added outside local mode. Local login checks allowed Origin when supplied; writes require CSRF. | [S01](#s01) [S07](#s07) | T01 | **Implemented** | CSP allows inline styles. These headers do not establish XSS freedom, a WAF or complete cross-origin security. Missing-Origin handling, TLS termination and proxy behavior remain deployment-specific. |
+| Rate and admission bounds — limit resource abuse | Local sign-in has a bounded in-process IP/email attempt map; inference uses transactional request/concurrency, budget, manual route-pause, unknown-outcome and optional recorded-pending limits. | [S01](#s01) [S11](#s11) | T01 T07 | **Partially implemented** | Login limits are not distributed. Recorded pending counts are not live provider concurrency and include stale calls. No DDoS/load acceptance, automatic retry/fallback or global network rate-limiter claim. |
+| Fixed outbound destinations — reduce arbitrary egress | Hosted/model and business routes use operator-approved hosts and secret references, bounded requests and restricted redirect/proxy behavior. Business responses must match tenant/organization/operation and immutable arguments; alert receiver has a fixed scoped HTTPS contract. | [S06](#s06) [S10](#s10) [S16](#s16) | T04 T07 T11 | **Implemented** | Host allowlists are application controls, not a verified network egress firewall. DNS, proxies, CA custody and an actual customer adapter remain operator/deployment dependencies. |
+| Pilot container hardening — constrain runtime privileges | Compose candidate sets non-root UID, read-only runtime filesystem, dropped capabilities, no-new-privileges, bounded tmpfs/resources/log rotation, private control network and TLS edge configuration. Readiness rejects schema/policy-service mismatch. | [S01](#s01) [S07](#s07) [S17](#s17) | T01 T10 | **Partially implemented** | Configuration candidate only; no deployed permissions, firewall, availability or image identity was checked. Egress network is not a deny-by-default policy; ordinary worker profile is explicitly synthetic-demo-only. |
+| Metrics credential separation — restrict machine collection | Generic metrics token and an independent scoped operational collector credential are distinct. Collector is bound at startup to a workspace/environment and an active owner; revocation/membership checks still apply. Browser operational views use permissions. | [S16](#s16) [S19](#s19) | T11 | **Implemented** | No real collector was connected. Rotation/restart, external monitoring permissions and delivery acceptance remain unverified; metrics are coarse operational metadata, not unrestricted audit export. |
+
+### Document uploads, retrieval and AI restrictions
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| File admission allowlists — reject unsafe or excessive intake | Plain filenames, base64 bounds and signatures constrain PDF/DOCX/PNG/JPEG/CSV/XLSX/TXT/MD intake; queued raw files are limited to 1MiB. OCR is explicit opt-in. Direct document uploads have separate smaller bounds and schema checks. | [S08](#s08) | T05 | **Implemented** | Filename/signature checks are not malware detection. No antivirus/content-disarm service or approved quarantine storage is evidenced. |
+| Bounded parser processes — contain extraction work | Separate subprocess receives a small config and a restricted environment; output, pages/pixels, XML/ZIP layouts, workbook rows/cells and time are bounded. Formula/external-resolution restrictions and literal Markdown/text treatment limit active content. | [S08](#s08) | T05 | **Partially implemented** | Not a complete OS sandbox. Production worker network/CPU/memory isolation, patched parsers, OCR binaries/language data and Windows process-tree controls require deployment evidence. |
+| Review before publication — protect the searchable corpus | Extraction ends awaiting_review. Authorized current users must approve publication with versions/reasons; worker claims, expiry and late-result guards prevent stale publication. Original file/draft fields are cleared on publication. | [S08](#s08) | T05 | **Implemented** | Review is a software workflow, not independently approved document authenticity or legal ownership. Cross-person independence is not universally required for intake publication. |
+| Document ACLs and version revalidation — prevent retrieval leaks | Role/user ACLs, workspace/environment scoping and indexed state gate sources. Citation hashes/versions and current permissions are checked; lost access or retention withholds answer and excerpts. Copies require their own scoped handling. | [S08](#s08) [S09](#s09) | T02 T05 T06 | **Implemented** | No remote source-permission federation or automatic identity-provider ACL synchronization. Shared workspace access must still be approved; hashes do not establish original document truth. |
+| Pinned local model/index identity — restrict neural retrieval | Embedding/reranking paths require explicit local tags/digests and local metadata; indexed storage/collections carry bounded identities, revisions and source checks. Search/evaluation tools enforce current scope rather than trusting cached hits. | [S09](#s09) | T06 | **Implemented** | Model digest/configuration checks are not model-safety certification. No representative corpus-scale, bilingual answer, OCR quality or adversarial acceptance was run in this review. |
+| Input guardrails and untrusted excerpts — reduce prompt misuse | Saved block/redact guardrails are bounded and blocking rules are checked before redaction can conceal their signal. Required-document mode refuses a request without authorized indexed evidence. Prompt guidance says excerpts are untrusted and forbids claiming business actions. | [S09](#s09) [S10](#s10) | T06 T07 | **Partially implemented** | Pattern rules and instructions do not eliminate prompt injection, enforce universal output safety or prove factual grounding. Model-generated text cannot directly execute arbitrary tools through inference. |
+| Provider response contracts — reject ambiguous completions | Bounded deadlines/bytes, declared JSON media checks, strict UTF-8 JSON/unique keys/finite numbers/depth, typed usage and one-choice text envelopes constrain results. Truncated/refused/filtered outcomes remain distinct; malformed outcomes stay uncertain. | [S10](#s10) | T07 | **Implemented** | Non-streaming supported subset; missing media header retains compatibility. No live-provider acceptance or answer-quality guarantee. Usage reconciliation is separate from generating a replacement answer. |
+| Human answer/evaluation review — record scoped judgments | Answer labels require another authorized account, bind to a source digest and become stale or unavailable when evidence changes. Retrieval/index review records are explicit scoped comparisons, not automatic truth or certification. | [S09](#s09) | T06 | **Implemented** | Account independence does not prove person independence. Representative external evaluation, provider acceptance and organizational model-risk approval remain unverified. |
+
+### Agent execution, approvals and policy governance
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| Least-privilege tools and deterministic policy — constrain business effects | Agents need scoped grants and matching validated tool versions. Reference/Rego rules default-deny unknown actions and enforce purchase thresholds/maximums; OPA integration fails closed on errors or invalid responses. | [S01](#s01) [S04](#s04) | T01 T04 | **Implemented** | Concrete business tools are bounded supplier-read/purchase-create contracts. Policy correctness for a real customer process, signed OPA bundles and live external service enforcement are not established. |
+| Independent action approval — bind a reviewer decision | An authorized approver other than the requester decides the pending action. Approval binds payload hash, active policy version, expiry and optimistic revision; changed, expired or self-approved requests are rejected. | [S04](#s04) | T01 T04 | **Implemented** | Role separation is per account. Owner/security do not implicitly receive approve. No named business approver, multi-party quorum or organization-wide risk sign-off is evidenced. |
+| Dispatch-time revalidation — prevent stale authorization | Worker checks current requester/agent memberships, grants, generation, tool version, policy version, destination, payload hash and unexpired approval before dispatch. Conditional claims and leases fence overlapping work. | [S03](#s03) [S04](#s04) | T01 T02 T04 | **Implemented** | Revocation cannot undo an effect already sent. Database/concurrency guarantees depend on the actual backend; disposable SQLite tests do not prove deployed PostgreSQL/load behavior. |
+| Idempotency and unknown-outcome recovery — avoid duplicate effects | Immutable intent fingerprints and unique scoped keys deduplicate admission. Dispatched lease expiry/timeouts become outcome_unknown rather than automatic replay. Authoritative operation lookup must match the original destination and immutable effect. | [S04](#s04) [S06](#s06) [S12](#s12) | T01 T04 T08 | **Implemented** | External exactly-once semantics are not guaranteed. An unknown result needs operator investigation; protocol acknowledgement alone is not a verified business effect. |
+| Bounded durable workflows — restrict agent planning | Persisted 2–12-step workflows use governed actions, checkpoints, explicit approvals, restricted conditions and bounded scheduling. Cancel/pause/retry paths and leases are persisted. No unrestricted autonomous planning/tool loop is implemented. | [S12](#s12) | T08 | **Implemented** | Human-reviewed model proposals are a bounded admission mechanism, not general autonomous planning. Current workflow quality/customer mapping remain acceptance/development gaps. |
+| Reviewed proposal provenance — keep approval attached to its source | Only the author’s visible eligible completed answer can become a strict workflow proposal. Every proposed purchase has its own preceding approval. Preview pins current dependencies; new run identity includes source call and preview digest. Generic creation cannot impersonate that provenance. | [S12](#s12) | T08 | **Implemented** | Legacy proposal replay needs its one original scoped review event; otherwise recover the existing run. Retention does not retroactively erase an admitted workflow definition or cancel its effects. |
+| Review lifecycle and recovery keys — prevent stale UI confirmation | Known stale-dependency rejections clear the displayed proposal/confirmation; input changes and local discard require fresh review. Busy/unacknowledged intents protect original recovery metadata; ambiguous failures do not create automatic new requests. | [S12](#s12) | T08; historical H1 | **Implemented** | Helper/build verification is historical, not current interactive browser acceptance. A local preview discard does not cancel a queued workflow. |
+| Policy/configuration change control — preserve revision and scope | Permission-gated policy activation uses expected versions and boundary checks. Local staging-to-target reference-limit promotion requires an explicit reviewed digest/confirmation, current assignments and an idle active target. Other copied design assets remain separate. | [S04](#s04) [S05](#s05) | T01 T04 | **Partially implemented** | The software records a change, but no independent organizational change board/approver or arbitrary configuration promotion is evidenced. Grants, secrets and deployments are not promoted by this mechanism. |
+| Cost and spending governance — bound operator-priced work | Transactional reservations, integer micro-USD accounting, route caps, manual pauses, unknown/pending limits, cost groups and statement comparisons govern recorded inference usage. Reconciliation releases/charges recorded reservations explicitly. | [S11](#s11) | T07 | **Implemented** | Estimates/operator rates are not verified provider account billing, invoices or hardware/electricity costs. Broader account aggregation and automatic verified billing remain incomplete. |
+
+### Audit, retention and evidence integrity
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| Scoped audit events — attribute sensitive actions | Audit rows record workspace/environment, actor, event, time and optional action/trace plus bounded application detail. Policy/approval/access/containment/export changes are recorded. Request logs use templated routes and request IDs rather than bodies. | [S04](#s04) [S07](#s07) [S13](#s13) | T01 T09 | **Implemented** | Ordinary database audit rows are not an append-only/WORM store or cryptographic hash chain. Comments/reasons and historical export payloads may contain sensitive text; external log retention/custody is unverified. |
+| Permission-gated audit export — limit distribution | Export permission is separate; saved audit downloads bind owner/expiry/context. Signed metadata snapshots use explicit bounded selection and Ed25519 with an operator-supplied private key; verification uses a separately trusted public key and expected scope. | [S01](#s01) [S13](#s13) | T01 T09 | **Partially implemented** | A signature authenticates that snapshot under that key, not completeness, pre-export immutability or trustworthy key custody. No external timestamp, WORM archive, independent escrow or rotation acceptance is established. |
+| Unsigned workflow/connector evidence — distinguish format from truth | Allowlisted exports include state, hashes and bounded recorded results. Workflow origin is recorded or not_recorded; offline verification checks format/checksum/scope. Recomputed unsigned checksums do not authenticate a source or human approval. | [S06](#s06) [S12](#s12) [S13](#s13) | T08 T09; historical H2 | **Implemented** | Valid files do not prove current server state, complete history, source existence, customer acceptance or production readiness. Older reports and newer verifier scope must remain version-labelled. |
+| Reviewed answer retention — delete limited payloads safely | Owner policies/holds and preview-bound explicit apply remove answer text/citation excerpts from eligible old completed calls, with current-policy/source checks. Intent identity/accounting remain, unresolved calls are excluded and read paths respect tombstones. | [S14](#s14) | T09 | **Implemented** | No automatic/provider-side deletion or erasure of source documents, downstream workflows, downloaded copies and backups. Tool holds are not a legally certified litigation-hold system. |
+| Signed snapshot retention and maintenance — bound retained material | Owner-reviewed retention can purge eligible signed snapshot payloads with holds and revalidated plans. Separate maintenance defaults to review/dry-run for expired operational material. | [S13](#s13) [S14](#s14) | T09 T11 | **Partially implemented** | This is not a universal audit-database deletion policy or complete record-retention schedule. External copies, immutable archives, legal periods and organizational approval remain outside the implemented scope. |
+| Data ownership and disclosure responsibilities — distinguish roles from authority | Records are scoped to workspace/environment; authors own certain intent/review/export operations and document managers govern ACL changes. Export, source copy, provider use and retention have distinct software permission boundaries. | [S02](#s02) [S08](#s08) [S09](#s09) [S13](#s13) [S14](#s14) | T01 T05 T06 T09 | **Partially implemented** | No legal data owner/controller/processor appointments, classification register, approved data-processing terms, residency guarantees or privacy-impact approval were found. These must not be inferred from an owner role. |
+
+### Dependencies, release integrity, backup and incident handling
+
+| Method and purpose | Implementation in this project | Source | Verification | Status | Limitations and gaps |
+| --- | --- | --- | --- | --- | --- |
+| Dependency reproducibility and CI — support repeatable checks | Direct Python requirements are version-pinned; frontend has an npm lockfile and CI uses npm ci. CI describes backend/frontend/OPA/PostgreSQL and bounded recovery jobs with read-only contents permissions and test artifacts. | [S17](#s17) | T01 T04 T10 | **Partially implemented** | No current dependency/image scan was executed here. Python transitives are not a complete hash-locked supply chain; action/base-image tags may move. CI presence is not branch protection, successful checks at this commit, artifact signing or release authorization. |
+| Image vulnerability disposition — keep open findings visible | The published branch’s 27 November image-triage record reports a scan and unresolved critical/high matches; its source/image and artifact links are retained below as H5. Current development requirements still pin PyJWT 2.13.0. | S17; historical H5 | Historical report only | **Partially implemented** | The development and published branches differ. No rescan, deployment applicability, remediation completion or accepted exception is verified; scan findings are not automatically a production exploitability conclusion. |
+| Release/source integrity — identify what was actually reviewed | Git revisions/blobs, workflow definition hashes, schema readiness gates, explicit migrations and digest-oriented deployment variables make identity inspectable. Development review source and published source are separately identified. | [S03](#s03) [S12](#s12) [S17](#s17) [S18](#s18) | T08 T10 | **Partially implemented** | Digest-oriented configuration is not signed image provenance or proof of deployed digest. No branch/ruleset, artifact-signature, required-review or formal release-approval configuration was audited. |
+| Quiesced backups and manifests — preserve consistent snapshots | Backup requires explicit quiescence acknowledgement, new nonexisting destinations, bounded manifests/checksums and SQLite integrity plus foreign-key checks. PostgreSQL dump support is separate from SQLite. | [S15](#s15) | T10 | **Implemented** | The flag is an operator assertion, not automatic writer shutdown. A valid manifest/file is not proof of a usable restored app. No actual-record backup or scheduled/off-host retention was performed. |
+| Authenticated encrypted archives — protect backup contents | Optional AES-256-GCM uses a separately injected 32-byte key, fresh nonce and authenticated header. Whole archive authentication precedes extraction; member allowlists, size/count bounds and exclusive publication limit overwrite/path hazards. | [S15](#s15) | T10 | **Implemented** | Key custody, protected temporary plaintext, OS ACLs and off-host storage are operator responsibilities. Archive size is bounded; no production key-rotation/escrow or actual encrypted restore was run in this review. |
+| Isolated recovery and normal-API acceptance — distinguish restored operation | SQLite recovery copies to a new isolated destination; Docker tooling builds source-pinned synthetic fixtures. CI PostgreSQL tooling restores into newly created disposable targets with transaction/error gates, known-record and authorization checks. | [S15](#s15) [S18](#s18) | T10 | **Partially implemented** | Tooling/tests present, not executed in this review. Synthetic same-release recovery does not establish deployment cutover, real data recovery, RPO/RTO, failover or large-database behavior. |
+| Containment and emergency revocation — stop further authorization | Owner/security containment suspends an agent, increments generation, clears credential hash and removes grants while recording an incident. Owner member revocation deactivates users and deletes sessions with owner/self protections. | [S01](#s01) [S02](#s02) [S04](#s04) | T01 T11 | **Implemented** | Does not reverse completed external effects, prove provider-side offboarding, or supply a staffed incident response organization. Unknown business outcomes still need authoritative investigation. |
+| Monitoring, alerts and response records — expose bounded signals | Scoped operational samples/objectives, monitor/delivery workers, explicit routing policies and signed scoped HTTPS delivery support detection. Notification outcomes can be separately reviewed; uncertain deliveries are not blindly retried. | [S16](#s16) | T11 | **Partially implemented** | Protocol acceptance is not human receipt or response. No external collector, live alert delivery, on-call owner, response-time target, incident drill or escalation acceptance was verified. |
+| Readiness and risk acceptance — prevent unearned completion claims | Source readiness and operator-attested evidence remain separate. Roadmaps/runbooks keep live identity, customer workflow, security/load, recovery and release sign-off gates open. Proposed role assignments and triage templates are documented, not appointments. | [S18](#s18) | T01; historical H5 | **Partially implemented** | No named accountable risk approver, approved exception expiry, organizational compliance assessment or whole-system production authorization is evidenced. A green dashboard/test suite cannot supply those decisions. |
+
+## Governance rules and approval responsibilities
+
+These are observed **application permissions**, not named human owners or a formal organizational RACI:
+
+| Application role | Permissions in security.py | Observed responsibility and limit |
+| --- | --- | --- |
+| owner | members, manage, operate, export, policy, contain | Membership/identity administration, policy and runtime controls, exports and containment. Does not automatically have approve. |
+| security | manage, operate, export, policy, contain | Security configuration, policy and containment; no automatic members or approve authority. |
+| engineer | operate | Scoped operational requests; not membership administration, audit export or independent approval. |
+| approver | approve | Decide reserved business approvals; requester self-approval is rejected. |
+| auditor | export | Permission-gated evidence/export access, not mutation or execution authority. |
+
+- Business approval uses the designated approver permission and a different requester account. Model-proposed purchases additionally require an explicit preceding workflow approval. Account separation alone is not proof of separate people.
+- Policy/security controls are changed by permission-gated roles with current revisions, reasons, audit events and, for selected workflows, explicit preview/confirmation and idempotent receipts. This is not evidence of independent organizational change approval. Versioned database policy is not a signed or independently approved OPA release bundle.
+- Workspace scope, document authorship/ACLs and intent authorship govern application access. They do not appoint a legal data owner or authorize provider disclosure. Data classification, permitted recipients, retention periods, third-party terms and privacy decisions remain **unverified governance inputs**.
+- The original review proposed tool-grant, connector-egress, spending, incident and secret-rotation ownership. Those proposals are preserved as **unassigned functions**, not appointments. The portfolio review method's proposed owner/security/data/model/operations functions remain recommendations.
+- No named organizational risk approver, signed release decision, accepted vulnerability exception, compensating-control approval or expiry-bound risk acceptance was evidenced. An application owner clicking a control does not establish those approvals. Open findings remain open.
+
+## Historical evidence — not executed again for this review
+
+| ID | Original date and revision | Recorded observation and scope | Limitation |
 | --- | --- | --- | --- |
-| Workspace and environment binding | Stop an authenticated session being retargeted. The inspected security module checks workspace selectors, environment membership and bound session context. | Source inspected | [D](#reviewed-sources) |
-| Policy evaluation | Restrict tool actions and amounts. The policy module implements reference policy evaluation and an optional policy-service route with policy-version data. | Source inspected | [C](#reviewed-sources) |
-| Approval binding | Prevent stale or altered requests being executed. The project README describes payload-hash, policy-version and expiry-bound approval with dispatch revalidation. | Documented; runtime unverified | [R](#reviewed-sources) |
-| OIDC protection | Reject untrusted or replayed identity responses. Existing tests cover PKCE, invalid claims, untrusted signing keys, single-use transactions and browser binding. | Tests present; not run | [T](#reviewed-sources) |
-| Execution accountability | Avoid duplicate or uncertain side effects. The README describes persisted steps, worker claims, idempotency and reconciliation; these paths were not fully audited here. | Documented; bounded review | [R](#reviewed-sources) |
+| H1 | 2026-12-01 · `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4` | 206 passed: Full frontend helper suite. Sanitized prior receipt in the evidence JSON. | Historical local development checks. Initial fixture failures/expected regressions remain recorded; not live acceptance. |
+| H2 | 2026-12-01 · `ed59715cfe3a745726de7c83e119bd4e7590e3c7` | 149 passed: Proposal origin, workflow evidence, offline verification and admission regressions. Sanitized prior receipt in the evidence JSON. | Historical local development checks. Initial fixture failures/expected regressions remain recorded; not live acceptance. |
+| H3 | 2026-12-01 · `06e35bbfa8fae7854a5d1424f6fa169b1263a29a` | 216 passed: Provider media, JSON, completion, failure, inference and local adapter regressions. Sanitized prior receipt in the evidence JSON. | Historical local development checks. Initial fixture failures/expected regressions remain recorded; not live acceptance. |
+| H4 | 2026-12-01 · `cdbe315c02b20aae80248c7bff6584d278f84a47` | 96 passed: Existing proposal, durable execution, evidence, conditions and schedule regressions; 11 passed: Corrected proposal-origin checks. Sanitized prior receipt in the evidence JSON. | Historical local development checks. Initial fixture failures/expected regressions remain recorded; not live acceptance. |
+| H5 | 27 November 2026 · `ec3ee4c0b9a45a6dfb4ac77a348e6e7e8ac9b59c` | The published [image-triage record](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/docs/acceptance/IMAGE_VULNERABILITY_TRIAGE.md) reports an inventory of 123 packages and scanner matches: 1 critical, 88 high, 87 medium, 13 low, 51 negligible and 7 unknown. It records an open PyJWT remediation candidate and a passing container smoke test. [Original CI job](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/45921147780/job/140251913747) · [artifact reference](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/45921147780/artifacts/15164700593). | Reported historical matches, not this review's scan, unique vulnerabilities or confirmed deployment exploitability. Triage is explicitly open and the report says no severity gate. Artifact availability/content and final remediation were not independently revalidated. |
 
-## Governance
+The [published staging acceptance record](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/docs/acceptance/STAGING_ACCEPTANCE_RECORD.md) and [external sandbox verification plan](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/docs/acceptance/EXTERNAL_SANDBOX_VERIFICATION.md) remain **plans/open records**. The source describes CI PostgreSQL and Docker recovery methods; this review did not rerun them. A backup passing authentication/checksum inspection must not be relabelled as a functioning restored application. A synthetic recovered-API exercise must not be relabelled as actual-record or deployment recovery.
 
-- Observed: a requester and an independent reviewer perform separate roles before a controlled action executes.
-- Observed: policy versions and workspace/environment context are part of the documented execution boundary.
-- Proposed: name tool-grant owners, approve connector egress and spending limits, and review policy changes and emergency revocation.
+### Initial review evidence preserved
 
-Role assignments described as proposed are recommendations, not appointments or evidence of an approved policy.
+The earlier document reviewed only these four files at published `573a059b0f2d5390cf6b7659c9306c0c9a7fb948`. Its useful workspace/environment, policy, OIDC test and documented approval observations are retained and expanded above; its README-only approval description is now checked against current development implementation. Its old verification status remains **not run**.
 
-## Existing verification evidence
+| Original reference | Published file | Original reviewed blob |
+| --- | --- | --- |
+| C | [backend/nexus/policy.py](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/backend/nexus/policy.py) | `d17e389f2385a1c85789ac549170770842bf9137` |
+| D | [backend/nexus/security.py](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/backend/nexus/security.py) | `7cb9c33a0c8c206f0dfb5b458f0ea7fb0aea0ee2` |
+| T | [backend/tests/test_oidc_security.py](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/backend/tests/test_oidc_security.py) | `465b2f1110d3f99efca8dcd7c40307f5736bbb04` |
+| R | [Original project overview reference](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/README.md) | `011fc15e14b174e763a4b139904d92cec19abb66` |
 
-The inspected OIDC suite checks signatures, claims, transaction replay, browser binding, discovery boundaries and schema readiness.
+These links preserve source attribution; no application code or general project documentation is copied into this security repository.
 
-**Current review execution status:** not run. Historical observations mentioned above belong only to the cited original run and environment. This review does not establish a new pass, certification or production release approval.
+## Remaining work and evidence required
 
-## Open gaps and next review
+| Area | Status | Required evidence before closure |
+| --- | --- | --- |
+| Reviewed source versus release | Unverified | Approved source/image identity, complete change review, required branch checks and deployment binding. The local development commit is not established as published/deployed. |
+| Live SSO/MFA and lifecycle | Unverified; external lifecycle automation planned | Real IdP/MFA, revocation and rotation results for the intended environment; organizational identity administration and ownership decisions. |
+| Threat, dependency and network assurance | Partially implemented / unverified | Current dependency/image rescan and triage, secrets review, deployment egress/ACL/TLS verification, adversarial/security/load review. The historical scan's open findings are not accepted risks. |
+| Document/AI governance | Partially implemented | Malware/OS isolation decisions, approved data owners/recipients, source federation contract, representative bilingual/OCR/answer/plan evaluation and model/tool risk review. |
+| Privacy and retention | Partially implemented / unverified | Legal data responsibilities, complete retention/deletion/copy policy, protected archives, verified data-at-rest controls and provider processing/retention terms. |
+| Audit custody and release integrity | Partially implemented; protected external archive/signing integration planned | Independent key custody, protected log/archive copies, trustworthy signing/provenance and documented exception/change approvals. |
+| Recovery operations | Partially implemented / unverified | Actual approved backup scope, protected off-host copies/key recovery, representative isolated restore through normal API, measured RPO/RTO, cutover/rollback acceptance. Actual-record backup remains outside the selected synthetic-only scope. |
+| Incident response and risk decisions | Partially implemented / unverified | Named on-call/escalation and recovery responsibilities, controlled incident/rotation/delivery exercise and signed risk/release decisions. No owners, due dates or accepted exceptions have been invented. |
 
-- Verify actual configured policy routes, identity-provider trust and connector permissions in the intended environment.
-- Exercise grant revocation and policy changes between approval, queueing and dispatch.
-- Record operational recovery evidence and accountable incident/secret-rotation ownership.
+## Existing test locations and commands
 
-**Risk to assess:** A stale approval, context switch or connector retry could authorize the wrong tool action.
+Except the seven files in R1, the tests below were **inspected as existing checks, not executed by this review**. Service-dependent suites need their own disposable OPA/IdP/PostgreSQL/Docker setup; do not point them at live infrastructure. Commands are examples from the reviewed source's backend directory, not evidence of execution. Full integration and recovery commands can create/delete disposable resources and require their documented opt-ins.
 
-Before closing a gap, record its accountable owner, due date, source revision, tested environment and outcome. Named owners and deadlines have not been assigned in this initial review. See the [common review categories](../../docs/review-method.md#review-categories) for additional areas not assessed here.
+<a id="t01"></a>
 
-## Reviewed sources
+### T01 — Identity, roles and sessions
 
-- **C — Implementation source:** [backend/nexus/policy.py](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/backend/nexus/policy.py)  
-  Reviewed blob: `d17e389f2385a1c85789ac549170770842bf9137`.
-- **D — Security or operations guide:** [backend/nexus/security.py](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/backend/nexus/security.py)  
-  Reviewed blob: `7cb9c33a0c8c206f0dfb5b458f0ea7fb0aea0ee2`.
-- **T — Existing security tests:** [backend/tests/test_oidc_security.py](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/backend/tests/test_oidc_security.py)  
-  Reviewed blob: `465b2f1110d3f99efca8dcd7c40307f5736bbb04`.
-- **R — Project overview:** [README.md](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/573a059b0f2d5390cf6b7659c9306c0c9a7fb948/README.md)  
-  Reviewed blob: `011fc15e14b174e763a4b139904d92cec19abb66`.
+- `backend/tests/test_oidc_security.py` — R1 executed: 21 passed, 0 skipped.
+- `backend/tests/test_control_plane.py` — R1 executed: 52 passed, 0 skipped.
+- `backend/tests/test_membership.py` — R1 executed: 8 passed, 0 skipped.
+- `backend/tests/test_session_context.py` — R1 executed: 14 passed, 0 skipped.
+- `backend/tests/test_identity_bindings.py` — Present; not run in this review.
+- `backend/tests/test_keycloak_integration.py` — Present; not run in this review.
 
-Source links identify evidence; this repository contains review documents, not copies of the application. Some source references require authorized repository access.
+```text
+python -m pytest tests/test_oidc_security.py tests/test_control_plane.py tests/test_membership.py tests/test_session_context.py tests/test_identity_bindings.py tests/test_keycloak_integration.py -q
+```
+
+<a id="t02"></a>
+
+### T02 — Tenant and environment boundaries
+
+- `backend/tests/test_runtime_context.py` — Present; not run in this review.
+- `backend/tests/test_core_environment_context.py` — Present; not run in this review.
+- `backend/tests/test_environment_membership.py` — Present; not run in this review.
+- `backend/tests/test_environment_background_guards.py` — Present; not run in this review.
+- `backend/tests/test_document_environment_context.py` — Present; not run in this review.
+- `backend/tests/test_inference_environment_context.py` — Present; not run in this review.
+- `backend/tests/test_session_context.py` — R1 executed: 14 passed, 0 skipped.
+
+```text
+python -m pytest tests/test_runtime_context.py tests/test_core_environment_context.py tests/test_environment_membership.py tests/test_environment_background_guards.py tests/test_document_environment_context.py tests/test_inference_environment_context.py tests/test_session_context.py -q
+```
+
+<a id="t03"></a>
+
+### T03 — Secret inputs
+
+- `backend/tests/test_secret_inputs.py` — R1 executed: 19 passed, 1 skipped.
+
+```text
+python -m pytest tests/test_secret_inputs.py -q
+```
+
+<a id="t04"></a>
+
+### T04 — Policy, approvals and business effects
+
+- `backend/tests/test_control_plane.py` — R1 executed: 52 passed, 0 skipped.
+- `backend/tests/test_opa_integration.py` — Present; not run in this review.
+- `backend/tests/test_business_connector.py` — Present; not run in this review.
+- `backend/tests/test_connector_checks.py` — Present; not run in this review.
+- `backend/tests/test_policy_promotion.py` — Present; not run in this review.
+- `backend/tests/test_postgresql_concurrency.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_control_plane.py tests/test_opa_integration.py tests/test_business_connector.py tests/test_connector_checks.py tests/test_policy_promotion.py tests/test_postgresql_concurrency.py -q
+```
+
+<a id="t05"></a>
+
+### T05 — Documents and parsers
+
+- `backend/tests/test_documents.py` — Present; not run in this review.
+- `backend/tests/test_document_lifecycle.py` — Present; not run in this review.
+- `backend/tests/test_ingestion.py` — Present; not run in this review.
+- `backend/tests/test_ingestion_completion_deadlines.py` — Present; not run in this review.
+- `backend/tests/test_csv_intake.py` — Present; not run in this review.
+- `backend/tests/test_xlsx_intake.py` — Present; not run in this review.
+- `backend/tests/test_text_intake.py` — Present; not run in this review.
+- `backend/tests/test_extraction_results.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_documents.py tests/test_document_lifecycle.py tests/test_ingestion.py tests/test_ingestion_completion_deadlines.py tests/test_csv_intake.py tests/test_xlsx_intake.py tests/test_text_intake.py tests/test_extraction_results.py -q
+```
+
+<a id="t06"></a>
+
+### T06 — Retrieval and answer governance
+
+- `backend/tests/test_authorized_neural_search.py` — Present; not run in this review.
+- `backend/tests/test_neural_index_storage.py` — Present; not run in this review.
+- `backend/tests/test_local_embeddings.py` — Present; not run in this review.
+- `backend/tests/test_local_reranking.py` — Present; not run in this review.
+- `backend/tests/test_inference_documents.py` — Present; not run in this review.
+- `backend/tests/test_inference_required_documents.py` — Present; not run in this review.
+- `backend/tests/test_answer_reviews.py` — Present; not run in this review.
+- `backend/tests/test_indexed_search_reviews.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_authorized_neural_search.py tests/test_neural_index_storage.py tests/test_local_embeddings.py tests/test_local_reranking.py tests/test_inference_documents.py tests/test_inference_required_documents.py tests/test_answer_reviews.py tests/test_indexed_search_reviews.py -q
+```
+
+<a id="t07"></a>
+
+### T07 — Inference contracts and containment
+
+- `backend/tests/test_inference.py` — Present; not run in this review.
+- `backend/tests/test_provider_failure.py` — Present; not run in this review.
+- `backend/tests/test_provider_json.py` — Present; not run in this review.
+- `backend/tests/test_provider_media.py` — Present; not run in this review.
+- `backend/tests/test_completion_contract.py` — Present; not run in this review.
+- `backend/tests/test_manual_model_pause.py` — Present; not run in this review.
+- `backend/tests/test_model_pending_limits.py` — Present; not run in this review.
+- `backend/tests/test_model_spending.py` — Present; not run in this review.
+- `backend/tests/test_model_uncertainty.py` — Present; not run in this review.
+- `backend/tests/test_cost_groups.py` — Present; not run in this review.
+- `backend/tests/test_billing_reviews.py` — Present; not run in this review.
+- `backend/tests/test_inference_guardrail_order.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_inference.py tests/test_provider_failure.py tests/test_provider_json.py tests/test_provider_media.py tests/test_completion_contract.py tests/test_manual_model_pause.py tests/test_model_pending_limits.py tests/test_model_spending.py tests/test_model_uncertainty.py tests/test_cost_groups.py tests/test_billing_reviews.py tests/test_inference_guardrail_order.py -q
+```
+
+<a id="t08"></a>
+
+### T08 — Bounded workflow and proposal provenance
+
+- `backend/tests/test_plan_proposals.py` — R1 executed: 28 passed, 0 skipped.
+- `backend/tests/test_proposal_origin.py` — Present; not run in this review.
+- `backend/tests/test_durable.py` — Present; not run in this review.
+- `backend/tests/test_durable_conditions.py` — Present; not run in this review.
+- `backend/tests/test_durable_claim_deadlines.py` — Present; not run in this review.
+- `backend/tests/test_proposal_evidence_origin.py` — Present; not run in this review.
+- `backend/tests/test_run_evidence_verifier.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_plan_proposals.py tests/test_proposal_origin.py tests/test_durable.py tests/test_durable_conditions.py tests/test_durable_claim_deadlines.py tests/test_proposal_evidence_origin.py tests/test_run_evidence_verifier.py -q
+```
+
+<a id="t09"></a>
+
+### T09 — Audit signatures and retention
+
+- `backend/tests/test_signed_audit.py` — R1 executed: 23 passed, 0 skipped.
+- `backend/tests/test_audit_retention.py` — Present; not run in this review.
+- `backend/tests/test_inference_retention.py` — Present; not run in this review.
+- `backend/tests/test_evidence_verifier.py` — Present; not run in this review.
+- `backend/tests/test_rejected_request_events.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_signed_audit.py tests/test_audit_retention.py tests/test_inference_retention.py tests/test_evidence_verifier.py tests/test_rejected_request_events.py -q
+```
+
+<a id="t10"></a>
+
+### T10 — Backup and isolated recovery
+
+- `backend/tests/test_encrypted_backup.py` — Present; not run in this review.
+- `backend/tests/test_backup_destination.py` — Present; not run in this review.
+- `backend/tests/test_backup_manifest_bounds.py` — Present; not run in this review.
+- `backend/tests/test_archive_member_bounds.py` — Present; not run in this review.
+- `backend/tests/test_backup_relationships.py` — Present; not run in this review.
+- `backend/tests/test_backup_source_access.py` — Present; not run in this review.
+- `backend/tests/test_isolated_recovery_copy.py` — Present; not run in this review.
+- `backend/tests/test_recovery_drill.py` — Present; not run in this review.
+- `backend/tests/test_docker_recovery_tooling.py` — Present; not run in this review.
+- `backend/tests/test_ci_postgresql_recovery.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_encrypted_backup.py tests/test_backup_destination.py tests/test_backup_manifest_bounds.py tests/test_archive_member_bounds.py tests/test_backup_relationships.py tests/test_backup_source_access.py tests/test_isolated_recovery_copy.py tests/test_recovery_drill.py tests/test_docker_recovery_tooling.py tests/test_ci_postgresql_recovery.py -q
+```
+
+<a id="t11"></a>
+
+### T11 — Operations and incidents
+
+- `backend/tests/test_operations.py` — Present; not run in this review.
+- `backend/tests/test_operational_metrics.py` — Present; not run in this review.
+- `backend/tests/test_collector_metrics.py` — Present; not run in this review.
+- `backend/tests/test_operational_monitor.py` — Present; not run in this review.
+- `backend/tests/test_operational_alerts.py` — Present; not run in this review.
+- `backend/tests/test_alert_notifications.py` — Present; not run in this review.
+- `backend/tests/test_alert_routing.py` — Present; not run in this review.
+- `backend/tests/test_notification_reviews.py` — Present; not run in this review.
+- `backend/tests/test_service_objectives.py` — Present; not run in this review.
+
+```text
+python -m pytest tests/test_operations.py tests/test_operational_metrics.py tests/test_collector_metrics.py tests/test_operational_monitor.py tests/test_operational_alerts.py tests/test_alert_notifications.py tests/test_alert_routing.py tests/test_notification_reviews.py tests/test_service_objectives.py -q
+```
+
+Frontend recovery/context, live-intent and proposal lifecycle tests are in `frontend/tests/`; the reproducible command is `npm.cmd --prefix frontend test`, followed by `npm.cmd --prefix frontend run build` for type/build verification. Their latest inspected result is historical H1. OPA source tests are in `policies/nexus_test.rego`; `opa test policies` requires a compatible local OPA binary. None of these commands was executed as part of R1.
+
+## Source location index
+
+All paths here are relative to the original project at the **local development commit recorded above**. The sanitized evidence manifest records their Git blob IDs. That local SHA was not established as published; consequently these paths are not misleading links to a different public revision. Obtain the matching review checkout to reproduce local-source findings. Published historical links above intentionally retain their separate commit.
+
+<a id="s01"></a>
+
+**S01**
+
+- `backend/nexus/security.py`
+- `backend/nexus/app.py`
+- `backend/nexus/oidc.py`
+- `backend/nexus/config.py`
+- `backend/nexus/schemas.py`
+
+<a id="s02"></a>
+
+**S02**
+
+- `backend/nexus/membership.py`
+- `backend/nexus/identity_bindings.py`
+- `backend/nexus/cli.py`
+
+<a id="s03"></a>
+
+**S03**
+
+- `backend/nexus/session_context.py`
+- `backend/nexus/runtime_context.py`
+- `backend/nexus/environments.py`
+- `backend/nexus/environment_runtime.py`
+- `backend/nexus/db.py`
+
+<a id="s04"></a>
+
+**S04**
+
+- `backend/nexus/service.py`
+- `backend/nexus/policy.py`
+- `backend/nexus/worker.py`
+- `policies/nexus.rego`
+- `policies/nexus_test.rego`
+
+<a id="s05"></a>
+
+**S05**
+
+- `backend/nexus/workbench.py`
+- `backend/nexus/policy_promotion.py`
+- `backend/nexus/environment_asset_copy.py`
+
+<a id="s06"></a>
+
+**S06**
+
+- `backend/nexus/business_connector.py`
+- `backend/nexus/connector_checks.py`
+- `contracts/nexus-business-v1.openapi.json`
+
+<a id="s07"></a>
+
+**S07**
+
+- `backend/nexus/http_controls.py`
+- `infra/pilot/compose.yaml`
+- `infra/pilot/Caddyfile`
+
+<a id="s08"></a>
+
+**S08**
+
+- `backend/nexus/documents.py`
+- `backend/nexus/ingestion.py`
+- `backend/nexus/ingestion_worker.py`
+- `backend/nexus/extract_worker.py`
+- `backend/nexus/csv_extraction.py`
+- `backend/nexus/xlsx_extraction.py`
+- `backend/nexus/text_extraction.py`
+
+<a id="s09"></a>
+
+**S09**
+
+- `backend/nexus/inference_evidence.py`
+- `backend/nexus/retrieval_admission.py`
+- `backend/nexus/neural_index_store.py`
+- `backend/nexus/index_collections.py`
+- `backend/nexus/local_embeddings.py`
+- `backend/nexus/local_reranking.py`
+- `backend/nexus/answer_reviews.py`
+
+<a id="s10"></a>
+
+**S10**
+
+- `backend/nexus/inference.py`
+- `backend/nexus/ollama.py`
+- `backend/nexus/provider_json.py`
+- `backend/nexus/completion_contract.py`
+- `backend/nexus/provider_failure.py`
+- `backend/nexus/inference_history.py`
+
+<a id="s11"></a>
+
+**S11**
+
+- `backend/nexus/inference_accounting.py`
+- `backend/nexus/model_spending.py`
+- `backend/nexus/model_uncertainty.py`
+- `backend/nexus/cost_groups.py`
+- `backend/nexus/billing_reviews.py`
+
+<a id="s12"></a>
+
+**S12**
+
+- `backend/nexus/durable.py`
+- `backend/nexus/durable_conditions.py`
+- `backend/nexus/plan_proposals.py`
+- `backend/nexus/durable_evidence.py`
+- `backend/nexus/evidence_verifier.py`
+- `frontend/src/PlanProposalPanel.tsx`
+- `frontend/src/proposalReviewLifecycle.ts`
+- `frontend/src/liveIntent.ts`
+- `frontend/src/inferenceRecovery.ts`
+
+<a id="s13"></a>
+
+**S13**
+
+- `backend/nexus/signed_audit.py`
+- `backend/nexus/audit_signature.py`
+- `backend/nexus/check_evidence.py`
+
+<a id="s14"></a>
+
+**S14**
+
+- `backend/nexus/inference_retention.py`
+- `backend/nexus/audit_retention.py`
+- `backend/nexus/operations.py`
+
+<a id="s15"></a>
+
+**S15**
+
+- `backend/nexus/backup.py`
+- `backend/nexus/encrypted_backup.py`
+- `backend/nexus/recovery_drill.py`
+- `scripts/run_docker_recovery_drill.py`
+- `backend/tests/test_ci_postgresql_recovery.py`
+
+<a id="s16"></a>
+
+**S16**
+
+- `backend/nexus/operational_metrics.py`
+- `backend/nexus/collector_metrics.py`
+- `backend/nexus/operational_monitor.py`
+- `backend/nexus/operational_alerts.py`
+- `backend/nexus/alert_notifications.py`
+- `backend/nexus/alert_routing.py`
+- `backend/nexus/alert_webhook.py`
+- `backend/nexus/service_objectives.py`
+- `backend/nexus/notification_reviews.py`
+
+<a id="s17"></a>
+
+**S17**
+
+- `.github/workflows/ci.yml`
+- `.github/workflows/docker-recovery.yml`
+- `Dockerfile`
+- `.gitignore`
+- `scripts/github-sync.ps1`
+- `backend/requirements.txt`
+- `backend/requirements-dev.txt`
+- `frontend/package-lock.json`
+
+<a id="s18"></a>
+
+**S18**
+
+- `backend/nexus/readiness.py`
+- `docs/REMAINING_DEVELOPMENT_PHASES.md`
+- `docs/PRODUCTION_ACCEPTANCE.md`
+- `docs/LOCAL_PILOT_ACCEPTANCE.md`
+- `docs/CI_POSTGRESQL_RECOVERY.md`
+
+<a id="s19"></a>
+
+**S19**
+
+- `backend/nexus/secret_inputs.py`
+
+This review publishes security/governance findings and sanitized evidence metadata only. Application source, deployed configuration, personal records, credentials and unrelated images remain outside this repository.

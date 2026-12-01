@@ -1,0 +1,678 @@
+{
+  "review_date": "2026-12-01",
+  "project": "nexus-ai-control",
+  "original_repository": "https://github.com/shah-hussain-bangash/nexus-ai-control",
+  "reviewed_development_commit": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+  "reviewed_development_tree": "2cfa32ec0f61a703341665772c5ce860c85c57d0",
+  "published_source_snapshot": "573a059b0f2d5390cf6b7659c9306c0c9a7fb948",
+  "source_status": "clean local development review checkout; publication/deployment of this commit not established",
+  "current_cursor_checkout": {
+    "head": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
+    "existing_changes_preserved": [
+      "frontend/src/ProductionStatus.tsx",
+      "frontend/src/productionStatus.css"
+    ],
+    "deployed_security_configuration_read": false
+  },
+  "new_verification": {
+    "id": "R1",
+    "date": "2026-12-01",
+    "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+    "type": "automated disposable SQLite and mocked protocol tests",
+    "command_from_backend": "python -m pytest tests/test_oidc_security.py tests/test_control_plane.py tests/test_secret_inputs.py tests/test_membership.py tests/test_session_context.py tests/test_plan_proposals.py tests/test_signed_audit.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>",
+    "results": {
+      "collected": 166,
+      "passed": 165,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 1,
+      "seconds": 62.847
+    },
+    "by_file": {
+      "backend/tests/test_control_plane.py": {
+        "tests": 52,
+        "passed": 52,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "backend/tests/test_membership.py": {
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "backend/tests/test_oidc_security.py": {
+        "tests": 21,
+        "passed": 21,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "backend/tests/test_plan_proposals.py": {
+        "tests": 28,
+        "passed": 28,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "backend/tests/test_secret_inputs.py": {
+        "tests": 20,
+        "passed": 19,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "backend/tests/test_session_context.py": {
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "backend/tests/test_signed_audit.py": {
+        "tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "skipped_cases": [
+      {
+        "file": "backend/tests/test_secret_inputs.py",
+        "test": "test_symlink_is_not_accepted",
+        "reason": "This Windows identity cannot create symlinks."
+      }
+    ],
+    "warning": "Existing Starlette TestClient/httpx deprecation",
+    "not_executed": [
+      "live SSO/MFA",
+      "real provider/customer connector",
+      "actual-record backup/restore",
+      "Docker/PostgreSQL/OPA/IdP service acceptance",
+      "dependency/image rescan",
+      "browser/penetration/load tests"
+    ]
+  },
+  "historical_evidence": [
+    {
+      "id": "H1",
+      "description": "Preview lifecycle frontend contracts and build",
+      "date": "2026-12-01",
+      "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+      "checks": [
+        {
+          "failed": 0,
+          "passed": 206,
+          "name": "Full frontend helper suite"
+        },
+        {
+          "passed": true,
+          "name": "TypeScript and dashboard production build"
+        },
+        {
+          "name": "Generated roadmap and Git whitespace checks",
+          "passed": true
+        }
+      ],
+      "scope": "Historical disposable-fixture development checks; not rerun by this review and not deployment acceptance.",
+      "initial_failure_history": {
+        "failed": 1,
+        "passed": 205,
+        "reason": "New test fixture key was shorter than recovery contract allows. Corrected fixture key; full frontend suite passed."
+      }
+    },
+    {
+      "id": "H2",
+      "description": "Workflow/proposal origin export and offline checks",
+      "date": "2026-12-01",
+      "revision": "ed59715cfe3a745726de7c83e119bd4e7590e3c7",
+      "checks": [
+        {
+          "skipped": 0,
+          "passed": 149,
+          "name": "Proposal origin, workflow evidence, offline verification and admission regressions",
+          "failed": 0
+        },
+        {
+          "name": "Generated roadmap and Git whitespace checks",
+          "passed": true
+        }
+      ],
+      "scope": "Historical disposable-fixture development checks; not rerun by this review and not deployment acceptance.",
+      "initial_failure_history": {
+        "result": "Expected failure: workflow export omitted the recorded immutable proposal origin"
+      }
+    },
+    {
+      "id": "H3",
+      "description": "Provider response-media regression matrix",
+      "date": "2026-12-01",
+      "revision": "06e35bbfa8fae7854a5d1424f6fa169b1263a29a",
+      "checks": [
+        {
+          "skipped": 0,
+          "name": "Provider media, JSON, completion, failure, inference and local adapter regressions",
+          "failed": 0,
+          "passed": 216
+        },
+        {
+          "name": "Generated roadmap and Git whitespace checks",
+          "passed": true
+        }
+      ],
+      "scope": "Historical disposable-fixture development checks; not rerun by this review and not deployment acceptance.",
+      "initial_failure_history": {
+        "result": "Expected failure: event-stream declaration incorrectly accepted as completed JSON"
+      }
+    },
+    {
+      "id": "H4",
+      "description": "Proposal queue identity regressions",
+      "date": "2026-12-01",
+      "revision": "cdbe315c02b20aae80248c7bff6584d278f84a47",
+      "checks": [
+        {
+          "name": "Existing proposal, durable execution, evidence, conditions and schedule regressions",
+          "passed": 96
+        },
+        {
+          "name": "Corrected proposal-origin checks",
+          "passed": 11,
+          "failed": 0
+        },
+        {
+          "name": "Generated roadmap and Git whitespace checks",
+          "passed": true
+        }
+      ],
+      "scope": "Historical disposable-fixture development checks; not rerun by this review and not deployment acceptance.",
+      "initial_failure_history": {
+        "tests": 107,
+        "passed": 106,
+        "failed": 1,
+        "reason": "New read-only execution test inadvertently included an approval step and correctly stopped waiting_review. Corrected fixture to disable review for that read-only workflow; all 11 new tests passed. Product code unchanged after initial matrix."
+      }
+    }
+  ],
+  "source_manifest": [
+    {
+      "group": "S01",
+      "path": "backend/nexus/security.py",
+      "blob_sha": "7cb9c33a0c8c206f0dfb5b458f0ea7fb0aea0ee2"
+    },
+    {
+      "group": "S01",
+      "path": "backend/nexus/app.py",
+      "blob_sha": "9ab492ee43156859c825e6cfe5ea7ced6ee46500"
+    },
+    {
+      "group": "S01",
+      "path": "backend/nexus/oidc.py",
+      "blob_sha": "78be4c97ab12e4efe43f71740fe552beff6eb991"
+    },
+    {
+      "group": "S01",
+      "path": "backend/nexus/config.py",
+      "blob_sha": "8211e5abdf26662f8611b5e976984943a02cdf79"
+    },
+    {
+      "group": "S01",
+      "path": "backend/nexus/schemas.py",
+      "blob_sha": "a4794ecf218060a443398276444f71f07e2dc6c4"
+    },
+    {
+      "group": "S02",
+      "path": "backend/nexus/membership.py",
+      "blob_sha": "8c454ff746309ce8c109775ec721157ff75595af"
+    },
+    {
+      "group": "S02",
+      "path": "backend/nexus/identity_bindings.py",
+      "blob_sha": "05e820ee34ca37c7c89fda5d88e67580e62875b1"
+    },
+    {
+      "group": "S02",
+      "path": "backend/nexus/cli.py",
+      "blob_sha": "f72ac725b4f59369e0d9b196c13147b21b92647b"
+    },
+    {
+      "group": "S03",
+      "path": "backend/nexus/session_context.py",
+      "blob_sha": "c41c2d08ecc0b4dd1f4866ba2c4a8eaf144380dd"
+    },
+    {
+      "group": "S03",
+      "path": "backend/nexus/runtime_context.py",
+      "blob_sha": "33a0ce57365f10bdd05954acf5d4db6ab60093cb"
+    },
+    {
+      "group": "S03",
+      "path": "backend/nexus/environments.py",
+      "blob_sha": "02aca4693707be0fd9f4dc2575396b5478f019d3"
+    },
+    {
+      "group": "S03",
+      "path": "backend/nexus/environment_runtime.py",
+      "blob_sha": "ed2af91f1c4e6013d92bdf0db506c1e7be5c9ae4"
+    },
+    {
+      "group": "S03",
+      "path": "backend/nexus/db.py",
+      "blob_sha": "05ebdd067cd5c344b926293a04283e0a1d4a44b5"
+    },
+    {
+      "group": "S04",
+      "path": "backend/nexus/service.py",
+      "blob_sha": "1b45f145572f8c0d19534804c883b67e324b09f8"
+    },
+    {
+      "group": "S04",
+      "path": "backend/nexus/policy.py",
+      "blob_sha": "d17e389f2385a1c85789ac549170770842bf9137"
+    },
+    {
+      "group": "S04",
+      "path": "backend/nexus/worker.py",
+      "blob_sha": "8a1f77e653e3fc1d77d1af4c9bd07a40293974cc"
+    },
+    {
+      "group": "S04",
+      "path": "policies/nexus.rego",
+      "blob_sha": "f96df729fb1d2a4a3666361b18203095a49968cf"
+    },
+    {
+      "group": "S04",
+      "path": "policies/nexus_test.rego",
+      "blob_sha": "f3a8a26c943038be2fbffa78e7b93b1198e08956"
+    },
+    {
+      "group": "S05",
+      "path": "backend/nexus/workbench.py",
+      "blob_sha": "c31f3d1dab1520468dc9f3d06645c9edb144d508"
+    },
+    {
+      "group": "S05",
+      "path": "backend/nexus/policy_promotion.py",
+      "blob_sha": "9f6287b2f5c195d10e155d77df4b10edeef57a88"
+    },
+    {
+      "group": "S05",
+      "path": "backend/nexus/environment_asset_copy.py",
+      "blob_sha": "9f58ead1c7eb6b9df35cf1f211d3c1a07aab3551"
+    },
+    {
+      "group": "S06",
+      "path": "backend/nexus/business_connector.py",
+      "blob_sha": "ada957b7ad88ce764c77077859a1ecad6ee2721f"
+    },
+    {
+      "group": "S06",
+      "path": "backend/nexus/connector_checks.py",
+      "blob_sha": "57af33f2c396133185fd2d696bc26e6c4a452775"
+    },
+    {
+      "group": "S06",
+      "path": "contracts/nexus-business-v1.openapi.json",
+      "blob_sha": "e313f4d4bcd072efa626b0a2b5be0ed08cf62c68"
+    },
+    {
+      "group": "S07",
+      "path": "backend/nexus/http_controls.py",
+      "blob_sha": "d96780991f393ad635bbbfbb7cb9dbaad3395af9"
+    },
+    {
+      "group": "S07",
+      "path": "infra/pilot/compose.yaml",
+      "blob_sha": "c31f84ed8c7a96221e9d08ba49d2942718c82c36"
+    },
+    {
+      "group": "S07",
+      "path": "infra/pilot/Caddyfile",
+      "blob_sha": "ce6dbf5b3f3bae6cf8bcbd13e787af81e6363395"
+    },
+    {
+      "group": "S08",
+      "path": "backend/nexus/documents.py",
+      "blob_sha": "1ce652d9cca257153616c8314f23e0dce121030c"
+    },
+    {
+      "group": "S08",
+      "path": "backend/nexus/ingestion.py",
+      "blob_sha": "d2f0f750d41f7e53be1d384c75d51ec23641e9a6"
+    },
+    {
+      "group": "S08",
+      "path": "backend/nexus/ingestion_worker.py",
+      "blob_sha": "25dfc6aa14b664cc886edde072dd9699bfcf9834"
+    },
+    {
+      "group": "S08",
+      "path": "backend/nexus/extract_worker.py",
+      "blob_sha": "50f7209dd339dd9d59919ce88e9253fdb535501b"
+    },
+    {
+      "group": "S08",
+      "path": "backend/nexus/csv_extraction.py",
+      "blob_sha": "339f7303da85d80fbfb76286b7bf4421f8bc357e"
+    },
+    {
+      "group": "S08",
+      "path": "backend/nexus/xlsx_extraction.py",
+      "blob_sha": "a9f6e2c61d48ca6e4dfdd0720191cabb3d444370"
+    },
+    {
+      "group": "S08",
+      "path": "backend/nexus/text_extraction.py",
+      "blob_sha": "3bfbc5a674ce3f14fbfce58ccbb6a353398ce9d4"
+    },
+    {
+      "group": "S09",
+      "path": "backend/nexus/inference_evidence.py",
+      "blob_sha": "0dcebfa6b0bb231f065aedf77e033c74bbbdaf1d"
+    },
+    {
+      "group": "S09",
+      "path": "backend/nexus/retrieval_admission.py",
+      "blob_sha": "262521bb9486f543ff9d7a53d502f55f1b6f3df8"
+    },
+    {
+      "group": "S09",
+      "path": "backend/nexus/neural_index_store.py",
+      "blob_sha": "47c6d79fe55a4cf35a751c315fb7affb361d90a9"
+    },
+    {
+      "group": "S09",
+      "path": "backend/nexus/index_collections.py",
+      "blob_sha": "707780dc8d31be7bfaa46f1733f9ec472bb87ad8"
+    },
+    {
+      "group": "S09",
+      "path": "backend/nexus/local_embeddings.py",
+      "blob_sha": "3877b8826a4ed9ce6a606c618bd578cd6be895c5"
+    },
+    {
+      "group": "S09",
+      "path": "backend/nexus/local_reranking.py",
+      "blob_sha": "6a6a9c029ac814232c7a8f039e3da87704aab732"
+    },
+    {
+      "group": "S09",
+      "path": "backend/nexus/answer_reviews.py",
+      "blob_sha": "08eb97468c09a10b7817319ddef41b73de92a059"
+    },
+    {
+      "group": "S10",
+      "path": "backend/nexus/inference.py",
+      "blob_sha": "89723b6add1ff3db7d2b1d13b04d13c7d184f9bd"
+    },
+    {
+      "group": "S10",
+      "path": "backend/nexus/ollama.py",
+      "blob_sha": "d2154d417b9b576775c9f7851012040fede7669e"
+    },
+    {
+      "group": "S10",
+      "path": "backend/nexus/provider_json.py",
+      "blob_sha": "0ac22717384733dd14f3ec81acf3558b889c1b22"
+    },
+    {
+      "group": "S10",
+      "path": "backend/nexus/completion_contract.py",
+      "blob_sha": "770987f05f7fadefcf7b161aba9598e74b41aa58"
+    },
+    {
+      "group": "S10",
+      "path": "backend/nexus/provider_failure.py",
+      "blob_sha": "2815fd2492a365619d985d08658858d212b6d85d"
+    },
+    {
+      "group": "S10",
+      "path": "backend/nexus/inference_history.py",
+      "blob_sha": "27024e2ef3e35d599f513c58ca45b7f2934d95d2"
+    },
+    {
+      "group": "S11",
+      "path": "backend/nexus/inference_accounting.py",
+      "blob_sha": "7960b213ccc94e1febeec79b70ee668378792808"
+    },
+    {
+      "group": "S11",
+      "path": "backend/nexus/model_spending.py",
+      "blob_sha": "cc9a333a309a53d0ff3ab01a8cebebaa0a0ee197"
+    },
+    {
+      "group": "S11",
+      "path": "backend/nexus/model_uncertainty.py",
+      "blob_sha": "cc32b7fe2356ef5b29fae097201b4333c8df3032"
+    },
+    {
+      "group": "S11",
+      "path": "backend/nexus/cost_groups.py",
+      "blob_sha": "5546e9d895183cf37a9190f56b51d298ee81f7fe"
+    },
+    {
+      "group": "S11",
+      "path": "backend/nexus/billing_reviews.py",
+      "blob_sha": "0728f59515aef4fad92f20f134e4c4d39bb342c2"
+    },
+    {
+      "group": "S12",
+      "path": "backend/nexus/durable.py",
+      "blob_sha": "2038af5f6c82c48ccb1a263aaac6122903673b9c"
+    },
+    {
+      "group": "S12",
+      "path": "backend/nexus/durable_conditions.py",
+      "blob_sha": "3f62fbc78ef76fa914038c0d56f64d49afa50151"
+    },
+    {
+      "group": "S12",
+      "path": "backend/nexus/plan_proposals.py",
+      "blob_sha": "bd4a106f201925756988bdd4e55659c31af67a7e"
+    },
+    {
+      "group": "S12",
+      "path": "backend/nexus/durable_evidence.py",
+      "blob_sha": "3b9a46c06c6c9bb7e9ca68c2be762d7c9a65d7f0"
+    },
+    {
+      "group": "S12",
+      "path": "backend/nexus/evidence_verifier.py",
+      "blob_sha": "6f9d7bd6b4a3a34f38d2b89f1e5baa22f13bf265"
+    },
+    {
+      "group": "S12",
+      "path": "frontend/src/PlanProposalPanel.tsx",
+      "blob_sha": "1049204392b069f2094cd026c3e72ce7adc8368e"
+    },
+    {
+      "group": "S12",
+      "path": "frontend/src/proposalReviewLifecycle.ts",
+      "blob_sha": "23399fc3658acacba4a0d0146f5282ad5bead178"
+    },
+    {
+      "group": "S12",
+      "path": "frontend/src/liveIntent.ts",
+      "blob_sha": "8226db782d6f70b1dc058b33cc095512c44feb07"
+    },
+    {
+      "group": "S12",
+      "path": "frontend/src/inferenceRecovery.ts",
+      "blob_sha": "3686bbfc5f133fbad95d188d099437e19e56a6c1"
+    },
+    {
+      "group": "S13",
+      "path": "backend/nexus/signed_audit.py",
+      "blob_sha": "46b820cd9d78ea539bef37a33c837fa765243452"
+    },
+    {
+      "group": "S13",
+      "path": "backend/nexus/audit_signature.py",
+      "blob_sha": "ae48340bd932749e50762498e5059a5468c3b693"
+    },
+    {
+      "group": "S13",
+      "path": "backend/nexus/check_evidence.py",
+      "blob_sha": "0afd83578a2d1cee566ff091e66a56db300d3427"
+    },
+    {
+      "group": "S14",
+      "path": "backend/nexus/inference_retention.py",
+      "blob_sha": "689b5a51c90f0070dda4fa22106dd757eacd2282"
+    },
+    {
+      "group": "S14",
+      "path": "backend/nexus/audit_retention.py",
+      "blob_sha": "9aff0058b4e5ebddaf12022a099cdb5c334d5abb"
+    },
+    {
+      "group": "S14",
+      "path": "backend/nexus/operations.py",
+      "blob_sha": "41a462e16963d58b31b7ae6322da42584f892b9d"
+    },
+    {
+      "group": "S15",
+      "path": "backend/nexus/backup.py",
+      "blob_sha": "8251a5a6d34e6082436561665dd390e0d7f760d0"
+    },
+    {
+      "group": "S15",
+      "path": "backend/nexus/encrypted_backup.py",
+      "blob_sha": "ddc11e2460bb61372cf0743700cf212ca85e9b2c"
+    },
+    {
+      "group": "S15",
+      "path": "backend/nexus/recovery_drill.py",
+      "blob_sha": "21d494e199eaee8868248d6f8e26268725926cc2"
+    },
+    {
+      "group": "S15",
+      "path": "scripts/run_docker_recovery_drill.py",
+      "blob_sha": "c3e61a7da743339a12048d3fcc5228798913bc32"
+    },
+    {
+      "group": "S15",
+      "path": "backend/tests/test_ci_postgresql_recovery.py",
+      "blob_sha": "10e37071a7e02df6e5dde92ebc676a0937b7ac93"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/operational_metrics.py",
+      "blob_sha": "2e3f0e66ebef8b95ba71ac7833139c088698dfff"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/collector_metrics.py",
+      "blob_sha": "889a295a169b62efa7302c3a721343f08441106b"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/operational_monitor.py",
+      "blob_sha": "ffec7dc4153fd56b62d3ed2aa0f4c7b26017daf5"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/operational_alerts.py",
+      "blob_sha": "3accd8dfa806c00b261633635fcc570ec853069d"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/alert_notifications.py",
+      "blob_sha": "b6053300dc83073d8651302c6a26b366737d5803"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/alert_routing.py",
+      "blob_sha": "5851ceb039f2b7c25b9397110f1add2ec9aca36e"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/alert_webhook.py",
+      "blob_sha": "0da04691c43ec26557ff92e3a9b56d3ff2301d89"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/service_objectives.py",
+      "blob_sha": "202bceaeedb243c5668d50071c14e45031724734"
+    },
+    {
+      "group": "S16",
+      "path": "backend/nexus/notification_reviews.py",
+      "blob_sha": "49b95fc90c167c23bf845b8f3a22ca1cdaae43b1"
+    },
+    {
+      "group": "S17",
+      "path": ".github/workflows/ci.yml",
+      "blob_sha": "fcef005b15354858aa3c5e1a3c7670b101e4883d"
+    },
+    {
+      "group": "S17",
+      "path": ".github/workflows/docker-recovery.yml",
+      "blob_sha": "6622b738ff8d2ed3c7a50f7d160b1619a0edfde6"
+    },
+    {
+      "group": "S17",
+      "path": "Dockerfile",
+      "blob_sha": "e6fb5672a3dfd1e494f0e21bcd44e19b57fb2025"
+    },
+    {
+      "group": "S17",
+      "path": ".gitignore",
+      "blob_sha": "7c1aa5d98c511f0c17d6225bea6f33b949cb10fd"
+    },
+    {
+      "group": "S17",
+      "path": "scripts/github-sync.ps1",
+      "blob_sha": "a5ed27a5529bddb40588d555bb636fcbd1654f91"
+    },
+    {
+      "group": "S17",
+      "path": "backend/requirements.txt",
+      "blob_sha": "1239771ce15d93956e671b23610336b726bfa06f"
+    },
+    {
+      "group": "S17",
+      "path": "backend/requirements-dev.txt",
+      "blob_sha": "34f9f1e0402b11fd29b77ba7ec058d8d3063b34f"
+    },
+    {
+      "group": "S17",
+      "path": "frontend/package-lock.json",
+      "blob_sha": "ff28fd612d91198be7859e566520645b2e0bb968"
+    },
+    {
+      "group": "S18",
+      "path": "backend/nexus/readiness.py",
+      "blob_sha": "c774bf4dbecd0cb4fbcde89c6ce9cdedeedcb952"
+    },
+    {
+      "group": "S18",
+      "path": "docs/REMAINING_DEVELOPMENT_PHASES.md",
+      "blob_sha": "0311b796290106ced52d384f199f60088c963090"
+    },
+    {
+      "group": "S18",
+      "path": "docs/PRODUCTION_ACCEPTANCE.md",
+      "blob_sha": "ff4e96ab71e83afa2f0a720b1df5f5d470c5b6b0"
+    },
+    {
+      "group": "S18",
+      "path": "docs/LOCAL_PILOT_ACCEPTANCE.md",
+      "blob_sha": "3f26924b4ddeac19a1bb567bd1f47db45b54c91e"
+    },
+    {
+      "group": "S18",
+      "path": "docs/CI_POSTGRESQL_RECOVERY.md",
+      "blob_sha": "ec0dbc7b55f51aa99b7ace4734d6c16649e501b3"
+    },
+    {
+      "group": "S19",
+      "path": "backend/nexus/secret_inputs.py",
+      "blob_sha": "2bfd61350b1651074588bc0227c8ace6f46188a8"
+    }
+  ],
+  "privacy": "Sanitized metadata only. No raw logs, screenshots, hostnames, local absolute paths, account records, secrets or application code included."
+}

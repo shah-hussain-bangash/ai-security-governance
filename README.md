@@ -6,6 +6,8 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
+**NEXUS update — 1 December 2026:** Its expanded review records the exact local development revision and selected disposable security tests executed during that review. Published-source and historical evidence remain separately labelled in the [NEXUS security document](projects/nexus-ai-control/README.md). Other initial inventories remain source reviews.
+
 ## Development projects
 
 1. [finagent-enterprise](projects/finagent-enterprise/README.md)
