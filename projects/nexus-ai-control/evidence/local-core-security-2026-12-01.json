@@ -1,0 +1,215 @@
+{
+  "format": "nexus-local-core-security-followup",
+  "review_date": "2026-12-01",
+  "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+  "schema": 12,
+  "environment": {
+    "platform": "Windows",
+    "python": "3.14.8",
+    "node": "24.21.0",
+    "npm": "11.19.0",
+    "chrome": "158.0.8127.37"
+  },
+  "automated": [
+    {
+      "report": "final-core-r2.xml",
+      "counts": {
+        "tests": 254,
+        "errors": 0,
+        "failures": 0,
+        "skipped": 2,
+        "passed": 252
+      },
+      "elapsed_seconds": 117.919
+    },
+    {
+      "report": "durable-final.xml",
+      "counts": {
+        "tests": 16,
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "passed": 16
+      },
+      "elapsed_seconds": 8.413
+    },
+    {
+      "report": "boundaries-r3.xml",
+      "counts": {
+        "tests": 5,
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "passed": 5
+      },
+      "elapsed_seconds": 2.666
+    }
+  ],
+  "browser": {
+    "real_interface": true,
+    "separate_requester_reviewer_cookie_sessions": true,
+    "local_password_authentication": true,
+    "workflow_cases": [
+      "allow",
+      "deny",
+      "independent_approval",
+      "self_review_disabled",
+      "verified",
+      "failed_before_commit",
+      "unknown",
+      "reconciled",
+      "expired"
+    ],
+    "expiry_time_simulated": true,
+    "checks": [
+      "sign_in_out",
+      "required_field_validation",
+      "saved_state_refresh_navigation",
+      "role_permission_feedback",
+      "keyboard_Tab_Escape",
+      "basic_390px_probe"
+    ],
+    "limitations": [
+      "Basic responsive probe only; not a device/accessibility audit.",
+      "No live IdP/MFA or model provider."
+    ]
+  },
+  "recovery": {
+    "format": "nexus-local-browser-state-recovery",
+    "review_date": "2026-12-01",
+    "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+    "schema": 12,
+    "passed": true,
+    "failure": null,
+    "checks": [
+      {
+        "name": "source_api_quiesced",
+        "passed": true
+      },
+      {
+        "name": "known_browser_workflow_records_present",
+        "passed": true
+      },
+      {
+        "name": "cli_backup-encrypted",
+        "passed": true
+      },
+      {
+        "name": "backup_is_not_application_proof",
+        "passed": true
+      },
+      {
+        "name": "cli_inspect-encrypted-backup",
+        "passed": true
+      },
+      {
+        "name": "authenticated_file_integrity",
+        "passed": true
+      },
+      {
+        "name": "cli_recover-encrypted-sqlite",
+        "passed": true
+      },
+      {
+        "name": "copy_alone_is_not_application_proof",
+        "passed": true
+      },
+      {
+        "name": "all_known_actions_approvals_and_audit_recovered",
+        "passed": true
+      },
+      {
+        "name": "recovered_schema_12_ready",
+        "passed": true
+      },
+      {
+        "name": "anonymous_rejected",
+        "passed": true
+      },
+      {
+        "name": "recovered_owner_login",
+        "passed": true
+      },
+      {
+        "name": "browser_action_states_survive",
+        "passed": true
+      },
+      {
+        "name": "known_reference_and_attempt_count",
+        "passed": true
+      },
+      {
+        "name": "restored_approval_execution_history",
+        "passed": true
+      },
+      {
+        "name": "restored_reconciliation_history",
+        "passed": true
+      },
+      {
+        "name": "approval_payload_and_independent_identity_binding",
+        "passed": true
+      },
+      {
+        "name": "scoped_runtime_failure_and_queue_signals",
+        "passed": true
+      },
+      {
+        "name": "recovered_auditor_login",
+        "passed": true
+      },
+      {
+        "name": "recovered_auditor_write_boundary_403",
+        "passed": true
+      },
+      {
+        "name": "exactly_three_synthetic_committed_effects",
+        "passed": true
+      },
+      {
+        "name": "owned_worker_process_present",
+        "passed": true
+      },
+      {
+        "name": "api_stops_if_owned_worker_exits",
+        "passed": true
+      },
+      {
+        "name": "compatible_revision_root_accessible",
+        "passed": true
+      },
+      {
+        "name": "newer_schema_start_refused",
+        "passed": true
+      },
+      {
+        "name": "source_browser_records_unchanged",
+        "passed": true
+      }
+    ],
+    "elapsed": {
+      "backup_seconds": 0.772,
+      "integrity_inspection_seconds": 0.721,
+      "restore_copy_seconds": 0.755,
+      "restored_app_start_seconds": 1.161,
+      "worker_exit_to_api_exit_seconds": 1.05,
+      "compatible_revision_restart_seconds": 1.126,
+      "total_exercise_seconds": 10.829
+    },
+    "file_integrity_verified": true,
+    "restored_application_verified": true,
+    "source_was_disposable": true,
+    "private_runtime_files_retained_local": true,
+    "encrypted_archive_key_retained": false,
+    "boundary": "Synthetic native Windows HTTP exercise. Same revision restart only; no earlier-release downgrade tested. Measured exercise durations are not RPO/RTO. No production records, cloud, customer connector, IdP or model provider."
+  },
+  "observed_runtime_logs_excluded_generated_secrets": true,
+  "initial_failures": [
+    "Default pip/npm execution permissions; approved retry succeeded.",
+    "Shared Windows pytest temp access denied; workspace-local basetemp succeeded.",
+    "External supplemental fixture used invalid amount 100; corrected to contract 100.00 and five checks passed.",
+    "Recovery harness import and worker-PID selection corrected before final 26-check run."
+  ],
+  "matching_commit_ci_runs_returned": 0,
+  "boundary": "Synthetic local workflow and recovery acceptance only. No production readiness, real customer/model/IdP acceptance, cloud deployment, merges, earlier-release cutover or operational RPO/RTO."
+}
