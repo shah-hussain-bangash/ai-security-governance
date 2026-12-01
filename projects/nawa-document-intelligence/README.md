@@ -151,3 +151,9 @@ Use a fresh synthetic workspace with the documented locked dependencies and a di
 [demo-rehearsal]: https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/102f1ab2a67eb818044829b33d439a71cf6f23f2/docs/07-case-study/LOCAL_QUOTATION_RELEASE_REHEARSAL.md
 [demo-ci]: https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/102f1ab2a67eb818044829b33d439a71cf6f23f2/.github/workflows/demo-tests.yml
 [demo-docker]: https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/102f1ab2a67eb818044829b33d439a71cf6f23f2/.github/workflows/docker-smoke.yml
+
+## Scanned workflow and access-preserving rollback — 1 December 2026
+
+The [new local verification](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/492fd18f5e51d40290f2d65db38ebec2924b6bd5/portal/SCANNED-AND-OPERATIONS-20261201.md) used three separately provisioned synthetic Keycloak identities, a private CA and PKCE, against portal `b461012`. The analyst submitted both source-grounded corrections and was denied procurement approval. A separate reviewer approved a simulated outcome. An analyst from another tenant could neither retrieve the original version nor fetch the report. After the English source was replaced, the existing report retained both original digests. The earlier MFA observation remains separate. This run provides no company IAM or MFA evidence.
+
+The [worker readiness implementation](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/157e1d465299eab03db5e98e6cfafeb1b37d0e58/portal/backend/src/uae_ai/worker_status.py) gives a local operator heartbeat and aggregate counts without document identifiers. The compatible image rollback preserved schema, approved report, original digests and withdrawal denial on the existing synthetic volumes. This result is separate from the previously verified fresh-volume recovery and from any production release decision.
