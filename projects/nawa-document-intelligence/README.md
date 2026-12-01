@@ -9,6 +9,10 @@ The application source repository is private. Pinned source, CI, and report link
 
 **Reviewed 1 December 2026, Asia/Dubai.** The reviewed NAWA commit is [`102f1ab2`](https://github.com/shah-hussain-bangash/nawa-document-intelligence/commit/102f1ab2a67eb818044829b33d439a71cf6f23f2). This commit contains the Python demo and the VB.NET/WPF application with its own FastAPI service and browser review client. The current local **v0.6.6 full portal** was inspected separately. Its source directory has no Git checkout. The pinned [`6ab697b` portal snapshot](https://github.com/shah-hussain-bangash/nawa-document-intelligence/tree/6ab697bf155ee9ef61deae7cecf81382718c846e/portal) is a reference for shared controls and the baseline used by the cited rehearsals.
 
+### Public preview checks — 1 December 2026
+
+A separate runtime check used the shared synthetic demo identities on Render. It observed HTTP 422 for malformed and unbundled PDF uploads, HTTP 401 for anonymous report access, HTTP 404 for cross-tenant access to the tested report and originals, HTTP 403 for an analyst approval request, and HTTP 409 for an old source version. The reviewer could download both pinned version 1 originals and verify their hashes after a source replacement. These checks cover the tested demo routes and identity contexts. [Public preview acceptance record](https://github.com/shah-hussain-bangash/ai-testing-prompts/blob/main/projects/nawa-document-intelligence/public-preview-acceptance.md#public-preview-rejection-and-source-integrity-checks)
+
 ### What this review verified
 
 - **Source inspection** covered application code, templates, test assertions, policies and reports. Portal paths in code formatting are relative to the inspected local portal source. Links to published portal files identify the older pinned snapshot.
