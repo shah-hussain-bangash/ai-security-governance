@@ -1,0 +1,920 @@
+{
+  "project": "NEXUS AI Control",
+  "repository": "https://github.com/shah-hussain-bangash/nexus-ai-control",
+  "review_date": "2026-12-01",
+  "timezone": "Asia/Dubai",
+  "authenticated_signature": false,
+  "historical_local_source": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+  "candidate_revision": "0a6c4caec5b82dc787a3686bc6ff33c366300036",
+  "merged_revision": "91a0bc1797a7c8086b672c456c9e4336e6e93963",
+  "tree": "9b0302df6200df3fa85a98982aa1f1f29b47d644",
+  "merged_tree_matches_tested_candidate": true,
+  "integration_pr": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111",
+  "merge_approval": "Explicit user approval: Approve local-pilot merge and final verification; 1 December 2026",
+  "pre_merge_ci_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403112",
+  "merged_main_ci_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480",
+  "merged_main_ci_conclusion": "success",
+  "final_ci_jobs": [
+    {
+      "name": "pilot-compose",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642020575"
+    },
+    {
+      "name": "pilot-image",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021066"
+    },
+    {
+      "name": "postgresql",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021177"
+    },
+    {
+      "name": "opa",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021184"
+    },
+    {
+      "name": "windows-local",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021261"
+    },
+    {
+      "name": "browser",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021295"
+    },
+    {
+      "name": "frontend (24)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021314"
+    },
+    {
+      "name": "backend (3.12)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021317"
+    },
+    {
+      "name": "backend (3.14)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021400"
+    },
+    {
+      "name": "frontend (22)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/job/142642021401"
+    }
+  ],
+  "pre_merge_reports": [
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403112/artifacts/15487065897",
+      "artifact_digest": "sha256:fb80a480c9b496b1cbcd627923872f2bed7c55101d5f00b146fcc38c71eb5328",
+      "run_id": 46641403112,
+      "artifact_name": "backend-tests-3.12",
+      "file": "test-results.xml",
+      "counts": {
+        "tests": 2590,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2569
+      },
+      "elapsed_seconds": 1014.194,
+      "skipped_tests": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "skip_reason_counts": {
+        "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.": 1,
+        "Tesseract binary required for real OCR acceptance": 1,
+        "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.": 6,
+        "Set OPA_BIN to run the real OPA HTTP integration.": 3,
+        "PostgreSQL row-lock evidence requires a live PostgreSQL server.": 8,
+        "Native Windows console acceptance": 2
+      }
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403112/artifacts/15486766825",
+      "artifact_digest": "sha256:c4c74aea00a877b71f99c1f5f07ddbb51bda0b34a101093bbed043a5c924cb59",
+      "run_id": 46641403112,
+      "artifact_name": "backend-tests-3.14",
+      "file": "test-results.xml",
+      "counts": {
+        "tests": 2590,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2569
+      },
+      "elapsed_seconds": 1006.23,
+      "skipped_tests": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "skip_reason_counts": {
+        "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.": 1,
+        "Tesseract binary required for real OCR acceptance": 1,
+        "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.": 6,
+        "Set OPA_BIN to run the real OPA HTTP integration.": 3,
+        "PostgreSQL row-lock evidence requires a live PostgreSQL server.": 8,
+        "Native Windows console acceptance": 2
+      }
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403112/artifacts/15486479829",
+      "artifact_digest": "sha256:3cad147bb31bfe59c9fab00117d2464c106aad888a27d5ec6a39b5e33d0a8f91",
+      "run_id": 46641403112,
+      "artifact_name": "postgresql-tests",
+      "file": "postgresql-ci-results.xml",
+      "counts": {
+        "tests": 2566,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 16,
+        "passed": 2550
+      },
+      "elapsed_seconds": 1818.7,
+      "skipped_tests": [
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+          "reason": "SQLite table rebuild contract."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+          "reason": "SQLite custom layout preflight."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+          "reason": "SQLite explicit custom index verification."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "skip_reason_counts": {
+        "Tesseract binary required for real OCR acceptance": 1,
+        "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.": 6,
+        "Local launcher smoke uses the disposable SQLite fixture": 1,
+        "Set OPA_BIN to run the real OPA HTTP integration.": 3,
+        "SQLite table rebuild contract.": 1,
+        "SQLite custom layout preflight.": 1,
+        "SQLite explicit custom index verification.": 1,
+        "Native Windows console acceptance": 2
+      }
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403112/artifacts/15486479829",
+      "artifact_digest": "sha256:3cad147bb31bfe59c9fab00117d2464c106aad888a27d5ec6a39b5e33d0a8f91",
+      "run_id": 46641403112,
+      "artifact_name": "postgresql-tests",
+      "file": "postgresql-recovery-ci-results.xml",
+      "counts": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 24
+      },
+      "elapsed_seconds": 4.695,
+      "skipped_tests": [],
+      "skip_reason_counts": {}
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403112/artifacts/15486116760",
+      "artifact_digest": "sha256:9358920002d61b9765618388ba0799b2d62502ad8c17db9c9c3c8b216e43f8e2",
+      "run_id": 46641403112,
+      "artifact_name": "windows-local-tests",
+      "file": "windows-local-results.xml",
+      "counts": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "passed": 7
+      },
+      "elapsed_seconds": 15.002,
+      "skipped_tests": [
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ],
+      "skip_reason_counts": {
+        "POSIX process shutdown assertion; Windows wrapper needs native smoke testing": 1
+      }
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403112/artifacts/15485447934",
+      "artifact_digest": "sha256:2cbd6e9ddbbaff85e1a4509f1b2ea3ff28b451a8d1164e2b170712cd49a28a43",
+      "run_id": 46641403112,
+      "artifact_name": "browser-tests",
+      "file": "browser-results.xml",
+      "counts": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "elapsed_seconds": 6.362,
+      "skipped_tests": [],
+      "skip_reason_counts": {}
+    }
+  ],
+  "merged_main_reports": [
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/artifacts/15491585588",
+      "artifact_digest": "sha256:e3bbfafdfc6272eae007d3ef95da239eb9a0c5ee6d87ae3102bbd425e7bf9849",
+      "run_id": 46647354480,
+      "artifact_name": "postgresql-tests",
+      "file": "postgresql-ci-results.xml",
+      "counts": {
+        "tests": 2566,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 16,
+        "passed": 2550
+      },
+      "elapsed_seconds": 1932.909,
+      "skipped_tests": [
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+          "reason": "SQLite table rebuild contract."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+          "reason": "SQLite custom layout preflight."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+          "reason": "SQLite explicit custom index verification."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "skip_reason_counts": {
+        "Tesseract binary required for real OCR acceptance": 1,
+        "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.": 6,
+        "Local launcher smoke uses the disposable SQLite fixture": 1,
+        "Set OPA_BIN to run the real OPA HTTP integration.": 3,
+        "SQLite table rebuild contract.": 1,
+        "SQLite custom layout preflight.": 1,
+        "SQLite explicit custom index verification.": 1,
+        "Native Windows console acceptance": 2
+      }
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/artifacts/15491585588",
+      "artifact_digest": "sha256:e3bbfafdfc6272eae007d3ef95da239eb9a0c5ee6d87ae3102bbd425e7bf9849",
+      "run_id": 46647354480,
+      "artifact_name": "postgresql-tests",
+      "file": "postgresql-recovery-ci-results.xml",
+      "counts": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 24
+      },
+      "elapsed_seconds": 3.842,
+      "skipped_tests": [],
+      "skip_reason_counts": {}
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/artifacts/15489027784",
+      "artifact_digest": "sha256:05349e2e9ad7572d18fcb5319e6b2ac0b055436ea936bea9059021258099baf4",
+      "run_id": 46647354480,
+      "artifact_name": "backend-tests-3.14",
+      "file": "test-results.xml",
+      "counts": {
+        "tests": 2590,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2569
+      },
+      "elapsed_seconds": 983.844,
+      "skipped_tests": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "skip_reason_counts": {
+        "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.": 1,
+        "Tesseract binary required for real OCR acceptance": 1,
+        "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.": 6,
+        "Set OPA_BIN to run the real OPA HTTP integration.": 3,
+        "PostgreSQL row-lock evidence requires a live PostgreSQL server.": 8,
+        "Native Windows console acceptance": 2
+      }
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/artifacts/15488053899",
+      "artifact_digest": "sha256:48fc13dc20e6697d3b19dcf2de5e7dcbd819641045ab2cac39e6b28066d88538",
+      "run_id": 46647354480,
+      "artifact_name": "backend-tests-3.12",
+      "file": "test-results.xml",
+      "counts": {
+        "tests": 2590,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2569
+      },
+      "elapsed_seconds": 1036.823,
+      "skipped_tests": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "skip_reason_counts": {
+        "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.": 1,
+        "Tesseract binary required for real OCR acceptance": 1,
+        "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.": 6,
+        "Set OPA_BIN to run the real OPA HTTP integration.": 3,
+        "PostgreSQL row-lock evidence requires a live PostgreSQL server.": 8,
+        "Native Windows console acceptance": 2
+      }
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/artifacts/15487454514",
+      "artifact_digest": "sha256:968e823a26b995b43adda6d1090166a5870988c66f4652841bba535abc7d5366",
+      "run_id": 46647354480,
+      "artifact_name": "browser-tests",
+      "file": "browser-results.xml",
+      "counts": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "elapsed_seconds": 7.155,
+      "skipped_tests": [],
+      "skip_reason_counts": {}
+    },
+    {
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/artifacts/15486914757",
+      "artifact_digest": "sha256:b61b9328ff3afc003f345815a98637f8ff1474e60a4aad2d9c8b6447f727673b",
+      "run_id": 46647354480,
+      "artifact_name": "windows-local-tests",
+      "file": "windows-local-results.xml",
+      "counts": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "passed": 7
+      },
+      "elapsed_seconds": 13.499,
+      "skipped_tests": [
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ],
+      "skip_reason_counts": {
+        "POSIX process shutdown assertion; Windows wrapper needs native smoke testing": 1
+      }
+    }
+  ],
+  "final_image": {
+    "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480/artifacts/15487739454",
+    "artifact_digest": "sha256:b0d86c8d94a49fec2a9b324644f52712c5ebd6905e60d1d2b1ce4b83d836fe50",
+    "source_revision": "91a0bc1797a7c8086b672c456c9e4336e6e93963",
+    "local_image_id": "sha256:c55efc8a07e7e567ba390560c6be8a1cc07e35e00476162ea967d3554ca3cd39",
+    "smoke_test": "passed",
+    "scan_policy": "report-only",
+    "packages": 123,
+    "matches_by_severity": {
+      "High": 82,
+      "Low": 14,
+      "Medium": 85,
+      "Negligible": 55,
+      "Unknown": 3
+    },
+    "pyjwt_versions": [
+      "2.14.0"
+    ],
+    "report_files": [
+      "build-evidence.json",
+      "sbom.syft.json",
+      "vulnerabilities.json"
+    ],
+    "pyjwt_critical_high_findings": 0,
+    "high_package_names": [
+      "bsdutils",
+      "gcc-14-base",
+      "libacl1",
+      "libblkid1",
+      "libc-bin",
+      "libc6",
+      "libgcc-s1",
+      "liblastlog2-2",
+      "libmount1",
+      "libncursesw6",
+      "libsmartcols1",
+      "libsqlite3-0",
+      "libssl3t64",
+      "libstdc++6",
+      "libtinfo6",
+      "libuuid1",
+      "login",
+      "mount",
+      "ncurses-base",
+      "ncurses-bin",
+      "openssl",
+      "openssl-provider-legacy",
+      "perl-base",
+      "util-linux"
+    ],
+    "critical_matches": 0,
+    "high_matches": 82,
+    "disposition": "Report-only. High OS-package applicability/vendor triage and explicit deployment disposition remain open. No organizational risk acceptance."
+  },
+  "docker_recovery": {
+    "revision": "cb22b1dc2f6c260366edba0c2bb146927acde453",
+    "tree": "9b0302df6200df3fa85a98982aa1f1f29b47d644",
+    "schema": 12,
+    "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46641403025/artifacts/15484908020",
+    "fixture_checks_passed": 24,
+    "runtime_checks_passed": 55,
+    "cleanup_passed": true,
+    "elapsed_seconds": 54.574,
+    "scope": "Pre-merge exact same tree; backup validity plus functioning isolated synthetic app, authorization and restart persistence. Not rerun on merged commit; not live recovery/cutover or accepted RPO/RTO."
+  },
+  "failure_history": [
+    {
+      "revision": "d90567c569d056ce609b8df2bdd09105b837e5ff",
+      "passed": 2552,
+      "failed": 7,
+      "skipped": 31,
+      "cause": "Stale synthetic drill patch after secret resolver refactor; repaired in PR112; aggregate suite shared cause."
+    },
+    {
+      "run": 46641403112,
+      "initial_image_job": 142621205823,
+      "failure": "Upstream Syft checksum download HTTP618 before image build",
+      "resolution": "Job-only retry 142639631608 passed with checksum verification intact"
+    }
+  ],
+  "original_work_preserved": true,
+  "cloud_deployment": "deferred",
+  "local_design_drafts_published": false,
+  "non_failing_observations": [
+    "Existing Starlette TestClient/httpx deprecation warning remains",
+    "Vite chunk-size advisory remains"
+  ],
+  "boundary": "Fresh automated disposable integration CI. Repeated matrix cases are not unique aggregate coverage. Historical manual checks retain their earlier source. No customer/live IdP/provider acceptance, production deployment, compliance certification or organizational risk acceptance.",
+  "source_inspection_delta": [
+    "backend/nexus/cli.py",
+    "backend/nexus/inference_drill.py",
+    "backend/requirements.txt",
+    ".github/workflows/ci.yml"
+  ],
+  "governance": "User approved the local-pilot source merge. No named organizational data/security/risk owner, exception expiry or production authorization is inferred.",
+  "open_acceptance": [
+    "OS High finding triage/disposition",
+    "live identity/MFA/customer/provider acceptance",
+    "actual-record/off-host recovery and key custody",
+    "production cutover/load/soak",
+    "external monitoring and staffed incident response",
+    "independent assessment as applicable"
+  ]
+}
