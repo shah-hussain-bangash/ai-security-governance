@@ -2,7 +2,7 @@
 
 [All projects](../../README.md#development-projects) · [Review method](../../docs/review-method.md) · [Original repository](https://github.com/shah-hussain-bangash/nexus-ai-control)
 
-**Review date:** 1 December 2026 (Asia/Dubai). **Primary reviewed source:** clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`; tree `2cfa32ec0f61a703341665772c5ce860c85c57d0`. This is source inspection plus the narrowly scoped new verifications R1 and R2, not a deployed security assessment or compliance certification.
+**Review date:** 1 December 2026 (Asia/Dubai). **Primary reviewed source:** clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`; tree `2cfa32ec0f61a703341665772c5ce860c85c57d0`. This is source inspection plus the narrowly scoped new verifications R1, R2 and R3, not a deployed security assessment or compliance certification.
 
 ## Revision and evidence boundaries
 
@@ -14,7 +14,7 @@
 
 No production data, credentials, private configuration or deployed security settings were opened or changed. The selected development scope remains a local pilot/reference business gateway with synthetic recovery exercises; that scope is not organizational authorization to process sensitive customer data. No screenshot was captured or published: no screenshot with a verified matching revision/scope was needed for these findings.
 
-**Status vocabulary:** **Implemented** means a concrete control exists in the reviewed source, not that it is deployed. **Partially implemented** means a limited software path exists with missing integration/operational governance. **Planned** means a stated future control without an implementation established here. **Unverified** means the review has no adequate evidence of enforcement or approval. Tests referenced as present are not automatically passing; only R1 and R2 below were executed in this review.
+**Status vocabulary:** **Implemented** means a concrete control exists in the reviewed source, not that it is deployed. **Partially implemented** means a limited software path exists with missing integration/operational governance. **Planned** means a stated future control without an implementation established here. **Unverified** means the review has no adequate evidence of enforcement or approval. Tests referenced as present are not automatically passing; only R1, R2 and R3 below were executed in this review.
 
 ## New verification R1 — executed during this review
 
@@ -38,7 +38,7 @@ python -m pytest tests/test_oidc_security.py tests/test_control_plane.py tests/t
 | `backend/tests/test_session_context.py` | 14 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
 | `backend/tests/test_signed_audit.py` | 23 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
 
-The skipped case was `test_secret_inputs.py::test_symlink_is_not_accepted`: this Windows identity could not create symlinks. That rejection case is **not verified by this run**. Existing Starlette TestClient/httpx deprecation warning remains. Only the runs explicitly identified as R1 and R2 are newly executed here. No service-dependent integration, dependency rescan or browser test is claimed as newly passed.
+The skipped case was `test_secret_inputs.py::test_symlink_is_not_accepted`: this Windows identity could not create symlinks. That rejection case is **not verified by this run**. Existing Starlette TestClient/httpx deprecation warning remains. Only the runs explicitly identified as R1, R2 and R3 are newly executed here. No service-dependent integration, dependency rescan or browser test is claimed as newly passed.
 
 ## New verification R2 — document, retrieval and retention boundaries
 
@@ -66,9 +66,37 @@ The skipped case was `test_ingestion.py::test_real_image_ocr_and_scanned_pdf`: *
 
 R2 exercises source-review publication, malformed workbook/archive rejection, intake completion fences, document/workspace/environment permissions, authorized retrieval and answer/audit-snapshot retention. It does not establish malware scanning, full OS sandbox isolation, live model behavior, production deletion, privacy compliance or deployed enforcement. R1 remains separately reported above; its Windows symlink skip is unchanged. The sanitized evidence JSON now includes R2 counts and test-source blob IDs. No screenshots or raw private logs are published.
 
+## New verification R3 — encrypted backup and isolated recovery security
+
+**154 passed, 7 skipped, 0 failures, 0 errors; 29.017 seconds.** Executed on 1 December 2026 at the same clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`. All databases, archives and restore destinations were disposable synthetic fixtures; no active application data or operator configuration was used.
+
+From the reviewed source's `backend` directory, with fresh disposable output paths:
+
+```text
+python -m pytest tests/test_encrypted_backup.py tests/test_backup_destination.py tests/test_backup_manifest_bounds.py tests/test_archive_member_bounds.py tests/test_backup_relationships.py tests/test_backup_source_access.py tests/test_isolated_recovery_copy.py tests/test_recovery_drill.py tests/test_recovery_evidence_verifier.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>
+```
+
+| Selected test file | Passed | Skipped |
+| --- | ---: | ---: |
+| `backend/tests/test_archive_member_bounds.py` | 9 | 0 |
+| `backend/tests/test_backup_destination.py` | 16 | 6 |
+| `backend/tests/test_backup_manifest_bounds.py` | 28 | 0 |
+| `backend/tests/test_backup_relationships.py` | 22 | 0 |
+| `backend/tests/test_backup_source_access.py` | 10 | 0 |
+| `backend/tests/test_encrypted_backup.py` | 3 | 0 |
+| `backend/tests/test_isolated_recovery_copy.py` | 19 | 1 |
+| `backend/tests/test_recovery_drill.py` | 15 | 0 |
+| `backend/tests/test_recovery_evidence_verifier.py` | 32 | 0 |
+
+Seven cases were skipped because this Windows identity cannot create symlinks: six existing-backup-destination link cases and one dangling restore-destination link case. Those paths remain **unverified by this run**; no privileges or machine settings were changed to enable them.
+
+Passing checks cover wrong-key/tamper/truncation rejection, bounded archive and manifest handling, source read-only access, existing-destination preservation, relationship integrity and isolated copy behavior. The synthetic recovery drill additionally opens the recovered app through its normal in-process API and checks readiness, fresh/revoked session behavior, a known record, CSRF enforcement, permitted writes, auditor write denial and source preservation. A valid archive file and a functioning recovered app remain distinct claims.
+
+The offline recovery-evidence checker uses invented receipt-policy fixtures; those unit tests are not extra real restore receipts. Counts above are pytest cases, not an additional sum of internal drill steps. No Docker/PostgreSQL restore, actual-record backup, external identity recovery, production cutover, off-host/key-custody acceptance or measured RPO/RTO was performed. Existing Starlette TestClient/httpx deprecation warning remains. Prior R1/R2 results and their skips are preserved separately.
+
 ## Control inventory
 
-Source references S01–S19 resolve to exact repository paths and Git blob IDs below. Verification references T01–T11 identify existing test locations and reproducible commands; compare with R1 and R2 for the files actually executed here. Historical references H1–H5 are explicitly separate.
+Source references S01–S19 resolve to exact repository paths and Git blob IDs below. Verification references T01–T11 identify existing test locations and reproducible commands; compare with R1, R2 and R3 for the files actually executed here. Historical references H1–H5 are explicitly separate.
 
 ### Authentication, MFA and identity lifecycle
 
@@ -157,8 +185,8 @@ Source references S01–S19 resolve to exact repository paths and Git blob IDs b
 | Image vulnerability disposition — keep open findings visible | The published branch’s 27 November image-triage record reports a scan and unresolved critical/high matches; its source/image and artifact links are retained below as H5. Current development requirements still pin PyJWT 2.13.0. | S17; historical H5 | Historical report only | **Partially implemented** | The development and published branches differ. No rescan, deployment applicability, remediation completion or accepted exception is verified; scan findings are not automatically a production exploitability conclusion. |
 | Release/source integrity — identify what was actually reviewed | Git revisions/blobs, workflow definition hashes, schema readiness gates, explicit migrations and digest-oriented deployment variables make identity inspectable. Development review source and published source are separately identified. | [S03](#s03) [S12](#s12) [S17](#s17) [S18](#s18) | T08 T10 | **Partially implemented** | Digest-oriented configuration is not signed image provenance or proof of deployed digest. No branch/ruleset, artifact-signature, required-review or formal release-approval configuration was audited. |
 | Quiesced backups and manifests — preserve consistent snapshots | Backup requires explicit quiescence acknowledgement, new nonexisting destinations, bounded manifests/checksums and SQLite integrity plus foreign-key checks. PostgreSQL dump support is separate from SQLite. | [S15](#s15) | T10 | **Implemented** | The flag is an operator assertion, not automatic writer shutdown. A valid manifest/file is not proof of a usable restored app. No actual-record backup or scheduled/off-host retention was performed. |
-| Authenticated encrypted archives — protect backup contents | Optional AES-256-GCM uses a separately injected 32-byte key, fresh nonce and authenticated header. Whole archive authentication precedes extraction; member allowlists, size/count bounds and exclusive publication limit overwrite/path hazards. | [S15](#s15) | T10 | **Implemented** | Key custody, protected temporary plaintext, OS ACLs and off-host storage are operator responsibilities. Archive size is bounded; no production key-rotation/escrow or actual encrypted restore was run in this review. |
-| Isolated recovery and normal-API acceptance — distinguish restored operation | SQLite recovery copies to a new isolated destination; Docker tooling builds source-pinned synthetic fixtures. CI PostgreSQL tooling restores into newly created disposable targets with transaction/error gates, known-record and authorization checks. | [S15](#s15) [S18](#s18) | T10 | **Partially implemented** | Tooling/tests present, not executed in this review. Synthetic same-release recovery does not establish deployment cutover, real data recovery, RPO/RTO, failover or large-database behavior. |
+| Authenticated encrypted archives — protect backup contents | Optional AES-256-GCM uses a separately injected 32-byte key, fresh nonce and authenticated header. Whole archive authentication precedes extraction; member allowlists, size/count bounds and exclusive publication limit overwrite/path hazards. | [S15](#s15) | T10 | **Implemented** | Key custody, protected temporary plaintext, OS ACLs and off-host storage are operator responsibilities. Archive size is bounded; no production key-rotation/escrow or actual-record restore was run in this review; R3 covers disposable encrypted SQLite recovery. |
+| Isolated recovery and normal-API acceptance — distinguish restored operation | SQLite recovery copies to a new isolated destination; Docker tooling builds source-pinned synthetic fixtures. CI PostgreSQL tooling restores into newly created disposable targets with transaction/error gates, known-record and authorization checks. | [S15](#s15) [S18](#s18) | T10 | **Partially implemented** | R3 exercises isolated SQLite recovery and a synthetic in-process recovered API. Docker/PostgreSQL recovery were not run. This does not establish deployment cutover, real data recovery, RPO/RTO, failover or large-database behavior. |
 | Containment and emergency revocation — stop further authorization | Owner/security containment suspends an agent, increments generation, clears credential hash and removes grants while recording an incident. Owner member revocation deactivates users and deletes sessions with owner/self protections. | [S01](#s01) [S02](#s02) [S04](#s04) | T01 T11 | **Implemented** | Does not reverse completed external effects, prove provider-side offboarding, or supply a staffed incident response organization. Unknown business outcomes still need authoritative investigation. |
 | Monitoring, alerts and response records — expose bounded signals | Scoped operational samples/objectives, monitor/delivery workers, explicit routing policies and signed scoped HTTPS delivery support detection. Notification outcomes can be separately reviewed; uncertain deliveries are not blindly retried. | [S16](#s16) | T11 | **Partially implemented** | Protocol acceptance is not human receipt or response. No external collector, live alert delivery, on-call owner, response-time target, incident drill or escalation acceptance was verified. |
 | Readiness and risk acceptance — prevent unearned completion claims | Source readiness and operator-attested evidence remain separate. Roadmaps/runbooks keep live identity, customer workflow, security/load, recovery and release sign-off gates open. Proposed role assignments and triage templates are documented, not appointments. | [S18](#s18) | T01; historical H5 | **Partially implemented** | No named accountable risk approver, approved exception expiry, organizational compliance assessment or whole-system production authorization is evidenced. A green dashboard/test suite cannot supply those decisions. |
@@ -221,7 +249,7 @@ These links preserve source attribution; no application code or general project 
 
 ## Existing test locations and commands
 
-Except the files listed in R1 and R2, the tests below were **inspected as existing checks, not executed by this review**. Service-dependent suites need their own disposable OPA/IdP/PostgreSQL/Docker setup; do not point them at live infrastructure. Commands are examples from the reviewed source's backend directory, not evidence of execution. Full integration and recovery commands can create/delete disposable resources and require their documented opt-ins.
+Except the files listed in R1, R2 and R3, the tests below were **inspected as existing checks, not executed by this review**. Service-dependent suites need their own disposable OPA/IdP/PostgreSQL/Docker setup; do not point them at live infrastructure. Commands are examples from the reviewed source's backend directory, not evidence of execution. Full integration and recovery commands can create/delete disposable resources and require their documented opt-ins.
 
 <a id="t01"></a>
 
@@ -368,14 +396,15 @@ python -m pytest tests/test_signed_audit.py tests/test_audit_retention.py tests/
 
 ### T10 — Backup and isolated recovery
 
-- `backend/tests/test_encrypted_backup.py` — Present; not run in this review.
-- `backend/tests/test_backup_destination.py` — Present; not run in this review.
-- `backend/tests/test_backup_manifest_bounds.py` — Present; not run in this review.
-- `backend/tests/test_archive_member_bounds.py` — Present; not run in this review.
-- `backend/tests/test_backup_relationships.py` — Present; not run in this review.
-- `backend/tests/test_backup_source_access.py` — Present; not run in this review.
-- `backend/tests/test_isolated_recovery_copy.py` — Present; not run in this review.
-- `backend/tests/test_recovery_drill.py` — Present; not run in this review.
+- `backend/tests/test_recovery_evidence_verifier.py` — R3 executed: 32 passed, 0 skipped.
+- `backend/tests/test_encrypted_backup.py` — R3 executed: 3 passed, 0 skipped.
+- `backend/tests/test_backup_destination.py` — R3 executed: 16 passed, 6 skipped.
+- `backend/tests/test_backup_manifest_bounds.py` — R3 executed: 28 passed, 0 skipped.
+- `backend/tests/test_archive_member_bounds.py` — R3 executed: 9 passed, 0 skipped.
+- `backend/tests/test_backup_relationships.py` — R3 executed: 22 passed, 0 skipped.
+- `backend/tests/test_backup_source_access.py` — R3 executed: 10 passed, 0 skipped.
+- `backend/tests/test_isolated_recovery_copy.py` — R3 executed: 19 passed, 1 skipped.
+- `backend/tests/test_recovery_drill.py` — R3 executed: 15 passed, 0 skipped.
 - `backend/tests/test_docker_recovery_tooling.py` — Present; not run in this review.
 - `backend/tests/test_ci_postgresql_recovery.py` — Present; not run in this review.
 

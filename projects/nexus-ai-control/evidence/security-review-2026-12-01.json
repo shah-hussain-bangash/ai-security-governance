@@ -808,6 +808,170 @@
         "deployment/private settings changes",
         "actual-record deletion or backup/restore"
       ]
+    },
+    {
+      "id": "R3",
+      "date": "2026-12-01",
+      "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+      "type": "disposable encrypted SQLite backups, isolated copies, synthetic in-process recovered API and offline evidence-policy fixtures",
+      "command_from_backend": "python -m pytest tests/test_encrypted_backup.py tests/test_backup_destination.py tests/test_backup_manifest_bounds.py tests/test_archive_member_bounds.py tests/test_backup_relationships.py tests/test_backup_source_access.py tests/test_isolated_recovery_copy.py tests/test_recovery_drill.py tests/test_recovery_evidence_verifier.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>",
+      "results": {
+        "collected": 161,
+        "passed": 154,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 7,
+        "seconds": 29.017
+      },
+      "by_file": {
+        "backend/tests/test_archive_member_bounds.py": {
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_backup_destination.py": {
+          "tests": 22,
+          "passed": 16,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 6
+        },
+        "backend/tests/test_backup_manifest_bounds.py": {
+          "tests": 28,
+          "passed": 28,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_backup_relationships.py": {
+          "tests": 22,
+          "passed": 22,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_backup_source_access.py": {
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_encrypted_backup.py": {
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_isolated_recovery_copy.py": {
+          "tests": 20,
+          "passed": 19,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1
+        },
+        "backend/tests/test_recovery_drill.py": {
+          "tests": 15,
+          "passed": 15,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_recovery_evidence_verifier.py": {
+          "tests": 32,
+          "passed": 32,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "skipped_cases": [
+        {
+          "file": "backend/tests/test_backup_destination.py",
+          "test": "test_existing_leaf_is_preserved_without_reading_source[dangling_link-False]",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        },
+        {
+          "file": "backend/tests/test_backup_destination.py",
+          "test": "test_existing_leaf_is_preserved_without_reading_source[dangling_link-True]",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        },
+        {
+          "file": "backend/tests/test_backup_destination.py",
+          "test": "test_existing_leaf_is_preserved_without_reading_source[file_link-False]",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        },
+        {
+          "file": "backend/tests/test_backup_destination.py",
+          "test": "test_existing_leaf_is_preserved_without_reading_source[file_link-True]",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        },
+        {
+          "file": "backend/tests/test_backup_destination.py",
+          "test": "test_existing_leaf_is_preserved_without_reading_source[directory_link-False]",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        },
+        {
+          "file": "backend/tests/test_backup_destination.py",
+          "test": "test_existing_leaf_is_preserved_without_reading_source[directory_link-True]",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        },
+        {
+          "file": "backend/tests/test_isolated_recovery_copy.py",
+          "test": "test_dangling_destination_link_is_not_followed",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        }
+      ],
+      "test_source_manifest": [
+        {
+          "path": "backend/tests/test_archive_member_bounds.py",
+          "blob_sha": "377d62f1d5e4515ac603c11fd7f866fbef18a598"
+        },
+        {
+          "path": "backend/tests/test_backup_destination.py",
+          "blob_sha": "6167124df432b68e9b0c898d453e91313d00b0b2"
+        },
+        {
+          "path": "backend/tests/test_backup_manifest_bounds.py",
+          "blob_sha": "7aa4cb786634702f881ff9a08c7651a930e28aaf"
+        },
+        {
+          "path": "backend/tests/test_backup_relationships.py",
+          "blob_sha": "281d23154936659e6e4892a191c1d0c4b9fbaf69"
+        },
+        {
+          "path": "backend/tests/test_backup_source_access.py",
+          "blob_sha": "9a4d802d4054d73c4626eab16c91e8a0f76103de"
+        },
+        {
+          "path": "backend/tests/test_encrypted_backup.py",
+          "blob_sha": "7dbf873ec9d84496719dc547155731e66aefeb0d"
+        },
+        {
+          "path": "backend/tests/test_isolated_recovery_copy.py",
+          "blob_sha": "c97667fa9356d5271081126a11adc8c66225eb76"
+        },
+        {
+          "path": "backend/tests/test_recovery_drill.py",
+          "blob_sha": "0939f14c123ec730429be0a1af5ee6c7850e10ea"
+        },
+        {
+          "path": "backend/tests/test_recovery_evidence_verifier.py",
+          "blob_sha": "80b7e86705d751932b5ad2290799cbbe1194a633"
+        }
+      ],
+      "warning": "Existing Starlette TestClient/httpx deprecation",
+      "scope_note": "Recovered-app behavior is demonstrated by the synthetic recovery drill. Offline checker policy fixtures use invented receipt metadata and are not themselves additional restore evidence. Counts are pytest cases, not totals of internal drill steps.",
+      "not_executed": [
+        "seven symlink creation cases require Windows privileges",
+        "actual-record backup or restore",
+        "Docker/PostgreSQL recovery",
+        "production cutover or measured RPO/RTO",
+        "live customer/model/identity-provider integration"
+      ]
     }
   ]
 }
