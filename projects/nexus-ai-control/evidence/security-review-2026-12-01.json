@@ -1369,6 +1369,123 @@
         "deployed secrets or policy changes",
         "interactive dashboard or production load acceptance"
       ]
+    },
+    {
+      "id": "R7",
+      "date": "2026-12-01",
+      "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+      "type": "disposable SQLite, synthetic identity bindings, scoped environment lifecycle and local reference policy-promotion checks",
+      "command_from_backend": "python -m pytest tests/test_identity_bindings.py tests/test_environment_membership.py tests/test_core_environment_context.py tests/test_runtime_context.py tests/test_environment_runtime.py tests/test_environment_retirement.py tests/test_policy_promotion.py tests/test_environment_asset_copy.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>",
+      "results": {
+        "collected": 154,
+        "passed": 154,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 60.341
+      },
+      "by_file": {
+        "backend/tests/test_core_environment_context.py": {
+          "tests": 22,
+          "passed": 22,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_environment_asset_copy.py": {
+          "tests": 13,
+          "passed": 13,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_environment_membership.py": {
+          "tests": 20,
+          "passed": 20,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_environment_retirement.py": {
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_environment_runtime.py": {
+          "tests": 13,
+          "passed": 13,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_identity_bindings.py": {
+          "tests": 23,
+          "passed": 23,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_policy_promotion.py": {
+          "tests": 17,
+          "passed": 17,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_runtime_context.py": {
+          "tests": 36,
+          "passed": 36,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "skipped_cases": [],
+      "test_source_manifest": [
+        {
+          "path": "backend/tests/test_core_environment_context.py",
+          "blob_sha": "f94e8f80d7105f298e17040b175147bad8eefe3d"
+        },
+        {
+          "path": "backend/tests/test_environment_asset_copy.py",
+          "blob_sha": "c4e96e15b3c50a2540377d7555c196214a3cdad3"
+        },
+        {
+          "path": "backend/tests/test_environment_membership.py",
+          "blob_sha": "e375baadbd1ef51ecebd9f8a3639d635fbff0878"
+        },
+        {
+          "path": "backend/tests/test_environment_retirement.py",
+          "blob_sha": "9ecd60bf460109e0164d47cd0b0f45bcccbe9b83"
+        },
+        {
+          "path": "backend/tests/test_environment_runtime.py",
+          "blob_sha": "db9cd746fdf9b22948b7154ec1ddfa704e6fd3a3"
+        },
+        {
+          "path": "backend/tests/test_identity_bindings.py",
+          "blob_sha": "dca9a0ede570f1bee196b79a06a0d75edee6f3aa"
+        },
+        {
+          "path": "backend/tests/test_policy_promotion.py",
+          "blob_sha": "a5261d369cc03a9b3086105898ec6bf9c9c3c994"
+        },
+        {
+          "path": "backend/tests/test_runtime_context.py",
+          "blob_sha": "293669630c534262e6bc20a948ba5f3e84d8b07c"
+        }
+      ],
+      "warning": "Existing Starlette TestClient/httpx deprecation",
+      "scope_note": "Administrative changes affect synthetic test accounts and local reference policy fixtures only. Application permissions are not named organizational ownership or approved release/risk decisions.",
+      "not_executed": [
+        "real IdP provisioning, MFA or offboarding",
+        "actual membership or deployed policy changes",
+        "arbitrary infrastructure/secret promotion",
+        "production tenant/worker concurrency or load acceptance",
+        "organizational change approval or risk sign-off"
+      ]
     }
   ]
 }
