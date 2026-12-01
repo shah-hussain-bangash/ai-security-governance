@@ -972,6 +972,145 @@
         "production cutover or measured RPO/RTO",
         "live customer/model/identity-provider integration"
       ]
+    },
+    {
+      "id": "R4",
+      "date": "2026-12-01",
+      "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+      "type": "disposable SQLite and mocked hosted/local provider, response-contract, guardrail and admission-policy checks",
+      "command_from_backend": "python -m pytest tests/test_inference.py tests/test_inference_guardrail_order.py tests/test_provider_failure.py tests/test_provider_json.py tests/test_provider_media.py tests/test_completion_contract.py tests/test_manual_model_pause.py tests/test_model_pending_limits.py tests/test_model_spending.py tests/test_model_uncertainty.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>",
+      "results": {
+        "collected": 215,
+        "passed": 215,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 67.771
+      },
+      "by_file": {
+        "backend/tests/test_completion_contract.py": {
+          "tests": 26,
+          "passed": 26,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_inference.py": {
+          "tests": 54,
+          "passed": 54,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_inference_guardrail_order.py": {
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_manual_model_pause.py": {
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_model_pending_limits.py": {
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_model_spending.py": {
+          "tests": 15,
+          "passed": 15,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_model_uncertainty.py": {
+          "tests": 13,
+          "passed": 13,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_provider_failure.py": {
+          "tests": 24,
+          "passed": 24,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_provider_json.py": {
+          "tests": 27,
+          "passed": 27,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_provider_media.py": {
+          "tests": 28,
+          "passed": 28,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "skipped_cases": [],
+      "test_source_manifest": [
+        {
+          "path": "backend/tests/test_completion_contract.py",
+          "blob_sha": "4f02244b191390456693b5718c0ea4c296f30bce"
+        },
+        {
+          "path": "backend/tests/test_inference.py",
+          "blob_sha": "238e0656c0070339fec6998d8e6d92b0b804ae80"
+        },
+        {
+          "path": "backend/tests/test_inference_guardrail_order.py",
+          "blob_sha": "1429f98ee3e8d03ac739e6d0b3042b0240420072"
+        },
+        {
+          "path": "backend/tests/test_manual_model_pause.py",
+          "blob_sha": "adb6cce70d24d0437dd2c8195068911304e14bcc"
+        },
+        {
+          "path": "backend/tests/test_model_pending_limits.py",
+          "blob_sha": "685a0f6f8c18921ccb1ca4851d779bfe9067ac92"
+        },
+        {
+          "path": "backend/tests/test_model_spending.py",
+          "blob_sha": "248f121e16025168f57c1a6f7c893154ecc7e7a0"
+        },
+        {
+          "path": "backend/tests/test_model_uncertainty.py",
+          "blob_sha": "5450a3bf79c308b554403bfb5564dd6c2f167a1e"
+        },
+        {
+          "path": "backend/tests/test_provider_failure.py",
+          "blob_sha": "bccaf82a8f05dc13d92ac10b151bb3410635abb8"
+        },
+        {
+          "path": "backend/tests/test_provider_json.py",
+          "blob_sha": "18f2d2779090e6e1744bae8e55323cbe08eb415d"
+        },
+        {
+          "path": "backend/tests/test_provider_media.py",
+          "blob_sha": "f48d8252995032e916e7b4788f2981329f81a0b7"
+        }
+      ],
+      "warning": "Existing Starlette TestClient/httpx deprecation",
+      "scope_note": "Mocked provider calls exercise application response/accounting/admission behavior, not live provider acceptance or generated-answer quality. SQLite concurrency checks do not establish deployed PostgreSQL or load behavior.",
+      "not_executed": [
+        "live hosted model or installed Ollama execution",
+        "customer system effects",
+        "provider invoice or account-balance verification",
+        "production rate/concurrency/load acceptance",
+        "new deployed route pause, budget or policy configuration"
+      ]
     }
   ]
 }
