@@ -2,7 +2,7 @@
 
 [All projects](../../README.md#development-projects) · [Review method](../../docs/review-method.md) · [Original repository](https://github.com/shah-hussain-bangash/nexus-ai-control)
 
-**Review date:** 1 December 2026 (Asia/Dubai). **Primary reviewed source:** clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`; tree `2cfa32ec0f61a703341665772c5ce860c85c57d0`. This is source inspection plus the narrowly scoped new verifications R1, R2, R3 and R4, not a deployed security assessment or compliance certification.
+**Review date:** 1 December 2026 (Asia/Dubai). **Primary reviewed source:** clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`; tree `2cfa32ec0f61a703341665772c5ce860c85c57d0`. This is source inspection plus the narrowly scoped new verifications R1, R2, R3, R4 and R5, not a deployed security assessment or compliance certification.
 
 ## Revision and evidence boundaries
 
@@ -14,7 +14,7 @@
 
 No production data, credentials, private configuration or deployed security settings were opened or changed. The selected development scope remains a local pilot/reference business gateway with synthetic recovery exercises; that scope is not organizational authorization to process sensitive customer data. No screenshot was captured or published: no screenshot with a verified matching revision/scope was needed for these findings.
 
-**Status vocabulary:** **Implemented** means a concrete control exists in the reviewed source, not that it is deployed. **Partially implemented** means a limited software path exists with missing integration/operational governance. **Planned** means a stated future control without an implementation established here. **Unverified** means the review has no adequate evidence of enforcement or approval. Tests referenced as present are not automatically passing; only R1, R2, R3 and R4 below were executed in this review.
+**Status vocabulary:** **Implemented** means a concrete control exists in the reviewed source, not that it is deployed. **Partially implemented** means a limited software path exists with missing integration/operational governance. **Planned** means a stated future control without an implementation established here. **Unverified** means the review has no adequate evidence of enforcement or approval. Tests referenced as present are not automatically passing; only R1, R2, R3, R4 and R5 below were executed in this review.
 
 ## New verification R1 — executed during this review
 
@@ -38,7 +38,7 @@ python -m pytest tests/test_oidc_security.py tests/test_control_plane.py tests/t
 | `backend/tests/test_session_context.py` | 14 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
 | `backend/tests/test_signed_audit.py` | 23 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
 
-The skipped case was `test_secret_inputs.py::test_symlink_is_not_accepted`: this Windows identity could not create symlinks. That rejection case is **not verified by this run**. Existing Starlette TestClient/httpx deprecation warning remains. Only the runs explicitly identified as R1, R2, R3 and R4 are newly executed here. No service-dependent integration, dependency rescan or browser test is claimed as newly passed.
+The skipped case was `test_secret_inputs.py::test_symlink_is_not_accepted`: this Windows identity could not create symlinks. That rejection case is **not verified by this run**. Existing Starlette TestClient/httpx deprecation warning remains. Only the runs explicitly identified as R1, R2, R3, R4 and R5 are newly executed here. No service-dependent integration, dependency rescan or browser test is claimed as newly passed.
 
 ## New verification R2 — document, retrieval and retention boundaries
 
@@ -121,9 +121,35 @@ Passing cases cover original-input blocking before redaction, no-dispatch guardr
 
 These checks validate application behavior under controlled fixtures. They do not establish live provider acceptance, prompt-injection immunity, factual/refusal quality, verified provider invoices/account balances, deployed PostgreSQL concurrency or production load tolerance. Owner policy changes occurred only inside synthetic test databases. Existing Starlette TestClient/httpx deprecation warning remains. R1–R3 and historical evidence keep their original counts and limitations; they are not relabelled as R4 results.
 
+## New verification R5 — independent approval and agent workflow boundaries
+
+**131 passed, 0 skipped, 0 failures, 0 errors; 59.11 seconds.** Executed on 1 December 2026 at the same local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`. The run uses disposable SQLite records, synthetic business actions and mocked notification transport. No customer operation or deployed environment control was invoked.
+
+From the reviewed source's `backend` directory, using fresh disposable outputs:
+
+```text
+python -m pytest tests/test_durable.py tests/test_durable_conditions.py tests/test_durable_claim_deadlines.py tests/test_durable_schedule.py tests/test_paused_review_expiry.py tests/test_proposal_origin.py tests/test_proposal_evidence_origin.py tests/test_durable_evidence.py tests/test_environment_background_guards.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>
+```
+
+| Selected test file | Passed | Skipped |
+| --- | ---: | ---: |
+| `backend/tests/test_durable.py` | 16 | 0 |
+| `backend/tests/test_durable_claim_deadlines.py` | 8 | 0 |
+| `backend/tests/test_durable_conditions.py` | 21 | 0 |
+| `backend/tests/test_durable_evidence.py` | 16 | 0 |
+| `backend/tests/test_durable_schedule.py` | 15 | 0 |
+| `backend/tests/test_environment_background_guards.py` | 21 | 0 |
+| `backend/tests/test_paused_review_expiry.py` | 5 | 0 |
+| `backend/tests/test_proposal_evidence_origin.py` | 18 | 0 |
+| `backend/tests/test_proposal_origin.py` | 11 | 0 |
+
+Passing checks cover requester self-review rejection, independent workflow/business approval gates, expiry while paused, cancellation without new effects, changed agent authorization, expired worker claims, scheduled-start boundaries, conditional steps and unknown-outcome reconciliation without blind replay. Proposal identity checks bind the saved source and reviewed preview; workflow exports retain their recorded origin without exposing answers. Background-work guards reject environment pause/retirement while unfinished work remains and stop inactive-environment workers from advancing records.
+
+Software checks on separate accounts do not establish separate human operators or a formally authorized approval process. Synthetic effect counts do not establish external exactly-once execution, customer contract compliance, deployed PostgreSQL/worker load behavior or organizational risk acceptance. Evidence checks retain their unsigned/authenticity limitation. Interactive dashboard acceptance and live alert delivery were not performed. Existing Starlette TestClient/httpx deprecation warning remains. R1–R4 and historical results are preserved with their original scope.
+
 ## Control inventory
 
-Source references S01–S19 resolve to exact repository paths and Git blob IDs below. Verification references T01–T11 identify existing test locations and reproducible commands; compare with R1, R2, R3 and R4 for the files actually executed here. Historical references H1–H5 are explicitly separate.
+Source references S01–S19 resolve to exact repository paths and Git blob IDs below. Verification references T01–T11 identify existing test locations and reproducible commands; compare with R1, R2, R3, R4 and R5 for the files actually executed here. Historical references H1–H5 are explicitly separate.
 
 ### Authentication, MFA and identity lifecycle
 
@@ -276,7 +302,7 @@ These links preserve source attribution; no application code or general project 
 
 ## Existing test locations and commands
 
-Except the files listed in R1, R2, R3 and R4, the tests below were **inspected as existing checks, not executed by this review**. Service-dependent suites need their own disposable OPA/IdP/PostgreSQL/Docker setup; do not point them at live infrastructure. Commands are examples from the reviewed source's backend directory, not evidence of execution. Full integration and recovery commands can create/delete disposable resources and require their documented opt-ins.
+Except the files listed in R1, R2, R3, R4 and R5, the tests below were **inspected as existing checks, not executed by this review**. Service-dependent suites need their own disposable OPA/IdP/PostgreSQL/Docker setup; do not point them at live infrastructure. Commands are examples from the reviewed source's backend directory, not evidence of execution. Full integration and recovery commands can create/delete disposable resources and require their documented opt-ins.
 
 <a id="t01"></a>
 
@@ -300,7 +326,7 @@ python -m pytest tests/test_oidc_security.py tests/test_control_plane.py tests/t
 - `backend/tests/test_runtime_context.py` — Present; not run in this review.
 - `backend/tests/test_core_environment_context.py` — Present; not run in this review.
 - `backend/tests/test_environment_membership.py` — Present; not run in this review.
-- `backend/tests/test_environment_background_guards.py` — Present; not run in this review.
+- `backend/tests/test_environment_background_guards.py` — R5 executed: 21 passed, 0 skipped.
 - `backend/tests/test_document_environment_context.py` — R2 executed: 8 passed, 0 skipped.
 - `backend/tests/test_inference_environment_context.py` — Present; not run in this review.
 - `backend/tests/test_session_context.py` — R1 executed: 14 passed, 0 skipped.
@@ -393,12 +419,15 @@ python -m pytest tests/test_inference.py tests/test_provider_failure.py tests/te
 
 ### T08 — Bounded workflow and proposal provenance
 
+- `backend/tests/test_durable_evidence.py` — R5 executed: 16 passed, 0 skipped.
+- `backend/tests/test_durable_schedule.py` — R5 executed: 15 passed, 0 skipped.
+- `backend/tests/test_paused_review_expiry.py` — R5 executed: 5 passed, 0 skipped.
 - `backend/tests/test_plan_proposals.py` — R1 executed: 28 passed, 0 skipped.
-- `backend/tests/test_proposal_origin.py` — Present; not run in this review.
-- `backend/tests/test_durable.py` — Present; not run in this review.
-- `backend/tests/test_durable_conditions.py` — Present; not run in this review.
-- `backend/tests/test_durable_claim_deadlines.py` — Present; not run in this review.
-- `backend/tests/test_proposal_evidence_origin.py` — Present; not run in this review.
+- `backend/tests/test_proposal_origin.py` — R5 executed: 11 passed, 0 skipped.
+- `backend/tests/test_durable.py` — R5 executed: 16 passed, 0 skipped.
+- `backend/tests/test_durable_conditions.py` — R5 executed: 21 passed, 0 skipped.
+- `backend/tests/test_durable_claim_deadlines.py` — R5 executed: 8 passed, 0 skipped.
+- `backend/tests/test_proposal_evidence_origin.py` — R5 executed: 18 passed, 0 skipped.
 - `backend/tests/test_run_evidence_verifier.py` — Present; not run in this review.
 
 ```text

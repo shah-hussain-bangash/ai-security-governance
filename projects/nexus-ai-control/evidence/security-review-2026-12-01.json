@@ -1111,6 +1111,135 @@
         "production rate/concurrency/load acceptance",
         "new deployed route pause, budget or policy configuration"
       ]
+    },
+    {
+      "id": "R5",
+      "date": "2026-12-01",
+      "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+      "type": "disposable SQLite, synthetic business actions, mocked notification transport and recorded workflow/evidence checks",
+      "command_from_backend": "python -m pytest tests/test_durable.py tests/test_durable_conditions.py tests/test_durable_claim_deadlines.py tests/test_durable_schedule.py tests/test_paused_review_expiry.py tests/test_proposal_origin.py tests/test_proposal_evidence_origin.py tests/test_durable_evidence.py tests/test_environment_background_guards.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>",
+      "results": {
+        "collected": 131,
+        "passed": 131,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 59.11
+      },
+      "by_file": {
+        "backend/tests/test_durable.py": {
+          "tests": 16,
+          "passed": 16,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_durable_claim_deadlines.py": {
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_durable_conditions.py": {
+          "tests": 21,
+          "passed": 21,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_durable_evidence.py": {
+          "tests": 16,
+          "passed": 16,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_durable_schedule.py": {
+          "tests": 15,
+          "passed": 15,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_environment_background_guards.py": {
+          "tests": 21,
+          "passed": 21,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_paused_review_expiry.py": {
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_proposal_evidence_origin.py": {
+          "tests": 18,
+          "passed": 18,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_proposal_origin.py": {
+          "tests": 11,
+          "passed": 11,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "skipped_cases": [],
+      "test_source_manifest": [
+        {
+          "path": "backend/tests/test_durable.py",
+          "blob_sha": "5e822a844772774ba2040965c7048eacdd38e246"
+        },
+        {
+          "path": "backend/tests/test_durable_claim_deadlines.py",
+          "blob_sha": "13e9f2122683355320c41d2873568d472ff0311f"
+        },
+        {
+          "path": "backend/tests/test_durable_conditions.py",
+          "blob_sha": "f77ecd582599c5e94d40111d76d336c0f5ed6c51"
+        },
+        {
+          "path": "backend/tests/test_durable_evidence.py",
+          "blob_sha": "0a5fe4bf49535a7e72c351bb5b07f80ab2bb18af"
+        },
+        {
+          "path": "backend/tests/test_durable_schedule.py",
+          "blob_sha": "bfe0ec023be34753b79d9effde65adf984c32773"
+        },
+        {
+          "path": "backend/tests/test_environment_background_guards.py",
+          "blob_sha": "68a66dc459d72d5cfb8d10e6c4fbc8f4a9cb9e28"
+        },
+        {
+          "path": "backend/tests/test_paused_review_expiry.py",
+          "blob_sha": "279efdcc16d8db5196c5cc0f9550128791b9ed85"
+        },
+        {
+          "path": "backend/tests/test_proposal_evidence_origin.py",
+          "blob_sha": "632bf1e0490101673d81481bb102281cd8c13773"
+        },
+        {
+          "path": "backend/tests/test_proposal_origin.py",
+          "blob_sha": "c4e03787b9a552e68bd356be03612b3904787e9e"
+        }
+      ],
+      "warning": "Existing Starlette TestClient/httpx deprecation",
+      "scope_note": "Account-separated approval and synthetic worker effects test software boundaries, not human identity independence, customer authorization, external exactly-once execution or organizational risk approval. Unsigned evidence remains unauthenticated.",
+      "not_executed": [
+        "live customer system effects",
+        "external model planning",
+        "deployed PostgreSQL/worker concurrency or load acceptance",
+        "live alert receiver",
+        "organizational human-approval or risk sign-off",
+        "interactive dashboard acceptance"
+      ]
     }
   ]
 }
