@@ -10,6 +10,15 @@
 - **Runtime verification for this review.** The runtime findings below come from existing records. No application tests or live security probes were run for this review. The [historical evidence register](#historical-evidence-register) identifies dates and the environment tested.
 - **Status** uses *Implemented* for a control present in the scoped code, *Partially implemented* when a dependency or significant part of enforcement remains open, *Planned* for documented work without current enforcement, and *Unverified* where current evidence is insufficient.
 
+
+### Portfolio portal verification — 1 December 2026
+
+A subsequent verification exercised portal v0.6.6 at [`b461012`](https://github.com/shah-hussain-bangash/nawa-document-intelligence/commit/b461012d556b52504f212a1a750b2e2e8929836e), derived from `6ab697b), using a new local Compose project with synthetic demo identities and PostgreSQL. This runtime evidence is separate from the original static security review.
+
+- The [dated rehearsal](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/7da11e21fc778430e557db4fb3fc0a0c5d5d0194/portal/PORTFOLIO-VERIFICATION-20261201.md) observed anonymous access rejection, a denied cross-tenant original download, invalid-file rejection, analyst approval rejection, rejected stale document and decision revisions, and a successful independent reviewer decision. The simulation remained pinned to the two original version hashes after replacement and restart.
+- The local [backup and restore rehearsal](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/7da11e21fc778430e557db4fb3fc0a0c5d5d0194/portal/RECOVERY-REHEARSAL.md) used a quiesced SQL dump and evidence archive. A fresh reviewer could read both pinned originals and could not access a document withdrawn before capture. Changes made after the snapshot, group revocation, encryption and offsite handling need separate validation.
+- The GitHub Actions reference check completed successfully for this revision. This run covers the locked suite and a local-style synthetic stack. Company IAM and MFA, environment-specific data protection and incident ownership remain as listed in the governance review. The older Keycloak browser records retain their original revision and scope.
+
 ## Full portal controls
 
 ### Identity, authorization and network boundaries
