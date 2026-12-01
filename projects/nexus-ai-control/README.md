@@ -2,7 +2,7 @@
 
 [All projects](../../README.md#development-projects) · [Review method](../../docs/review-method.md) · [Original repository](https://github.com/shah-hussain-bangash/nexus-ai-control)
 
-**Review date:** 1 December 2026 (Asia/Dubai). **Primary reviewed source:** clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`; tree `2cfa32ec0f61a703341665772c5ce860c85c57d0`. This is source inspection plus the narrowly scoped new verifications R1, R2, R3, R4 and R5, not a deployed security assessment or compliance certification.
+**Review date:** 1 December 2026 (Asia/Dubai). **Primary reviewed source:** clean local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`; tree `2cfa32ec0f61a703341665772c5ce860c85c57d0`. This is source inspection plus the narrowly scoped new verifications R1–R6, not a deployed security assessment or compliance certification.
 
 ## Revision and evidence boundaries
 
@@ -14,7 +14,7 @@
 
 No production data, credentials, private configuration or deployed security settings were opened or changed. The selected development scope remains a local pilot/reference business gateway with synthetic recovery exercises; that scope is not organizational authorization to process sensitive customer data. No screenshot was captured or published: no screenshot with a verified matching revision/scope was needed for these findings.
 
-**Status vocabulary:** **Implemented** means a concrete control exists in the reviewed source, not that it is deployed. **Partially implemented** means a limited software path exists with missing integration/operational governance. **Planned** means a stated future control without an implementation established here. **Unverified** means the review has no adequate evidence of enforcement or approval. Tests referenced as present are not automatically passing; only R1, R2, R3, R4 and R5 below were executed in this review.
+**Status vocabulary:** **Implemented** means a concrete control exists in the reviewed source, not that it is deployed. **Partially implemented** means a limited software path exists with missing integration/operational governance. **Planned** means a stated future control without an implementation established here. **Unverified** means the review has no adequate evidence of enforcement or approval. Tests referenced as present are not automatically passing; only R1–R6 below were executed in this review.
 
 ## New verification R1 — executed during this review
 
@@ -38,7 +38,7 @@ python -m pytest tests/test_oidc_security.py tests/test_control_plane.py tests/t
 | `backend/tests/test_session_context.py` | 14 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
 | `backend/tests/test_signed_audit.py` | 23 | 0 | Disposable application/protocol checks; no deployed enforcement claim. |
 
-The skipped case was `test_secret_inputs.py::test_symlink_is_not_accepted`: this Windows identity could not create symlinks. That rejection case is **not verified by this run**. Existing Starlette TestClient/httpx deprecation warning remains. Only the runs explicitly identified as R1, R2, R3, R4 and R5 are newly executed here. No service-dependent integration, dependency rescan or browser test is claimed as newly passed.
+The skipped case was `test_secret_inputs.py::test_symlink_is_not_accepted`: this Windows identity could not create symlinks. That rejection case is **not verified by this run**. Existing Starlette TestClient/httpx deprecation warning remains. Only the runs explicitly identified as R1–R6 are newly executed here. No service-dependent integration, dependency rescan or browser test is claimed as newly passed.
 
 ## New verification R2 — document, retrieval and retention boundaries
 
@@ -147,9 +147,35 @@ Passing checks cover requester self-review rejection, independent workflow/busin
 
 Software checks on separate accounts do not establish separate human operators or a formally authorized approval process. Synthetic effect counts do not establish external exactly-once execution, customer contract compliance, deployed PostgreSQL/worker load behavior or organizational risk acceptance. Evidence checks retain their unsigned/authenticity limitation. Interactive dashboard acceptance and live alert delivery were not performed. Existing Starlette TestClient/httpx deprecation warning remains. R1–R4 and historical results are preserved with their original scope.
 
+## New verification R6 — monitoring, alert delivery and response governance
+
+**206 passed, 0 skipped, 0 failures, 0 errors; 102.965 seconds.** Executed on 1 December 2026 at the same local development commit `f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4`. Tests use disposable operational records, synthetic collector credentials and mocked alert receiver transports. No real collector, live receiver or deployed monitoring policy was connected or changed.
+
+From the reviewed source's `backend` directory, with fresh disposable output paths:
+
+```text
+python -m pytest tests/test_operations.py tests/test_operational_metrics.py tests/test_collector_metrics.py tests/test_operational_monitor.py tests/test_operational_alerts.py tests/test_alert_notifications.py tests/test_alert_routing.py tests/test_notification_reviews.py tests/test_service_objectives.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>
+```
+
+| Selected test file | Passed | Skipped |
+| --- | ---: | ---: |
+| `backend/tests/test_alert_notifications.py` | 33 | 0 |
+| `backend/tests/test_alert_routing.py` | 29 | 0 |
+| `backend/tests/test_collector_metrics.py` | 22 | 0 |
+| `backend/tests/test_notification_reviews.py` | 20 | 0 |
+| `backend/tests/test_operational_alerts.py` | 23 | 0 |
+| `backend/tests/test_operational_metrics.py` | 11 | 0 |
+| `backend/tests/test_operational_monitor.py` | 31 | 0 |
+| `backend/tests/test_operations.py` | 9 | 0 |
+| `backend/tests/test_service_objectives.py` | 28 | 0 |
+
+Passing checks cover fixed collector scope and credential separation, current owner/membership authorization, response withholding after revocation, bounded/redacted operational metrics, pinned monitor and alert policies, scoped signed receiver payloads, acknowledgement validation and no blind retries after uncertain delivery. Routing and owner-reported notification investigations are checked separately. Housekeeping, scoped operational pagination and recorded inference-objective calculations are also exercised.
+
+A valid collector binding in a fixture does not establish a real collector connection. Receiver acknowledgement is not human notification, and an owner-reported investigation is not proof of an on-call response. Recorded inference objectives do not establish uptime, generated-answer quality, production log/metric custody or an organizational incident-response commitment. No live secret rotation, staffed escalation exercise, interactive dashboard acceptance or production-load check was performed. Existing Starlette TestClient/httpx deprecation warning remains. R1–R5 and historical evidence retain their original scope and skipped cases.
+
 ## Control inventory
 
-Source references S01–S19 resolve to exact repository paths and Git blob IDs below. Verification references T01–T11 identify existing test locations and reproducible commands; compare with R1, R2, R3, R4 and R5 for the files actually executed here. Historical references H1–H5 are explicitly separate.
+Source references S01–S19 resolve to exact repository paths and Git blob IDs below. Verification references T01–T11 identify existing test locations and reproducible commands; compare with R1–R6 for the files actually executed here. Historical references H1–H5 are explicitly separate.
 
 ### Authentication, MFA and identity lifecycle
 
@@ -302,7 +328,7 @@ These links preserve source attribution; no application code or general project 
 
 ## Existing test locations and commands
 
-Except the files listed in R1, R2, R3, R4 and R5, the tests below were **inspected as existing checks, not executed by this review**. Service-dependent suites need their own disposable OPA/IdP/PostgreSQL/Docker setup; do not point them at live infrastructure. Commands are examples from the reviewed source's backend directory, not evidence of execution. Full integration and recovery commands can create/delete disposable resources and require their documented opt-ins.
+Except the files listed in R1–R6, the tests below were **inspected as existing checks, not executed by this review**. Service-dependent suites need their own disposable OPA/IdP/PostgreSQL/Docker setup; do not point them at live infrastructure. Commands are examples from the reviewed source's backend directory, not evidence of execution. Full integration and recovery commands can create/delete disposable resources and require their documented opt-ins.
 
 <a id="t01"></a>
 
@@ -472,15 +498,15 @@ python -m pytest tests/test_encrypted_backup.py tests/test_backup_destination.py
 
 ### T11 — Operations and incidents
 
-- `backend/tests/test_operations.py` — Present; not run in this review.
-- `backend/tests/test_operational_metrics.py` — Present; not run in this review.
-- `backend/tests/test_collector_metrics.py` — Present; not run in this review.
-- `backend/tests/test_operational_monitor.py` — Present; not run in this review.
-- `backend/tests/test_operational_alerts.py` — Present; not run in this review.
-- `backend/tests/test_alert_notifications.py` — Present; not run in this review.
-- `backend/tests/test_alert_routing.py` — Present; not run in this review.
-- `backend/tests/test_notification_reviews.py` — Present; not run in this review.
-- `backend/tests/test_service_objectives.py` — Present; not run in this review.
+- `backend/tests/test_operations.py` — R6 executed: 9 passed, 0 skipped.
+- `backend/tests/test_operational_metrics.py` — R6 executed: 11 passed, 0 skipped.
+- `backend/tests/test_collector_metrics.py` — R6 executed: 22 passed, 0 skipped.
+- `backend/tests/test_operational_monitor.py` — R6 executed: 31 passed, 0 skipped.
+- `backend/tests/test_operational_alerts.py` — R6 executed: 23 passed, 0 skipped.
+- `backend/tests/test_alert_notifications.py` — R6 executed: 33 passed, 0 skipped.
+- `backend/tests/test_alert_routing.py` — R6 executed: 29 passed, 0 skipped.
+- `backend/tests/test_notification_reviews.py` — R6 executed: 20 passed, 0 skipped.
+- `backend/tests/test_service_objectives.py` — R6 executed: 28 passed, 0 skipped.
 
 ```text
 python -m pytest tests/test_operations.py tests/test_operational_metrics.py tests/test_collector_metrics.py tests/test_operational_monitor.py tests/test_operational_alerts.py tests/test_alert_notifications.py tests/test_alert_routing.py tests/test_notification_reviews.py tests/test_service_objectives.py -q

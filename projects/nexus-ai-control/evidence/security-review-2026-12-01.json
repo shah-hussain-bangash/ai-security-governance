@@ -1240,6 +1240,135 @@
         "organizational human-approval or risk sign-off",
         "interactive dashboard acceptance"
       ]
+    },
+    {
+      "id": "R6",
+      "date": "2026-12-01",
+      "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+      "type": "disposable operational records, synthetic collector credentials and mocked alert receiver transports",
+      "command_from_backend": "python -m pytest tests/test_operations.py tests/test_operational_metrics.py tests/test_collector_metrics.py tests/test_operational_monitor.py tests/test_operational_alerts.py tests/test_alert_notifications.py tests/test_alert_routing.py tests/test_notification_reviews.py tests/test_service_objectives.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>",
+      "results": {
+        "collected": 206,
+        "passed": 206,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 102.965
+      },
+      "by_file": {
+        "backend/tests/test_alert_notifications.py": {
+          "tests": 33,
+          "passed": 33,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_alert_routing.py": {
+          "tests": 29,
+          "passed": 29,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_collector_metrics.py": {
+          "tests": 22,
+          "passed": 22,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_notification_reviews.py": {
+          "tests": 20,
+          "passed": 20,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_operational_alerts.py": {
+          "tests": 23,
+          "passed": 23,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_operational_metrics.py": {
+          "tests": 11,
+          "passed": 11,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_operational_monitor.py": {
+          "tests": 31,
+          "passed": 31,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_operations.py": {
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_service_objectives.py": {
+          "tests": 28,
+          "passed": 28,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "skipped_cases": [],
+      "test_source_manifest": [
+        {
+          "path": "backend/tests/test_alert_notifications.py",
+          "blob_sha": "2fb4fe73450b282a0b613e599affcf720fcedd1c"
+        },
+        {
+          "path": "backend/tests/test_alert_routing.py",
+          "blob_sha": "1d29caac1ea84294221e26626ced8ec41399948c"
+        },
+        {
+          "path": "backend/tests/test_collector_metrics.py",
+          "blob_sha": "310b8dd91458b4e427789b17219f8b51a9b0dbb3"
+        },
+        {
+          "path": "backend/tests/test_notification_reviews.py",
+          "blob_sha": "7b25e36d8b193adc1411d6182845e225494322a1"
+        },
+        {
+          "path": "backend/tests/test_operational_alerts.py",
+          "blob_sha": "90af3d9c9f14bcdc26e7b09dcf60f162e7012434"
+        },
+        {
+          "path": "backend/tests/test_operational_metrics.py",
+          "blob_sha": "43ff920b414de8aae03efd72d8b56c06e1701e70"
+        },
+        {
+          "path": "backend/tests/test_operational_monitor.py",
+          "blob_sha": "e996defcb0d1fe067ff243df1571fc77ae388e03"
+        },
+        {
+          "path": "backend/tests/test_operations.py",
+          "blob_sha": "c3e9bb40cd830e5d83faf3d41614f2436073f9d8"
+        },
+        {
+          "path": "backend/tests/test_service_objectives.py",
+          "blob_sha": "700d2909adf6b7bd890723deef4f6db0506b02ec"
+        }
+      ],
+      "warning": "Existing Starlette TestClient/httpx deprecation",
+      "scope_note": "Collector/monitor/delivery policies were configured only in disposable test fixtures. Receiver acknowledgement and owner-reported investigations do not establish human notification or incident response. Recorded inference objectives are not uptime or answer-quality acceptance.",
+      "not_executed": [
+        "real collector connection",
+        "live alert receiver or on-call delivery",
+        "staffed incident or escalation drill",
+        "production log/metric custody and retention",
+        "deployed secrets or policy changes",
+        "interactive dashboard or production load acceptance"
+      ]
     }
   ]
 }
