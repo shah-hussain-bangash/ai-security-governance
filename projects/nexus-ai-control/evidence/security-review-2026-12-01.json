@@ -674,5 +674,140 @@
       "blob_sha": "2bfd61350b1651074588bc0227c8ace6f46188a8"
     }
   ],
-  "privacy": "Sanitized metadata only. No raw logs, screenshots, hostnames, local absolute paths, account records, secrets or application code included."
+  "privacy": "Sanitized metadata only. No raw logs, screenshots, hostnames, local absolute paths, account records, secrets or application code included.",
+  "additional_verification": [
+    {
+      "id": "R2",
+      "date": "2026-12-01",
+      "revision": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+      "type": "automated disposable SQLite, bounded local parser and mocked retrieval/provider checks",
+      "command_from_backend": "python -m pytest tests/test_documents.py tests/test_document_environment_context.py tests/test_ingestion.py tests/test_ingestion_completion_deadlines.py tests/test_xlsx_intake.py tests/test_authorized_neural_search.py tests/test_inference_documents.py tests/test_inference_retention.py tests/test_audit_retention.py -q --tb=short -p no:cacheprovider --basetemp <disposable-directory> --junitxml <private-report.xml>",
+      "results": {
+        "collected": 165,
+        "passed": 164,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1,
+        "seconds": 46.826
+      },
+      "by_file": {
+        "backend/tests/test_audit_retention.py": {
+          "tests": 24,
+          "passed": 24,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_authorized_neural_search.py": {
+          "tests": 16,
+          "passed": 16,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_document_environment_context.py": {
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_documents.py": {
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_inference_documents.py": {
+          "tests": 19,
+          "passed": 19,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_inference_retention.py": {
+          "tests": 22,
+          "passed": 22,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_ingestion.py": {
+          "tests": 13,
+          "passed": 12,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1
+        },
+        "backend/tests/test_ingestion_completion_deadlines.py": {
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "backend/tests/test_xlsx_intake.py": {
+          "tests": 47,
+          "passed": 47,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "skipped_cases": [
+        {
+          "file": "backend/tests/test_ingestion.py",
+          "test": "test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        }
+      ],
+      "test_source_manifest": [
+        {
+          "path": "backend/tests/test_audit_retention.py",
+          "blob_sha": "31ea2fc1922d689061769fef409b7c652a8fdebb"
+        },
+        {
+          "path": "backend/tests/test_authorized_neural_search.py",
+          "blob_sha": "71e5f6fb341a10d79b04abafce9ee1c563c3df82"
+        },
+        {
+          "path": "backend/tests/test_document_environment_context.py",
+          "blob_sha": "e8218d318ce20cfc17c733a82a91210e23dab439"
+        },
+        {
+          "path": "backend/tests/test_documents.py",
+          "blob_sha": "01ec73bd2c36ac1ad7cd2d2a405f43af00dec3a7"
+        },
+        {
+          "path": "backend/tests/test_inference_documents.py",
+          "blob_sha": "fec6ad151d4231680e51ccd165c65c643a9c41cf"
+        },
+        {
+          "path": "backend/tests/test_inference_retention.py",
+          "blob_sha": "caee559be24cc802ce18bbd40ef36b9946ee6e5a"
+        },
+        {
+          "path": "backend/tests/test_ingestion.py",
+          "blob_sha": "881cc1aead4568dfff1a7d45984f740b203990ec"
+        },
+        {
+          "path": "backend/tests/test_ingestion_completion_deadlines.py",
+          "blob_sha": "778af12d29cfc07089b86ee59d37b5385bc31449"
+        },
+        {
+          "path": "backend/tests/test_xlsx_intake.py",
+          "blob_sha": "0726cc6f1840abcf44c7cb3e98f3ff76e8bf22ff"
+        }
+      ],
+      "warning": "Existing Starlette TestClient/httpx deprecation",
+      "not_executed": [
+        "real image/scanned-PDF OCR; Tesseract unavailable",
+        "live model/customer integration",
+        "malware scanning or OS sandbox acceptance",
+        "deployment/private settings changes",
+        "actual-record deletion or backup/restore"
+      ]
+    }
+  ]
 }
