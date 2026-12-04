@@ -186,3 +186,7 @@ The v6 candidate retains a recognized but unreadable Arabic tax line and leaves 
 ### Alternate Arabic OCR model check — 4 December 2026
 
 The model comparison reproduced the complete-line omission limit of the v6 guard. Both models missed the competing Arabic 16% rate on two renditions of one synthetic quotation and prefilled the visible English 4%. Mandatory source review remained active. The alternative also introduced two incorrect net amounts and did not meet the replacement gate. NAWA kept the bundled model. [Model comparison evidence (private application repository)](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/ec00a3ead778b5750ea69288ccea1561a72dc7f3/portal/evals/arabic-model-v1/README.md)
+
+### Original-page review control — 4 December 2026
+
+The candidate adds a pinned original PDF preview to the quotation review dialog. The preview reuses the versioned download access checks, renders a bounded PNG for one requested page, and sets a no-store response. Local checks verified denial without authentication and across tenants. The synthetic browser rehearsal showed an omitted Arabic tax rate in the original while the OCR draft displayed only the English rate. The reviewer still needs to compare the source and make the decision. [Verification and screenshots (private application repository)](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/62f4fe519ad20dd25f62a34cfe627114f5ab8416/portal/evals/source-review-v1/README.md)
