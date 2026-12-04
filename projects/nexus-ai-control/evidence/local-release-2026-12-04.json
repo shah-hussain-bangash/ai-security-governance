@@ -338,7 +338,7 @@
     "actual_password_reset": false
   },
   "portal": {
-    "url": "http://127.0.0.1:8002",
+    "url": "http://127.0.0.1:8003",
     "source": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
     "schema": 11,
     "scope": "Original existing-account workspace, restarted unchanged; not the release candidate"
@@ -352,7 +352,7 @@
   ],
   "merge_decision": "Explicit user approval: merge PR114 only; merged 1497dbc58aa9e571400b753679ba149e14e9ec54; keep existing account workspace unchanged",
   "actual_workspace_upgrade": "Explicitly deferred by user. No actual-record backup, credential reset, private configuration copy or database migration performed.",
-  "local_milestone": "Final merged-source CI passes; companion finalization pending. Actual workspace remains unchanged by explicit user decision.",
+  "local_milestone": "Source integration and agreed synthetic local verification passed; delivery completion is recorded separately. Actual-account upgrade and production acceptance remain deferred.",
   "cloud_deployment": "deferred",
   "local_operations_design_drafts_published": false,
   "authenticated_signature": false,
@@ -1225,5 +1225,23 @@
     ]
   },
   "evidence_state_script_sha256": "3574934ecc3468ebb02f0812977056aebd53da7017e792ec57df5110d222c097",
+  "final_preservation": {
+    "original_source": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
+    "original_ui_modifications_preserved": true,
+    "original_private_configuration_unchanged": true,
+    "portal_url": "http://127.0.0.1:8003",
+    "portal_status": 200,
+    "live_status": 200,
+    "ready_status": 200,
+    "ready_schema": 11,
+    "prepared_source": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+    "prepared_tracked_status": "",
+    "prepared_private_environment_absent": true,
+    "historical_tested_source": "f7b90590df8b4f3a9f07a9c33dc3539d7f5542b4",
+    "historical_tracked_status": "",
+    "actual_record_backup_or_upgrade_performed": false,
+    "portal_relocation": "Original NEXUS launcher was no longer running; unrelated WSL relay occupied port 8002 and returned 404 for NEXUS health. Left that service untouched; relaunched original source with --port 8003, without changing private configuration.",
+    "boundary": "Read-only status/configuration fingerprints and health probes; no actual-user login, database row inspection or post-startup database byte-identity claim."
+  },
   "testing_companion_delivery": "User authorized temporary unarchive, NEXUS-only update and re-archive; publication receipt records the observed outcome"
 }
