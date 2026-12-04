@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 4 December 2026:** [PR115 review and image dispositions](projects/nexus-ai-control/README.md) at `c0dd930`: all ten [current CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693). All 82 High matches classified: 27 vendor fixes installed, 2 affected components absent, 53 matches remain open. Verifier timeout cleanup fixed and tested. PR unmerged; no risk acceptance; existing workspace unchanged.
+**NEXUS update — 4 December 2026:** [PR116 security/runtime review](projects/nexus-ai-control/README.md) at `e47b14b`: all ten [hosted CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408). Candidate full-suite follow-up is incomplete and not counted as passed; all 18 missing vendor records resolved, 231 candidate Medium rows remain open. PRs unmerged, candidate on hold; existing workspace unchanged.
 
 ## Development projects
 

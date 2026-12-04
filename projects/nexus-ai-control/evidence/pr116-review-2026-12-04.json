@@ -1,0 +1,1400 @@
+{
+  "review_date": "2026-12-04",
+  "application_source_revision": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+  "pr": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116",
+  "depends_on": {
+    "pr": 115,
+    "source": "c0dd93040204119af3904840230f1e43068b8dd3",
+    "merged": false
+  },
+  "ci": {
+    "id": 47333025408,
+    "name": "NEXUS checks",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408",
+    "head_sha": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+    "created_at": "2026-12-04T12:18:28Z",
+    "updated_at": "2026-12-04T12:50:10Z",
+    "tree": "9b52be71768a12854c0d49eb747e152a52b7c483",
+    "scope": "Release PR verification",
+    "jobs": [
+      {
+        "id": 145041241872,
+        "name": "postgresql",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:50:09Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041241872"
+      },
+      {
+        "id": 145041242194,
+        "name": "pilot-compose",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:32Z",
+        "completed_at": "2026-12-04T12:18:48Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242194"
+      },
+      {
+        "id": 145041242283,
+        "name": "windows-local",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:19:23Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242283"
+      },
+      {
+        "id": 145041242313,
+        "name": "backend (3.12)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:31:59Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242313"
+      },
+      {
+        "id": 145041242347,
+        "name": "pilot-image",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:20:34Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242347"
+      },
+      {
+        "id": 145041242370,
+        "name": "frontend (22)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:19:02Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242370"
+      },
+      {
+        "id": 145041242372,
+        "name": "opa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:18:38Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242372"
+      },
+      {
+        "id": 145041242387,
+        "name": "browser",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:19:39Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242387"
+      },
+      {
+        "id": 145041242418,
+        "name": "frontend (24)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:18:50Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242418"
+      },
+      {
+        "id": 145041242576,
+        "name": "backend (3.14)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T12:18:31Z",
+        "completed_at": "2026-12-04T12:35:39Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408/job/145041242576"
+      }
+    ]
+  },
+  "ci_tree_binding": {
+    "head": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+    "test_merge": "bd5c60e1bfc3ce7a1dfa9f31f54544c59c0d63a1",
+    "equal_tree": "9b52be71768a12854c0d49eb747e152a52b7c483"
+  },
+  "junit": [
+    {
+      "artifact": "postgresql-tests",
+      "name": "postgresql-ci-results.xml",
+      "counts": {
+        "tests": 2590,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 16,
+        "passed": 2574
+      },
+      "elapsed_seconds": 1853.232,
+      "skips": [
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+          "reason": "SQLite table rebuild contract."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+          "reason": "SQLite custom layout preflight."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+          "reason": "SQLite explicit custom index verification."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "failing_tests": []
+    },
+    {
+      "artifact": "postgresql-tests",
+      "name": "postgresql-recovery-ci-results.xml",
+      "counts": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 24
+      },
+      "elapsed_seconds": 3.746,
+      "skips": [],
+      "failing_tests": []
+    },
+    {
+      "artifact": "backend-tests-3.12",
+      "name": "test-results.xml",
+      "counts": {
+        "tests": 2614,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2593
+      },
+      "elapsed_seconds": 782.808,
+      "skips": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "failing_tests": []
+    },
+    {
+      "artifact": "browser-tests",
+      "name": "browser-results.xml",
+      "counts": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "elapsed_seconds": 5.696,
+      "skips": [],
+      "failing_tests": []
+    },
+    {
+      "artifact": "backend-tests-3.14",
+      "name": "test-results.xml",
+      "counts": {
+        "tests": 2614,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2593
+      },
+      "elapsed_seconds": 998.508,
+      "skips": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "failing_tests": []
+    },
+    {
+      "artifact": "windows-local-tests",
+      "name": "windows-local-results.xml",
+      "counts": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "passed": 7
+      },
+      "elapsed_seconds": 12.97,
+      "skips": [
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ],
+      "failing_tests": []
+    }
+  ],
+  "default_image_ci": {
+    "name": "build-evidence.json",
+    "source_revision": "bd5c60e1bfc3ce7a1dfa9f31f54544c59c0d63a1",
+    "local_image_id": "sha256:d9c2f905333f28acb11017e467d5eae912abd1242d7c3a4c89c231be3d17293d",
+    "smoke_test": "passed",
+    "scan_policy": "fail on Critical; report High and below without risk acceptance",
+    "packages": 123,
+    "matches_by_severity": {
+      "High": 82,
+      "Low": 13,
+      "Medium": 83,
+      "Negligible": 55,
+      "Unknown": 4
+    },
+    "critical_gate_passed": true,
+    "sbom_sha256": "ac49d245dcfe51fe9659c86392745d5fac87c8a7b3cbc41ee936b7696f576fd3",
+    "scan_sha256": "67217865acfcf143e26b1846031bb34e3fd292c2b8cf37ae1c6f9c29946cb456",
+    "inventory_tool": {
+      "name": "syft",
+      "version": "1.57.2"
+    },
+    "scanner": {
+      "name": "grype",
+      "version": "0.122.1"
+    },
+    "scanner_database": {
+      "schemaVersion": "v6.1.10",
+      "built": "2026-12-04T06:21:49Z",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+      "valid": true
+    },
+    "image_inventory_identity": {
+      "imageID": "sha256:564d973bb0f59489be5bc5d06ccb4c30604e6d4ba3fdad8002b0d8631aae4fbb",
+      "manifestDigest": "sha256:bf090c07e1b8974544acfc9edfabb9846e76db199e3d2448dfc9cb01fe6f21c1",
+      "repoDigests": [
+        "nexus-pilot-smoke@sha256:d9c2f905333f28acb11017e467d5eae912abd1242d7c3a4c89c231be3d17293d"
+      ]
+    }
+  },
+  "default_image_disposition_binding": {
+    "run": 47333025408,
+    "head": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+    "prior_review": "c0dd93040204119af3904840230f1e43068b8dd3",
+    "current_matches": 82,
+    "prior_matches": 82,
+    "identical_by_advisory_package_version": true,
+    "disposition_counts": {
+      "vendor_fix_installed_scanner_disagreement": 27,
+      "active_native_library_risk_open": 9,
+      "runtime_precondition_dependent_open": 44,
+      "affected_component_absent": 2
+    },
+    "scope": "Finding identity comparison only. Prior runtime control observations are historical, not redeployment verification or risk acceptance."
+  },
+  "frontend_ci": {
+    "run": 47333025408,
+    "head": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+    "jobs": [
+      {
+        "node": "22.23.5",
+        "tests": 206,
+        "passed": 206,
+        "skipped": 0,
+        "failures": 0,
+        "build": "passed"
+      },
+      {
+        "node": "24.22.3",
+        "tests": 206,
+        "passed": 206,
+        "skipped": 0,
+        "failures": 0,
+        "build": "passed"
+      }
+    ],
+    "scope": "Current hosted job logs observed directly; repeated matrix executions are not unique coverage."
+  },
+  "candidate_full_backend": {
+    "passed": false,
+    "complete": false,
+    "status": "INCOMPLETE_NO_FINAL_REPORT",
+    "source_revision": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+    "python": "3.14.4",
+    "counts": null,
+    "skips": [],
+    "failures": [],
+    "elapsed_seconds": null,
+    "reason": "Original tool session/controller became unavailable. Container later absent; no final controller receipt or JUnit file was produced. No exact exit status or root cause is recoverable; configured test/outer bounds were1500/1650 seconds. This is not an observed application-test failure or a pass.",
+    "owned_container_absence_verified": true,
+    "owned_workspace_cleanup_verified": false,
+    "owned_workspace_retained": true,
+    "source_tracked_diff": "",
+    "runtime_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+    "derived_test_image": "sha256:2744d84874e5946b9a97f0520743b9bfb7cee06c1924c18a1a529f1853588655",
+    "diagnostic_limit": "A separate bounded Windows process-query diagnostic timed out after20 seconds; no claim about host controller liveness follows.",
+    "scope": "Full candidate-derived suite unverified. Hosted exact-head CI and historical actual-minimal-image scopes remain separate.",
+    "next_action": "Make child logs and partial progress durable, then rerun the broad candidate suite with explicit recorded exit status and bounded batches. Do not infer candidate adoption from default-image CI."
+  },
+  "candidate_environment": {
+    "passed": true,
+    "base_runtime_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+    "derived_test_image": "sha256:2744d84874e5946b9a97f0520743b9bfb7cee06c1924c18a1a529f1853588655",
+    "base_rootfs_prefix_matches": true,
+    "source_revision": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+    "bundle_sha256": "65471a69893a69d471e28c18baef8799965fa52c3b8f3767be77f5747f8b166d",
+    "scope": "Test-only Git layer over the candidate; full source tests use a bundled exact Git revision. No runtime image change, Docker socket mount or external/customer access."
+  },
+  "candidate_runtime_version_binding": {
+    "runtime_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+    "test_image": "sha256:2744d84874e5946b9a97f0520743b9bfb7cee06c1924c18a1a529f1853588655",
+    "runtime_python_ssl_sqlite_and_python_packages_equal": true,
+    "all_existing_os_package_versions_unchanged": true,
+    "extra_test_os_packages": {
+      "git": "1:2.53.0-1ubuntu1.2",
+      "git-man": "1:2.53.0-1ubuntu1.2",
+      "libbrotli1": "1.2.0-3ubuntu0.1",
+      "libcurl3t64-gnutls": "8.18.0-1ubuntu2.8",
+      "liberror-perl": "0.17030-1",
+      "libgdbm-compat4t64": "1.26-1build1",
+      "libgdbm6t64": "1.26-1build1",
+      "libgnutls30t64": "3.8.12-2ubuntu1.1",
+      "libgssapi-krb5-2": "1.22.1-2ubuntu4.3",
+      "libhogweed6t64": "3.10.2-1",
+      "libidn2-0": "2.3.8-4build1",
+      "libk5crypto3": "1.22.1-2ubuntu4.3",
+      "libkeyutils1": "1.6.3-6ubuntu3",
+      "libkrb5-3": "1.22.1-2ubuntu4.3",
+      "libkrb5support0": "1.22.1-2ubuntu4.3",
+      "libldap-common": "2.6.10+dfsg-1ubuntu5",
+      "libldap2": "2.6.10+dfsg-1ubuntu5",
+      "libnettle8t64": "3.10.2-1",
+      "libnghttp2-14": "1.68.0-2ubuntu0.3",
+      "libp11-kit0": "0.26.2-2",
+      "libperl5.40": "5.40.1-7ubuntu0.5",
+      "libpsl5t64": "0.21.2-1.1build2",
+      "librtmp1": "2.4+20151223.gitfa8646d.1-3",
+      "libsasl2-2": "2.1.28+dfsg1-9ubuntu3.1",
+      "libsasl2-modules-db": "2.1.28+dfsg1-9ubuntu3.1",
+      "libssh2-1t64": "1.11.1-1ubuntu0.26.04.4",
+      "libtasn1-6": "4.21.0-2",
+      "libunistring5": "1.3-2build1",
+      "perl": "5.40.1-7ubuntu0.5",
+      "perl-modules-5.40": "5.40.1-7ubuntu0.5"
+    }
+  },
+  "vendor_follow_up": {
+    "review_date": "2026-12-04",
+    "vendor_commit": "8749745e23f7e3544d7ba7447f56a0030086d820",
+    "vendor_documentation": "https://documentation.ubuntu.com/security/security-updates/vex/",
+    "vendor_license": "CC-BY-SA-4.0; attribution Canonical/Ubuntu Security Team",
+    "previous_missing_cves": 18,
+    "exact_installed_package_bindings": 18,
+    "unique_cve_statuses": {
+      "affected": 9,
+      "under_investigation": 9
+    },
+    "missing_vendor_pages_gap": "Resolved using official pinned machine-readable records, not successful HTML retries.",
+    "gcc_record_limits": "Initial4MiB cap was insufficient. Both records fetched within32MiB; neither maps installed16-20260322-1ubuntu1 libgcc/libstdc++.",
+    "candidate_medium_open": 231,
+    "candidate_raw_medium": 237,
+    "scanner_inputs_changed": false,
+    "organizational_risk_acceptance": false
+  },
+  "vendor_binding_records": {
+    "review_date": "2026-12-04",
+    "vendor_repository": "https://github.com/canonical/ubuntu-security-notices",
+    "vendor_commit": "8749745e23f7e3544d7ba7447f56a0030086d820",
+    "vendor_documentation": "https://documentation.ubuntu.com/security/security-updates/vex/",
+    "vendor_license": "CC-BY-SA-4.0; attribution Canonical/Ubuntu Security Team",
+    "candidate_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+    "previous_missing_cves": [
+      "CVE-2025-12781",
+      "CVE-2025-15649",
+      "CVE-2026-100290",
+      "CVE-2026-102474",
+      "CVE-2026-120666",
+      "CVE-2026-121757",
+      "CVE-2026-121758",
+      "CVE-2026-124024",
+      "CVE-2026-126765",
+      "CVE-2026-15310",
+      "CVE-2026-15806",
+      "CVE-2026-19672",
+      "CVE-2026-35190",
+      "CVE-2026-35370",
+      "CVE-2026-35371",
+      "CVE-2026-40558",
+      "CVE-2026-88822",
+      "CVE-2026-91094"
+    ],
+    "records": {
+      "CVE-2025-12781": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2025/CVE-2025-12781.json",
+        "http_status": 200,
+        "sha256": "2e8c8efe4d4bd9551a22a8fe21e8a26e2484b0c92731cb6332ca6b27b0a56d62",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2025/CVE-2025-12781",
+        "vendor_version": 14,
+        "vendor_timestamp": "2026-12-01T22:16:48.508176Z",
+        "matched": [
+          {
+            "package": "libpython3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-01-21T20:16:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "libpython3.14-stdlib",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-01-21T20:16:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-01-21T20:16:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-01-21T20:16:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2025-15649": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2025/CVE-2025-15649.json",
+        "http_status": 200,
+        "sha256": "14ed65de917fa310f389dc13f51d42f4cdfd39e77f54b3f19c22e3c25a172866",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2025/CVE-2025-15649",
+        "vendor_version": 15,
+        "vendor_timestamp": "2026-12-04T00:42:19.448154Z",
+        "matched": [
+          {
+            "package": "perl-base",
+            "version": "5.40.1-7ubuntu0.5",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.5?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-05-27T04:16:00Z",
+            "statement_index": 2
+          }
+        ]
+      },
+      "CVE-2026-100290": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-100290.json",
+        "http_status": 200,
+        "sha256": "47201319f802b3c24d053be21f69583404fbc3dc24a76e21e3c02caf3d8f0d7e",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-100290",
+        "vendor_version": 4,
+        "vendor_timestamp": "2026-12-03T16:53:32.334312Z",
+        "matched": [
+          {
+            "package": "libc-bin",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-11T16:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc-gconv-modules-extra",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-11T16:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc6",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-11T16:17:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-102010": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-102010.json",
+        "http_status": 200,
+        "sha256": "437d496ea18626068a6d6ff80a9b9a64aa6e6c7a736c84582cfe8a5be74db888",
+        "size_bytes": 9210256,
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-102010",
+        "vendor_version": 11,
+        "vendor_timestamp": "2026-11-25T17:45:19.846187Z",
+        "matched": [],
+        "initial_fetch": "Initial4MiB limit exceeded; retried once with32MiB limit, same pinned vendor revision."
+      },
+      "CVE-2026-102474": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-102474.json",
+        "http_status": 200,
+        "sha256": "26d8d09b501447d4d357bc0bcca39bcf90cd047b3d94b857588cf34239ff4fda",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-102474",
+        "vendor_version": 2,
+        "vendor_timestamp": "2026-10-17T10:01:18.668351Z",
+        "matched": [
+          {
+            "package": "dash",
+            "version": "0.5.12-12ubuntu3",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/dash@0.5.12-12ubuntu3?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-09-29T10:17:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2026-115557": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-115557.json",
+        "http_status": 200,
+        "sha256": "17b75065da7ad68cd25c9406efafd22625942666750b14d2bbe038eee628fdd5",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-115557",
+        "vendor_version": 3,
+        "vendor_timestamp": "2026-12-01T22:43:11.278644Z",
+        "matched": [
+          {
+            "package": "libpython3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-10-24T15:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libpython3.14-stdlib",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-10-24T15:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "python3.14",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-10-24T15:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "python3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-10-24T15:17:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-120666": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-120666.json",
+        "http_status": 200,
+        "sha256": "499ec6d7d7c9b55277ae40b188af8403298693567c40fac0986c94b164992f3a",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-120666",
+        "vendor_version": 2,
+        "vendor_timestamp": "2026-12-03T16:53:56.712169Z",
+        "matched": [
+          {
+            "package": "libssl3t64",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-12-02T00:00:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "openssl",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-12-02T00:00:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "openssl-provider-legacy",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-12-02T00:00:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-121757": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-121757.json",
+        "http_status": 200,
+        "sha256": "8b130f51800e0fe70d69f4a93903f317849b5eff91c448bfb3494e52576c1c4b",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-121757",
+        "vendor_version": 4,
+        "vendor_timestamp": "2026-12-03T16:53:58.269110Z",
+        "matched": [
+          {
+            "package": "libc-bin",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "libc-gconv-modules-extra",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "libc6",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2026-121758": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-121758.json",
+        "http_status": 200,
+        "sha256": "c76d0b9d38ee19a5c7cec8d880dea82c06f73b5e8dfd37ab4b68a0de3396d93a",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-121758",
+        "vendor_version": 3,
+        "vendor_timestamp": "2026-12-01T22:43:18.379989Z",
+        "matched": [
+          {
+            "package": "libc-bin",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc-gconv-modules-extra",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc6",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-124024": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-124024.json",
+        "http_status": 200,
+        "sha256": "08f8aa3844bab33607df95e619374cbb24b07898dadc02591a7bb5959c5eb5bd",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-124024",
+        "vendor_version": 4,
+        "vendor_timestamp": "2026-12-03T16:53:59.405598Z",
+        "matched": [
+          {
+            "package": "libc-bin",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc-gconv-modules-extra",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc6",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T23:17:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-126765": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-126765.json",
+        "http_status": 200,
+        "sha256": "c0631bbe5fffef6a905ce5aec912da5f1a1bd6315908e4251a6fd2804d3af81e",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-126765",
+        "vendor_version": 4,
+        "vendor_timestamp": "2026-12-03T16:54:04.084886Z",
+        "matched": [
+          {
+            "package": "libc-bin",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-19T19:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc-gconv-modules-extra",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-19T19:17:00Z",
+            "statement_index": 1
+          },
+          {
+            "package": "libc6",
+            "version": "2.43-2ubuntu2.7",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-19T19:17:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-15310": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-15310.json",
+        "http_status": 200,
+        "sha256": "1af6025c5c3cb4421ab302739f84460f92ee9bd068232cca89933754bb81c1a6",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-15310",
+        "vendor_version": 7,
+        "vendor_timestamp": "2026-12-01T22:22:31.082011Z",
+        "matched": [
+          {
+            "package": "libpython3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-25T15:16:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "libpython3.14-stdlib",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-25T15:16:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-25T15:16:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-25T15:16:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2026-15806": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-15806.json",
+        "http_status": 200,
+        "sha256": "2bc0e8f94e33f89035c11cfe77857b0bd3d9ad8a942a3222a1792b8fe0073109",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-15806",
+        "vendor_version": 8,
+        "vendor_timestamp": "2026-12-01T22:22:31.444341Z",
+        "matched": [
+          {
+            "package": "libpython3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-18T16:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "libpython3.14-stdlib",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-18T16:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-18T16:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-18T16:17:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2026-19672": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-19672.json",
+        "http_status": 200,
+        "sha256": "f3e881948cfaa4103d56cc17a2865933501f054ee03ba58e5e5f13a9ad9054f0",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-19672",
+        "vendor_version": 8,
+        "vendor_timestamp": "2026-12-01T22:22:35.227773Z",
+        "matched": [
+          {
+            "package": "libpython3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-19T16:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "libpython3.14-stdlib",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-19T16:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-19T16:17:00Z",
+            "statement_index": 0
+          },
+          {
+            "package": "python3.14-minimal",
+            "version": "3.14.4-1ubuntu0.2",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-08-19T16:17:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2026-35190": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-35190.json",
+        "http_status": 200,
+        "sha256": "92d1161cbf568c6399cffdcff9a4cc1c81c7e70c570933fe3709e9efcfcf373f",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-35190",
+        "vendor_version": 4,
+        "vendor_timestamp": "2026-12-03T16:34:05.500459Z",
+        "matched": [
+          {
+            "package": "libssl3t64",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T09:17:00Z",
+            "statement_index": 2
+          },
+          {
+            "package": "openssl",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T09:17:00Z",
+            "statement_index": 2
+          },
+          {
+            "package": "openssl-provider-legacy",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-17T09:17:00Z",
+            "statement_index": 2
+          }
+        ]
+      },
+      "CVE-2026-35370": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-35370.json",
+        "http_status": 200,
+        "sha256": "9ecedda66caca6940ed64f86dc4ec85b4c769c70939011e3a9158e5e86b61996",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-35370",
+        "vendor_version": 7,
+        "vendor_timestamp": "2026-11-11T01:13:34.465209Z",
+        "matched": [
+          {
+            "package": "rust-coreutils",
+            "version": "0.10.0-1ubuntu2~26.04.1",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/rust-coreutils@0.10.0-1ubuntu2~26.04.1?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-04-22T17:16:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-35371": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-35371.json",
+        "http_status": 200,
+        "sha256": "7e845d6c038619b37769ed0454781a1a081883b1ad121f608a16bde6d38c8865",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-35371",
+        "vendor_version": 7,
+        "vendor_timestamp": "2026-11-11T01:13:34.469193Z",
+        "matched": [
+          {
+            "package": "rust-coreutils",
+            "version": "0.10.0-1ubuntu2~26.04.1",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/rust-coreutils@0.10.0-1ubuntu2~26.04.1?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-04-22T17:16:00Z",
+            "statement_index": 1
+          }
+        ]
+      },
+      "CVE-2026-40558": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-40558.json",
+        "http_status": 200,
+        "sha256": "0bded115f68292ac0af1995b4538467ede7ca0894d3aef8abfef4791c5fee35e",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-40558",
+        "vendor_version": 4,
+        "vendor_timestamp": "2026-12-04T00:50:41.156964Z",
+        "matched": [
+          {
+            "package": "perl-base",
+            "version": "5.40.1-7ubuntu0.5",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.5?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-11-29T23:17:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2026-88822": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-88822.json",
+        "http_status": 200,
+        "sha256": "640c23d4d04e867675a7272d4188ed0cb94ef35fa3751226b9c8c199afb5afcf",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-88822",
+        "vendor_version": 5,
+        "vendor_timestamp": "2026-12-03T16:44:27.379952Z",
+        "matched": [
+          {
+            "package": "libssl3t64",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-10T19:21:00Z",
+            "statement_index": 2
+          },
+          {
+            "package": "openssl",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-10T19:21:00Z",
+            "statement_index": 2
+          },
+          {
+            "package": "openssl-provider-legacy",
+            "version": "3.5.5-1ubuntu3.8",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubuntu3.8?arch=amd64&distro=resolute",
+            "status": "affected",
+            "statement_timestamp": "2026-11-10T19:21:00Z",
+            "statement_index": 2
+          }
+        ]
+      },
+      "CVE-2026-91094": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-91094.json",
+        "http_status": 200,
+        "sha256": "ee2c490e7752a15d787ad294a20b6bd7bcf468e4d383b3cf1da748d4373d202f",
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-91094",
+        "vendor_version": 2,
+        "vendor_timestamp": "2026-11-18T11:08:36.871563Z",
+        "matched": [
+          {
+            "package": "dpkg",
+            "version": "1.23.7ubuntu1",
+            "arch": "amd64",
+            "distro": "resolute",
+            "product_id": "pkg:deb/ubuntu/dpkg@1.23.7ubuntu1?arch=amd64&distro=resolute",
+            "status": "under_investigation",
+            "statement_timestamp": "2026-11-13T14:18:00Z",
+            "statement_index": 0
+          }
+        ]
+      },
+      "CVE-2026-95619": {
+        "url": "https://raw.githubusercontent.com/canonical/ubuntu-security-notices/8749745e23f7e3544d7ba7447f56a0030086d820/vex/cve/2026/CVE-2026-95619.json",
+        "http_status": 200,
+        "sha256": "63a4de06b5e84b1b983b1aa958a37dfd357a0693e89bd6557367965661eca368",
+        "size_bytes": 9212254,
+        "vendor_document_id": "https://github.com/canonical/ubuntu-security-notices/blob/main/vex/cve/2026/CVE-2026-95619",
+        "vendor_version": 10,
+        "vendor_timestamp": "2026-12-03T16:47:38.891514Z",
+        "matched": [],
+        "initial_fetch": "Initial4MiB limit exceeded; retried once with32MiB limit, same pinned vendor revision."
+      }
+    },
+    "previous_missing_with_exact_installed_binary_bindings": 18,
+    "boundary": "Official pinned vendor status evidence for exact Ubuntu26.04/amd64 package versions. No VEX passed to scanner, no custom suppression, no organizational risk acceptance. Missing mappings remain unverified; status under_investigation is not a fixed/not-affected claim."
+  },
+  "workspace_preservation": {
+    "source": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
+    "existing_ui_modifications_preserved": true,
+    "private_configuration_unchanged": true,
+    "portal": "http://127.0.0.1:8003",
+    "observed_health": {
+      "http_status": 200,
+      "schema": 11
+    },
+    "actual_account_upgrade_or_backup_performed": false,
+    "boundary": "Read-only fingerprints/health; no credential entry or database-row inspection. Normal existing-workspace activity is not a database-byte-identity promise."
+  },
+  "verification_script_sha256": {
+    "cancel_duplicate_ci.py": "7e96ea381c70e106a952bfd6d0bec9493fc056f0aba6dd040ebe74994aeafb18",
+    "check_progress.py": "2937a60271cc1a3b3ffdbfebf5f095b17d2ab11d799e57f6f30d92aeae4875df",
+    "collect_ci.py": "7e4bf061973d640213943e005ab5d3a47092bd56351f5af73a0c532710cbaf93",
+    "finalize_evidence.py": "fa8ad792bb381340322fc5d69e69adbe9bc6c232a4839f2426612b2bdd17c75b",
+    "inspect_owned_test.py": "4bf0cccf7a97d1d6099d29823906b22bbef425e50417df517e6058673ec84e1f",
+    "owned_container.py": "193faf8c5f789cb043015c2decd6dca5ce62e40b6ea0ba6d57bb6c5bbf62a3e1",
+    "prepare_companions.py": "f777a0ed31a493628727fa90c52921b2a4aebb4d7ed5f1181ff08a5ee96c92ba",
+    "prepare_full_candidate_tests.py": "555a2c230223171c82d4eabf47d412059871e3d29eb803cff7f9507366523984",
+    "publish_review_branch.py": "a04ee529df2453648c0df2e45b56ff845c3d2757ddbdbec839f94b03c4f9f9ae",
+    "record_incomplete_candidate.py": "e5f748498f8719f3d40cae6c75d20f26a43570403d7b7541d17a41e94495f150",
+    "recover_test_report.py": "13f17ccda22de46cdaaa6ce96e757170cc5e76203b817f1382337fad742df2fe",
+    "review_gcc_vex.py": "53ac3cbd83f2a0bfb6fe9bd11e120433a9c63dde406314d7acebeea836f298a3",
+    "review_vendor_vex.py": "3a62c7ddaa9724501bc6cb9f0c641454f347f5a1b6eb58619765ef76ab3ad8bd",
+    "run_full_candidate_tests.py": "20c67931393d20e4120b8a795da7d65b918cbf84a84c245e3eb1669b6487b662",
+    "verify_preservation.py": "347ce0ca8a4d8969fb023a545bed3270d6b1724f244b7246c92d69acdc2f17a3"
+  },
+  "decision": {
+    "merge_authorized": false,
+    "merged": false,
+    "candidate_adopted": false,
+    "adoption": "HOLD",
+    "archived_testing_repository_written": false,
+    "cloud_deployment": false,
+    "organizational_risk_acceptance": false
+  },
+  "limits": [
+    "Standard CI image is the default Debian image, not the alternative Ubuntu image.",
+    "Full backend candidate run adds Git and OS dependencies in a test-only layer; runtime Python packages and existing OS versions are unchanged.",
+    "Minimal-image API/recovery evidence predates source publication and is not relabeled as hosted verification.",
+    "231 Medium candidate rows remain open; six installed vendor fixes remain raw scanner disagreements.",
+    "Exact installed GCC snapshot mapping and transitive native-wheel header provenance remain unverified.",
+    "No customer system, institutional identity, live model, sustained-load or production acceptance.",
+    "NAWA contract agreement remains pending; operations/design drafts stay local."
+  ]
+}
