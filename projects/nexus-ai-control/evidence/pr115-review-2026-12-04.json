@@ -1,0 +1,4354 @@
+{
+  "review_date": "2026-12-04",
+  "pr": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/115",
+  "reviewed_head": "c0dd93040204119af3904840230f1e43068b8dd3",
+  "ci_test_merge": "eafb6cb5a5f4dd3d7edf8f240a2271b89e6a67f3",
+  "source_tree": "6684177cc7ee36b84cf511b57554c8ac97d6ed58",
+  "merged": false,
+  "review_correction": {
+    "scope": "Verification tooling only; backend/nexus and Dockerfile unchanged from96374b8",
+    "issue": "Docker client timeout left its daemon-owned probe container running",
+    "regression_cases_passed": 5,
+    "image_api_checks_passed": 21,
+    "real_docker_timeout": {
+      "passed": true,
+      "cases": [
+        {
+          "case": "before",
+          "running_owned_containers_after_timeout": 1
+        },
+        {
+          "case": "after",
+          "running_owned_containers_after_timeout": 0
+        }
+      ],
+      "scope": "Real Docker daemon, shortened client timeout, synthetic sleeping script and ownership-labelled disposable containers only. No app records or existing service touched."
+    }
+  },
+  "finding_dispositions": {
+    "counts": {
+      "vendor_fix_installed_scanner_disagreement": 27,
+      "active_native_library_risk_open": 9,
+      "runtime_precondition_dependent_open": 44,
+      "affected_component_absent": 2
+    },
+    "open_matches": 53,
+    "risk_acceptance": false,
+    "scanner_suppressions_added": false
+  },
+  "catalog_control": {
+    "archive_sha256": "e0806ffe9189c59246575f079ec34d890e0d87e99ef8fc8df356fa4ec0b6275c",
+    "windows_archive_inventory_packages": 131,
+    "linux_archive_inventory_packages": 123,
+    "same_archive_control": true,
+    "config_image_id": "sha256:51aebbc461da9812032ba43ca0bf7566b5790bd6b8e05a2030815814fec48184",
+    "custom_exclusions": false
+  },
+  "current_image_binding": {
+    "revision": "c0dd93040204119af3904840230f1e43068b8dd3",
+    "ci_run": 47309028693,
+    "ci_build_source": "eafb6cb5a5f4dd3d7edf8f240a2271b89e6a67f3",
+    "current_image": {
+      "imageID": "sha256:f43f2d2cc9f27b48a34b9940765b4fbd9648b599ac707d62ae72629cc17d7674",
+      "manifestDigest": "sha256:ca60a0419086de3805d267c0f1cf80ee61774bdbf1f67f0b1cd168dae9e6a3b5",
+      "repoDigests": [
+        "nexus-pilot-smoke@sha256:e324bfc007659b06999d7d39b835c93ad2d7df186e7a029297d22cf6d4d96f64"
+      ]
+    },
+    "match_comparison": {
+      "identical_package_advisory_installed_version_rows": true,
+      "high_rows": 82
+    },
+    "disposition_counts": {
+      "vendor_fix_installed_scanner_disagreement": 27,
+      "active_native_library_risk_open": 9,
+      "runtime_precondition_dependent_open": 44,
+      "affected_component_absent": 2
+    },
+    "boundary": "Current image scan matches all 82 prior reviewed rows by advisory, package and installed version. Runtime facts were measured on the retained local image; identical finding rows alone do not prove identical filesystem or runtime."
+  },
+  "preservation": {
+    "existing_account_source": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
+    "schema": 11,
+    "portal": "http://127.0.0.1:8003",
+    "workspace_upgrade": false,
+    "original_source_modifications_preserved": true,
+    "private_runtime_data_published": false
+  },
+  "companion_scope": {
+    "testing": "Local addendum only; archived destination unchanged",
+    "cloud_mlops": "Local NEXUS draft only",
+    "system_design": "Local NEXUS draft only"
+  },
+  "NAWA_contract": "Pending agreement; no integration asserted",
+  "cloud_deployment": false,
+  "next_priority": "Nine native-library matches: supported vendor fixes or independently reviewed runtime/base change. Forty-four runtime-precondition matches remain open with control verification required.",
+  "ci": {
+    "revision": "c0dd93040204119af3904840230f1e43068b8dd3",
+    "review_date": "2026-12-04",
+    "runs": [
+      {
+        "id": 47309028693,
+        "name": "NEXUS checks",
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693",
+        "head_sha": "c0dd93040204119af3904840230f1e43068b8dd3",
+        "created_at": "2026-12-04T09:42:29Z",
+        "updated_at": "2026-12-04T10:14:25Z",
+        "tree": "6684177cc7ee36b84cf511b57554c8ac97d6ed58",
+        "scope": "Release PR verification",
+        "jobs": [
+          {
+            "id": 144959311953,
+            "name": "postgresql",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:32Z",
+            "completed_at": "2026-12-04T10:14:24Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959311953"
+          },
+          {
+            "id": 144959312302,
+            "name": "frontend (22)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:32Z",
+            "completed_at": "2026-12-04T09:42:55Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312302"
+          },
+          {
+            "id": 144959312314,
+            "name": "pilot-compose",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:32Z",
+            "completed_at": "2026-12-04T09:42:37Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312314"
+          },
+          {
+            "id": 144959312319,
+            "name": "backend (3.14)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:32Z",
+            "completed_at": "2026-12-04T09:56:06Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312319"
+          },
+          {
+            "id": 144959312346,
+            "name": "pilot-image",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:32Z",
+            "completed_at": "2026-12-04T09:44:42Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312346"
+          },
+          {
+            "id": 144959312390,
+            "name": "backend (3.12)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:35Z",
+            "completed_at": "2026-12-04T09:55:19Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312390"
+          },
+          {
+            "id": 144959312459,
+            "name": "browser",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:39Z",
+            "completed_at": "2026-12-04T09:44:17Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312459"
+          },
+          {
+            "id": 144959312479,
+            "name": "windows-local",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:38Z",
+            "completed_at": "2026-12-04T09:43:47Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312479"
+          },
+          {
+            "id": 144959312483,
+            "name": "frontend (24)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:50Z",
+            "completed_at": "2026-12-04T09:43:11Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312483"
+          },
+          {
+            "id": 144959312488,
+            "name": "opa",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-04T09:42:56Z",
+            "completed_at": "2026-12-04T09:43:04Z",
+            "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/job/144959312488"
+          }
+        ]
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15829897308,
+        "name": "postgresql-tests",
+        "size_in_bytes": 51829,
+        "expired": false,
+        "created_at": "2026-12-04T10:14:22Z",
+        "digest": "sha256:4695bb282e534557e3c9c68780b2496b0c1bee3850308256703aef49205733c8",
+        "run_id": 47309028693,
+        "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/artifacts/15829897308",
+        "reports": [
+          {
+            "name": "postgresql-ci-results.xml",
+            "counts": {
+              "tests": 2586,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 16,
+              "passed": 2570
+            },
+            "elapsed_seconds": 1859.411,
+            "skips": [
+              {
+                "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+                "reason": "Tesseract binary required for real OCR acceptance"
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+                "reason": "Local launcher smoke uses the disposable SQLite fixture"
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_request_key_migration::test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+                "reason": "SQLite table rebuild contract."
+              },
+              {
+                "test": "tests.test_request_key_migration::test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+                "reason": "SQLite custom layout preflight."
+              },
+              {
+                "test": "tests.test_request_key_migration::test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+                "reason": "SQLite explicit custom index verification."
+              },
+              {
+                "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+                "reason": "Native Windows console acceptance"
+              },
+              {
+                "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+                "reason": "Native Windows console acceptance"
+              }
+            ],
+            "failing_tests": []
+          },
+          {
+            "name": "postgresql-recovery-ci-results.xml",
+            "counts": {
+              "tests": 24,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "passed": 24
+            },
+            "elapsed_seconds": 5.187,
+            "skips": [],
+            "failing_tests": []
+          }
+        ]
+      },
+      {
+        "id": 15829365688,
+        "name": "backend-tests-3.14",
+        "size_in_bytes": 50427,
+        "expired": false,
+        "created_at": "2026-12-04T09:56:02Z",
+        "digest": "sha256:63212381e090d8250459bc11b2c917310ebdecf6e13419301ed3eb2bcce0378c",
+        "run_id": 47309028693,
+        "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/artifacts/15829365688",
+        "reports": [
+          {
+            "name": "test-results.xml",
+            "counts": {
+              "tests": 2610,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 21,
+              "passed": 2589
+            },
+            "elapsed_seconds": 780.333,
+            "skips": [
+              {
+                "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+                "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+              },
+              {
+                "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+                "reason": "Tesseract binary required for real OCR acceptance"
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+                "reason": "Native Windows console acceptance"
+              },
+              {
+                "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+                "reason": "Native Windows console acceptance"
+              }
+            ],
+            "failing_tests": []
+          }
+        ]
+      },
+      {
+        "id": 15829055991,
+        "name": "backend-tests-3.12",
+        "size_in_bytes": 50632,
+        "expired": false,
+        "created_at": "2026-12-04T09:55:18Z",
+        "digest": "sha256:2aa698d0c41b9d4a804d1c291f89d9319d261b1656d36f5d8efef5e8a2132c5b",
+        "run_id": 47309028693,
+        "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/artifacts/15829055991",
+        "reports": [
+          {
+            "name": "test-results.xml",
+            "counts": {
+              "tests": 2610,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 21,
+              "passed": 2589
+            },
+            "elapsed_seconds": 740.475,
+            "skips": [
+              {
+                "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+                "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+              },
+              {
+                "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+                "reason": "Tesseract binary required for real OCR acceptance"
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+                "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+                "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+                "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+              },
+              {
+                "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+                "reason": "Native Windows console acceptance"
+              },
+              {
+                "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+                "reason": "Native Windows console acceptance"
+              }
+            ],
+            "failing_tests": []
+          }
+        ]
+      },
+      {
+        "id": 15828426676,
+        "name": "windows-local-tests",
+        "size_in_bytes": 762,
+        "expired": false,
+        "created_at": "2026-12-04T09:43:43Z",
+        "digest": "sha256:55b85f75c37032246b50e43e9462ad3f313d95f8daff3288307ce8d0bd7f2d8e",
+        "run_id": 47309028693,
+        "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/artifacts/15828426676",
+        "reports": [
+          {
+            "name": "windows-local-results.xml",
+            "counts": {
+              "tests": 8,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 1,
+              "passed": 7
+            },
+            "elapsed_seconds": 13.971,
+            "skips": [
+              {
+                "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+                "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+              }
+            ],
+            "failing_tests": []
+          }
+        ]
+      },
+      {
+        "id": 15828310974,
+        "name": "pilot-image-evidence",
+        "size_in_bytes": 1058305,
+        "expired": false,
+        "created_at": "2026-12-04T09:44:39Z",
+        "digest": "sha256:75e60d1ae0553526db0461ad5cc76d3e4d11596ab49dcb56bdf0c5d376d55261",
+        "run_id": 47309028693,
+        "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/artifacts/15828310974",
+        "reports": [
+          {
+            "name": "build-evidence.json",
+            "source_revision": "eafb6cb5a5f4dd3d7edf8f240a2271b89e6a67f3",
+            "local_image_id": "sha256:e324bfc007659b06999d7d39b835c93ad2d7df186e7a029297d22cf6d4d96f64",
+            "smoke_test": "passed",
+            "scan_policy": "fail on Critical; report High and below without risk acceptance",
+            "packages": 123,
+            "matches_by_severity": {
+              "High": 82,
+              "Low": 13,
+              "Medium": 85,
+              "Negligible": 55,
+              "Unknown": 4
+            },
+            "critical_gate_passed": true,
+            "sbom_sha256": "ffb7626f2b148626bb98308028109367bd49f14e36f856d81902566ea7a3efe6",
+            "scan_sha256": "0a6fab7d2c932de694e3f16b6bdd5b45eaeff748155ac593dc55111ca766d7d7",
+            "inventory_tool": {
+              "name": "syft",
+              "version": "1.57.2"
+            },
+            "scanner": {
+              "name": "grype",
+              "version": "0.122.1"
+            },
+            "scanner_database": {
+              "schemaVersion": "v6.1.10",
+              "built": "2026-12-04T06:21:49Z",
+              "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+              "valid": true
+            },
+            "image_inventory_identity": {
+              "imageID": "sha256:f43f2d2cc9f27b48a34b9940765b4fbd9648b599ac707d62ae72629cc17d7674",
+              "manifestDigest": "sha256:ca60a0419086de3805d267c0f1cf80ee61774bdbf1f67f0b1cd168dae9e6a3b5",
+              "repoDigests": [
+                "nexus-pilot-smoke@sha256:e324bfc007659b06999d7d39b835c93ad2d7df186e7a029297d22cf6d4d96f64"
+              ]
+            }
+          },
+          {
+            "name": "governed-image-acceptance.json",
+            "passed": true,
+            "checks": [
+              {
+                "name": "nonroot_uid",
+                "passed": true
+              },
+              {
+                "name": "schema12_ready",
+                "passed": true
+              },
+              {
+                "name": "built_portal",
+                "passed": true
+              },
+              {
+                "name": "anonymous_denied",
+                "passed": true
+              },
+              {
+                "name": "password_session_login",
+                "passed": true
+              },
+              {
+                "name": "approval_required",
+                "passed": true
+              },
+              {
+                "name": "self_approval_denied",
+                "passed": true
+              },
+              {
+                "name": "independent_reviewer_login",
+                "passed": true
+              },
+              {
+                "name": "independent_approval",
+                "passed": true
+              },
+              {
+                "name": "approved_dispatch",
+                "passed": true
+              },
+              {
+                "name": "approved_result_verified",
+                "passed": true
+              },
+              {
+                "name": "dispatch_and_result_audited",
+                "passed": true
+              },
+              {
+                "name": "one_synthetic_effect",
+                "passed": true
+              },
+              {
+                "name": "uncertain_submission",
+                "passed": true
+              },
+              {
+                "name": "timeout_after_effect_unknown",
+                "passed": true
+              },
+              {
+                "name": "restart_ready",
+                "passed": true
+              },
+              {
+                "name": "restart_credentials_usable",
+                "passed": true
+              },
+              {
+                "name": "restart_does_not_replay",
+                "passed": true
+              },
+              {
+                "name": "auditor_cannot_reconcile",
+                "passed": true
+              },
+              {
+                "name": "reconciliation_verified",
+                "passed": true
+              },
+              {
+                "name": "reconciliation_no_new_effect",
+                "passed": true
+              }
+            ],
+            "python": "3.12.16",
+            "openssl": "OpenSSL 3.5.10 1 Dec 2026",
+            "sqlite": "3.46.1",
+            "scope": "Constrained image, disposable SQLite and synthetic purchases; in-process normal API, real image runtime libraries; not customer/TLS deployment acceptance.",
+            "image_id": "sha256:e324bfc007659b06999d7d39b835c93ad2d7df186e7a029297d22cf6d4d96f64",
+            "probe_sha256": "c1f1671bcebc227e2075f0b000fb2a2a16f4df7f620d951e4b82182f04cb2219",
+            "owned_container_cleanup_verified": true
+          },
+          {
+            "name": "sbom.syft.json",
+            "pyjwt_versions": [
+              "2.14.0"
+            ],
+            "cryptography_versions": [
+              "51.0.1"
+            ]
+          },
+          {
+            "name": "vulnerabilities.json",
+            "critical_high_findings": [
+              {
+                "id": "CVE-2026-124709",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-124709",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-124709",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95619",
+                "severity": "High",
+                "package": "gcc-14-base",
+                "installed": "14.2.0-19",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95619",
+                "severity": "High",
+                "package": "libgcc-s1",
+                "installed": "14.2.0-19",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95619",
+                "severity": "High",
+                "package": "libstdc++6",
+                "installed": "14.2.0-19",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2025-69720",
+                "severity": "High",
+                "package": "libncursesw6",
+                "installed": "6.5+20250216-2",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2025-69720",
+                "severity": "High",
+                "package": "libtinfo6",
+                "installed": "6.5+20250216-2",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2025-69720",
+                "severity": "High",
+                "package": "ncurses-base",
+                "installed": "6.5+20250216-2",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2025-69720",
+                "severity": "High",
+                "package": "ncurses-bin",
+                "installed": "6.5+20250216-2",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-82560",
+                "severity": "High",
+                "package": "perl-base",
+                "installed": "5.40.1-6+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-9538",
+                "severity": "High",
+                "package": "perl-base",
+                "installed": "5.40.1-6+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107494",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107494",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107494",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95692",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95692",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95692",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-102010",
+                "severity": "High",
+                "package": "gcc-14-base",
+                "installed": "14.2.0-19",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-102010",
+                "severity": "High",
+                "package": "libgcc-s1",
+                "installed": "14.2.0-19",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-102010",
+                "severity": "High",
+                "package": "libstdc++6",
+                "installed": "14.2.0-19",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107496",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107496",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107496",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-121482",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-121482",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-121482",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-84786",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-84786",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-84786",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95691",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95691",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-95691",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-119379",
+                "severity": "High",
+                "package": "libsqlite3-0",
+                "installed": "3.46.1-7+deb13u2",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-84243",
+                "severity": "High",
+                "package": "libc-bin",
+                "installed": "2.41-12+deb13u5",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-84243",
+                "severity": "High",
+                "package": "libc6",
+                "installed": "2.41-12+deb13u5",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-88823",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-88823",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-88823",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "bsdutils",
+                "installed": "1:2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "libblkid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "liblastlog2-2",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "libmount1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "libsmartcols1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "libuuid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "login",
+                "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "mount",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78408",
+                "severity": "High",
+                "package": "util-linux",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-119374",
+                "severity": "High",
+                "package": "libsqlite3-0",
+                "installed": "3.46.1-7+deb13u2",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "bsdutils",
+                "installed": "1:2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "libblkid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "liblastlog2-2",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "libmount1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "libsmartcols1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "libuuid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "login",
+                "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "mount",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-76642",
+                "severity": "High",
+                "package": "util-linux",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "bsdutils",
+                "installed": "1:2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "libblkid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "liblastlog2-2",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "libmount1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "libsmartcols1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "libuuid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "login",
+                "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "mount",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78409",
+                "severity": "High",
+                "package": "util-linux",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-119373",
+                "severity": "High",
+                "package": "libsqlite3-0",
+                "installed": "3.46.1-7+deb13u2",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "bsdutils",
+                "installed": "1:2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "libblkid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "liblastlog2-2",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "libmount1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "libsmartcols1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "libuuid1",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "login",
+                "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "mount",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-78410",
+                "severity": "High",
+                "package": "util-linux",
+                "installed": "2.41.5-0+deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107493",
+                "severity": "High",
+                "package": "libssl3t64",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107493",
+                "severity": "High",
+                "package": "openssl",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-107493",
+                "severity": "High",
+                "package": "openssl-provider-legacy",
+                "installed": "3.5.10-1~deb13u1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-54369",
+                "severity": "High",
+                "package": "libacl1",
+                "installed": "2.3.2-2+b1",
+                "fixed_versions": []
+              },
+              {
+                "id": "CVE-2026-54370",
+                "severity": "High",
+                "package": "libacl1",
+                "installed": "2.3.2-2+b1",
+                "fixed_versions": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 15826479908,
+        "name": "browser-tests",
+        "size_in_bytes": 399,
+        "expired": false,
+        "created_at": "2026-12-04T09:44:13Z",
+        "digest": "sha256:4bffdfc589b22906e976ed9006be8e5dd21ffb69a123622d57342e5eaffcd383",
+        "run_id": 47309028693,
+        "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693/artifacts/15826479908",
+        "reports": [
+          {
+            "name": "browser-results.xml",
+            "counts": {
+              "tests": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "passed": 1
+            },
+            "elapsed_seconds": 7.419,
+            "skips": [],
+            "failing_tests": []
+          }
+        ]
+      }
+    ],
+    "boundary": "Hosted disposable integration tests and report-only image scan. Separate from historical local acceptance, live/customer acceptance, production approval and merge approval."
+  },
+  "frontend_ci": {
+    "revision": "c0dd93040204119af3904840230f1e43068b8dd3",
+    "run_id": 47309028693,
+    "source": "Hosted job logs inspected this review",
+    "node22": {
+      "job_id": 144959312302,
+      "passed": 206,
+      "failed": 0,
+      "skipped": 0,
+      "build_passed": true
+    },
+    "node24": {
+      "job_id": 144959312483,
+      "passed": 206,
+      "failed": 0,
+      "skipped": 0,
+      "build_passed": true
+    }
+  },
+  "dispositions": [
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-124709",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+        "page_sha256": "18c8a4a90ab6b970c9a6939313647a64760087f0b94e12d308d9271b200769ae"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-124709",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+        "page_sha256": "18c8a4a90ab6b970c9a6939313647a64760087f0b94e12d308d9271b200769ae"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-124709",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+        "page_sha256": "18c8a4a90ab6b970c9a6939313647a64760087f0b94e12d308d9271b200769ae"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "gcc-14-base",
+      "type": "deb",
+      "installed": "14.2.0-19",
+      "source_package": "gcc-14",
+      "advisory": "CVE-2026-95619",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "12.4.0-5",
+            "vulnerable"
+          ],
+          [
+            "gcc-13 (PTS)",
+            "trixie",
+            "13.3.0-16",
+            "vulnerable"
+          ],
+          [
+            "gcc-14 (PTS)",
+            "trixie",
+            "14.2.0-19",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+        "page_sha256": "5afe8b1706c7e38ff4f9c346a409a9e83d0b17cf5c9dbb03fee42c9158c079cb"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libgcc-s1",
+      "type": "deb",
+      "installed": "14.2.0-19",
+      "source_package": "gcc-14",
+      "advisory": "CVE-2026-95619",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "12.4.0-5",
+            "vulnerable"
+          ],
+          [
+            "gcc-13 (PTS)",
+            "trixie",
+            "13.3.0-16",
+            "vulnerable"
+          ],
+          [
+            "gcc-14 (PTS)",
+            "trixie",
+            "14.2.0-19",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+        "page_sha256": "5afe8b1706c7e38ff4f9c346a409a9e83d0b17cf5c9dbb03fee42c9158c079cb"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libstdc++6",
+      "type": "deb",
+      "installed": "14.2.0-19",
+      "source_package": "gcc-14",
+      "advisory": "CVE-2026-95619",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "12.4.0-5",
+            "vulnerable"
+          ],
+          [
+            "gcc-13 (PTS)",
+            "trixie",
+            "13.3.0-16",
+            "vulnerable"
+          ],
+          [
+            "gcc-14 (PTS)",
+            "trixie",
+            "14.2.0-19",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+        "page_sha256": "5afe8b1706c7e38ff4f9c346a409a9e83d0b17cf5c9dbb03fee42c9158c079cb"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libncursesw6",
+      "type": "deb",
+      "installed": "6.5+20250216-2",
+      "source_package": "ncurses",
+      "advisory": "CVE-2025-69720",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "6.5+20250216-2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+        "page_sha256": "3542be519daaef8f60a0fd662f4a6129a238f59ef9b86155869d49cfd2b3af78"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libtinfo6",
+      "type": "deb",
+      "installed": "6.5+20250216-2",
+      "source_package": "ncurses",
+      "advisory": "CVE-2025-69720",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "6.5+20250216-2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+        "page_sha256": "3542be519daaef8f60a0fd662f4a6129a238f59ef9b86155869d49cfd2b3af78"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "ncurses-base",
+      "type": "deb",
+      "installed": "6.5+20250216-2",
+      "source_package": "ncurses",
+      "advisory": "CVE-2025-69720",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "6.5+20250216-2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+        "page_sha256": "3542be519daaef8f60a0fd662f4a6129a238f59ef9b86155869d49cfd2b3af78"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "ncurses-bin",
+      "type": "deb",
+      "installed": "6.5+20250216-2",
+      "source_package": "ncurses",
+      "advisory": "CVE-2025-69720",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "6.5+20250216-2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+        "page_sha256": "3542be519daaef8f60a0fd662f4a6129a238f59ef9b86155869d49cfd2b3af78"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "perl-base",
+      "type": "deb",
+      "installed": "5.40.1-6+deb13u1",
+      "source_package": "perl",
+      "advisory": "CVE-2026-82560",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-82560",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "5.40.1-6+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-82560",
+        "page_sha256": "5abda8037cb1bf00e3745da98d1c52def8f535cbd9bb494948c3763aec7a8bbb"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "affected_component_absent",
+      "evidence": "Actual image cannot load Pod::Text or Archive::Tar. These CVEs target those modules, not the installed base interpreter alone.",
+      "next_action": "Component-specific non-applicability for this image only; retain raw match. Reopen if dependencies/modules or image change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "perl-base",
+      "type": "deb",
+      "installed": "5.40.1-6+deb13u1",
+      "source_package": "perl",
+      "advisory": "CVE-2026-9538",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-9538",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "5.40.1-6+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-9538",
+        "page_sha256": "f9466371b6a5bd0094c5a53028d43144ca3115918fb37ca7ae0d48eb9dc350b1"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "affected_component_absent",
+      "evidence": "Actual image cannot load Pod::Text or Archive::Tar. These CVEs target those modules, not the installed base interpreter alone.",
+      "next_action": "Component-specific non-applicability for this image only; retain raw match. Reopen if dependencies/modules or image change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107494",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+        "page_sha256": "144f7c9430040318161f08f5ecc67c18ece0640e142fcfce7b1fd2f11da9d2ac"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107494",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+        "page_sha256": "144f7c9430040318161f08f5ecc67c18ece0640e142fcfce7b1fd2f11da9d2ac"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107494",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+        "page_sha256": "144f7c9430040318161f08f5ecc67c18ece0640e142fcfce7b1fd2f11da9d2ac"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-95692",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+        "page_sha256": "0046c159d7b556cffb5adbb0ab45b1eb0cdfa2deb1465933ba52f003d6867311"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-95692",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+        "page_sha256": "0046c159d7b556cffb5adbb0ab45b1eb0cdfa2deb1465933ba52f003d6867311"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-95692",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+        "page_sha256": "0046c159d7b556cffb5adbb0ab45b1eb0cdfa2deb1465933ba52f003d6867311"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "gcc-14-base",
+      "type": "deb",
+      "installed": "14.2.0-19",
+      "source_package": "gcc-14",
+      "advisory": "CVE-2026-102010",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "12.4.0-5",
+            "vulnerable"
+          ],
+          [
+            "gcc-13 (PTS)",
+            "trixie",
+            "13.3.0-16",
+            "vulnerable"
+          ],
+          [
+            "gcc-14 (PTS)",
+            "trixie",
+            "14.2.0-19",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+        "page_sha256": "13e41c1cf7dc033e868c6e2a45e6a94170bbc6079268c26028de512c46673812"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libgcc-s1",
+      "type": "deb",
+      "installed": "14.2.0-19",
+      "source_package": "gcc-14",
+      "advisory": "CVE-2026-102010",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "12.4.0-5",
+            "vulnerable"
+          ],
+          [
+            "gcc-13 (PTS)",
+            "trixie",
+            "13.3.0-16",
+            "vulnerable"
+          ],
+          [
+            "gcc-14 (PTS)",
+            "trixie",
+            "14.2.0-19",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+        "page_sha256": "13e41c1cf7dc033e868c6e2a45e6a94170bbc6079268c26028de512c46673812"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libstdc++6",
+      "type": "deb",
+      "installed": "14.2.0-19",
+      "source_package": "gcc-14",
+      "advisory": "CVE-2026-102010",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "12.4.0-5",
+            "vulnerable"
+          ],
+          [
+            "gcc-13 (PTS)",
+            "trixie",
+            "13.3.0-16",
+            "vulnerable"
+          ],
+          [
+            "gcc-14 (PTS)",
+            "trixie",
+            "14.2.0-19",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+        "page_sha256": "13e41c1cf7dc033e868c6e2a45e6a94170bbc6079268c26028de512c46673812"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107496",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+        "page_sha256": "b40d5e9c280bb29a821572e3f3bda40b76b80df9dee57ae9c175c738aad089f4"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107496",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+        "page_sha256": "b40d5e9c280bb29a821572e3f3bda40b76b80df9dee57ae9c175c738aad089f4"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107496",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+        "page_sha256": "b40d5e9c280bb29a821572e3f3bda40b76b80df9dee57ae9c175c738aad089f4"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-121482",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+        "page_sha256": "8f308a9eafcb0b4e3b84b7ae8294cf0276b406d8b04b83a350cefc30a54b3546"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-121482",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+        "page_sha256": "8f308a9eafcb0b4e3b84b7ae8294cf0276b406d8b04b83a350cefc30a54b3546"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-121482",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+        "page_sha256": "8f308a9eafcb0b4e3b84b7ae8294cf0276b406d8b04b83a350cefc30a54b3546"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-84786",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+        "page_sha256": "15b343dccc4955ad4fb56b36b6fd6113325eb329502528bddda995c36602b835"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-84786",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+        "page_sha256": "15b343dccc4955ad4fb56b36b6fd6113325eb329502528bddda995c36602b835"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-84786",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+        "page_sha256": "15b343dccc4955ad4fb56b36b6fd6113325eb329502528bddda995c36602b835"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-95691",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+        "page_sha256": "8120a53438d4a4958e0f8f41a5d021ac285f4718a7d9c14057f21c8a59e2fa5e"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-95691",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+        "page_sha256": "8120a53438d4a4958e0f8f41a5d021ac285f4718a7d9c14057f21c8a59e2fa5e"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-95691",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+        "page_sha256": "8120a53438d4a4958e0f8f41a5d021ac285f4718a7d9c14057f21c8a59e2fa5e"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libsqlite3-0",
+      "type": "deb",
+      "installed": "3.46.1-7+deb13u2",
+      "source_package": "sqlite3",
+      "advisory": "CVE-2026-119379",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.46.1-7+deb13u2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+        "page_sha256": "d7171e070be82e7ea297bad3ab3d2ca5aee54a70b198c5a2bec2b762ac942679"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libc-bin",
+      "type": "deb",
+      "installed": "2.41-12+deb13u5",
+      "source_package": "glibc",
+      "advisory": "CVE-2026-84243",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-84243",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "2.41-12+deb13u5",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-84243",
+        "page_sha256": "0fb5940e4d18ec589b138a70d7b2195edb48b1ae8e7f4b8231ef0f70e1accec4"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libc6",
+      "type": "deb",
+      "installed": "2.41-12+deb13u5",
+      "source_package": "glibc",
+      "advisory": "CVE-2026-84243",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-84243",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "2.41-12+deb13u5",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-84243",
+        "page_sha256": "0fb5940e4d18ec589b138a70d7b2195edb48b1ae8e7f4b8231ef0f70e1accec4"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-88823",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+        "page_sha256": "2136e1d388a1e08acfd692d714ebd854a02ac46b29437b3e5e90bdb6221399ce"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-88823",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+        "page_sha256": "2136e1d388a1e08acfd692d714ebd854a02ac46b29437b3e5e90bdb6221399ce"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-88823",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+        "page_sha256": "2136e1d388a1e08acfd692d714ebd854a02ac46b29437b3e5e90bdb6221399ce"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "bsdutils",
+      "type": "deb",
+      "installed": "1:2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libblkid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "liblastlog2-2",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libmount1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libsmartcols1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libuuid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "login",
+      "type": "deb",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "mount",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "util-linux",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78408",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+        "page_sha256": "c2ce37b05cca7f05768d22c20645c174592a837fb20423fa7f106dc4e6e0d104"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libsqlite3-0",
+      "type": "deb",
+      "installed": "3.46.1-7+deb13u2",
+      "source_package": "sqlite3",
+      "advisory": "CVE-2026-119374",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.46.1-7+deb13u2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+        "page_sha256": "08ee3a28b1be9e9dfcbad161a79731b08cc08a6b54caef90098da46bfc574cdc"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "bsdutils",
+      "type": "deb",
+      "installed": "1:2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libblkid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "liblastlog2-2",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libmount1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libsmartcols1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libuuid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "login",
+      "type": "deb",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "mount",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "util-linux",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-76642",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+        "page_sha256": "fd40eb589f4edd1f5b2df060db1d418501f7138459069481c60471abe1efde24"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "bsdutils",
+      "type": "deb",
+      "installed": "1:2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libblkid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "liblastlog2-2",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libmount1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libsmartcols1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libuuid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "login",
+      "type": "deb",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "mount",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "util-linux",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78409",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+        "page_sha256": "7762ce7d10558ca03e3fcc3995b97e7a24d13ab4b1d6cdd3e4bf9ff7d357ba48"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libsqlite3-0",
+      "type": "deb",
+      "installed": "3.46.1-7+deb13u2",
+      "source_package": "sqlite3",
+      "advisory": "CVE-2026-119373",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.46.1-7+deb13u2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+        "page_sha256": "caa306ace78626cf4c28044f3d1053a2d7a5785ebe88d42504218e5ffa23aaee"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "active_native_library_risk_open",
+      "evidence": "libstdc++ is actually loaded by native Python dependencies; SQLite has both FTS5 and session extensions compiled. No matching FTS5/changeset API found, but absence of a direct API is not proof of safety.",
+      "next_action": "Prioritize stable vendor backport or separately reviewed base/runtime change; do not install unstable ABI libraries merely to change scan counts. Untrusted document/DB use needs independent acceptance. No risk accepted.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "bsdutils",
+      "type": "deb",
+      "installed": "1:2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libblkid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "liblastlog2-2",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libmount1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libsmartcols1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libuuid1",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "login",
+      "type": "deb",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "mount",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "util-linux",
+      "type": "deb",
+      "installed": "2.41.5-0+deb13u1",
+      "source_package": "util-linux",
+      "advisory": "CVE-2026-78410",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie (security), trixie",
+            "2.41.5-0+deb13u1",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+        "page_sha256": "379c5c66d0d01d594d2541258cde465697294be26a08cfb9d8f67043481ecb6f"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libssl3t64",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107493",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+        "page_sha256": "a9946867d996586cf372c0f41062e3adaa6bf73b414221622998000456e00abb"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107493",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+        "page_sha256": "a9946867d996586cf372c0f41062e3adaa6bf73b414221622998000456e00abb"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "type": "deb",
+      "installed": "3.5.10-1~deb13u1",
+      "source_package": "openssl",
+      "advisory": "CVE-2026-107493",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+      "vendor_evidence": {
+        "status": "fixed-version-listed",
+        "fixed_version": "3.5.10-1~deb13u1",
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "3.5.9-1~deb13u1",
+            "vulnerable"
+          ],
+          [
+            "",
+            "trixie (security)",
+            "3.5.10-1~deb13u1",
+            "fixed"
+          ],
+          [
+            "openssl",
+            "source",
+            "trixie",
+            "3.5.10-1~deb13u1",
+            "",
+            "DSA-6682-1",
+            ""
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+        "page_sha256": "a9946867d996586cf372c0f41062e3adaa6bf73b414221622998000456e00abb"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "vendor_fix_installed_scanner_disagreement",
+      "evidence": "Native dpkg version comparison meets vendor trixie fixed version; OpenSSL3.5.10 runtime verified.",
+      "next_action": "Remediation installed. Keep raw match; monitor/correct scanner feed using vendor evidence. Reopen after package/base change.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libacl1",
+      "type": "deb",
+      "installed": "2.3.2-2+b1",
+      "source_package": "acl",
+      "advisory": "CVE-2026-54369",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-54369",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "2.3.2-2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-54369",
+        "page_sha256": "4677cdb2b848eca7bc76f57dd54e5d01e309f438bba58d892550db432fbde5ca"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    },
+    {
+      "package": "libacl1",
+      "type": "deb",
+      "installed": "2.3.2-2+b1",
+      "source_package": "acl",
+      "advisory": "CVE-2026-54370",
+      "reported_severity": "High",
+      "advisory_url": "https://security-tracker.debian.org/tracker/CVE-2026-54370",
+      "vendor_evidence": {
+        "status": "no stable fixed version found in reviewed table",
+        "fixed_version": null,
+        "observed_trixie_rows": [
+          [
+            "",
+            "trixie",
+            "2.3.2-2",
+            "vulnerable"
+          ]
+        ],
+        "source": "https://security-tracker.debian.org/tracker/CVE-2026-54370",
+        "page_sha256": "36c932e9051decbe74a402bbe4df1e60f52a17c39cab2785b83901467b36758e"
+      },
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "technical_disposition": "runtime_precondition_dependent_open",
+      "evidence": "Tested UID10001, CapEff0, NoNewPrivs1, read-only root; empty fstab. LANG=C.UTF-8, LANGUAGE unset. Reviewed API does not expose mount/nsenter/ACL/infocmp/gettext environment commands. The files/libraries remain installed.",
+      "next_action": "Retain hardened runtime controls and track stable vendor fix. Reopen on runtime privilege/input/configuration changes. No blanket non-applicability or organizational waiver.",
+      "organizational_risk_acceptance": false
+    }
+  ]
+}

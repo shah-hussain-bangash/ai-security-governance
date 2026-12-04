@@ -1,5 +1,41 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_PR115_REVIEW_20261204_START -->
+## PR115 review and image dispositions — 4 December 2026
+
+[PR115](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/115) review head `c0dd93040204119af3904840230f1e43068b8dd3` remains unmerged. [Exact-head CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693): **all ten jobs passed on the current head, first attempt; backend Python 3.12/3.14 each 2,589 passed and 21 skipped, PostgreSQL 2,570 passed and 16 skipped plus 24 recovery checks, Windows 7 passed and 1 skipped, browser 1 passed; frontend Node 22/24 each 206 passed and built**. Earlier `96374b8` results below remain historical. The application dispatch/authentication/schema modules and Dockerfile are unchanged in this review follow-up.
+
+### Image findings: technical disposition, not risk acceptance
+
+The byte-identical local image was cataloged using pinned Linux and Windows Syft 1.57.2 with the same overlap configuration, then scanned with unchanged Grype 0.122.1/database. Linux reports 123 inventory entries/82 High; Windows reports 131/89. Eight additional binary/source records account for seven additional raw matches. The image config digest is identical; no custom exclusions or severity changes were used. This resolves the catalog discrepancy as a reproduced platform-dependent overlap effect, not additional installed packages. Raw Windows evidence remains retained.
+
+All 82 hosted High matches are individually classified in [the source-bound disposition record](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/c0dd93040204119af3904840230f1e43068b8dd3/docs/evidence/pr115-review-2026-12-04/dispositions.json):
+
+- **27 vendor fixes installed, scanner disagreement retained:** OpenSSL package versions meet vendor fixed versions by native Debian comparison. This is patch evidence, not a finding suppression or organizational waiver.
+- **2 affected components absent:** Pod::Text and Archive::Tar cannot load in the inspected image. These Perl-module advisories are not evidence that the base interpreter alone is vulnerable. Reopen on dependency/image changes.
+- **9 native-library matches open:** libstdc++ is actually loaded, and SQLite has FTS5/session compiled. No matching API was found in inspected NEXUS paths; that is not proof of unreachable vulnerable code. Prioritize stable backports or a separately reviewed base/runtime change.
+- **44 runtime-precondition-dependent matches open:** tested UID 10001, no effective capabilities, no-new-privileges, read-only root, empty fstab and default locale reduce relevant local/privileged path preconditions. Files/libraries remain installed. Controls require actual deployment verification and are not guaranteed by an image tag.
+
+Technical triage is complete; remediation/acceptance is not. The 53 open native/control-dependent matches retain explicit next actions. No organization owner, risk approval, production deployment or customer acceptance is invented. Unstable ABI libraries were not installed merely to alter a badge. The gzip binary-only signal also lacks the installed Debian backport suffix; its owning distro package meets the vendor fixed version.
+
+The new-head CI image inventory digest is `sha256:ca60a0419086de3805d267c0f1cf80ee61774bdbf1f67f0b1cd168dae9e6a3b5`, built from test-merge `eafb6cb5a5f4dd3d7edf8f240a2271b89e6a67f3` (tree equal to reviewed head). All 82 rows match the earlier disposition record exactly by advisory, package and installed version. Image bytes/digests differ between builds; runtime preconditions were measured on the retained local image and must be checked for each deployment.
+
+### Review correction and verification
+
+The image verifier could leave a running daemon-owned container after its Docker client timed out. A real reproduction observed **one** remaining owned container before correction and **zero** after. `scripts/verify_governed_image.py` now checks a unique ownership label before bounded cleanup, fails closed on uncertain ownership/cleanup, creates fresh output directories, preserves private logs and creates receipts exclusively. This affects test/verification tooling, not deployed app settings.
+
+**Five regression cases passed** in `backend/tests/test_governed_image_cleanup.py`: timeout, failed probe, successful probe, foreign ownership and unavailable daemon. All **21 existing actual image API assertions passed again**. Mock control-flow tests are separate from the real Docker reproduction and API checks. The new CI result above remains separate from historical full-suite results; skips and first failures are retained with their actual revisions.
+
+The full skip lists are retained in the linked CI artifacts and review receipt. Missing OCR/Keycloak tools are not claimed as verified. PostgreSQL-specific and native Windows cases are verified in their separate jobs; the POSIX launcher assertion remains skipped in the Windows job. The separate OPA job passed. The duplicate push run 47309021346 was cancelled, not counted as a pass.
+
+Commands: from isolated backend, `python -m pytest tests/test_governed_image_cleanup.py -q`; from project root, `python scripts/verify_governed_image.py --image <owned-image> --output <new-receipt>`. Pinned Linux Syft used a read-only image archive with no network/Docker socket and owned writable scratch. No actual workspace data or credentials were used.
+
+The existing account workspace remains `c89707b` / schema 11, with settings/UI fingerprints preserved and HTTP 200 at its existing local portal. NAWA contract agreement remains pending; neither integration nor merge was authorized. Cloud/MLOps and System Design drafts stay local. The testing repository remains archived; its review addendum is prepared locally without changing archive state.
+<!-- NEXUS_PR115_REVIEW_20261204_END -->
+
+Historical review below is retained at its originally recorded revisions and scope.
+
+
 <!-- NEXUS_FOCUSED_20261204_START -->
 ## Focused security/governance review — 4 December 2026
 
