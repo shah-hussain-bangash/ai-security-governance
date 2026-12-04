@@ -178,3 +178,7 @@ This isolated portal v0.6.6 review compared accepted revision [`83de9c4`](https:
 ### OCR completeness limitation — 4 December 2026
 
 An isolated development check exposed a false prefill on two renditions of one synthetic bilingual quotation. OCR retained the English 6% rate and garbled the conflicting Arabic 12% rate. The draft preserved the English excerpt and required human review. A valid excerpt and source hash establish provenance for the emitted value and cannot establish that OCR recovered every competing value. Six settings were compared and the application kept its existing OCR profile. [Development comparison (private application repository)](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/82955d7df45cd34436d67a75d0031857c6818145/portal/evals/ocr-profiles-v1/README.md)
+
+### Unreadable Arabic tax evidence guard — 4 December 2026
+
+The v6 candidate retains a recognized but unreadable Arabic tax line and leaves a competing rate blank. The local transcript replay suppressed both false 6% prefills and preserved the readable and unreadable source excerpts. The reviewer still checks the source. The guard relies on a recognizable label and cannot detect a line that OCR omits entirely. The targeted crop experiment did not pass its accuracy gate. [Verification (private application repository)](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/9aa23e23f3faa1376056d85d7bd54aaacaf0ca9c/portal/evals/tax-line-probe-v1/README.md)
