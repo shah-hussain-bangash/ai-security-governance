@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 4 December 2026:** The [NEXUS security document](projects/nexus-ai-control/README.md) records approved merge `1497dbc` ([PR #114](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/114)), all ten [final-main CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900), fresh synthetic recovery and authorization checks. Existing-account workspace remains unchanged by explicit user decision. Zero Critical / 82 High image matches remain report-only; High disposition and production acceptance remain open. Earlier evidence retains its original revision and scope.
+**NEXUS update — 4 December 2026:** [Unmerged PR115 security/execution review](projects/nexus-ai-control/README.md) records late-result fencing, resource closure, operational signals, 363 local passes/2 skips and all ten current [CI jobs passing](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077) after one Windows-only retry. Initial failure retained; image High dispositions remain open (82 hosted / 89 local raw matches, different inventories). Existing account workspace unchanged; no production/risk acceptance.
 
 ## Development projects
 

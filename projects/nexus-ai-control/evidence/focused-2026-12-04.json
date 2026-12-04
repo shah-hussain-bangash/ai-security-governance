@@ -1,0 +1,1574 @@
+{
+  "format": "nexus-focused-engineering-v1",
+  "review_date": "2026-12-04",
+  "baseline": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+  "review_branch": "codex/security-execution-evidence-20261204",
+  "runtime_source_revision": "75eec0c572b37c3d831b811baa8db40c4c6054ed",
+  "backend_tree": "e690808eb24467df4d62a506c2b96177a5fc1b15",
+  "schema": 12,
+  "merge_authorized": false,
+  "existing_account_upgraded": false,
+  "existing_account": {
+    "source": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
+    "schema": 11,
+    "last_verified_portal": "http://127.0.0.1:8003",
+    "scope": "Existing workspace untouched by this milestone; portal availability checked separately"
+  },
+  "environment": {
+    "python": "3.14.8",
+    "PyJWT": "2.14.0",
+    "cryptography": "50.0.2",
+    "pytest": "9.2.0"
+  },
+  "tests": {
+    "corrected_baseline_late_completion_reproduction": {
+      "file": "fence-before-corrected.xml",
+      "sha256": "2688edee65db587590eccabd7f08bf679fd006cd3226ba837b19857451d366e2",
+      "counts": {
+        "tests": 6,
+        "failures": 6,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "elapsed_seconds": 12.704,
+      "skips": []
+    },
+    "baseline_connection_resource_reproduction": {
+      "file": "resources-before.xml",
+      "sha256": "373ea2d42df1908523a884e5901375f65b4fcd14f22e3ef0ba872e516ae57209",
+      "counts": {
+        "tests": 3,
+        "failures": 3,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "elapsed_seconds": 0.198,
+      "skips": []
+    },
+    "final_local": {
+      "file": "final-local.xml",
+      "sha256": "7f3d7a1ad96b4a11004e6fdc2b810d2121bb9e7621b6e3420810b5e158830d62",
+      "counts": {
+        "tests": 365,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2,
+        "passed": 363
+      },
+      "elapsed_seconds": 158.26,
+      "skips": [
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        },
+        {
+          "test": "tests.test_isolated_recovery_copy::test_dangling_destination_link_is_not_followed",
+          "reason": "Creating symlinks requires Windows privileges on this host."
+        }
+      ]
+    },
+    "scope": "Local final report exercised the frozen backend tree above. Workflow/docs were being prepared outside backend; exact hosted head verification remains separate."
+  },
+  "images": {
+    "historical": {
+      "imageID": "sha256:3a73b1872108f9ab555d205458d070fd554a029ed98eaeb0423a62d56237fbce",
+      "manifestDigest": "sha256:acda9a8580874800c9c1645c53e0d150f2d2603cd0760d1c87a9b25dc0239503",
+      "repoDigests": [
+        "nexus-pilot-smoke@sha256:8ad92d625e0fc906466f9bcd55a5295dbf806292361b2a31c4436a1859ac6c53"
+      ],
+      "architecture": "amd64",
+      "os": "linux",
+      "sbom_sha256": "80029e9f68a35fbd437c53a730e4dcc4d2d1965487947585a62ed616a26ed7a6"
+    },
+    "local_before": {
+      "imageID": "sha256:89712823446b8f98a988592ad700abc7082596166f2f67a2369239598607fbda",
+      "manifestDigest": "sha256:58de7b90b5464881a448715d414198c41096c146170b857fb4a512838eabb698",
+      "repoDigests": [
+        "nexus-review-baseline-20261204@sha256:c7d6631ff6ca3779e08c120bfc0419b6b5233b1a3a0b731e9a559b1825be7819"
+      ],
+      "architecture": "amd64",
+      "os": "linux",
+      "sbom_sha256": "fc65d44fab48e653f145881647dc0dd9eadbe75fe9444b6057262b48e699d1fe"
+    },
+    "local_after": {
+      "imageID": "sha256:51aebbc461da9812032ba43ca0bf7566b5790bd6b8e05a2030815814fec48184",
+      "manifestDigest": "sha256:700104d7afd02312b9ce959db0380ab0b8f9c1932a5a897536abcc6b90f15a10",
+      "repoDigests": [
+        "nexus-review-hardened-20261204@sha256:2c4b56434a99e41a919320f4c80a90c5bc59eea5caa4fcba32ff69b5b23d644d"
+      ],
+      "architecture": "amd64",
+      "os": "linux",
+      "sbom_sha256": "d71887dc6015f0a109723f1cd6daaf9922b20f306e86228c0a62be92e9429a2c"
+    }
+  },
+  "image_runtime_acceptance": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "nonroot_uid",
+        "passed": true
+      },
+      {
+        "name": "schema12_ready",
+        "passed": true
+      },
+      {
+        "name": "built_portal",
+        "passed": true
+      },
+      {
+        "name": "anonymous_denied",
+        "passed": true
+      },
+      {
+        "name": "password_session_login",
+        "passed": true
+      },
+      {
+        "name": "approval_required",
+        "passed": true
+      },
+      {
+        "name": "self_approval_denied",
+        "passed": true
+      },
+      {
+        "name": "independent_reviewer_login",
+        "passed": true
+      },
+      {
+        "name": "independent_approval",
+        "passed": true
+      },
+      {
+        "name": "approved_dispatch",
+        "passed": true
+      },
+      {
+        "name": "approved_result_verified",
+        "passed": true
+      },
+      {
+        "name": "dispatch_and_result_audited",
+        "passed": true
+      },
+      {
+        "name": "one_synthetic_effect",
+        "passed": true
+      },
+      {
+        "name": "uncertain_submission",
+        "passed": true
+      },
+      {
+        "name": "timeout_after_effect_unknown",
+        "passed": true
+      },
+      {
+        "name": "restart_ready",
+        "passed": true
+      },
+      {
+        "name": "restart_credentials_usable",
+        "passed": true
+      },
+      {
+        "name": "restart_does_not_replay",
+        "passed": true
+      },
+      {
+        "name": "auditor_cannot_reconcile",
+        "passed": true
+      },
+      {
+        "name": "reconciliation_verified",
+        "passed": true
+      },
+      {
+        "name": "reconciliation_no_new_effect",
+        "passed": true
+      }
+    ],
+    "python": "3.12.16",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026",
+    "sqlite": "3.46.1",
+    "scope": "Constrained image, disposable SQLite and synthetic purchases; in-process normal API, real image runtime libraries; not customer/TLS deployment acceptance.",
+    "image_id": "sha256:2c4b56434a99e41a919320f4c80a90c5bc59eea5caa4fcba32ff69b5b23d644d",
+    "probe_sha256": "c1f1671bcebc227e2075f0b000fb2a2a16f4df7f620d951e4b82182f04cb2219"
+  },
+  "scanner_tools": [
+    {
+      "name": "grype",
+      "version": "0.122.1",
+      "release": "https://github.com/anchore/grype/releases/tag/v0.122.1",
+      "asset_sha256": "24e19d6378782d2da343b80c632e342bcdd3bd1bf44e415a0ff81cf85ce1043a",
+      "executable_sha256": "663d5d39c88013ef043a159f7ccc3bf6a17a1bb1346edfc2272e2b7e241daf27"
+    },
+    {
+      "name": "syft",
+      "version": "1.57.2",
+      "release": "https://github.com/anchore/syft/releases/tag/v1.57.2",
+      "asset_sha256": "0a10e03ffd124c304fd7e7491262dba2e5f68eb12378b106d7525146675b2e3a",
+      "executable_sha256": "5c9d2ba5affae29c3c5ba5796ad28fc72780189fafcb893544325902a298b17e"
+    }
+  ],
+  "patched_image_built_from": "7596f88d36cdcdc11ea579782979a27bd513cc4c",
+  "patched_image_backend_tree": "e690808eb24467df4d62a506c2b96177a5fc1b15",
+  "patched_image_provenance_note": "Built with a short OCI revision label7596f88; exact source is recorded here. Backend and Dockerfile match the runtime source; later workload/verification/doc files are not included in the final image runtime.",
+  "scanner_and_database": {
+    "historical": {
+      "name": "grype",
+      "version": "0.122.1",
+      "db": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-03T00:28:24Z_1796279251.tar.zst?checksum=sha256%3A3030378cd7719f1e50ff2117e9a339e033f9c0a656785843df45ab3d99c65811",
+        "built": "2026-12-03T06:27:31Z",
+        "valid": true
+      },
+      "counts": {
+        "Medium": 87,
+        "High": 82,
+        "Negligible": 55,
+        "Low": 14,
+        "Unknown": 4
+      }
+    },
+    "inventory_rescan": {
+      "name": "grype",
+      "version": "0.122.1",
+      "db": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+        "built": "2026-12-04T06:21:49Z",
+        "valid": true
+      },
+      "counts": {
+        "Medium": 87,
+        "High": 82,
+        "Negligible": 55,
+        "Low": 14,
+        "Unknown": 4
+      }
+    },
+    "local_before": {
+      "name": "grype",
+      "version": "0.122.1",
+      "db": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+        "built": "2026-12-04T06:21:49Z",
+        "valid": true
+      },
+      "counts": {
+        "High": 116,
+        "Critical": 3,
+        "Medium": 125,
+        "Negligible": 62,
+        "Low": 27,
+        "Unknown": 4
+      }
+    },
+    "local_after": {
+      "name": "grype",
+      "version": "0.122.1",
+      "db": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+        "built": "2026-12-04T06:21:49Z",
+        "valid": true
+      },
+      "counts": {
+        "Medium": 92,
+        "High": 89,
+        "Negligible": 62,
+        "Low": 15,
+        "Unknown": 4
+      }
+    }
+  },
+  "vendor_review_digest": "634736f20275ac20156cb2622bfa152a331d3b8ac56ccca4f04577fd5a108441",
+  "workloads": [
+    {
+      "format": "nexus-bounded-workload-v1",
+      "passed": true,
+      "source_revision": "b9a4a1caf597b69f17889b98ee0c0b3ba023738e",
+      "script_sha256": "d82bbeb3d0266051e10ab4ccd24df4d770eeff3f8d34a0b41ea9d0f06983daff",
+      "environment": {
+        "os": "Windows",
+        "python": "3.14.8",
+        "cpu_count": 24
+      },
+      "workload": {
+        "actions": 32,
+        "workers": 1,
+        "payload": "synthetic purchase, below approval threshold",
+        "transport": "in-process TestClient, no HTTP network",
+        "database": "disposable SQLite"
+      },
+      "measurement": {
+        "elapsed_seconds": 1.256,
+        "dispatch_seconds": 0.6,
+        "throughput_actions_per_second": 25.485,
+        "dispatch_actions_per_second": 53.349,
+        "submission_ms": {
+          "p50": 14.168,
+          "p95": 22.908,
+          "p99": 40.704
+        },
+        "end_to_end_ms": {
+          "p50": 686.566,
+          "p95": 747.213,
+          "p99": 753.671
+        },
+        "queue_wait_ms": {
+          "p50": 676.144,
+          "p95": 731.5,
+          "p99": 743.774
+        },
+        "max_sampled_queue_age_seconds": 0.74,
+        "process_cpu_seconds": 0.719,
+        "process_cpu_percent_one_core": 57.24,
+        "sampled_peak_process_rss_bytes": 107454464,
+        "sample_count": 21,
+        "action_errors": 0,
+        "action_error_rate": 0,
+        "sampling_errors": [],
+        "worker_claim_counts": [
+          32
+        ]
+      },
+      "fault_probes": {
+        "expected_failures": 2,
+        "timeout_after_effect_reconciled": true,
+        "duplicate_replayed": false,
+        "effects_before_and_after_reconciliation": [
+          33,
+          33
+        ],
+        "expired_claim_detected": true,
+        "expired_claim_moved_to_unknown_without_replay": true,
+        "before_reconciliation": {
+          "actions": {
+            "failed": 2,
+            "outcome_unknown": 1,
+            "verified": 32
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0,
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796371755.7383664,
+          "schema_version": 12
+        },
+        "expired_claim_signal": {
+          "actions": {
+            "executing": 1,
+            "failed": 2,
+            "verified": 33
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0.01,
+          "expired_executing_claims": 1,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796371755.8329077,
+          "schema_version": 12
+        },
+        "after": {
+          "actions": {
+            "failed": 2,
+            "outcome_unknown": 1,
+            "verified": 33
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0,
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796371755.8392634,
+          "schema_version": 12
+        }
+      },
+      "boundary": "Bounded local in-process synthetic workload, not load acceptance, network latency, multi-host scale, exactly-once delivery or real customer acceptance. CPU/RSS cover this process including threads; RSS sampling can miss peaks. Seed/auth setup and fault probes excluded from timed successful workload. Worker shutdown tested separately.",
+      "cleanup_passed": true
+    },
+    {
+      "format": "nexus-bounded-workload-v1",
+      "passed": true,
+      "source_revision": "b9a4a1caf597b69f17889b98ee0c0b3ba023738e",
+      "script_sha256": "d82bbeb3d0266051e10ab4ccd24df4d770eeff3f8d34a0b41ea9d0f06983daff",
+      "environment": {
+        "os": "Windows",
+        "python": "3.14.8",
+        "cpu_count": 24
+      },
+      "workload": {
+        "actions": 32,
+        "workers": 4,
+        "payload": "synthetic purchase, below approval threshold",
+        "transport": "in-process TestClient, no HTTP network",
+        "database": "disposable SQLite"
+      },
+      "measurement": {
+        "elapsed_seconds": 1.297,
+        "dispatch_seconds": 0.63,
+        "throughput_actions_per_second": 24.668,
+        "dispatch_actions_per_second": 50.79,
+        "submission_ms": {
+          "p50": 24.477,
+          "p95": 156.284,
+          "p99": 448.394
+        },
+        "end_to_end_ms": {
+          "p50": 715.147,
+          "p95": 793.212,
+          "p99": 795.032
+        },
+        "queue_wait_ms": {
+          "p50": 704.704,
+          "p95": 780.736,
+          "p99": 783.71
+        },
+        "max_sampled_queue_age_seconds": 0.77,
+        "process_cpu_seconds": 0.844,
+        "process_cpu_percent_one_core": 65.04,
+        "sampled_peak_process_rss_bytes": 109314048,
+        "sample_count": 21,
+        "action_errors": 0,
+        "action_error_rate": 0,
+        "sampling_errors": [],
+        "worker_claim_counts": [
+          11,
+          6,
+          7,
+          8
+        ]
+      },
+      "fault_probes": {
+        "expected_failures": 2,
+        "timeout_after_effect_reconciled": true,
+        "duplicate_replayed": false,
+        "effects_before_and_after_reconciliation": [
+          33,
+          33
+        ],
+        "expired_claim_detected": true,
+        "expired_claim_moved_to_unknown_without_replay": true,
+        "before_reconciliation": {
+          "actions": {
+            "failed": 2,
+            "outcome_unknown": 1,
+            "verified": 32
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0,
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796371657.9198337,
+          "schema_version": 12
+        },
+        "expired_claim_signal": {
+          "actions": {
+            "executing": 1,
+            "failed": 2,
+            "verified": 33
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0.01,
+          "expired_executing_claims": 1,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796371657.976305,
+          "schema_version": 12
+        },
+        "after": {
+          "actions": {
+            "failed": 2,
+            "outcome_unknown": 1,
+            "verified": 33
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0,
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796371657.9834425,
+          "schema_version": 12
+        }
+      },
+      "boundary": "Bounded local in-process synthetic workload, not load acceptance, network latency, multi-host scale, exactly-once delivery or real customer acceptance. CPU/RSS cover this process including threads; RSS sampling can miss peaks. Seed/auth setup and fault probes excluded from timed successful workload. Worker shutdown tested separately.",
+      "cleanup_passed": true
+    },
+    {
+      "format": "nexus-bounded-workload-v1",
+      "passed": true,
+      "source_revision": "75eec0c572b37c3d831b811baa8db40c4c6054ed",
+      "script_sha256": "d82bbeb3d0266051e10ab4ccd24df4d770eeff3f8d34a0b41ea9d0f06983daff",
+      "environment": {
+        "os": "Windows",
+        "python": "3.14.8",
+        "cpu_count": 24
+      },
+      "workload": {
+        "actions": 64,
+        "workers": 4,
+        "payload": "synthetic purchase, below approval threshold",
+        "transport": "in-process TestClient, no HTTP network",
+        "database": "disposable SQLite"
+      },
+      "measurement": {
+        "elapsed_seconds": 2.161,
+        "dispatch_seconds": 1.14,
+        "throughput_actions_per_second": 29.61,
+        "dispatch_actions_per_second": 56.163,
+        "submission_ms": {
+          "p50": 24.887,
+          "p95": 129.735,
+          "p99": 561.593
+        },
+        "end_to_end_ms": {
+          "p50": 1134.028,
+          "p95": 1230.214,
+          "p99": 1247.834
+        },
+        "queue_wait_ms": {
+          "p50": 1124.469,
+          "p95": 1220.9,
+          "p99": 1236.23
+        },
+        "max_sampled_queue_age_seconds": 1.23,
+        "process_cpu_seconds": 1.656,
+        "process_cpu_percent_one_core": 76.63,
+        "sampled_peak_process_rss_bytes": 109752320,
+        "sample_count": 35,
+        "action_errors": 0,
+        "action_error_rate": 0,
+        "sampling_errors": [],
+        "worker_claim_counts": [
+          42,
+          15,
+          6,
+          1
+        ]
+      },
+      "fault_probes": {
+        "expected_failures": 2,
+        "timeout_after_effect_reconciled": true,
+        "duplicate_replayed": false,
+        "effects_before_and_after_reconciliation": [
+          65,
+          65
+        ],
+        "expired_claim_detected": true,
+        "expired_claim_moved_to_unknown_without_replay": true,
+        "before_reconciliation": {
+          "actions": {
+            "failed": 2,
+            "outcome_unknown": 1,
+            "verified": 64
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0,
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796372364.4702172,
+          "schema_version": 12
+        },
+        "expired_claim_signal": {
+          "actions": {
+            "executing": 1,
+            "failed": 2,
+            "verified": 65
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0.02,
+          "expired_executing_claims": 1,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796372364.5342596,
+          "schema_version": 12
+        },
+        "after": {
+          "actions": {
+            "failed": 2,
+            "outcome_unknown": 1,
+            "verified": 65
+          },
+          "agent_runs": {},
+          "documents": {},
+          "pending_unexpired_approvals": 0,
+          "oldest_queued_action_age_seconds": 0,
+          "oldest_executing_action_age_seconds": 0,
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 2,
+          "recent_late_results_ignored": 0,
+          "recent_failure_window_seconds": 900,
+          "sampled_at": 1796372364.5427527,
+          "schema_version": 12
+        }
+      },
+      "boundary": "Bounded local in-process synthetic workload, not load acceptance, network latency, multi-host scale, exactly-once delivery or real customer acceptance. CPU/RSS cover this process including threads; RSS sampling can miss peaks. Seed/auth setup and fault probes excluded from timed successful workload. Worker shutdown tested separately.",
+      "cleanup_passed": true
+    }
+  ],
+  "failed_attempts": [
+    {
+      "category": "test_setup",
+      "detail": "Initial late-response test expected201 instead of actual202; corrected before real six-case failure reproduction. Initial XML is not used as application failure evidence."
+    },
+    {
+      "category": "reproduced_application_bug",
+      "detail": "Corrected late-completion interleaving cases failed6/6 before the fence; reconciled proof/state was overwritten."
+    },
+    {
+      "category": "reproduced_resource_bug",
+      "detail": "Three retained-reference connection lifecycle cases failed before deterministic close. Initial32-action timing ran but cleanup failed with WinError32; its prematurely written pass is invalidated."
+    },
+    {
+      "category": "host_resource_limit",
+      "detail": "Windows paging/commit exhaustion interrupted an image invocation and a workload invocation. No other services were stopped or memory settings changed; sequential retries completed."
+    },
+    {
+      "category": "probe_setup",
+      "detail": "Initial image probe used an unseeded approver email; corrected to the existing synthetic reviewer address and all21 checks passed."
+    },
+    {
+      "category": "triage_input_bound",
+      "detail": "Global Debian tracker JSON exceeded the80MiB bound. Replaced with bounded per-advisory pages; no global feed was loaded into published evidence."
+    },
+    {
+      "category": "hosted_windows_timeout",
+      "detail": "Initial hosted Windows lifecycle job timed out at a2-second login read after readiness. Windows-only rerun on unchanged source passed; root cause not established; initial artifact retained."
+    },
+    {
+      "category": "local_verifier_teardown",
+      "detail": "First owned-worker failure verifier completed checks but cleanup failed because fixture generator.close skipped engine disposal. Correct normal teardown/disposal produced the successful receipt; no premature pass was written."
+    }
+  ],
+  "commands": [
+    "python -m pytest <the26 named files listed in the testing document> -q -p no:cacheprovider --basetemp <fresh-owned-temp> --junitxml <new-report>",
+    "docker build --tag nexus-review-baseline-20261204 <clean1497dbc checkout>",
+    "docker build --memory 768m --tag nexus-review-hardened-20261204 <review checkout>",
+    "syft docker:<actual-image> -o json=<sbom>; grype sbom:<sbom> -o json --file <scan> (GRYPE_DB_AUTO_UPDATE=false, isolated recorded DB)",
+    "python scripts/measure_governed_workload.py --run --actions 32 --workers 4 --output <new-receipt>",
+    "python scripts/verify_governed_image.py --image <actual-image> --output <new-receipt>"
+  ],
+  "boundary": "Review-only synthetic engineering evidence. No merge, actual-account upgrade, cloud/paid deployment, customer acceptance, sustained capacity, cryptographic attestation or organizational risk acceptance. NAWA contract is a proposal awaiting maintainers agreement.",
+  "review_head": "96374b81b5c35bdd57066e01c32e55b0393cfc86",
+  "pull_request": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/115",
+  "hosted_ci": {
+    "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077",
+    "head": "96374b81b5c35bdd57066e01c32e55b0393cfc86",
+    "test_merge": "b31d80e7a6f4fdde34659ef4988b6d272f00f749",
+    "tree": "30e5060dd1aa6534ce978f5e6ece604ecd3a6cdc",
+    "status": "completed",
+    "conclusion": "success",
+    "current_jobs": [
+      {
+        "id": 144935108059,
+        "name": "backend (3.12)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:40:33Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935108059"
+      },
+      {
+        "id": 144935031982,
+        "name": "opa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:27:17Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935031982"
+      },
+      {
+        "id": 144935033811,
+        "name": "browser",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:28:12Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935033811"
+      },
+      {
+        "id": 144935030294,
+        "name": "windows-local",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:55:56Z",
+        "completed_at": "2026-12-04T08:56:55Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935030294"
+      },
+      {
+        "id": 144935077343,
+        "name": "pilot-compose",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:11Z",
+        "completed_at": "2026-12-04T08:27:23Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935077343"
+      },
+      {
+        "id": 144935032302,
+        "name": "pilot-image",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:29:18Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935032302"
+      },
+      {
+        "id": 144935103321,
+        "name": "backend (3.14)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:44:32Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935103321"
+      },
+      {
+        "id": 144935032958,
+        "name": "frontend (22)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:27:34Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935032958"
+      },
+      {
+        "id": 144935108787,
+        "name": "frontend (24)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:27:28Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935108787"
+      },
+      {
+        "id": 144935111117,
+        "name": "postgresql",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-04T08:27:10Z",
+        "completed_at": "2026-12-04T08:54:25Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/job/144935111117"
+      }
+    ],
+    "current_reports": [
+      {
+        "artifact_id": 15825555402,
+        "artifact_name": "windows-local-tests",
+        "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15825555402",
+        "artifact_digest": "sha256:0d79d7557dc0bd62a0fa6563b619c968637f0b560c9256bb9e0815ba74ef0ad7",
+        "name": "windows-local-results.xml",
+        "counts": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 1,
+          "passed": 7
+        },
+        "elapsed_seconds": 12.938,
+        "skips": [
+          {
+            "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+            "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+          }
+        ],
+        "failing_tests": []
+      },
+      {
+        "artifact_id": 15824249944,
+        "artifact_name": "postgresql-tests",
+        "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15824249944",
+        "artifact_digest": "sha256:be32f6502dfce07b4e9afb1050c15579a450acfa08ce41807f787d0df3113781",
+        "name": "postgresql-ci-results.xml",
+        "counts": {
+          "tests": 2581,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 16,
+          "passed": 2565
+        },
+        "elapsed_seconds": 1590.369,
+        "skips": [
+          {
+            "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+            "reason": "Tesseract binary required for real OCR acceptance"
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+            "reason": "Local launcher smoke uses the disposable SQLite fixture"
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_request_key_migration::test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+            "reason": "SQLite table rebuild contract."
+          },
+          {
+            "test": "tests.test_request_key_migration::test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+            "reason": "SQLite custom layout preflight."
+          },
+          {
+            "test": "tests.test_request_key_migration::test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+            "reason": "SQLite explicit custom index verification."
+          },
+          {
+            "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+            "reason": "Native Windows console acceptance"
+          },
+          {
+            "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+            "reason": "Native Windows console acceptance"
+          }
+        ],
+        "failing_tests": []
+      },
+      {
+        "artifact_id": 15824249944,
+        "artifact_name": "postgresql-tests",
+        "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15824249944",
+        "artifact_digest": "sha256:be32f6502dfce07b4e9afb1050c15579a450acfa08ce41807f787d0df3113781",
+        "name": "postgresql-recovery-ci-results.xml",
+        "counts": {
+          "tests": 24,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": 24
+        },
+        "elapsed_seconds": 4.542,
+        "skips": [],
+        "failing_tests": []
+      },
+      {
+        "artifact_id": 15824067786,
+        "artifact_name": "backend-tests-3.14",
+        "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15824067786",
+        "artifact_digest": "sha256:a6d8e3be4829538731dff303d6f24b6c74c895d6cb2c629d670558ac2db5e802",
+        "name": "test-results.xml",
+        "counts": {
+          "tests": 2605,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 21,
+          "passed": 2584
+        },
+        "elapsed_seconds": 1011.987,
+        "skips": [
+          {
+            "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+            "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+          },
+          {
+            "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+            "reason": "Tesseract binary required for real OCR acceptance"
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+            "reason": "Native Windows console acceptance"
+          },
+          {
+            "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+            "reason": "Native Windows console acceptance"
+          }
+        ],
+        "failing_tests": []
+      },
+      {
+        "artifact_id": 15823402646,
+        "artifact_name": "backend-tests-3.12",
+        "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15823402646",
+        "artifact_digest": "sha256:0b2d6fc3c4e2119797ce38d0fb3625acdc6072759bead993b68093c42bd15e99",
+        "name": "test-results.xml",
+        "counts": {
+          "tests": 2605,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 21,
+          "passed": 2584
+        },
+        "elapsed_seconds": 779.942,
+        "skips": [
+          {
+            "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+            "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+          },
+          {
+            "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+            "reason": "Tesseract binary required for real OCR acceptance"
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+            "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+            "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+            "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+          },
+          {
+            "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+            "reason": "Native Windows console acceptance"
+          },
+          {
+            "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+            "reason": "Native Windows console acceptance"
+          }
+        ],
+        "failing_tests": []
+      },
+      {
+        "artifact_id": 15822678106,
+        "artifact_name": "browser-tests",
+        "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15822678106",
+        "artifact_digest": "sha256:99df87b3a81a4b24be0a38815a242cca89db1b96f59f23aef53b5d5a25c62104",
+        "name": "browser-results.xml",
+        "counts": {
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": 1
+        },
+        "elapsed_seconds": 6.153,
+        "skips": [],
+        "failing_tests": []
+      }
+    ],
+    "windows_initial_failure": {
+      "job_id": 144921045040,
+      "artifact_id": 15823400609,
+      "artifact_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15823400609",
+      "phase": "POST /auth/local/login after readiness succeeded",
+      "error": "httpx.ReadTimeout",
+      "request_timeout_seconds": 2,
+      "root_cause": "Not established",
+      "retry_job_id": 144935030294,
+      "retry_conclusion": "success",
+      "source_changed_for_retry": false
+    },
+    "environments": {
+      "linux_python": [
+        "3.12.16",
+        "3.14.10"
+      ],
+      "windows_python": "3.12.10",
+      "frontend": [
+        {
+          "node": "22.23.5",
+          "npm": "10.9.9",
+          "tests_passed": 206,
+          "build": "passed"
+        },
+        {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "tests_passed": 206,
+          "build": "passed"
+        }
+      ]
+    }
+  },
+  "archive_scope": "Explicitly authorized NEXUS-only temporary unarchive; final delivery receipt verifies publication and archive restoration",
+  "source_boundary": "Unmerged review work; original account workspace unchanged. Runtime results retain their tested source/identical backend tree; exact hosted head results remain separate.",
+  "native_owned_worker_failure": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "owned_launcher_alive",
+        "passed": true
+      },
+      {
+        "name": "native_login",
+        "passed": true
+      },
+      {
+        "name": "native_action_queued",
+        "passed": true
+      },
+      {
+        "name": "one_effect_before_exit",
+        "passed": true
+      },
+      {
+        "name": "captured_worker_is_owned",
+        "passed": true
+      },
+      {
+        "name": "owned_worker_terminated",
+        "passed": true
+      },
+      {
+        "name": "owned_worker_terminated",
+        "passed": true
+      },
+      {
+        "name": "supervisor_reports_worker_failure",
+        "passed": true
+      },
+      {
+        "name": "supervisor_logged_failure",
+        "passed": true
+      },
+      {
+        "name": "failed_worker_api_port_closed",
+        "passed": true
+      },
+      {
+        "name": "owned_launcher_alive",
+        "passed": true
+      },
+      {
+        "name": "native_login",
+        "passed": true
+      },
+      {
+        "name": "one_effect_before_exit",
+        "passed": true
+      },
+      {
+        "name": "captured_worker_is_owned",
+        "passed": true
+      },
+      {
+        "name": "owned_worker_terminated",
+        "passed": true
+      },
+      {
+        "name": "owned_worker_terminated",
+        "passed": true
+      },
+      {
+        "name": "supervisor_reports_worker_failure",
+        "passed": true
+      },
+      {
+        "name": "supervisor_logged_failure",
+        "passed": true
+      },
+      {
+        "name": "failed_worker_api_port_closed",
+        "passed": true
+      },
+      {
+        "name": "restart_preserves_verified_record",
+        "passed": true
+      },
+      {
+        "name": "restart_preserves_audit",
+        "passed": true
+      },
+      {
+        "name": "restart_has_no_new_effect",
+        "passed": true
+      }
+    ],
+    "worker_exit_to_api_exit_seconds": [
+      0.605,
+      0.952
+    ],
+    "source_revision": "96374b81b5c35bdd57066e01c32e55b0393cfc86",
+    "verification_script_sha256": "249bdedcd84cdbcbc96f04c141c79d2e15a042b802fca4d19d30ce70324ac76f",
+    "boundary": "Native Windows injected exit of the exactly captured owned worker subtree; separate API process exits through supervisor. Disposable seeded SQLite, known record/audit/effect preserved across restart. No actual-account workspace, unrelated process, cloud or customer system used. Script is local verification tooling, not a tracked application command."
+  },
+  "vendor_version_comparisons": {
+    "image_id": "sha256:2c4b56434a99e41a919320f4c80a90c5bc59eea5caa4fcba32ff69b5b23d644d",
+    "method": "Native dpkg --compare-versions installed ge vendor-fixed inside the exact patched image",
+    "comparisons": [
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-124709",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-124709",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-124709",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-124709",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-107494",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-107494",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-107494",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107494",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-95692",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-95692",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-95692",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95692",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-107496",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-107496",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-107496",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-121482",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-121482",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-121482",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-121482",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-84786",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-84786",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-84786",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-95691",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-95691",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-95691",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95691",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-88823",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-88823",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-88823",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-88823",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "libssl3t64",
+        "advisory": "CVE-2026-107493",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl",
+        "advisory": "CVE-2026-107493",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+        "installed_ge_vendor_fix": true
+      },
+      {
+        "package": "openssl-provider-legacy",
+        "advisory": "CVE-2026-107493",
+        "installed": "3.5.10-1~deb13u1",
+        "vendor_fixed": "3.5.10-1~deb13u1",
+        "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+        "installed_ge_vendor_fix": true
+      }
+    ],
+    "boundary": "Vendor fixed-version comparison is engineering triage, not an exploit test, scanner suppression or organizational risk acceptance. Raw High matches remain visible. Debian source-package version information is not applied to unrelated upstream binary versions."
+  },
+  "workspace_preservation": {
+    "source": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
+    "existing_ui_modifications_preserved": true,
+    "private_configuration_unchanged": true,
+    "portal": "http://127.0.0.1:8003",
+    "observed_health": {
+      "http_status": 200,
+      "schema": 11
+    },
+    "actual_account_upgrade_or_backup_performed": false,
+    "boundary": "Read-only fingerprints/health; no credential entry or database-row inspection. Normal existing-workspace activity is not a database-byte-identity promise."
+  },
+  "hosted_image_initial_evidence": {
+    "artifact": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47297647077/artifacts/15823610041",
+    "build": {
+      "name": "build-evidence.json",
+      "source_revision": "b31d80e7a6f4fdde34659ef4988b6d272f00f749",
+      "local_image_id": "sha256:3c34ae2c6da35dac6c514f814bd59d9bb0becacb9d4e82b2228190fa5a23d699",
+      "smoke_test": "passed",
+      "scan_policy": "fail on Critical; report High and below without risk acceptance",
+      "packages": 123,
+      "matches_by_severity": {
+        "High": 82,
+        "Low": 13,
+        "Medium": 85,
+        "Negligible": 55,
+        "Unknown": 4
+      },
+      "critical_gate_passed": true,
+      "sbom_sha256": "e4f6c0379a4de83de3e3861c13417fec8f98348f5373c4a3934eb4da2178fe80",
+      "scan_sha256": "842b492647cfadeb2609022ca22824e06af933ecf02237ed77f11d5f1c3045cc",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-04T06:21:49Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+        "valid": true
+      },
+      "image_inventory_identity": {
+        "imageID": "sha256:1fb90a51f0bd58ecacb8cc29ed2f131e3f9eadeae808cbee7366c721f2592d8f",
+        "manifestDigest": "sha256:674ab536ec74d28dc1878b1abba3606943b144d41d803d8bb7753b5cd4ac6aa7",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:3c34ae2c6da35dac6c514f814bd59d9bb0becacb9d4e82b2228190fa5a23d699"
+        ]
+      }
+    },
+    "high_matches_all_in_triage": true,
+    "inventory_difference_cause": "not established"
+  },
+  "real_claim_expiry": {
+    "passed": true,
+    "actual_lease_window_seconds": 59.995,
+    "expiry_observation_elapsed_seconds": 60.121,
+    "expiry_transition_ms": 4.761,
+    "effects": 1,
+    "attempts": 1,
+    "audit_counts": {
+      "execution.lease_expired": 1,
+      "execution.started": 1,
+      "execution.reconciled": 1,
+      "execution.late_result_ignored": 1,
+      "policy.allow": 1
+    },
+    "reconciled_result_preserved_after_late_success": true,
+    "source_revision": "96374b81b5c35bdd57066e01c32e55b0393cfc86",
+    "verification_script_sha256": "951a64f3f7b8ac04e7ef8b8f61655972cd8a4f3f7684756b8b9d7bc006545f34",
+    "boundary": "One real-clock60-second synthetic claim, no edited lease/clock. Delayed successful synthetic connector response after an effect; second worker expires claim, operator lookup reconciles, stale return ignored. Not an HTTP timeout/network benchmark, accepted SLO or general exactly-once proof.",
+    "cleanup_passed": true
+  }
+}
