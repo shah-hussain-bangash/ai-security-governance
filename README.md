@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 1 December 2026:** The [NEXUS security document](projects/nexus-ai-control/README.md) records approved merge `91a0bc1`, passing [final-main CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/46647354480), PyJWT 2.14.0 remediation and zero Critical / 82 High image matches. High OS findings and production acceptance remain open; earlier source reviews/runtime evidence retain their original scope. Other projects' inventories are unchanged.
+**NEXUS update — 4 December 2026:** The [NEXUS security document](projects/nexus-ai-control/README.md) records approved merge `1497dbc` ([PR #114](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/114)), all ten [final-main CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900), fresh synthetic recovery and authorization checks. Existing-account workspace remains unchanged by explicit user decision. Zero Critical / 82 High image matches remain report-only; High disposition and production acceptance remain open. Earlier evidence retains its original revision and scope.
 
 ## Development projects
 

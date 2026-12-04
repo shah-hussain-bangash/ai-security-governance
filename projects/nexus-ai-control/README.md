@@ -1,5 +1,65 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_RELEASE_20261204_START -->
+## Local release security and governance follow-up — 4 December 2026
+
+Approved [PR #114](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/114) was normally merged as [`1497dbc58aa9e571400b753679ba149e14e9ec54`](https://github.com/shah-hussain-bangash/nexus-ai-control/commit/1497dbc58aa9e571400b753679ba149e14e9ec54). Its tree `f8701279d04615cc0245e8a1dbb3bb3869cc1ac1` equals passing candidate `8007d24138461af7c2c94f7203f1eac914395683`. Final merged-source CI: **success** — [workflow](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900). Candidate source, merged source and earlier evidence remain separately identified.
+
+This is delta inspection plus explicitly scoped runtime verification. Main 14e0506 added only README/SECURITY documentation after approved #111. PR114 changes two dashboard files and the browser verifier; its per-workspace checkpoint avoids an unconditional migration-status claim. The full backend tree `623686f46b135f7896569e7d6dd81c7b430a12ac` is identical between tested 34713df, final candidate 8007d24 and the merged source. Earlier control inventories retain their original source; no new deployed-security or compliance assessment is implied.
+
+### Methods, implementation, verification and limits
+
+| Method / purpose | Implementation and source | Verification / status | Limitations and gaps |
+| --- | --- | --- | --- |
+| Session, role and tenant/environment authorization | Existing server-side controls in `backend/nexus/security.py`, `service.py`, `worker.py` and runtime context code; no permission change in PR114 | 314 core / 2 platform skips, 5 unusable-session/competing-worker checks; source 34713df with identical final backend tree. **Implemented** at tested synthetic scope | Actual-user credential login and live institutional identity/MFA are not performed; account separation does not prove separate people |
+| Independent approval and durable-effect governance | Existing payload/policy/expiry binding, dispatch revalidation, idempotency, uncertain-effect reconciliation and cancellation; browser verifies separate reviewer and one effect | Core/durable/worker tests plus `backend/browser_tests/test_governed_purchase.py`; fresh local Chromium and CI. **Implemented** | Selector repair is test robustness, not a new authorization control. Synthetic effects do not establish a customer's external exactly-once behavior |
+| Dependency and secret-input verification | Source retains PyJWT 2.14.0; fresh runtime resolved cryptography 51.0.1 versus earlier 51.0.0. Existing `secret_inputs.py`, OIDC/identity/session controls unchanged | Actual runtime modules verified before borrowing pytest; **137 passed / 1 symlink-privilege skip**, plus native HTTP recovery with runtime packages and pip check. **Implemented** checks; **partially implemented** full reproducibility | Direct requirements are pinned, Python transitives not fully hash-locked. Real managed-secret custody/rotation and deployment isolation remain unverified |
+| Verification evidence privacy | Browser fixture representation redacts generated credentials; optional screenshots use isolated synthetic requester/reviewer contexts | Browser verifier and inspected [verified-action image](evidence/2026-12-04-verified-action.png). **Implemented** test hygiene | Images are UI observations; server tests provide enforcement evidence. They are not actual-user/customer screenshots or independent authenticated attestations |
+| Encrypted backup and usable recovery | Existing `backend/nexus/encrypted_backup.py`, `backup.py`, `db.py`, `local.py`; authenticated inspection is distinct from restored app usability | **26 native Windows HTTP checks** on final candidate/fresh runtime, including known records, auditor-write denial, worker supervision and restart. **Implemented** synthetic exercise | Preserved synthetic fixture only. No actual-record backup, off-host custody, deployment cutover or accepted RPO/RTO |
+| Schema compatibility and matched rollback | New fixture created by actual c89707b/schema-11 source, forward migrated with unchanged final backend, then restored separately to matched old source | **14 checks**, retaining rows/session/password/known record, foreign keys and idempotent schema version. **Implemented** synthetic rehearsal | Rollback API probes are in-process. Actual operator customizations/data and actual-workspace cutover remain unverified; old code must not use newer schema |
+| Key-custody preflight | Local-only Windows-account encryption roundtrip with throwaway material; no service configuration change | Preflight passed. **Planned / unverified** actual backup custody | No actual backup key or protected actual-record archive created. Scheduled/off-host backups and recovery ownership remain separate |
+| Source integration approval and release identity | Explicit user approval covers new #114 head 8007d24; normal merge and equal-tree check; final merged CI separately collected | Exact commit/tree, PR/CI/artifact links in receipt. **Implemented** task-level source gate | Approval is merge-only, not production authorization, organizational risk acceptance, named ownership or branch-protection/signing proof |
+| Image inventory and findings | Existing read-only CI and `scripts/smoke_pilot_image.sh` produce smoke/SBOM/report-only vulnerability evidence | Current candidate/final-main artifacts below. **Implemented** reporting, **partially implemented** disposition | High OS-package findings remain open for applicability/vendor triage and explicit deployment disposition. Green report-only scanning does not waive them |
+| Private vulnerability-reporting guidance | New `SECURITY.md` directs private GitHub reporting where available, otherwise arranging a private contact channel before details; omits credentials/customer data | Source inspected at merged revision. **Partially implemented** policy | Private reporting availability, responder ownership and operational response commitment were not established; no disclosure was sent |
+
+### Runtime verification, CI and source mapping
+
+| Selection / tested source | Passed | Skipped | Failures / errors | JUnit seconds |
+| --- | ---: | ---: | ---: | ---: |
+| core-results.xml / `34713df` | 314 | 2 | 0 / 0 | 178.585 |
+| boundaries-results.xml / `34713df` | 5 | 0 | 0 / 0 | 2.540 |
+| browser-final.xml / `8007d24` | 1 | 0 | 0 / 0 | 4.775 |
+| runtime-crypto-results.xml / `8007d24` | 137 | 1 | 0 / 0 | 49.585 |
+| Frontend contracts / `8007d24` | 206 | 0 | 0 / 0 | Not separately recorded |
+
+Local Windows/Python 3.14.8, Node 24.21.0, Chrome 158.0.8127.37 and PyJWT 2.14.0 differ from hosted Python 3.12/3.14 and Node 22/24; each execution retains its actual environment. The native recovery time is **11.779 s**, not an accepted RPO/RTO. Local archive keys are ephemeral and receipts unsigned. [Sanitized security/release metadata](evidence/local-release-2026-12-04.json) records verifier SHA-256 revisions and exact scopes without private paths, configuration, records, credentials or raw logs.
+
+All **ten jobs passed on actual merged commit `1497dbc`**. Repeated matrix cases are not unique aggregate coverage.
+
+| Artifact / report | Passed | Skipped | Failures / errors | JUnit seconds |
+| --- | ---: | ---: | ---: | ---: |
+| [postgresql-tests / postgresql-ci-results.xml](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900/artifacts/15817338780) | 2550 | 16 | 0 / 0 | 1634.772 |
+| [postgresql-tests / postgresql-recovery-ci-results.xml](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900/artifacts/15817338780) | 24 | 0 | 0 / 0 | 4.677 |
+| [backend-tests-3.12 / test-results.xml](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900/artifacts/15817197543) | 2569 | 21 | 0 / 0 | 690.412 |
+| [backend-tests-3.14 / test-results.xml](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900/artifacts/15816442342) | 2569 | 21 | 0 / 0 | 701.658 |
+| [browser-tests / browser-results.xml](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900/artifacts/15815563988) | 1 | 0 | 0 / 0 | 4.268 |
+| [windows-local-tests / windows-local-results.xml](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900/artifacts/15815484281) | 7 | 1 | 0 / 0 | 13.591 |
+
+Frontend Node 22/24, OPA policy, Compose and image jobs passed. Exact job links and skip names/reasons are retained in the receipt.
+
+The original exact-name browser failure was reproduced before repair; the numeric badge changed the accessible link name. Earlier source 34713df CI passed before the final UI-only checkpoint wording fix and remains historical. Backend tests were reused locally only through an explicit identical-backend-tree check; affected frontend/browser/native-runtime checks were rerun. The final merged commit is checked independently. Platform/optional-service skips are listed in receipts, never counted as passes. Policy-unit OPA success does not prove live OPA HTTP acceptance.
+
+Final-main [image evidence](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47282969900/artifacts/15817005256) inventories PyJWT 2.14.0, cryptography 51.0.1, and **0 Critical / 82 High** matches. OS applicability/vendor triage and explicit deployment disposition remain open. Scanning is report-only; this is not risk acceptance or a scan of the unchanged original portal.
+
+### Governance decision and deferred work
+
+The user explicitly chose **merge PR114 only; keep the existing workspace unchanged**. The original existing-account portal remains `http://127.0.0.1:8002`, source c89707b/schema 11, with its existing credentials. No actual-record backup, private configuration copy, credential reset or migration was performed. A separate source/runtime checkout is prepared; it has not adopted the actual account data. Actual workspace adoption is deliberately deferred, separately from source integration. Cloud deployment remains deferred.
+
+No organizational security/data/risk owner, exception expiry, legal basis, approved retention period, incident staffing or compliance certification is invented. User merge approval is distinct from organizational risk acceptance and private-data deployment approval. Actual-key custody, actual-record recovery, customer/provider and institutional identity/MFA acceptance, representative AI quality, sustained load, external alert response, independent assessment and production approval remain open as applicable. Cloud deployment and paid-resource provisioning remain deferred. Cloud/MLOps and System Design drafts stay local and unpublished; NAWA and project ordering are preserved.
+
+The earlier 53-method inventory and its evidence below retain their original dates, sources and limitations. This follow-up adds current source/test/governance evidence; it does not retrospectively relabel older checks.
+<!-- NEXUS_RELEASE_20261204_END -->
+
 ## Approved integration and exact-revision verification — 1 December 2026
 
 [PR #111](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111) was merged after explicit user approval as [`91a0bc1797a7c8086b672c456c9e4336e6e93963`](https://github.com/shah-hussain-bangash/nexus-ai-control/commit/91a0bc1797a7c8086b672c456c9e4336e6e93963), schema 12. Its tree `9b0302df6200df3fa85a98982aa1f1f29b47d644` equals the tested candidate `0a6c4ca` and GitHub test merge `cb22b1d`. The original tested checkout and original Cursor modifications remain preserved. No application deployment or actual-record migration/restore occurred.
