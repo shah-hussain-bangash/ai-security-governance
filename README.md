@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 4 December 2026:** [PR116 security/runtime review](projects/nexus-ai-control/README.md) at `e47b14b`: all ten [hosted CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408). Candidate full-suite follow-up is incomplete and not counted as passed; all 18 missing vendor records resolved, 231 candidate Medium rows remain open. PRs unmerged, candidate on hold; existing workspace unchanged.
+**NEXUS update — 4 December 2026:** [Durable candidate verification](projects/nexus-ai-control/README.md) at `e47b14b`: latest combined local results2593 passed/21 skipped after test-tool/environment corrections; original failures retained. This spans two test images and reruns, not one uniform full-suite run. All ten [hosted CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408). Candidate stays on hold with231 open Medium rows; PRs unmerged and existing workspace preserved.
 
 ## Development projects
 

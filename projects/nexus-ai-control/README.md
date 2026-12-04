@@ -1,5 +1,23 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_DURABLE_20261204_START -->
+## Durable candidate verification follow-up — 4 December 2026
+
+Original application: [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control). Review source remains `e47b14b70af517d2ae6eedee01d981b9f3cc094c` / tree `9b52be71768a12854c0d49eb747e152a52b7c483` at unmerged [draft PR116](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116), stacked on PR115. The application source, minimal runtime image, existing-account installation and hosted CI revision did not change. [All ten existing exact-head CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408); they remain separate from this local follow-up.
+
+**External verification tooling improved:** the detached controller writes per-test progress, private child logs, process exits/timeouts and individual batch JUnit before final collection. A fresh caller can collect after the launching command exits. Unique label/container-ID/image checks guard cleanup; missing receipts never imply a pass. A real detached self-test passed three logging/nonzero-exit/timeout checks. The local verifier is identified by SHA-256, not represented as a tracked application command or independently authenticated attestation.
+
+**Observed combined result:** **2593 passed, 21 skipped, zero unresolved failures**, covering all2614 originally collected backend cases. Expected/observed case-set hashes match; repeated reruns replace earlier cases rather than inflating coverage. This combines complete batches from two candidate-derived test images and corrected reruns; it is **not one uniform final-image full-suite run** or proof of every test order/interleaving. Source tests load an exact clone, not the image `/app` modules. Git and Node are test-only additions. Existing runtime package versions remain unchanged; the Node image adds only the pinned binary layer.
+
+**Initial failures preserved:** the first bounded run retained one audit failure because Node was absent and two pytest internal errors because the new observer called fault-injected fsync/Path.open. Adding official Node22.23.5 to a separate test image made all23 signed-audit tests pass. Binding the observer's original low-level I/O calls allowed all327 cases in each interrupted group to complete. These correct test environment/tooling, not application code. The original run retains exit1, one failure and two errors; the earlier monolithic missing receipt remains historical and its original cause unverified. Four application-test containers plus the self-test container were individually collected and removed with ownership checks; private logs and receipts remain retained. No timeout or OOM is inferred as an application defect.
+
+**Isolation and limits:** synthetic data only; no network, Docker socket, capabilities or live-workspace mount. Read-only root; ephemeral Linux source/fixture storage; only new owned report folders writable on the host. Per-container limits:2 CPUs,2GiB memory,192 PIDs,768MiB tmpfs,240 seconds per batch; at most two test containers overlapped. Real OCR, Keycloak, OPA HTTP and service/platform opt-ins remain explicit skips in the accompanying receipt. Separate CI jobs do not silently convert all skipped integration cases into passes. The extra Node binary is a JSON test tool, not a production dependency.
+
+**Decision unchanged:** candidate adoption stays HOLD. No new scan is claimed: minimal image `e533a0a6` is unchanged, so its prior237 Medium/6 Low snapshot,231 open Medium rows, six installed-vendor-fix/scanner disagreements and unresolved GCC/native/PBDS provenance remain applicable at their recorded scope. All18 vendor-record gaps were resolved in the earlier follow-up; that was evidence retrieval, not risk reduction. Default Debian image's82 High findings are separate. Remaining priorities are supported runtime/native remediation and a dedicated candidate build/runtime CI gate. No institutional risk owner, waiver, production acceptance, NAWA agreement, merge, existing-account upgrade or cloud deployment is invented. Testing archive status is preserved; operations/design drafts stay local.
+<!-- NEXUS_DURABLE_20261204_END -->
+
+[Sanitized durable verification receipt](evidence/durable-candidate-2026-12-04.json). Earlier records below preserve the initial incomplete and failed attempts at their original scope.
+
 <!-- NEXUS_PR116_REVIEW_20261204_START -->
 ## PyJWT and candidate-runtime review — 4 December 2026
 
