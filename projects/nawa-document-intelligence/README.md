@@ -182,3 +182,7 @@ An isolated development check exposed a false prefill on two renditions of one s
 ### Unreadable Arabic tax evidence guard — 4 December 2026
 
 The v6 candidate retains a recognized but unreadable Arabic tax line and leaves a competing rate blank. The local transcript replay suppressed both false 6% prefills and preserved the readable and unreadable source excerpts. The reviewer still checks the source. The guard relies on a recognizable label and cannot detect a line that OCR omits entirely. The targeted crop experiment did not pass its accuracy gate. [Verification (private application repository)](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/9aa23e23f3faa1376056d85d7bd54aaacaf0ca9c/portal/evals/tax-line-probe-v1/README.md)
+
+### Alternate Arabic OCR model check — 4 December 2026
+
+The model comparison reproduced the complete-line omission limit of the v6 guard. Both models missed the competing Arabic 16% rate on two renditions of one synthetic quotation and prefilled the visible English 4%. Mandatory source review remained active. The alternative also introduced two incorrect net amounts and did not meet the replacement gate. NAWA kept the bundled model. [Model comparison evidence (private application repository)](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/ec00a3ead778b5750ea69288ccea1561a72dc7f3/portal/evals/arabic-model-v1/README.md)
