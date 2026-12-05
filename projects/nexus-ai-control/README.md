@@ -1,5 +1,28 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_WINDOWS_RECOVERY_20261205_START -->
+## Windows scanner recovery and controlled catalog comparison — 5 December 2026
+
+Application review source remains `81d7dbb60a0837a578181edd263c9d3a4cabfa66` at unmerged [PR116](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116). The earlier [eleven-job CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354) remains historical passing evidence for that unchanged source; no application code or CI revision changed for this local repair.
+
+**Scanner recovery verified:** the original public Grype staging file is malformed: its3,373,137,920-byte length is shorter than the3,525,394,432 bytes required by its header. A bounded read-only immutable SQLite check returned SQLITE_CORRUPT, preserving size/timestamp. This diagnoses an unusable staging artifact; the interruption/storage trigger remains unverified. Original failed and older caches were retained.
+
+A new owned cache imported the exact official archive with SHA-256 `6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7`. Import exited0 in95.258s; Grype reported valid schemav6.1.10 built2026-12-04T06:21:49Z, and fresh header/file size agree. Minimum free space during import was9.1GiB. The saved source-bound local candidate SBOM then scanned successfully with the unchanged Windows Grype0.122.1 binary, explicit empty config, no suppression/VEX inputs and database auto-updates disabled for exact-input comparison. Result: **306 Medium/9 Low, no scanner High/Critical matches**. SBOM bytes are unchanged. This recovers the scanner step; the original Windows whole-gate failure and missing final exit/receipt remain historical and are not rewritten as a full-gate pass. No claim of newer feed coverage is made.
+
+**Different catalog scopes reconciled:** both Syft1.57.2 builds read the identical retained e533 archive, SHA-256 `2ac2f5aeff24ee84b9287ff6553c9b27e9effac75f3b7422662e053a5ccec98d`, with explicit empty config/squashed scope and matching cataloger/ownership-overlap settings. One Windows Grype binary and verified cache scanned every inventory. Linux produced143 package records/237 Medium/6 Low; Windows archive and direct-engine views produced199 records/306 Medium/9 Low. The56 extra Windows entries are ELF binary package-note records, accounting for72 additional scan rows and **zero new advisory IDs**. The current local rescan matches this retained-image Windows finding-row pattern. The archive is unchanged and the labeled Linux diagnostic container was removed. This reproduces host/build-dependent catalog results; the internal Syft mechanism is unverified. Raw rows are retained, not suppressed or automatically accepted as false positives. This is not newly installed software or vulnerability remediation.
+
+**Execution boundary:** version commands fail with CreateProcessWithLogonW1920 in the restricted runner from both Windows/project directories and succeed through the normal Windows account from both directories. Scoped normal-account commands restored operational access. No global ACL, account, execution-policy or sandbox setting changed. The restricted-runner startup cause remains unresolved; this is a workaround, not a platform repair or a NEXUS security-control bypass claim.
+
+**Separately authorized existing-runtime restart:** the portal initially had no listener on8003. The user explicitly requested restarting its unchanged version, including its worker. Sourcec89707b/schema11 resumed; two subsequent readiness checks and the built portal returned200 after the launch helper exited. Original configuration/UI fingerprints match. No setup, account reset, migration, upgrade, backup, sign-in or business test action was sent. Normal resumed worker activity is not a database-byte-identity promise. The pre-restart unreachable observation remains separate. An evidence-output-path mistake was corrected by restoring the earlier snapshot from its already-published receipt, with the new observation and correction retained explicitly.
+
+**Status and limits:** local cache import/rescan and the paired catalog comparison are verified; original whole-run failure remains preserved. Existing Linux231 open Medium rows/six vendor-fix disagreements and default-image53 open High rows retain their original scopes. All315 Windows raw rows remain visible. No organizational risk acceptance, native compiler/header proof, customer acceptance, source merge, image adoption or cloud deployment follows from this repair. Candidate adoption stays **HOLD**. Testing repository remains archived; testing and operations/design addenda stay local.
+<!-- NEXUS_WINDOWS_RECOVERY_20261205_END -->
+
+
+[Sanitized recovery receipt](evidence/windows-scanner-recovery-2026-12-05.json).
+
+Earlier dated evidence below retains its original revision and scope.
+
 <!-- NEXUS_CANDIDATE_CI_20261205_START -->
 ## Dedicated candidate-image CI and publisher evidence — 5 December 2026
 

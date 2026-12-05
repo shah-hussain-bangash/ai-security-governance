@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 5 December 2026:** [Candidate-image CI and publisher evidence](projects/nexus-ai-control/README.md) at `81d7dbb`: all11 [hosted CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354). Candidate actual-image probes and recovery passed; local Windows scan failed and remains separate. Retained-image publisher verification covers24 native files; compiler/header proof and231 Medium findings remain open. PR unmerged; no adoption or workspace upgrade.
+**NEXUS update — 5 December 2026:** [Windows scanner recovery and catalog evidence](projects/nexus-ai-control/README.md) at `81d7dbb`: checksum-pinned cache import and saved-SBOM rescan passed; the original whole Windows gate remains a historical failure. Same-archive inventories yield Linux 237 Medium/6 Low and Windows 306 Medium/9 Low, with zero additional advisory IDs. Findings remain visible and adoption stays on hold. The separately authorized existing portal restarted unchanged on source `c89707b`/schema 11; no workspace upgrade or application merge.
 
 ## Development projects
 
