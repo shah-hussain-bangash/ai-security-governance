@@ -1,5 +1,37 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_PEBBLE_20261205_START -->
+## Candidate daemon removal, restored HTTP application and recovered provenance verification — 5 December 2026
+
+Review head `80360154902428b761b549c4ac066d4bb288f07f` in [draft PR116](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116), stacked on unmerged PR115 `c0dd930`. The [current eleven-job CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47494953656) passed. Its test merge `4e80c6c0b51b86d4bebb38fba211356a8c583316` shares tree `ef84a669e175132018a9317f12d5b6165b77ea41` with the review head. The previous81d and tested e47 checkouts remain preserved; no merge or existing-account upgrade. This source supersedes the earlier inspection-only source references for this review, while their historical evidence retains its scope.
+
+**Implemented boundary:** the experimental `infra/candidates/ubuntu2604.Dockerfile` removes `/usr/bin/pebble` before its dependency/final stages; `scripts/verify_candidate_image.py` checks its absolute path and executable lookup are absent. NEXUS uses direct Python/Uvicorn startup. Only these two files and `docs/CANDIDATE_IMAGE_CI.md` changed in the follow-up; application modules, dependencies and the default Dockerfile did not. This removes final-filesystem daemon exposure, not a Go patch, deletion of the original parent's lower-layer bytes, or a finding closure on other images.
+
+**Executed verification:** local Windows gate succeeded on source8036: 20 actual-image runtime/native assertions, 21 governed-API assertions and 39 encrypted SQLite recovery checks, with owned container/tag cleanup. Five existing gate-safety unit tests passed. A separate negative control ran the new probe on retained e533 and was rejected specifically at `unused_pebble_daemon_absent`; cleanup passed. A separately labeled/source-archived same-recipe image then passed 24 fixture and55 external HTTP recovery checks on schema12, including recovered records, authorization boundaries and API restart. Its image ID differs from the initial gate and is separately recorded. Temporary workspace, containers, networks, port and owned image tag were cleaned; no actual records selected. Test scopes overlap and are not summed as unique coverage.
+
+| Executed check | Result |
+| --- | --- |
+| backend-tests-3.12 / test-results.xml | 2598 passed, 21 skipped; 0 failures/0 errors |
+| backend-tests-3.14 / test-results.xml | 2598 passed, 21 skipped; 0 failures/0 errors |
+| postgresql-tests / postgresql-ci-results.xml | 2579 passed, 16 skipped; 0 failures/0 errors |
+| postgresql-tests / postgresql-recovery-ci-results.xml | 24 passed, 0 skipped; 0 failures/0 errors |
+| windows-local-tests / windows-local-results.xml | 7 passed, 1 skipped; 0 failures/0 errors |
+| browser-tests / browser-results.xml | 1 passed, 0 skipped; 0 failures/0 errors |
+
+CI/frontend Node22.23.5 and24.22.3 each passed206 tests and built. Hosted Python patch versions are recorded from job logs in the receipt, separately from local Python3.14.8 and candidate Python3.14.4. Exact skipped test names/reasons are retained: platform/service/opt-in skips do not become passes because another job passed. Starlette TestClient/httpx deprecation remains a warning. No customer, institutional identity or live model acceptance is inferred.
+
+**Comparable local scan:** the same Windows Syft1.57.2/Grype0.122.1 and checksum-pinned4Dec database changed306 Medium/9 Low to305 Medium/9 Low. Only GO-2026-6859 disappeared, with no added finding tuples. Eleven inventory entries disappear because one removed Go executable contains multiple modules; this is not eleven independent vulnerabilities fixed. The local gate reused the previously verified cache through a recorded child-environment wrapper; no suppression/VEX or severity override. This is distinct from fresh-cache hosted CI.
+
+**Fresh hosted feed:** database built2026-12-05T06:20:24Z, archive SHA-256 `78c1b988c512d760d6145213c05c28da0d95dca1c90db157dba3991354b56ea8`, yields candidate189 Medium/6 Low and default55 High/75 Medium/13 Low/55 Negligible. These are distinct images/catalogs/feed snapshots; count reductions beyond the controlled one-row local difference are not attributed to the Pebble patch. Current candidate Medium dispositions:187 inherited exact prior open tuples and two newly reported libexpat1 tuples; **all189 remain open**. Previously recorded vendor/scanner disagreements are no longer matched by this fresh feed, not silently suppressed. Two new Expat upstream fixes ([1535](https://github.com/libexpat/libexpat/pull/1535), [1545](https://github.com/libexpat/libexpat/pull/1545)) are merged; a supported installed Ubuntu fix/backport and exact runtime applicability remain unestablished. Ubuntu pages were404/timeout; Debian's unfixed tracking is separately scoped and does not establish Ubuntu status. A separate metadata-only disposable query refreshed the configured Ubuntu repositories using default APT verification and found installed/candidate both2.7.4-1ubuntu0.4; no package was installed and owned cleanup passed. This establishes no newer configured-repository candidate at query time, not absence of fixes in all vendor channels. Raw scan/artifact identities and lineage are preserved.
+
+**PDFium verification recovered:** the exact upstream tarball/library remains byte-bound to the previously measured wheel and retained e533 image. Old saved verification material failed both Python Sigstore4.6.0 and portable GitHub CLI2.106.1. Fresh GitHub repository API retrieval passed with the independently reviewed build-all identity, GitHub OIDC issuer, exact distributor source/signer digest `b9132659ca171211a8b7a996e0e4df2d317961ad` and self-hosted runners denied. Wrong-identity and wrong-artifact controls rejected. The fresh saved bundle passes both GitHub CLI and the unchanged Python verifier. Signed payload/signature are identical to the old bundle; the only different field is its transparency checkpoint envelope. Why the old envelope differed remains unverified. No custom trust root, relaxed identity rule or disabled log check. Successful verification authenticates the distributor workflow/source and artifact subject; the predicate still does not enumerate complete upstream PDFium/Chromium/compiler/header inputs or prove PBDS non-applicability. Psycopg publisher evidence remains limited to prior exact index-hashed wheel bytes. This is not a measurement of hosted image native-file hashes.
+
+**Decision: adoption HOLD.** Review current raw findings, supported vendor fixes and native header/build applicability before proposing adoption. Existing-account portal remains c89707b/schema11, readiness/root200, original private configuration/UI fingerprints preserved. No restart/setup/account change/upgrade or actual-record backup sent. No institutional risk acceptance, source merge, deployment, paid resource or NAWA contract agreement. Testing repository stays archived; testing addendum and Cloud/MLOps/System Design drafts remain local. [Sanitized receipt](evidence/pebble-candidate-2026-12-05.json) includes script/source/image/tool hashes, exact checks/skips and original failures.
+<!-- NEXUS_PEBBLE_20261205_END -->
+
+
+Historical records below retain their original source, image, feed and verification scope.
+
 <!-- NEXUS_NATIVE_FOLLOWUP_20261205_START -->
 ## Native artifact and vendor evidence follow-up — 5 December 2026
 
