@@ -1,5 +1,26 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_NATIVE_FOLLOWUP_20261205_START -->
+## Native artifact and vendor evidence follow-up — 5 December 2026
+
+Review source remains `81d7dbb60a0837a578181edd263c9d3a4cabfa66` in [draft PR116](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116), stacked on unmerged PR115. Both the source checkout and preserved `e47b14b` checkout are clean. No application, dependency, Dockerfile or deployed setting changed in this follow-up. The [eleven-job CI pass](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354) is historical evidence for unchanged source; no fresh application-suite pass is claimed.
+
+**Vendor evidence coverage:** the retained candidate's 78 current CVE identifiers now have primary-source page review, combining 60 previously hashed pages, 17 newly retrieved/hashed pages and one primary-browser read of [CVE-2026-35370](https://ubuntu.com/security/CVE-2026-35370). That final page remained a local ReadTimeout after retry, so there is no local HTML hash for it. This is mixed historical/fresh evidence, not 78 newly executed fetches. Successful new pages include glibc/OpenSSL/rust-coreutils items that remain vulnerable, deferred or under evaluation. Fifty current package/advisory rows receive the refreshed source-package/release evidence; no row is closed by a page read. Python3.14 still needs evaluation for [CVE-2026-115557](https://ubuntu.com/security/CVE-2026-115557); its CVSS 9.4 and Ubuntu Medium priority remain distinct from scanner severity.
+
+The additional [GO-2026-6859 advisory](https://vuln.go.dev/ID/GO-2026-6859.json) was retrieved as official Go JSON. The first helper incorrectly requested an Ubuntu URL for that identifier; its 404 is retained as a routing error, not missing Go guidance. The retained SBOM attributes Go1.27.3 to `/usr/bin/pebble`. A fresh read-only, network-isolated, non-root container measured that binary, found no Debian package owner, no installed dependency mentioning Pebble, no `/etc/pebble`, and a direct Python/Uvicorn startup command. Ownership-checked cleanup passed. These observations support assessing removal of an unused daemon; they do not prove every use path, exploitability or a remediation. No file was removed.
+
+**Native wheel inspection:** all 40 files across NumPy, PDFium, cryptography and psycopg-binary still match their prior exact public-wheel/image bindings. Bounded read-only ELF64 inspection records visible compiler comments and symbol tables. No visible PBDS/binary-heap/erase-if symbols or raw PBDS marker were found. Stripping, inlining and incomplete metadata mean this cannot establish non-applicability or exact compiler/header provenance. No binary or downloaded build script was executed. The image scope is historical retained `sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c`, not current hosted-image bytes.
+
+**PDFium chain improved, cryptographic gate failed:** the wheel's `libpdfium.so` SHA-256 `224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d` matches the library inside the upstream [chromium/7999 Linux x64 release](https://github.com/bblanchon/pdfium-binaries/releases/tag/chromium/7999). The downloaded tarball SHA-256 `c3af580f9df0fef9545b44115bc5ea440f286956b5f231df69fb373b8efc4f69` matches its published asset digest. This proves byte equality, not authenticated build inputs. Two bundles are available, including a SLSA provenance statement. Sigstore4.6.0 verification with the independently reviewed build-all workflow identity and GitHub OIDC issuer exited1: checkpoint signature not found for log ID `c0d23d6ad406973f9559f3ba2d1ca01f84147d8ffc5b8445c224f98b9591801d`. Provenance remains **unverified**. No trust check was bypassed; negative controls were skipped because the valid-input check failed first. Unverified statement claims and release metadata are labeled separately. The inspected distributor workflow syncs an upstream branch, and the predicate does not enumerate exact resolved PDFium/Chromium/compiler/header inputs.
+
+**Decision: HOLD.** Existing Linux 231 open Medium rows, six vendor/scanner disagreements, default-image 53 open High rows and Windows raw 315 rows keep their original image/catalog scopes. No suppression, risk acceptance or new vulnerability closure. Next: resolve supported verifier/checkpoint compatibility without weakening trust, obtain native build-input applicability evidence, and test any Pebble removal as a focused candidate change. Portal root returned200 at its unchanged local address; no restart/setup/account change/upgrade was sent. Testing remains archived; its addendum and Cloud/MLOps/System Design updates remain local. No merge, image adoption or deployment.
+
+[Sanitized receipt](evidence/native-followup-2026-12-05.json) records source/image/tool identities, exact evidence hashes, failures, corrected helpers and skipped checks. Initial helper syntax/default-Windows-decoding errors were corrected and the affected inspections rerun; they are not application failures.
+<!-- NEXUS_NATIVE_FOLLOWUP_20261205_END -->
+
+
+Earlier dated records retain their original source and verification scope.
+
 <!-- NEXUS_WINDOWS_RECOVERY_20261205_START -->
 ## Windows scanner recovery and controlled catalog comparison — 5 December 2026
 

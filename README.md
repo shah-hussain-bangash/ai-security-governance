@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 5 December 2026:** [Windows scanner recovery and catalog evidence](projects/nexus-ai-control/README.md) at `81d7dbb`: checksum-pinned cache import and saved-SBOM rescan passed; the original whole Windows gate remains a historical failure. Same-archive inventories yield Linux 237 Medium/6 Low and Windows 306 Medium/9 Low, with zero additional advisory IDs. Findings remain visible and adoption stays on hold. The separately authorized existing portal restarted unchanged on source `c89707b`/schema 11; no workspace upgrade or application merge.
+**NEXUS update — 5 December 2026:** [Native and vendor evidence follow-up](projects/nexus-ai-control/README.md) at `81d7dbb`: all 18 previously missing CVE pages reviewed (17 locally hashed, one primary-browser read), plus official Go evidence. Forty native hashes still match; PDFium matches its upstream release asset, while bundle verification failed and provenance stays unverified. No finding closed, application source changed, merge or workspace upgrade. Earlier scanner recovery and CI retain their separate scopes; adoption remains on hold.
 
 ## Development projects
 

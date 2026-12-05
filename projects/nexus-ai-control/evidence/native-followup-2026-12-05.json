@@ -1,0 +1,2394 @@
+{
+  "review_date": "2026-12-05",
+  "application_source": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+  "application_source_changed": false,
+  "preserved_checkouts": {
+    "nexus-candidate-ci-20261205": {
+      "head": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+      "clean": true
+    },
+    "nexus-runtime-candidate-source-20261204": {
+      "head": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+      "clean": true
+    }
+  },
+  "retained_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+  "evidence_scope": "Source review head81d and separately identified historical retained e533 image/wheels. No new image, vulnerability scan, application test suite, customer data, runtime upgrade or merge. Prior CI remains historical.",
+  "vendor_review": {
+    "active_cve_ids": 78,
+    "additional_go_ids": 1,
+    "previous_missing_cve_pages": 18,
+    "new_local_missing_cve_pages_hashed": 17,
+    "additional_primary_browser_page": 1,
+    "prior_hashed_cve_pages": 60,
+    "combined_hashed_cve_pages": 77,
+    "primary_reviewed_cve_pages": 78,
+    "refreshed_priority": "CVE-2026-115557: python3.14 Needs evaluation; CVSS9.4/Ubuntu Medium priority retained separately",
+    "package_bindings": [
+      {
+        "advisory": "CVE-2026-115557",
+        "package": "libpython3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-115557",
+        "page_sha256": "25454c0f64623090b7987e012e1fa1d5542c95e48df5259b7295eff66ed613c7",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-115557",
+        "package": "libpython3.14-stdlib",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-115557",
+        "page_sha256": "25454c0f64623090b7987e012e1fa1d5542c95e48df5259b7295eff66ed613c7",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-115557",
+        "package": "python3.14",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-115557",
+        "page_sha256": "25454c0f64623090b7987e012e1fa1d5542c95e48df5259b7295eff66ed613c7",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-115557",
+        "package": "python3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-115557",
+        "page_sha256": "25454c0f64623090b7987e012e1fa1d5542c95e48df5259b7295eff66ed613c7",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2025-12781",
+        "package": "libpython3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Ignored see notes"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2025-12781",
+        "page_sha256": "0d56d05a0506aa5f5105d6b08ccde8fdeb53d58639ac1160befbb707e16eb965",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2025-12781",
+        "package": "libpython3.14-stdlib",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Ignored see notes"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2025-12781",
+        "page_sha256": "0d56d05a0506aa5f5105d6b08ccde8fdeb53d58639ac1160befbb707e16eb965",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2025-12781",
+        "package": "python3.14",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Ignored see notes"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2025-12781",
+        "page_sha256": "0d56d05a0506aa5f5105d6b08ccde8fdeb53d58639ac1160befbb707e16eb965",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2025-12781",
+        "package": "python3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Ignored see notes"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2025-12781",
+        "page_sha256": "0d56d05a0506aa5f5105d6b08ccde8fdeb53d58639ac1160befbb707e16eb965",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15310",
+        "package": "libpython3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15310",
+        "page_sha256": "0c3b5743004b30ee89c0f9edde7f56e9548d936809bb3fdfc4a060cef7d1a281",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15310",
+        "package": "libpython3.14-stdlib",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15310",
+        "page_sha256": "0c3b5743004b30ee89c0f9edde7f56e9548d936809bb3fdfc4a060cef7d1a281",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15310",
+        "package": "python3.14",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15310",
+        "page_sha256": "0c3b5743004b30ee89c0f9edde7f56e9548d936809bb3fdfc4a060cef7d1a281",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15310",
+        "package": "python3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15310",
+        "page_sha256": "0c3b5743004b30ee89c0f9edde7f56e9548d936809bb3fdfc4a060cef7d1a281",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15806",
+        "package": "libpython3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15806",
+        "page_sha256": "92446b1ba3286e0a7eaa6be8df584f18264c2eac2b4cc28e519b2691e2d7bfbe",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15806",
+        "package": "libpython3.14-stdlib",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15806",
+        "page_sha256": "92446b1ba3286e0a7eaa6be8df584f18264c2eac2b4cc28e519b2691e2d7bfbe",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15806",
+        "package": "python3.14",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15806",
+        "page_sha256": "92446b1ba3286e0a7eaa6be8df584f18264c2eac2b4cc28e519b2691e2d7bfbe",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-15806",
+        "package": "python3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-15806",
+        "page_sha256": "92446b1ba3286e0a7eaa6be8df584f18264c2eac2b4cc28e519b2691e2d7bfbe",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-19672",
+        "package": "libpython3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-19672",
+        "page_sha256": "9e089955d8c5ff5df6f14291661084bd0f711ca167fe1ffbeb47e50bf4369ada",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-19672",
+        "package": "libpython3.14-stdlib",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-19672",
+        "page_sha256": "9e089955d8c5ff5df6f14291661084bd0f711ca167fe1ffbeb47e50bf4369ada",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-19672",
+        "package": "python3.14",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-19672",
+        "page_sha256": "9e089955d8c5ff5df6f14291661084bd0f711ca167fe1ffbeb47e50bf4369ada",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-19672",
+        "package": "python3.14-minimal",
+        "source_package": "python3.14",
+        "installed_versions": [
+          "3.14.4-1ubuntu0.2"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "python3.14",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-19672",
+        "page_sha256": "9e089955d8c5ff5df6f14291661084bd0f711ca167fe1ffbeb47e50bf4369ada",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-121758",
+        "package": "libc-bin",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-121758",
+        "page_sha256": "d7804a7a37948a4244728520ad90096eb388374c74195b712ab8830cbcd3907f",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-121758",
+        "package": "libc-gconv-modules-extra",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-121758",
+        "page_sha256": "d7804a7a37948a4244728520ad90096eb388374c74195b712ab8830cbcd3907f",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-121758",
+        "package": "libc6",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-121758",
+        "page_sha256": "d7804a7a37948a4244728520ad90096eb388374c74195b712ab8830cbcd3907f",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-124024",
+        "package": "libc-bin",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-124024",
+        "page_sha256": "4c3db51fd2cc1906bc05de4b7c7423abcfff98fe8cdd212a261ab5f13cb1640c",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-124024",
+        "package": "libc-gconv-modules-extra",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-124024",
+        "page_sha256": "4c3db51fd2cc1906bc05de4b7c7423abcfff98fe8cdd212a261ab5f13cb1640c",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-124024",
+        "package": "libc6",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-124024",
+        "page_sha256": "4c3db51fd2cc1906bc05de4b7c7423abcfff98fe8cdd212a261ab5f13cb1640c",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-126765",
+        "package": "libc-bin",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-126765",
+        "page_sha256": "c7764ea5372ce23a934f76910e7b953c74ec2d5f676533c411f6869e7865ad89",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-126765",
+        "package": "libc-gconv-modules-extra",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-126765",
+        "page_sha256": "c7764ea5372ce23a934f76910e7b953c74ec2d5f676533c411f6869e7865ad89",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-126765",
+        "package": "libc6",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-126765",
+        "page_sha256": "c7764ea5372ce23a934f76910e7b953c74ec2d5f676533c411f6869e7865ad89",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-121757",
+        "package": "libc-bin",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable, fix deferred"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-121757",
+        "page_sha256": "b63a7e15c2028e544189b2273ab25a1d41929b8de0f0e91699c11cc74adc2097",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-121757",
+        "package": "libc-gconv-modules-extra",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable, fix deferred"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-121757",
+        "page_sha256": "b63a7e15c2028e544189b2273ab25a1d41929b8de0f0e91699c11cc74adc2097",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-121757",
+        "package": "libc6",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable, fix deferred"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-121757",
+        "page_sha256": "b63a7e15c2028e544189b2273ab25a1d41929b8de0f0e91699c11cc74adc2097",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-100290",
+        "package": "libc-bin",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-100290",
+        "page_sha256": "f1a9deb6d66591b6e804c8580bf1d60237d3f028e2c090e7a280e4fba8c8dbbb",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-100290",
+        "package": "libc-gconv-modules-extra",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-100290",
+        "page_sha256": "f1a9deb6d66591b6e804c8580bf1d60237d3f028e2c090e7a280e4fba8c8dbbb",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-100290",
+        "package": "libc6",
+        "source_package": "glibc",
+        "installed_versions": [
+          "2.43-2ubuntu2.7"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "glibc",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-100290",
+        "page_sha256": "f1a9deb6d66591b6e804c8580bf1d60237d3f028e2c090e7a280e4fba8c8dbbb",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-40558",
+        "package": "perl-base",
+        "source_package": "perl",
+        "installed_versions": [
+          "5.40.1-7ubuntu0.5"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "perl",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-40558",
+        "page_sha256": "d98c4d88c0eb88e450bb0a7b2c79efa6447e8de7b24816a3a85d056c27d00f0f",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-88822",
+        "package": "libssl3t64",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-88822",
+        "page_sha256": "7f2fc982e8ebc1fe363f3639c474a97a891feead623d7ccc6f3185444069238b",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-88822",
+        "package": "openssl",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-88822",
+        "page_sha256": "7f2fc982e8ebc1fe363f3639c474a97a891feead623d7ccc6f3185444069238b",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-88822",
+        "package": "openssl-provider-legacy",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-88822",
+        "page_sha256": "7f2fc982e8ebc1fe363f3639c474a97a891feead623d7ccc6f3185444069238b",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-35190",
+        "package": "libssl3t64",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-35190",
+        "page_sha256": "47b81651b56769466795da6598ca4c35fa0e4a4d740995c7d2d48a51279e0990",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-35190",
+        "package": "openssl",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-35190",
+        "page_sha256": "47b81651b56769466795da6598ca4c35fa0e4a4d740995c7d2d48a51279e0990",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-35190",
+        "package": "openssl-provider-legacy",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-35190",
+        "page_sha256": "47b81651b56769466795da6598ca4c35fa0e4a4d740995c7d2d48a51279e0990",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-91094",
+        "package": "dpkg",
+        "source_package": "dpkg",
+        "installed_versions": [
+          "1.23.7ubuntu1"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "dpkg",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-91094",
+        "page_sha256": "b322a653eb1032aeb125fb2105c2c5c437b3e4fd16c3c615be8a05eda31d1b52",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-120666",
+        "package": "libssl3t64",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-120666",
+        "page_sha256": "8655d4be0cd5b5be086120461b17c678d68caaa642014c141975d5070ac1a31a",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-120666",
+        "package": "openssl",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-120666",
+        "page_sha256": "8655d4be0cd5b5be086120461b17c678d68caaa642014c141975d5070ac1a31a",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-120666",
+        "package": "openssl-provider-legacy",
+        "source_package": "openssl",
+        "installed_versions": [
+          "3.5.5-1ubuntu3.8"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "openssl",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-120666",
+        "page_sha256": "8655d4be0cd5b5be086120461b17c678d68caaa642014c141975d5070ac1a31a",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2025-15649",
+        "package": "perl-base",
+        "source_package": "perl",
+        "installed_versions": [
+          "5.40.1-7ubuntu0.5"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "perl",
+            "release": "26.04 LTS resolute",
+            "status": "Needs evaluation"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2025-15649",
+        "page_sha256": "33ceeced22fc28ffb26b74754ee6fdd7ccfc0775e976fbc1f6a65172d550c3bb",
+        "retrieval": "successful bounded retry; original timeout retained",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-35371",
+        "package": "rust-coreutils",
+        "source_package": "rust-coreutils",
+        "installed_versions": [
+          "0.10.0-1ubuntu2~26.04.1"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "rust-coreutils",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-35371",
+        "page_sha256": "185b09a0b30068409f2eedc82ea67f0e42362b1260f047186ae840b04b97351f",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-102474",
+        "package": "dash",
+        "source_package": "dash",
+        "installed_versions": [
+          "0.5.12-12ubuntu3"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "dash",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable, fix deferred"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-102474",
+        "page_sha256": "4489ca93abcebdfbc22a3a9941565e1c44fd04f5f650f36f2f9b61ff7574a1f2",
+        "retrieval": "bounded local HTTP200",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      },
+      {
+        "advisory": "CVE-2026-35370",
+        "package": "rust-coreutils",
+        "source_package": "rust-coreutils",
+        "installed_versions": [
+          "0.10.0-1ubuntu2~26.04.1"
+        ],
+        "vendor_matching_rows": [
+          {
+            "source_package": "rust-coreutils",
+            "release": "26.04 LTS resolute",
+            "status": "Vulnerable"
+          }
+        ],
+        "source_url": "https://ubuntu.com/security/CVE-2026-35370",
+        "page_sha256": null,
+        "retrieval": "Primary-source browser fetch on 2026-12-05 after two local ReadTimeouts; no local HTML hash",
+        "disposition": "OPEN: new vendor evidence does not establish remediation or complete runtime applicability",
+        "risk_accepted": false
+      }
+    ],
+    "initial_attempts": [
+      {
+        "advisory": "CVE-2025-12781",
+        "error": "ReadTimeout"
+      },
+      {
+        "advisory": "CVE-2025-15649",
+        "error": "ReadTimeout"
+      },
+      {
+        "advisory": "CVE-2026-100290",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-102474",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-115557",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-120666",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-121757",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-121758",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-124024",
+        "error": "ReadTimeout"
+      },
+      {
+        "advisory": "CVE-2026-126765",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-15310",
+        "error": "ReadTimeout"
+      },
+      {
+        "advisory": "CVE-2026-15806",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-19672",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-35190",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-35370",
+        "error": "ReadTimeout"
+      },
+      {
+        "advisory": "CVE-2026-35371",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-40558",
+        "http_status": 200
+      },
+      {
+        "advisory": "CVE-2026-88822",
+        "error": "ReadTimeout"
+      },
+      {
+        "advisory": "CVE-2026-91094",
+        "error": "ReadTimeout"
+      },
+      {
+        "advisory": "GO-2026-6859",
+        "http_status": 404
+      }
+    ],
+    "retry_attempts": [
+      {
+        "name": "retry-CVE-2025-12781",
+        "http_status": 200
+      },
+      {
+        "name": "retry-CVE-2025-15649",
+        "http_status": 200
+      },
+      {
+        "name": "retry-CVE-2026-124024",
+        "http_status": 200
+      },
+      {
+        "name": "retry-CVE-2026-15310",
+        "http_status": 200
+      },
+      {
+        "name": "retry-CVE-2026-35370",
+        "error": "ReadTimeout"
+      },
+      {
+        "name": "retry-CVE-2026-88822",
+        "http_status": 200
+      },
+      {
+        "name": "retry-CVE-2026-91094",
+        "http_status": 200
+      }
+    ],
+    "helper_routing_error": "Initial helper requested Ubuntu URL for a GO identifier, returning404. Corrected by fetching official Go advisory JSON; Ubuntu404 is not evidence that Go vendor guidance is missing.",
+    "all_findings_remain_open_except_existing_scoped_disagreements": true
+  },
+  "go_advisory": {
+    "url": "https://vuln.go.dev/ID/GO-2026-6859.json",
+    "http_status": 200,
+    "sha256": "9eb1590c57233fd8a63e8ad737d12cbdef5572eed86ffee05897291fff12a9ce",
+    "advisory": "GO-2026-6859",
+    "summary": "HTTP/1 server crash due to MaxBytesReader header race in net/http",
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.26.11"
+              },
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.4"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "net/http",
+              "symbols": [
+                "CanonicalHeaderKey",
+                "Client.CloseIdleConnections",
+                "Client.Do",
+                "Client.Get",
+                "Client.Head",
+                "Client.Post",
+                "Client.PostForm",
+                "ClientConn.Close",
+                "ClientConn.RoundTrip",
+                "Cookie.String",
+                "Cookie.Valid",
+                "CrossOriginProtection.AddInsecureBypassPattern",
+                "CrossOriginProtection.AddTrustedOrigin",
+                "CrossOriginProtection.Check",
+                "Dir.Open",
+                "Error",
+                "Get",
+                "Handle",
+                "HandleFunc",
+                "HandlerFunc.ServeHTTP",
+                "Head",
+                "Header.Add",
+                "Header.Del",
+                "Header.Get",
+                "Header.Set",
+                "Header.Values",
+                "Header.Write",
+                "Header.WriteSubset",
+                "ListenAndServe",
+                "ListenAndServeTLS",
+                "NewRequest",
+                "NewRequestWithContext",
+                "NotFound",
+                "ParseCookie",
+                "ParseSetCookie",
+                "ParseTime",
+                "Post",
+                "PostForm",
+                "ProxyFromEnvironment",
+                "ReadRequest",
+                "ReadResponse",
+                "Redirect",
+                "Request.AddCookie",
+                "Request.BasicAuth",
+                "Request.Cookie",
+                "Request.Cookies",
+                "Request.CookiesNamed",
+                "Request.FormFile",
+                "Request.FormValue",
+                "Request.MultipartReader",
+                "Request.ParseForm",
+                "Request.ParseMultipartForm",
+                "Request.PostFormValue",
+                "Request.Referer",
+                "Request.SetBasicAuth",
+                "Request.UserAgent",
+                "Request.Write",
+                "Request.WriteProxy",
+                "Response.Cookies",
+                "Response.Location",
+                "Response.Write",
+                "ResponseController.EnableFullDuplex",
+                "ResponseController.Flush",
+                "ResponseController.Hijack",
+                "ResponseController.SetReadDeadline",
+                "ResponseController.SetWriteDeadline",
+                "Serve",
+                "ServeContent",
+                "ServeFile",
+                "ServeFileFS",
+                "ServeMux.Handle",
+                "ServeMux.HandleFunc",
+                "ServeMux.ServeHTTP",
+                "ServeTLS",
+                "Server.Close",
+                "Server.ListenAndServe",
+                "Server.ListenAndServeTLS",
+                "Server.Serve",
+                "Server.ServeTLS",
+                "Server.SetKeepAlivesEnabled",
+                "Server.Shutdown",
+                "SetCookie",
+                "Transport.CancelRequest",
+                "Transport.Clone",
+                "Transport.CloseIdleConnections",
+                "Transport.NewClientConn",
+                "Transport.RoundTrip",
+                "body.Close",
+                "body.Read",
+                "bodyEOFSignal.Close",
+                "bodyEOFSignal.Read",
+                "bodyLocked.Read",
+                "bufioFlushWriter.Write",
+                "cancelTimerBody.Close",
+                "cancelTimerBody.Read",
+                "checkConnErrorWriter.Write",
+                "chunkWriter.Write",
+                "connReader.Read",
+                "connectMethodKey.String",
+                "expectContinueReader.Close",
+                "expectContinueReader.Read",
+                "extraHeader.Write",
+                "fileHandler.ServeHTTP",
+                "fileTransport.RoundTrip",
+                "globalOptionsHandler.ServeHTTP",
+                "gzipReader.Close",
+                "gzipReader.Read",
+                "http1ClientConn.Close",
+                "http1ClientConn.RoundTrip",
+                "http2ClientConn.RoundTrip",
+                "http2Handler.ServeHTTP",
+                "http2ResponseWriter.Flush",
+                "http2ResponseWriter.FlushError",
+                "http2ResponseWriter.Push",
+                "http2RoundTripper.RoundTrip",
+                "http3ServerHandler.ServeHTTP",
+                "initALPNRequest.ServeHTTP",
+                "loggingConn.Close",
+                "loggingConn.Read",
+                "loggingConn.Write",
+                "maxBytesReader.Close",
+                "maxBytesReader.Read",
+                "onceCloseListener.Close",
+                "persistConn.Read",
+                "persistConnWriter.ReadFrom",
+                "persistConnWriter.Write",
+                "populateResponse.Write",
+                "populateResponse.WriteHeader",
+                "readTrackingBody.Close",
+                "readTrackingBody.Read",
+                "readWriteCloserBody.CloseWrite",
+                "readWriteCloserBody.Read",
+                "redirectHandler.ServeHTTP",
+                "response.Flush",
+                "response.FlushError",
+                "response.Hijack",
+                "response.ReadFrom",
+                "response.Write",
+                "response.WriteHeader",
+                "response.WriteString",
+                "serverHandler.ServeHTTP",
+                "socksDialer.DialWithConn",
+                "socksUsernamePassword.Authenticate",
+                "stringWriter.WriteString",
+                "timeoutHandler.ServeHTTP",
+                "timeoutWriter.Write",
+                "timeoutWriter.WriteHeader",
+                "transportReadFromServerError.Error",
+                "unencryptedHTTP2Request.ServeHTTP"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/862185"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/82563"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM"
+      }
+    ]
+  },
+  "pebble_runtime": {
+    "review_date": "2026-12-05",
+    "retained_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+    "image_entrypoint": null,
+    "image_cmd": [
+      "python",
+      "-m",
+      "uvicorn",
+      "nexus.main:app",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "8000"
+    ],
+    "observations": {
+      "pebble_exists": true,
+      "pebble_sha256": "5e9859b77a7ed5c4421f5c43435cc3822d5090d0f4ced422adade068e3b974e3",
+      "owner": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "dpkg-query: no path found matching pattern /usr/bin/pebble\n"
+      },
+      "installed_mentions": [],
+      "service_configuration_exists": false,
+      "package_query_exit": 0
+    },
+    "cleanup_verified": true,
+    "scope": "Read-only synthetic container, no network, no mounts, no ports, no package/binary changes. Dependency listing and absence of startup references do not establish all use paths or exploitability."
+  },
+  "native_wheel_inspection": {
+    "method": "Read-only ZIP and bounded ELF64 little-endian section/symbol inspection; no downloaded binary or build script executed",
+    "packages": [
+      {
+        "package": "numpy",
+        "version": "2.3.5",
+        "wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+        "files": [
+          {
+            "relative_path": "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+            "sha256": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 1617
+                }
+              ],
+              "compiler_comments": [],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+            "sha256": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 131
+                }
+              ],
+              "compiler_comments": [],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "sha256": "ee2039cf13a45e1e89f04d0cea9585657d93ffaa425594e1935161013fdf4e12",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 11424
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 24261
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)",
+                "GCC: (GNU) 4.8.5 20150623 (Red Hat 4.8.5-44)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "3feea367b8255d95f15f7fba53b744dcc460dd97a898ca698dc9bffe94fa7db4",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 203
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 523
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "61052ef771d926665ca135b1840662516f058d5c98843aa429ef2abdd7f46a04",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 823
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 10688
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "559782780e07a8c30b803bf13c970639def8dd4a142dd73ce606a10c4ebeb285",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 23
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 50
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "4954272da8a4eca78ee8dd28ed0cc6d8f0f99a2e9ccb1194a038c01a5f2ff31a",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 46
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 155
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "1d7c394a8123928d832361e18cfaf2a515cdbbfbf107a921c495102e49c286b9",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 56
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 5053
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "35444b4cc677b34b99099db3859581930cf6f90a75d4471685aa4a500702166b",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 25
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 50
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "f79260e2f5d3461deb0be77d9a8b5e5d519e854d27dd6a31c3714755c3e5d46d",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 58
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 145
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "91b9d342ade664c164039a20700fb062299e55ed7359185534580fe9c88daedb",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 68
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 328
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "ce9f59d6d4adf07b7ad262400d87484af53a3c3bafbfcca10c25327cbc75f5e9",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".symtab",
+                  "entries": 549
+                },
+                {
+                  "section": ".dynsym",
+                  "entries": 169
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "12c8585b6342c78d06cfbafd58e6f7f2dbea4cef2fa4da6822b193464287aa20",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".symtab",
+                  "entries": 75
+                },
+                {
+                  "section": ".dynsym",
+                  "entries": 41
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "bbcdcd9e4d0f6ee9f1e838a188e60db65ff0c7b59850a52e263f8f4329c3a0c8",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 194
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 285
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "15f6b44633cb382139e5471bffa67d8bc32401ed7bacd3d7c56de01d3f2691ab",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 170
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 298
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "e0be61876f9a32008477174de2fef9e559bb14d4a76f9639fd11c45edee1c23f",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 309
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 777
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "53d2ea7472112313cf3e12542eeeaeffa859f1ba010ae302341052e7571f594c",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 157
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 292
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "f1a2cbe33d6cf51cc266436801ce006e63656877f8cba7bf710178a9611a4a34",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 156
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 319
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "425ab97eeb9c98b7872288bf269d7969634661a7fc74263e171e71d959003a3a",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 158
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 286
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "a932a1a983901972ebd15a16e5939959279768823dc32dee40b249294df2daa8",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 142
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 257
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "cd3a8d37c8213c57c1db81429cd12d34558789667d89188836b4d16ce8b5b497",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 187
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 428
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "0aced4f75a7d2209d0813f927bc160c2584650540493cd0b58b529dd4b19d7b1",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 199
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 653
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          }
+        ]
+      },
+      {
+        "package": "pypdfium2",
+        "version": "5.13.0",
+        "wheel_sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8",
+        "files": [
+          {
+            "relative_path": "pypdfium2_raw/libpdfium.so",
+            "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 788
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 14960
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (Debian 10.2.1-6) 10.2.1 20210110",
+                "Linker: LLD 23.0.0 (https://chromium.googlesource.com/a/external/github.com/llvm/llvm-project 53d18800eda3b7407e53366f27ca78e922c6e0db)",
+                "clang version 23.0.0git (https://chromium.googlesource.com/a/external/github.com/llvm/llvm-project 53d18800eda3b7407e53366f27ca78e922c6e0db)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          }
+        ]
+      },
+      {
+        "package": "cryptography",
+        "version": "51.0.1",
+        "wheel_sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54",
+        "files": [
+          {
+            "relative_path": "cryptography/hazmat/bindings/_rust.abi3.so",
+            "sha256": "a4293d463889c7d16c69908e36d32a3ee2c983cfe76eb24ff207bdf9a1a3d424",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 359
+                },
+                {
+                  "section": ".symtab",
+                  "entries": 37065
+                }
+              ],
+              "compiler_comments": [
+                "rustc version 1.100.1 (20ddd0171 2026-11-25)",
+                "Linker: LLD 23.1.5 (/checkout/src/llvm-project/llvm 0a5579eb649d3634a9c30ac873300cc2944fa070)",
+                "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-13)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          }
+        ]
+      },
+      {
+        "package": "psycopg-binary",
+        "version": "3.3.9",
+        "wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+        "files": [
+          {
+            "relative_path": "psycopg_binary.libs/libcom_err-2abe824b.so.2.1",
+            "sha256": "5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 64
+                }
+              ],
+              "compiler_comments": [],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libcom_err-55c5739a.so.3.0",
+            "sha256": "c4455194ec84307401ae1dc0049e53703d383c1f1094e613e4a54b19f90094e3",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 37
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libcrypt-bc2db45e.so.1",
+            "sha256": "e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 34
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)",
+                "clang version 22.1.8"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libcrypto-3a0647ea.so.3",
+            "sha256": "e1a48391f48cb5f8392140b43ef9f2fa52f58321f8eadd8a83dc20f7fe398b9e",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 6050
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)",
+                "GCC: (GNU) 4.8.5 20150623 (Red Hat 4.8.5-44)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libgssapi_krb5-923083ce.so.2.2",
+            "sha256": "7355c441d02abe41d34959c6f51caa5fac17014799935673ad3cb987b03226e4",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 465
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libk5crypto-459efceb.so.3.1",
+            "sha256": "f4901987c99506969fb156c455d3774fad5aad7bff950fd572dfab8a59a901a6",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 137
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libkeyutils-dfe70bd6.so.1.5",
+            "sha256": "c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 69
+                }
+              ],
+              "compiler_comments": [],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libkrb5-f18b4d11.so.3.3",
+            "sha256": "066e6f8c94967fa3f91f0c723834bde429a18a387e8ec791d34ac56c05bf975b",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 913
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libkrb5support-93fbab13.so.0.1",
+            "sha256": "3404c3db9216ffbbe10f13e5b65b122e1ac6744082c639891f69f0ef28711a2f",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 158
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/liblber-7b3e3cc5.so.2.0.200",
+            "sha256": "42e1b323980f325b3fc45b888d026a8fd8cb669997b54885f863f50e48f8f6ef",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 166
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libldap-fb847fea.so.2.0.200",
+            "sha256": "841d1b8a667ab165835b08203fb10cf18904e161d5c3a8b1e4b2c623b04ad505",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 896
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libpq-e9b5c9ac.so.5.18",
+            "sha256": "ee8ad7e6497816c693acc1a9691528e3600db2dc0f5f97634653ec5c025ac565",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 434
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libsasl2-84219a89.so.3.0.0",
+            "sha256": "a01821d4716316892f28751616ad586f679ec66bc18a775205e1a0fab579f00b",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 228
+                }
+              ],
+              "compiler_comments": [],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libssl-6a9b88ec.so.3",
+            "sha256": "5b9d9f1923a0ffd4fd2666819846d61c5bad31f1bf3a16c65bf1fccf5aa37d17",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 1205
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary/_psycopg.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "46d47fe3e1a509caca98f8ff4e1d3f45f92b3872f5b4c9352fd6d0c06614cd00",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 292
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          },
+          {
+            "relative_path": "psycopg_binary/pq.cpython-314-x86_64-linux-gnu.so",
+            "sha256": "0ff188f70e7050e21e6eb4e4f1932473994c6314efb96f8a21645f9d0d80ed40",
+            "matches_previous_retained_image_binding": true,
+            "elf": {
+              "supported_elf64_little_endian": true,
+              "symbol_tables": [
+                {
+                  "section": ".dynsym",
+                  "entries": 315
+                }
+              ],
+              "compiler_comments": [
+                "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+              ],
+              "pbds_or_binary_heap_or_erase_if_symbol_matches": [],
+              "raw_pbds_marker_present": false,
+              "limitation": "Visible symbols/comments are incomplete and may be stripped. Absence cannot rule out compiled templates; compiler comments do not authenticate exact header revisions."
+            }
+          }
+        ]
+      }
+    ],
+    "negative_symbol_search_is_not_nonapplicability": true
+  },
+  "pdfium_asset_binding": {
+    "release_url": "https://github.com/bblanchon/pdfium-binaries/releases/tag/chromium/7999",
+    "release_tag": "chromium/7999",
+    "distributor_target": "b9132659ca171211a8b7a996e0e4df2d317961ad",
+    "metadata_sha256": "8c155a134f53114ce4dda7e6064e8949a7b1addfbb2f0682722f96c1c3d4b271",
+    "asset_url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/7999/pdfium-linux-x64.tgz",
+    "asset_id": 509828809,
+    "asset_size": 3675613,
+    "asset_sha256": "c3af580f9df0fef9545b44115bc5ea440f286956b5f231df69fb373b8efc4f69",
+    "published_asset_digest": "sha256:c3af580f9df0fef9545b44115bc5ea440f286956b5f231df69fb373b8efc4f69",
+    "native_files": [
+      {
+        "member": "lib/libpdfium.so",
+        "bytes": 7669256,
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      }
+    ],
+    "wheel_binary_sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d",
+    "asset_matches_wheel_binary": true
+  },
+  "pdfium_attestation_attempt": {
+    "review_date": "2026-12-05",
+    "expected_identity": "https://github.com/bblanchon/pdfium-binaries/.github/workflows/build-all.yml@refs/heads/master",
+    "identity_policy_basis": "Independently inspected distributor build-all.yml at b9132659ca171211a8b7a996e0e4df2d317961ad: publishes/attests release tarballs. Not selected solely from an unverified certificate.",
+    "expected_oidc_issuer": "https://token.actions.githubusercontent.com",
+    "asset_sha256": "c3af580f9df0fef9545b44115bc5ea440f286956b5f231df69fb373b8efc4f69",
+    "bundle_sha256": "e9d937e0e38128d93130a6f0c1b68c6c9f90a88d1d5c366026ae2a2600bf74a5",
+    "checks": [
+      {
+        "check": "valid",
+        "exit_code": 1,
+        "expected": "accept",
+        "expectation_met": false,
+        "elapsed_seconds": 1.465,
+        "log_sha256": "0aeb75e9a72018917236300abf1f49c64ef158be72b06e9122d64d671b05843c"
+      }
+    ],
+    "cryptographically_verified": false,
+    "predicate_type": "https://slsa.dev/provenance/v1",
+    "subject_digest_matches_unverified_statement": true,
+    "unverified_builder": {
+      "id": "https://github.com/bblanchon/pdfium-binaries/.github/workflows/build-all.yml@refs/heads/master"
+    },
+    "unverified_resolved_dependencies": [
+      {
+        "uri": "git+https://github.com/bblanchon/pdfium-binaries@refs/heads/master",
+        "digest": {
+          "gitCommit": "b9132659ca171211a8b7a996e0e4df2d317961ad"
+        }
+      }
+    ],
+    "unverified_invocation": "https://github.com/bblanchon/pdfium-binaries/actions/runs/31408153081/attempts/2",
+    "scope": "Attempted verification with independently selected workflow/OIDC identity. Failed verification does not authenticate statement contents or distributor revision. Upstream PDFium/Chromium/compiler/header resolved inputs are not supplied by this predicate and remain unverified."
+  },
+  "verification_tool": {
+    "name": "sigstore",
+    "version": "4.6.0",
+    "prior_install_artifact_hashes": "native attestation evidence from previous review; no tool upgrade performed",
+    "failure": "Checkpoint signature not found for log ID c0d23d6ad406973f9559f3ba2d1ca01f84147d8ffc5b8445c224f98b9591801d",
+    "verification_bypassed": false,
+    "negative_controls": "Not executed: valid-bundle verification failed first"
+  },
+  "raw_evidence_sha256": {
+    "vendor-gap-review.json": "afc725dd9f20754f2b88183b5ad1a413d8bbf839d685dab544581ea6e86f8089",
+    "external-followup.json": "cc4ae89e2e90c6b81b8803c3bebb5ac4fbcb70d1fd795a944d111fc4ab8951c7",
+    "native-elf-inspection.json": "442d11d2960585c18fad6f68258dbc97e0dd63890499e3a5a4047954202fd202",
+    "pdfium-release-binding.json": "e7e2eaaa24ce9b28e78911250dc45e8fc4ed22024d424825534fa01e1d042021",
+    "pdfium-attestation-verification.json": "0b4cfb61c7168cd11dee9b690bc5f7823ad7f36887a3fe3dd56d9540cd25b69e",
+    "pebble-inspection.json": "b927a7d2b11bba2076cb1cfd8baf75ca86c2c5bd1bc2d32c2bef563419bd1b8f"
+  },
+  "verification_script_sha256": {
+    "finalize_review.py": "044f5d987588e9f476f2851ec674565c1a4a9498f852d2b0fda216105052068c",
+    "follow_up_external_evidence.py": "070e3c2c01557963a653b242a2b4464d106604c4afc32961ceee80c92bf3b1e7",
+    "inspect_baseline.py": "63a2db4d2ba743ee1ee61dc2274e9fefa22c9bc7a2ba1a25a5709a3c7207cbf1",
+    "inspect_bundles.py": "52ee6230ceff96d3919280e9893d7302bb6ad7b0524deb312ece2e86cb256d09",
+    "inspect_embedded_go.py": "6f42a9b384d555789183ef26b693e11c3f2b01c9d0918d60588c3ac918e3307a",
+    "inspect_native_wheels.py": "65bf59c2e30fe94373cd492f59d1c01775abe8ae39b8d613e91cac613e3a6401",
+    "inspect_pdfium_release.py": "df0b54acb7443810ffdca0439259b79cd9648a0d609dd469426775d2c0bb9689",
+    "inspect_pebble_runtime.py": "d0e92cfaa4bcf118ad33e58611745046add8c4fb83d7d568bbf73e9a1a8163dc",
+    "plan_review.py": "cd54ac0293aad37ec13f9cf9e871d90d6a06fc5f718473909aa5e5e53c8cf61e",
+    "review_vendor_gaps.py": "87fdd9348c79035dea2f7ca32e05d112372667eb750b603722769e3f7e8ae109",
+    "verify_pdfium_attestation.py": "bf7d7d744fdafe7e812693e254fc0d14ca460f3e3ef866c7948d9205264083fe"
+  },
+  "verification_failures_and_skips": [
+    "New ELF helper initially had a syntax error; corrected before any binary inspection, then all40 hashes/ELF reads completed",
+    "SBOM diagnostic initially used Windows default text decoding; corrected to explicit UTF-8 and rerun successfully",
+    "Initial vendor helper had seven ReadTimeouts; bounded retry recovered six; remaining page read through primary-source browser",
+    "Sigstore valid-bundle verification failed; artifact identity and cryptographic provenance remain distinct; no negative controls or relaxed trust checks run",
+    "No app/image source changed, so application CI and full regression suites were not rerun"
+  ],
+  "portal": {
+    "url": "http://127.0.0.1:8003",
+    "http_status": 200,
+    "restart_or_setup_sent_this_followup": false
+  },
+  "decision": "HOLD. No new vulnerability closure or risk acceptance. Investigate supported attestation verifier/checkpoint compatibility without weakening trust; establish native header/build inputs; assess unused Pebble removal as a separately tested candidate change. Existing Linux231 open Medium and default53 open High retain original scopes; Windows raw315 rows retained."
+}
