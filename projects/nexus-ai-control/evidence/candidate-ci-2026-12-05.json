@@ -1,0 +1,1428 @@
+{
+  "review_date": "2026-12-05",
+  "reviewed_source": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+  "previous_tested_source": "e47b14b70af517d2ae6eedee01d981b9f3cc094c",
+  "pr": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116",
+  "base_pr": 115,
+  "base_source": "c0dd93040204119af3904840230f1e43068b8dd3",
+  "merged": false,
+  "ci": {
+    "id": 47483071354,
+    "name": "NEXUS checks",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354",
+    "head_sha": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+    "created_at": "2026-12-05T05:17:36Z",
+    "updated_at": "2026-12-05T05:40:29Z",
+    "tree": "e59d591ac6c5faa36ecd469f3153721a3fc7c5c4",
+    "scope": "Release PR verification",
+    "jobs": [
+      {
+        "id": 145558301492,
+        "name": "backend (3.14)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:38Z",
+        "completed_at": "2026-12-05T05:32:47Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301492"
+      },
+      {
+        "id": 145558301619,
+        "name": "frontend (24)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:38Z",
+        "completed_at": "2026-12-05T05:17:55Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301619"
+      },
+      {
+        "id": 145558301645,
+        "name": "postgresql",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:38Z",
+        "completed_at": "2026-12-05T05:40:28Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301645"
+      },
+      {
+        "id": 145558301655,
+        "name": "backend (3.12)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:38Z",
+        "completed_at": "2026-12-05T05:36:49Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301655"
+      },
+      {
+        "id": 145558301668,
+        "name": "browser",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:38Z",
+        "completed_at": "2026-12-05T05:18:21Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301668"
+      },
+      {
+        "id": 145558301676,
+        "name": "candidate-image",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:38Z",
+        "completed_at": "2026-12-05T05:19:45Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301676"
+      },
+      {
+        "id": 145558301705,
+        "name": "windows-local",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:42Z",
+        "completed_at": "2026-12-05T05:18:31Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301705"
+      },
+      {
+        "id": 145558301715,
+        "name": "pilot-compose",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:47Z",
+        "completed_at": "2026-12-05T05:17:52Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301715"
+      },
+      {
+        "id": 145558301723,
+        "name": "pilot-image",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:38Z",
+        "completed_at": "2026-12-05T05:19:42Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301723"
+      },
+      {
+        "id": 145558301806,
+        "name": "frontend (22)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:56Z",
+        "completed_at": "2026-12-05T05:18:23Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301806"
+      },
+      {
+        "id": 145558301809,
+        "name": "opa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-05T05:17:53Z",
+        "completed_at": "2026-12-05T05:17:59Z",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/job/145558301809"
+      }
+    ]
+  },
+  "test_merge_source": "60f2c9fcdd8d91aa2f040026fc586ca9201d83ce",
+  "head_and_merge_tree": "e59d591ac6c5faa36ecd469f3153721a3fc7c5c4",
+  "ci_artifacts": [
+    {
+      "id": 15918590143,
+      "name": "postgresql-tests",
+      "digest": "sha256:bad51db5f9232ddbea23ed0813426d5fb6aeb548b295e3aff7ba64cc8c623cfc",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/artifacts/15918590143",
+      "expired": false
+    },
+    {
+      "id": 15918285170,
+      "name": "backend-tests-3.12",
+      "digest": "sha256:22a6869370fb921e635f02459221cf7897e458da3f9907a73ef8153fe3c40a3a",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/artifacts/15918285170",
+      "expired": false
+    },
+    {
+      "id": 15917515912,
+      "name": "candidate-image-evidence",
+      "digest": "sha256:609829bd0b048967bc0b873a4ca936ade0f87b3a6bab55292d2070256a32dc4c",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/artifacts/15917515912",
+      "expired": false
+    },
+    {
+      "id": 15917047688,
+      "name": "browser-tests",
+      "digest": "sha256:e9d378e4f7572711fa057d1a3c334ec72345c4e7e48dc56e297fd281e3164790",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/artifacts/15917047688",
+      "expired": false
+    },
+    {
+      "id": 15916977722,
+      "name": "pilot-image-evidence",
+      "digest": "sha256:5ecec9f3b9414f44e60927317c9c04cecc597764d136d2d3627788fcd24e3089",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/artifacts/15916977722",
+      "expired": false
+    },
+    {
+      "id": 15916844676,
+      "name": "backend-tests-3.14",
+      "digest": "sha256:437aaf795bd1917c4f2eafa17877494f9ec8426772447d84778eabbbca1f8012",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/artifacts/15916844676",
+      "expired": false
+    },
+    {
+      "id": 15916774211,
+      "name": "windows-local-tests",
+      "digest": "sha256:1f8b149d16c4f10da86872247df42437389c3ffcab7c0292c05209ae5b82d691",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47483071354/artifacts/15916774211",
+      "expired": false
+    }
+  ],
+  "hosted_candidate": {
+    "build": {
+      "name": "candidate-build-evidence.json",
+      "source_revision": "60f2c9fcdd8d91aa2f040026fc586ca9201d83ce",
+      "local_image_id": "sha256:e27d2dc9923b382c0bfa67ee24ef4925bb36b7e297c1bee77f3074f3f2aefcae",
+      "scan_policy": "Fail on Critical; retain all other findings without organizational acceptance.",
+      "packages": 143,
+      "matches_by_severity": {
+        "Low": 6,
+        "Medium": 237
+      },
+      "critical_gate_passed": true,
+      "sbom_sha256": "550e18eb5b2d7b02a60c08ec85a77d68bd13113b07ec5fd686574800e25cd071",
+      "scan_sha256": "5465fff2a1a8f6e1c4f7a0002ad2fca51cfe997b1a20e58b78d883db858ea64b",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+        "built": "2026-12-04T06:21:49Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "source_tree": "e59d591ac6c5faa36ecd469f3153721a3fc7c5c4",
+      "candidate_dockerfile_sha256": "7dc15c3cc7f481358b0549fadf23d8ad3e69255d834fe6fde7fddd087b6807f2",
+      "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+      "source_archive_sha256": "7c028c7003b53e4c3763ea7b8329462d0452c95700a34f281bfbf66213a84041",
+      "verifier_sha256": "88e46180cb56ec4812c3237ae811c8b90b52efddadd471e63661ab0f54483dff",
+      "passed": true,
+      "stages": {
+        "build": true,
+        "governed_api": true,
+        "runtime_native_recovery": true,
+        "inventory_and_scan": true
+      },
+      "failure": null,
+      "owned_container_cleanup_verified": true,
+      "owned_image_tag_cleanup_verified": true,
+      "elapsed_seconds": 117.895,
+      "platform": "linux/amd64",
+      "adoption": "HOLD",
+      "scope": "Experimental image verification; no merge, adoption, deployment or risk acceptance.",
+      "inventory_identity": {
+        "imageID": "sha256:c53f8bda29ab6253ac473e3bbed017600c97e92697830cd7bed7d2cae2e1cecb",
+        "manifestDigest": "sha256:b77f057a1d0dcadd70a0761c5301294a171be78195ab9575b7327cae7c601886",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:e27d2dc9923b382c0bfa67ee24ef4925bb36b7e297c1bee77f3074f3f2aefcae"
+        ]
+      },
+      "suppression_inputs": false
+    },
+    "runtime_assertions": {
+      "name": "runtime-native-recovery.json",
+      "passed": true,
+      "checks": [
+        {
+          "name": "requirements_source_hash",
+          "passed": true
+        },
+        {
+          "name": "pip_module_absent",
+          "passed": true
+        },
+        {
+          "name": "pip_distribution_absent",
+          "passed": true
+        },
+        {
+          "name": "setuptools_module_absent",
+          "passed": true
+        },
+        {
+          "name": "setuptools_distribution_absent",
+          "passed": true
+        },
+        {
+          "name": "pip_executables_absent",
+          "passed": true
+        },
+        {
+          "name": "python3-venv_not_installed",
+          "passed": true
+        },
+        {
+          "name": "python3.14-venv_not_installed",
+          "passed": true
+        },
+        {
+          "name": "python3-pip-whl_not_installed",
+          "passed": true
+        },
+        {
+          "name": "python3-setuptools-whl_not_installed",
+          "passed": true
+        },
+        {
+          "name": "venv_interpreter_active",
+          "passed": true
+        },
+        {
+          "name": "direct_application_pins_match",
+          "passed": true
+        },
+        {
+          "name": "nonroot_uid",
+          "passed": true
+        },
+        {
+          "name": "no_packaged_bootstrap_wheels",
+          "passed": true
+        },
+        {
+          "name": "node_test_tool_absent",
+          "passed": true
+        },
+        {
+          "name": "numpy_native_linear_algebra",
+          "passed": true
+        },
+        {
+          "name": "pdfium_and_pillow_render",
+          "passed": true
+        },
+        {
+          "name": "cryptography_authenticated_roundtrip",
+          "passed": true
+        },
+        {
+          "name": "existing_encrypted_recovery_drill",
+          "passed": true
+        }
+      ],
+      "application_versions": {
+        "fastapi": "0.141.1",
+        "uvicorn": "0.52.1",
+        "pydantic": "2.13.4",
+        "SQLAlchemy": "2.0.57",
+        "httpx": "0.28.1",
+        "PyJWT": "2.15.0",
+        "psycopg": "3.3.9",
+        "pypdfium2": "5.13.0",
+        "Pillow": "13.0.0",
+        "numpy": "2.3.5"
+      },
+      "python": "3.14.4",
+      "openssl": "OpenSSL 3.5.5 27 Jan 2026",
+      "sqlite": "3.46.1",
+      "scope": "Actual minimal candidate image modules/libraries, synthetic native operations and encrypted SQLite recovery/API only. No customer records, external provider or production acceptance.",
+      "recovery": {
+        "passed": true,
+        "steps": [
+          {
+            "id": "source_runtime_is_disposable_and_synthetic",
+            "passed": true
+          },
+          {
+            "id": "source_login_and_marker_saved",
+            "passed": true
+          },
+          {
+            "id": "second_workspace_has_its_own_owner_and_marker",
+            "passed": true
+          },
+          {
+            "id": "source_synthetic_receipt_saved",
+            "passed": true
+          },
+          {
+            "id": "source_has_four_disposable_accounts",
+            "passed": true
+          },
+          {
+            "id": "quiesced_encrypted_fixture_created",
+            "passed": true
+          },
+          {
+            "id": "wrong_key_creates_no_recovery_directory",
+            "passed": true
+          },
+          {
+            "id": "existing_source_directory_rejected",
+            "passed": true
+          },
+          {
+            "id": "authenticated_copy_never_activates_application",
+            "passed": true
+          },
+          {
+            "id": "all_control_records_recovered",
+            "passed": true
+          },
+          {
+            "id": "all_business_records_recovered",
+            "passed": true
+          },
+          {
+            "id": "inspection_plaintext_temporaries_removed",
+            "passed": true
+          },
+          {
+            "id": "recovered_runtime_remains_synthetic",
+            "passed": true
+          },
+          {
+            "id": "recovered_schema_ready_without_migration",
+            "passed": true
+          },
+          {
+            "id": "anonymous_recovered_access_blocked",
+            "passed": true
+          },
+          {
+            "id": "copied_session_preserves_owner_and_staging_context",
+            "passed": true
+          },
+          {
+            "id": "copied_session_can_be_revoked",
+            "passed": true
+          },
+          {
+            "id": "revoked_copied_session_cannot_authenticate",
+            "passed": true
+          },
+          {
+            "id": "recovered_credentials_allow_fresh_login",
+            "passed": true
+          },
+          {
+            "id": "live_inference_disabled",
+            "passed": true
+          },
+          {
+            "id": "recovered_marker_is_readable",
+            "passed": true
+          },
+          {
+            "id": "recovered_write_requires_csrf",
+            "passed": true
+          },
+          {
+            "id": "recovered_local_prompt_preview_works",
+            "passed": true
+          },
+          {
+            "id": "recovered_auditor_can_read",
+            "passed": true
+          },
+          {
+            "id": "recovered_auditor_cannot_write",
+            "passed": true
+          },
+          {
+            "id": "new_records_can_be_written_to_recovered_copy",
+            "passed": true
+          },
+          {
+            "id": "recovered_revision_can_advance",
+            "passed": true
+          },
+          {
+            "id": "stale_recovered_revision_rejected",
+            "passed": true
+          },
+          {
+            "id": "recovered_original_revision_retained",
+            "passed": true
+          },
+          {
+            "id": "second_owner_restores_only_its_workspace_context",
+            "passed": true
+          },
+          {
+            "id": "second_workspace_lists_only_its_recovered_marker",
+            "passed": true
+          },
+          {
+            "id": "cross_workspace_history_is_hidden",
+            "passed": true
+          },
+          {
+            "id": "cross_workspace_edit_is_blocked",
+            "passed": true
+          },
+          {
+            "id": "cross_workspace_run_is_blocked",
+            "passed": true
+          },
+          {
+            "id": "second_owner_can_write_only_its_recovered_workspace",
+            "passed": true
+          },
+          {
+            "id": "primary_workspace_remains_isolated_after_other_owner_writes",
+            "passed": true
+          },
+          {
+            "id": "synthetic_receipt_preserved_without_redispatch",
+            "passed": true
+          },
+          {
+            "id": "source_records_and_sessions_unchanged",
+            "passed": true
+          },
+          {
+            "id": "encrypted_input_unchanged",
+            "passed": true
+          }
+        ],
+        "boundary": "Disposable synthetic encrypted SQLite recovery and in-process API exercise only. No active application database was restored or overwritten. No customer system or model provider was contacted. This is not deployment cutover, PostgreSQL recovery, measured RPO/RTO, authenticated drill evidence or production readiness."
+      }
+    },
+    "governed_api": {
+      "name": "governed-image-acceptance.json",
+      "passed": true,
+      "checks": [
+        {
+          "name": "nonroot_uid",
+          "passed": true
+        },
+        {
+          "name": "schema12_ready",
+          "passed": true
+        },
+        {
+          "name": "built_portal",
+          "passed": true
+        },
+        {
+          "name": "anonymous_denied",
+          "passed": true
+        },
+        {
+          "name": "password_session_login",
+          "passed": true
+        },
+        {
+          "name": "approval_required",
+          "passed": true
+        },
+        {
+          "name": "self_approval_denied",
+          "passed": true
+        },
+        {
+          "name": "independent_reviewer_login",
+          "passed": true
+        },
+        {
+          "name": "independent_approval",
+          "passed": true
+        },
+        {
+          "name": "approved_dispatch",
+          "passed": true
+        },
+        {
+          "name": "approved_result_verified",
+          "passed": true
+        },
+        {
+          "name": "dispatch_and_result_audited",
+          "passed": true
+        },
+        {
+          "name": "one_synthetic_effect",
+          "passed": true
+        },
+        {
+          "name": "uncertain_submission",
+          "passed": true
+        },
+        {
+          "name": "timeout_after_effect_unknown",
+          "passed": true
+        },
+        {
+          "name": "restart_ready",
+          "passed": true
+        },
+        {
+          "name": "restart_credentials_usable",
+          "passed": true
+        },
+        {
+          "name": "restart_does_not_replay",
+          "passed": true
+        },
+        {
+          "name": "auditor_cannot_reconcile",
+          "passed": true
+        },
+        {
+          "name": "reconciliation_verified",
+          "passed": true
+        },
+        {
+          "name": "reconciliation_no_new_effect",
+          "passed": true
+        }
+      ],
+      "python": "3.14.4",
+      "openssl": "OpenSSL 3.5.5 27 Jan 2026",
+      "sqlite": "3.46.1",
+      "scope": "Constrained image, disposable SQLite and synthetic purchases; in-process normal API, real image runtime libraries; not customer/TLS deployment acceptance.",
+      "image_id": "sha256:e27d2dc9923b382c0bfa67ee24ef4925bb36b7e297c1bee77f3074f3f2aefcae",
+      "probe_sha256": "c1f1671bcebc227e2075f0b000fb2a2a16f4df7f620d951e4b82182f04cb2219",
+      "owned_container_cleanup_verified": true
+    }
+  },
+  "default_image": {
+    "name": "build-evidence.json",
+    "source_revision": "60f2c9fcdd8d91aa2f040026fc586ca9201d83ce",
+    "local_image_id": "sha256:b47b456be50e31b472ddfbcec9716a2366b518e627a7342fcc29a934e686705d",
+    "smoke_test": "passed",
+    "scan_policy": "fail on Critical; report High and below without risk acceptance",
+    "packages": 123,
+    "matches_by_severity": {
+      "High": 82,
+      "Low": 13,
+      "Medium": 83,
+      "Negligible": 55,
+      "Unknown": 4
+    },
+    "critical_gate_passed": true,
+    "sbom_sha256": "1b5e9a9a1b6a3d03e19238f2d7469fe8ad9f3ed121f7500c4f2fc6fca75e2064",
+    "scan_sha256": "020d517f68fcaa051782878b24d832f7959ab0648159f32623348fa8747dcd58",
+    "inventory_tool": {
+      "name": "syft",
+      "version": "1.57.2"
+    },
+    "scanner": {
+      "name": "grype",
+      "version": "0.122.1"
+    },
+    "scanner_database": {
+      "schemaVersion": "v6.1.10",
+      "built": "2026-12-04T06:21:49Z",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+      "valid": true
+    },
+    "image_inventory_identity": {
+      "imageID": "sha256:e91c07a8a94fabee388783c0a3f199708bcd9978b5cac6bcf6437949a5a8b455",
+      "manifestDigest": "sha256:56fecbe3a5b690727e7265c923667d6a3d28ac4817604ae7f6b426f7e5c85340",
+      "repoDigests": [
+        "nexus-pilot-smoke@sha256:b47b456be50e31b472ddfbcec9716a2366b518e627a7342fcc29a934e686705d"
+      ]
+    }
+  },
+  "junit": [
+    {
+      "artifact": "postgresql-tests",
+      "name": "postgresql-ci-results.xml",
+      "counts": {
+        "tests": 2595,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 16,
+        "passed": 2579
+      },
+      "elapsed_seconds": 1314.827,
+      "skips": [
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+          "reason": "SQLite table rebuild contract."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+          "reason": "SQLite custom layout preflight."
+        },
+        {
+          "test": "tests.test_request_key_migration::test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+          "reason": "SQLite explicit custom index verification."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "failing_tests": []
+    },
+    {
+      "artifact": "postgresql-tests",
+      "name": "postgresql-recovery-ci-results.xml",
+      "counts": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 24
+      },
+      "elapsed_seconds": 2.366,
+      "skips": [],
+      "failing_tests": []
+    },
+    {
+      "artifact": "backend-tests-3.12",
+      "name": "test-results.xml",
+      "counts": {
+        "tests": 2619,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2598
+      },
+      "elapsed_seconds": 1125.303,
+      "skips": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "failing_tests": []
+    },
+    {
+      "artifact": "browser-tests",
+      "name": "browser-results.xml",
+      "counts": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "elapsed_seconds": 4.012,
+      "skips": [],
+      "failing_tests": []
+    },
+    {
+      "artifact": "backend-tests-3.14",
+      "name": "test-results.xml",
+      "counts": {
+        "tests": 2619,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 21,
+        "passed": 2598
+      },
+      "elapsed_seconds": 882.695,
+      "skips": [
+        {
+          "test": "tests.test_ci_postgresql_recovery::test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "test": "tests.test_ingestion::test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_keycloak_integration::test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_opa_integration::test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_postgresql_concurrency::test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "test": "tests.test_windows_local_shutdown::test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "failing_tests": []
+    },
+    {
+      "artifact": "windows-local-tests",
+      "name": "windows-local-results.xml",
+      "counts": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "passed": 7
+      },
+      "elapsed_seconds": 12.439,
+      "skips": [
+        {
+          "test": "tests.test_local_runtime::test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ],
+      "failing_tests": []
+    }
+  ],
+  "frontend": {
+    "source": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+    "run": 47483071354,
+    "jobs": [
+      {
+        "node": "22.23.5",
+        "tests": 206,
+        "passed": 206,
+        "failures": 0,
+        "build": "passed"
+      },
+      {
+        "node": "24.22.3",
+        "tests": 206,
+        "passed": 206,
+        "failures": 0,
+        "build": "passed"
+      }
+    ],
+    "scope": "Observed current hosted job logs; matrix repeats are not unique coverage."
+  },
+  "local_gate_unit_checks": {
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "local_windows": {
+    "overall_gate_passed": false,
+    "final_controller_receipt_available": false,
+    "original_gate_exit_code": null,
+    "runtime_assertions": {
+      "passed": true,
+      "checks": 19
+    },
+    "governed_api_assertions": {
+      "passed": true,
+      "checks": 21
+    },
+    "encrypted_recovery_checks": {
+      "passed": true,
+      "checks": 39
+    },
+    "scanner_failure": "Grype0.122.1 database activation/migration failed with disk I/O error266; no valid local scan produced. Available disk space observed17.83GiB, not full. Root cause unverified.",
+    "cleanup": {
+      "source_revision": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+      "image": "sha256:5d6781adb792067a989c9589532716fb847a7c3fa4a92ea3076f662960bb2375",
+      "owned_container_removed": true,
+      "owned_image_tag_removed": true,
+      "original_container_exit": 0,
+      "recovery_unix": 1796448418.9485016,
+      "original_gate_passed": false,
+      "boundary": "Separately recovered cleanup of the stopped ownership-verified local probe after Windows Grype database activation failure and unavailable final controller receipt. Existing-account workspace untouched."
+    },
+    "scope": "Local actual-image runtime scopes succeeded; Windows scanner and unavailable final receipt prevent a local whole-gate pass. Hosted Linux candidate result is separate."
+  },
+  "candidate_finding_binding": {
+    "review_date": "2026-12-05",
+    "source_revision": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+    "hosted_run": 47483071354,
+    "previous_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+    "current_scan_matches": 243,
+    "previous_scan_matches": 243,
+    "raw_advisory_severity_package_type_version_rows_identical": true,
+    "candidate_medium_open": 231,
+    "installed_vendor_fixed_scanner_disagreements": 6,
+    "boundary": "Finding identity binding only; independent image IDs and current runtime probes remain recorded. No renewed vendor policy acceptance or native build-provenance proof."
+  },
+  "default_finding_binding": {
+    "source": "81d7dbb60a0837a578181edd263c9d3a4cabfa66",
+    "hosted_run": 47483071354,
+    "critical_high_rows": 82,
+    "all_prior82_high_identities_match": true,
+    "prior_source": "c0dd93040204119af3904840230f1e43068b8dd3",
+    "prior_disposition_counts": {
+      "vendor_fix_installed_scanner_disagreement": 27,
+      "active_native_library_risk_open": 9,
+      "runtime_precondition_dependent_open": 44,
+      "affected_component_absent": 2
+    },
+    "boundary": "Identity comparison only. Prior native applicability/precondition observations remain historical; no risk waiver or new runtime exploitability proof."
+  },
+  "native_artifact_provenance": {
+    "retained_image": "sha256:e533a0a6a7989379fddd6dde699761944661c426273cf029a832154b3ee3615c",
+    "fresh_measurement_sha256": "872c53240e730e8f934dc17d06f53c5a716a449635cf225815551875956babcf",
+    "fresh_measurement_container_cleanup": true,
+    "native_files_compared": 40,
+    "files_matching_attestation_verified_wheels": 24,
+    "files_matching_index_hash_only_wheel": 16,
+    "tool": {
+      "name": "pypi-attestations",
+      "version": "0.0.32",
+      "install_artifact_hashes_recorded": true
+    },
+    "packages": [
+      {
+        "package": "numpy",
+        "version": "2.3.5",
+        "wheel_filename": "numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+        "native_files_compared": 22,
+        "all_native_hashes_match": true,
+        "provenance_http_status": 200,
+        "cryptographically_verified": true,
+        "repository_policy_basis": "https://numpy.org/doc/stable/dev/releasing.html",
+        "publisher_source_distinction": "Expected release publisher reviewed from official NumPy release documentation, separately from numpy/numpy source. Not selected merely to match the unverified attestation.",
+        "expected_publishing_repository": "https://github.com/numpy/numpy-release",
+        "exit_code": 0,
+        "elapsed_seconds": 2.555,
+        "verification_log_sha256": "5b74d8e2d2038fd202a92b47760391d72228694a5116778872d6eea6fb832bbc",
+        "wheel_url": "https://files.pythonhosted.org/packages/c8/f6/07ec185b90ec9d7217a00eeeed7383b73d7e709dae2a9a021b051542a708/numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "metadata_url": "https://pypi.org/pypi/numpy/2.3.5/json",
+        "provenance_url": "https://pypi.org/integrity/numpy/2.3.5/numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl/provenance",
+        "binary_hashes": [
+          {
+            "relative_path": "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+            "size": 2833617,
+            "sha256": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+            "size": 250985,
+            "sha256": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "size": 25034001,
+            "sha256": "ee2039cf13a45e1e89f04d0cea9585657d93ffaa425594e1935161013fdf4e12",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+            "size": 141784,
+            "sha256": "3feea367b8255d95f15f7fba53b744dcc460dd97a898ca698dc9bffe94fa7db4",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+            "size": 10800697,
+            "sha256": "61052ef771d926665ca135b1840662516f058d5c98843aa429ef2abdd7f46a04",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+            "size": 16800,
+            "sha256": "559782780e07a8c30b803bf13c970639def8dd4a142dd73ce606a10c4ebeb285",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+            "size": 59592,
+            "sha256": "4954272da8a4eca78ee8dd28ed0cc6d8f0f99a2e9ccb1194a038c01a5f2ff31a",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+            "size": 2882368,
+            "sha256": "1d7c394a8123928d832361e18cfaf2a515cdbbfbf107a921c495102e49c286b9",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+            "size": 16928,
+            "sha256": "35444b4cc677b34b99099db3859581930cf6f90a75d4471685aa4a500702166b",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+            "size": 50304,
+            "sha256": "f79260e2f5d3461deb0be77d9a8b5e5d519e854d27dd6a31c3714755c3e5d46d",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+            "size": 539072,
+            "sha256": "91b9d342ade664c164039a20700fb062299e55ed7359185534580fe9c88daedb",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+            "size": 231833,
+            "sha256": "ce9f59d6d4adf07b7ad262400d87484af53a3c3bafbfcca10c25327cbc75f5e9",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+            "size": 29985,
+            "sha256": "12c8585b6342c78d06cfbafd58e6f7f2dbea4cef2fa4da6822b193464287aa20",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+            "size": 311864,
+            "sha256": "bbcdcd9e4d0f6ee9f1e838a188e60db65ff0c7b59850a52e263f8f4329c3a0c8",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+            "size": 241304,
+            "sha256": "15f6b44633cb382139e5471bffa67d8bc32401ed7bacd3d7c56de01d3f2691ab",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+            "size": 813416,
+            "sha256": "e0be61876f9a32008477174de2fef9e559bb14d4a76f9639fd11c45edee1c23f",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+            "size": 130336,
+            "sha256": "53d2ea7472112313cf3e12542eeeaeffa859f1ba010ae302341052e7571f594c",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+            "size": 141312,
+            "sha256": "f1a2cbe33d6cf51cc266436801ce006e63656877f8cba7bf710178a9611a4a34",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+            "size": 117920,
+            "sha256": "425ab97eeb9c98b7872288bf269d7969634661a7fc74263e171e71d959003a3a",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+            "size": 87408,
+            "sha256": "a932a1a983901972ebd15a16e5939959279768823dc32dee40b249294df2daa8",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+            "size": 222000,
+            "sha256": "cd3a8d37c8213c57c1db81429cd12d34558789667d89188836b4d16ce8b5b497",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+            "size": 623680,
+            "sha256": "0aced4f75a7d2209d0813f927bc160c2584650540493cd0b58b529dd4b19d7b1",
+            "matches_installed_record": true
+          }
+        ]
+      },
+      {
+        "package": "pypdfium2",
+        "version": "5.13.0",
+        "wheel_filename": "pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "wheel_sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8",
+        "native_files_compared": 1,
+        "all_native_hashes_match": true,
+        "provenance_http_status": 200,
+        "cryptographically_verified": true,
+        "expected_publishing_repository": "https://github.com/pypdfium2-team/pypdfium2",
+        "exit_code": 0,
+        "elapsed_seconds": 1.535,
+        "verification_log_sha256": "77f82d961303b0817912f6393d2f8c884238920c2790250cdb9d2c95a618f47c",
+        "wheel_url": "https://files.pythonhosted.org/packages/d3/7c/74a2fb48e5b0d2402d9ca64b39074c722d67e9a8a2c58449a843a8c2329a/pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "metadata_url": "https://pypi.org/pypi/pypdfium2/5.13.0/json",
+        "provenance_url": "https://pypi.org/integrity/pypdfium2/5.13.0/pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl/provenance",
+        "binary_hashes": [
+          {
+            "relative_path": "pypdfium2_raw/libpdfium.so",
+            "size": 7669256,
+            "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d",
+            "matches_installed_record": true
+          }
+        ]
+      },
+      {
+        "package": "cryptography",
+        "version": "51.0.1",
+        "wheel_filename": "cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+        "wheel_sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54",
+        "native_files_compared": 1,
+        "all_native_hashes_match": true,
+        "provenance_http_status": 200,
+        "cryptographically_verified": true,
+        "expected_publishing_repository": "https://github.com/pyca/cryptography",
+        "exit_code": 0,
+        "elapsed_seconds": 1.837,
+        "verification_log_sha256": "ae1d458f66959fdf375b928c081504c25fb27326a22bc9741f4de90d2c67cee3",
+        "wheel_url": "https://files.pythonhosted.org/packages/fa/c2/26ca25185c0c1c42b6fbb1ec514c6fdf139be1d791c9071fd36d88987503/cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+        "metadata_url": "https://pypi.org/pypi/cryptography/51.0.1/json",
+        "provenance_url": "https://pypi.org/integrity/cryptography/51.0.1/cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl/provenance",
+        "binary_hashes": [
+          {
+            "relative_path": "cryptography/hazmat/bindings/_rust.abi3.so",
+            "size": 14884664,
+            "sha256": "a4293d463889c7d16c69908e36d32a3ee2c983cfe76eb24ff207bdf9a1a3d424",
+            "matches_installed_record": true
+          }
+        ]
+      },
+      {
+        "package": "psycopg-binary",
+        "version": "3.3.9",
+        "wheel_filename": "psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+        "native_files_compared": 16,
+        "all_native_hashes_match": true,
+        "provenance_http_status": 404,
+        "cryptographically_verified": false,
+        "expected_publishing_repository": "https://github.com/psycopg/psycopg",
+        "limitation": "No provenance object returned for this exact wheel; publisher signature not verified.",
+        "wheel_url": "https://files.pythonhosted.org/packages/2a/d5/ba4839c38d9d35daa815cb18dfe462582f783ba83b9d932692bb903fba01/psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "metadata_url": "https://pypi.org/pypi/psycopg-binary/3.3.9/json",
+        "provenance_url": "https://pypi.org/integrity/psycopg-binary/3.3.9/psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance",
+        "binary_hashes": [
+          {
+            "relative_path": "psycopg_binary.libs/libcom_err-2abe824b.so.2.1",
+            "size": 17497,
+            "sha256": "5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libcom_err-55c5739a.so.3.0",
+            "size": 25257,
+            "sha256": "c4455194ec84307401ae1dc0049e53703d383c1f1094e613e4a54b19f90094e3",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libcrypt-bc2db45e.so.1",
+            "size": 221657,
+            "sha256": "e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libcrypto-3a0647ea.so.3",
+            "size": 5863273,
+            "sha256": "e1a48391f48cb5f8392140b43ef9f2fa52f58321f8eadd8a83dc20f7fe398b9e",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libgssapi_krb5-923083ce.so.2.2",
+            "size": 329425,
+            "sha256": "7355c441d02abe41d34959c6f51caa5fac17014799935673ad3cb987b03226e4",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libk5crypto-459efceb.so.3.1",
+            "size": 178817,
+            "sha256": "f4901987c99506969fb156c455d3774fad5aad7bff950fd572dfab8a59a901a6",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libkeyutils-dfe70bd6.so.1.5",
+            "size": 17913,
+            "sha256": "c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libkrb5-f18b4d11.so.3.3",
+            "size": 821993,
+            "sha256": "066e6f8c94967fa3f91f0c723834bde429a18a387e8ec791d34ac56c05bf975b",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libkrb5support-93fbab13.so.0.1",
+            "size": 55905,
+            "sha256": "3404c3db9216ffbbe10f13e5b65b122e1ac6744082c639891f69f0ef28711a2f",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/liblber-7b3e3cc5.so.2.0.200",
+            "size": 56881,
+            "sha256": "42e1b323980f325b3fc45b888d026a8fd8cb669997b54885f863f50e48f8f6ef",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libldap-fb847fea.so.2.0.200",
+            "size": 402281,
+            "sha256": "841d1b8a667ab165835b08203fb10cf18904e161d5c3a8b1e4b2c623b04ad505",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libpq-e9b5c9ac.so.5.18",
+            "size": 420153,
+            "sha256": "ee8ad7e6497816c693acc1a9691528e3600db2dc0f5f97634653ec5c025ac565",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libsasl2-84219a89.so.3.0.0",
+            "size": 142953,
+            "sha256": "a01821d4716316892f28751616ad586f679ec66bc18a775205e1a0fab579f00b",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary.libs/libssl-6a9b88ec.so.3",
+            "size": 1048985,
+            "sha256": "5b9d9f1923a0ffd4fd2666819846d61c5bad31f1bf3a16c65bf1fccf5aa37d17",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary/_psycopg.cpython-314-x86_64-linux-gnu.so",
+            "size": 825057,
+            "sha256": "46d47fe3e1a509caca98f8ff4e1d3f45f92b3872f5b4c9352fd6d0c06614cd00",
+            "matches_installed_record": true
+          },
+          {
+            "relative_path": "psycopg_binary/pq.cpython-314-x86_64-linux-gnu.so",
+            "size": 354009,
+            "sha256": "0ff188f70e7050e21e6eb4e4f1932473994c6314efb96f8a21645f9d0d80ed40",
+            "matches_installed_record": true
+          }
+        ]
+      }
+    ],
+    "predicate_types": [
+      {
+        "package": "numpy",
+        "predicateTypes": [
+          "https://docs.pypi.org/attestations/publish/v1"
+        ]
+      },
+      {
+        "package": "pypdfium2",
+        "predicateTypes": [
+          "https://docs.pypi.org/attestations/publish/v1"
+        ]
+      },
+      {
+        "package": "cryptography",
+        "predicateTypes": [
+          "https://docs.pypi.org/attestations/publish/v1"
+        ]
+      }
+    ],
+    "scope": "Fresh retained e533 image hashes, exact PyPI wheel digest/bytes and expected publisher verification. Not a measurement of current hosted candidate native files. Publish attestations are not compiler/header/build-input proof or vulnerability acceptance.",
+    "primary_guidance": [
+      "https://docs.pypi.org/attestations/consuming-attestations/",
+      "https://numpy.org/doc/stable/dev/releasing.html"
+    ]
+  },
+  "existing_workspace": {
+    "source": "c89707b7812c9d92ee3de93d2c2863921b1955bd",
+    "existing_ui_modifications_preserved": true,
+    "private_configuration_unchanged": true,
+    "portal": "http://127.0.0.1:8003",
+    "observed_health": {
+      "http_status": 200,
+      "schema": 11
+    },
+    "actual_account_upgrade_or_backup_performed": false,
+    "boundary": "Read-only fingerprints/health; no credential entry or database-row inspection. Normal existing-workspace activity is not a database-byte-identity promise."
+  },
+  "failures_and_recoveries": [
+    "Initial local gate unit run:4 passed/1 setup error due existing Windows pytest-temp ACL; all5 passed with a new workspace-owned fixture directory. No app code change.",
+    "Windows Grype DB activation failed; original final gate receipt unavailable after tool session ended. A separate ownership-bound cleanup removed the stopped test container/tag; no local scan pass inferred.",
+    "Initial parallel cryptography wheel inspection raised MemoryError. Retried only that artifact with disk-backed streaming; hash match and attestation verification then succeeded.",
+    "Attestation installation/help succeeded but receipt reader used Windows default code page and failed. UTF-8 recovery read the existing report; no reinstall/app dependency change."
+  ],
+  "skips_and_limits": [
+    "Exact hosted skip reasons retained in JUnit summaries/artifacts. OCR, real Keycloak, OPA HTTP/service/platform opt-ins are not passes.",
+    "Existing OPA and PostgreSQL/Windows jobs have separate scopes; they do not convert every skipped case to a pass.",
+    "New candidate gate uses actual minimal-image modules/libraries and TestClient API; not whole backend-suite execution or external HTTP/Compose recovery rehearsal.",
+    "Historical combined2593/21 source-test batches remain tied to e47 and their own test images; current hosted2598/21 is a different run.",
+    "Current candidate raw237 Medium/6 Low rows identical to earlier retained scan;231 Medium rows still open, six installed vendor-fix disagreements retained. No suppression or risk waiver.",
+    "Native/PBDS/GCC header/flag provenance and exact applicability remain unresolved. Psycopg wheel returned no attestation; no signature claim.",
+    "Actual existing accounts remain on c89707b/schema11. No workspace upgrade, actual-record backup, merge, cloud deployment, paid resource or NAWA agreement."
+  ],
+  "decision": {
+    "candidate_adoption": "HOLD",
+    "production_acceptance": false,
+    "organizational_risk_acceptance": false,
+    "testing_repository_archived": true,
+    "operations_design_drafts_published": false
+  }
+}
