@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 5 December 2026:** [Candidate daemon removal and recovered provenance verification](projects/nexus-ai-control/README.md) at `8036015`: all11 [CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47494953656), local image/recovered-HTTP checks passed, and the controlled scan removed one Go finding. Fresh PDFium checkpoint verification passes with negative controls; exact native headers remain unproven. Fresh hosted feed reports189 candidate Medium and55 default High rows, kept separate from local comparison. Adoption stays on hold; PR unmerged and existing portal unchanged.
+**NEXUS update — 7 December 2026:** [Current-image native evidence](projects/nexus-ai-control/README.md) at `40901ff`: all11 [CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47757439021). Local and hosted images independently supplied40 native-file hashes;11 focused tests passed, including five new rejection cases. Unsigned RECORD consistency, historical publisher checks and incomplete build materials remain separate. No findings closed; adoption HOLD and PR unmerged. Existing workspace preserved; local portal currently unreachable.
 
 ## Development projects
 

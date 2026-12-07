@@ -1,5 +1,39 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_NATIVE_MANIFEST_20261207_START -->
+## Measured native-file evidence from the current images — 7 December 2026
+
+Review head `40901ff7a168912a24eae11a5bf32b4e7b7430bb` in [draft PR116](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116), stacked on unmerged PR115 `c0dd930`. [Current CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47757439021) passed all11 jobs. CI test merge `1b327971a185bc3257342633100f57c6c7e6221a` and head share tree `71634a76f5d568b558a373eee36093b02501e878`. Earlier8036/81d/e47 records remain historical. No merge or deployment.
+
+**Implemented and verified: current-image native manifest.** Tracked `scripts/native_artifacts.py` is injected into the existing actual-image verifier. `runtime-native-recovery.json` now contains distribution version, environment-relative path, byte size, SHA256 and installed RECORD consistency for NumPy, PDFium, cryptography and psycopg-binary. Its collector source hash is `b773683252b87afc8439c8c1d8afd470d42a40f7a0e88c4806270837bf975091`. `scripts/verify_candidate_image.py` retains the manifest alongside the source/image-bound gate receipt. No application module, dependency pin, Dockerfile, CI workflow or deployed setting changed in this four-file follow-up.
+
+**Implemented and verified: evidence rejection checks.** Modified or missing files, paths outside the environment, missing SHA256 RECORD entries and empty native inventory fail verification. `backend/tests/test_native_artifact_evidence.py` adds one positive case and five fault cases; these and five existing gate-safety tests passed locally (11 total). RECORD is unsigned and can be replaced alongside a file. Passing consistency does not authenticate a publisher. These guards concern the selected Linux/amd64 wheel files, not every OS library, Windows DLL or architecture.
+
+**New direct measurements, separate image identities:** local image `sha256:a7a63c2379ab5d97289e0dd86161a82b63b056000f5de6ecbef8dbfc4c93c200` and hosted image `sha256:0bda264079b75cc1d91d0783ce8302b8debb105e9c1a8722174fb9e59f783ecd` each supplied40 measured native files. Both independently match the exact prior wheel hashes.24 files match wheels whose publisher attestations were verified5Dec;16 psycopg files retain prior index-hash-only scope. The upstream cryptographic checks are historical, not rerun7Dec. This closes the earlier measurement-transfer gap: hosted hashes now come from the actual current hosted image rather than an older retained image. It does not establish exact compiler/header provenance. The digest-verified hosted artifact links and complete measured hashes are in the receipt.
+
+| Current hosted check | Observed result |
+| --- | --- |
+| postgresql-tests / postgresql-ci-results.xml | 2585 passed, 16 skipped;0 failures/errors |
+| postgresql-tests / postgresql-recovery-ci-results.xml | 24 passed, 0 skipped;0 failures/errors |
+| backend-tests-3.14 / test-results.xml | 2604 passed, 21 skipped;0 failures/errors |
+| backend-tests-3.12 / test-results.xml | 2604 passed, 21 skipped;0 failures/errors |
+| windows-local-tests / windows-local-results.xml | 7 passed, 1 skipped;0 failures/errors |
+| browser-tests / browser-results.xml | 1 passed, 0 skipped;0 failures/errors |
+
+Local actual-image gate passed21 runtime/native assertions,21 governed API assertions and39 encrypted SQLite recovery checks, with owned container/image-tag cleanup. These overlap other checks and are not summed. Current supported-version frontend tests/builds passed in CI; actual Python/Node patch versions and exact skips are recorded from job logs and JUnit. Earlier source8036 external HTTP restore/restart24/55 remains historical and was not rerun for this verification-only change; the new image gate did rerun actual-image API and in-process recovery. No real identity/provider/customer or production acceptance is inferred from opt-in/platform/service skips.
+
+**Current scan evidence, no remediation claim:** hosted Syft1.57.2/Grype0.122.1 used database built6Dec, archive SHA256 `0a1374c49ff7d19ba620501b73b6316fcac293a89651ed2dd2bd01dcf15c7e3c`. Candidate189 Medium/6 Low and default55 High/75 Medium/13 Low/55 Negligible retain exactly the prior5Dec finding tuples and scanner fix metadata. All189 candidate Medium rows remain open:187 inherited open tuples and the two Expat rows. The controlled local Windows scan reused4Dec cache and remains305 Medium/9 Low; its314 finding rows are unchanged from8036. These images/catalogs/feed dates are separate. No suppression/VEX, severity edit, risk waiver or new vulnerability closure.
+
+**Partially verified build provenance:** read-only inspection of the exact previously authenticated PDFium tarball found VERSION153.0.7999.0 and packaged args.gn (SHA256962426b1d9d24084e2d61980b38f322cbfb47d92464c339fe443545cecee9f9c). Packaged declarations include release Linux/x64 and V8/XFA disabled. This binds the distributor's packaged configuration to the authenticated artifact; it does not independently establish all effective inputs or runtime behavior. The exact Linux x64 attempt2 build job is listed successful, but its logs return410 and run artifact list returns zero items. Complete upstream compiler/source/header materials are still unverified. Psycopg's exact-wheel provenance endpoint remains404 on7Dec; no publisher-verification success is claimed for it. No maintainer message was sent and no verification was bypassed.
+
+**Supported Expat query:** fresh7Dec APT metadata in a disposable read-only image still lists installed/candidate both2.7.4-1ubuntu0.4. Default verification was retained, no package installed, and cleanup passed. This is a configured-repository availability snapshot, not proof about every vendor channel, installed backport status or runtime applicability. Upstream merged fixes remain distinct from a supported installed Ubuntu fix.
+
+**Existing workspace and decision:** source c89707b and preserved private configuration/UI fingerprints match. Port8003 was unreachable during the read-only check; no worker restart, setup, account reset, actual-record backup or upgrade was sent. Earlier schema11/readiness200 observations remain dated history, not current availability. Candidate adoption stays **HOLD** pending current finding dispositions and authenticated exact build-input/applicability evidence. No institutional owner, waiver, production acceptance or NAWA agreement is invented. Testing repository remains archived; testing addendum and Cloud/MLOps/System Design drafts remain local. [Sanitized acceptance receipt](evidence/native-manifest-2026-12-07.json) records exact source/image/tool/script identities, measured files, results, historical scopes, skips and retrieval limits.
+<!-- NEXUS_NATIVE_MANIFEST_20261207_END -->
+
+
+Historical records below retain their exact revisions, images, feed dates and verification scopes.
+
 <!-- NEXUS_PEBBLE_20261205_START -->
 ## Candidate daemon removal, restored HTTP application and recovered provenance verification — 5 December 2026
 
