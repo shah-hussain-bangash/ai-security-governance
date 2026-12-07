@@ -1,5 +1,47 @@
 # nexus-ai-control: Security and Governance
 
+<!-- NEXUS_XML_BOUNDARY_20261207_START -->
+## XML input-policy correction — 7 December 2026
+
+Application [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control), review head `4e42cadb8219655db92ef929a462491f11832a0f`, tree `321904f6ce23b95514a3344841b58b4a083dd6fb`, in [draft PR116](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116). Depends on unmerged PR115 `c0dd930`. [Exact-head CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47766528240): **all 11 jobs passed**. All earlier dated records below are historical and retain their original source/image scope. No application merge or deployment.
+
+**Implemented and locally verified:** `backend/nexus/extract_worker.py` and `scripts/verify_recovery_evidence.py` now reject NUL-containing decoded XML before ElementTree/Expat parsing. Previously BOM-less UTF-16LE/BE could evade the literal UTF-8 declaration check. Tiny synthetic fixtures reproduce that gap with one harmless default attribute; no amplification, external entity or customer document was used. This is a supported-encoding boundary correction, not proof of Expat CVE exploitation or a vendor patch. UTF-16 is now explicitly refused; UTF-8, UTF-8 BOM and Arabic positive controls pass.
+
+`backend/tests/test_docx_xml_boundary.py` verifies pre-parser rejection and normal API/database/audit behavior: failed intake, empty extracted text, no KnowledgeDocument/chunks, refused publication, failed-event audit and no plaintext marker leak. Identical final test bytes reproduce six failures on baseline40901. `backend/tests/test_recovery_evidence_verifier.py` adds four encoding cases with recomputed bundle checksums and requires `XML_FORMAT` before parser invocation. Those offline bundles are invented consistency-policy fixtures; the checker does not execute bundled scripts or open a database, and successful checks do not authenticate unsigned evidence.
+
+| Observed automated run | Result |
+| --- | --- |
+| Local docx_red | 4 passed / 6 failed / 0 errors / 0 skipped |
+| Local docx_green | 69 passed / 0 failed / 0 errors / 1 skipped |
+| Local offline_red | 32 passed / 4 failed / 0 errors / 0 skipped |
+| Local offline_green | 36 passed / 0 failed / 0 errors / 0 skipped |
+| Local gate_unit | 11 passed / 0 failed / 0 errors / 0 skipped |
+| Local final_source_focused_tests | 116 passed / 0 failed / 0 errors / 1 skipped |
+| Hosted postgresql-tests / postgresql-ci-results.xml | 2599 passed / 0 failed / 0 errors / 16 skipped |
+| Hosted postgresql-tests / postgresql-recovery-ci-results.xml | 24 passed / 0 failed / 0 errors / 0 skipped |
+| Hosted backend-tests-3.12 / test-results.xml | 2618 passed / 0 failed / 0 errors / 21 skipped |
+| Hosted windows-local-tests / windows-local-results.xml | 7 passed / 0 failed / 0 errors / 1 skipped |
+| Hosted browser-tests / browser-results.xml | 1 passed / 0 failed / 0 errors / 0 skipped |
+| Hosted backend-tests-3.14 / test-results.xml | 2618 passed / 0 failed / 0 errors / 21 skipped |
+
+The combined final-source focused run passed116 with1 OCR skip and0 failures/errors. DOCX/ingestion/XLSX local run uses Python 3.14.8; the single OCR skip requires unavailable external Tesseract. The original two local API assertions incorrectly expected an omitted response field; those failures are preserved separately, then assertions were corrected to inspect the database and omitted-field contract. No failure was silently relabeled. Offline pre-fix and corrected reports are separate. CI per-test skip reasons, exact tool versions where available, artifact digests and results are retained in the receipt.
+
+**Local image verification is partial:** intermediate230203 image `sha256:1f04b5e67f9d7343787ab73fd7fbf060b6eb744eed901b920f78fbd04a728abd` passed24 runtime/native checks (including three new DOCX cases),21 governed API checks and39 encrypted SQLite recovery checks. Syft inventory then failed: “There is not enough space on the disk.” No new local Grype scan or complete local gate pass is claimed. Owned container/tag cleanup passed; the failed Syft scratch no longer remains. The final4e42 source additionally changes the offline reader; final-source hosted image results are separate. Retained earlier evidence/caches were not deleted to force a pass.
+
+**Open risks:** this fix does not close Expat findings, establish supported patched packages or complete native compiler/header provenance. Earlier82 High,55 High and candidate189 Medium observations retain their exact image/feed dates; current hosted receipts must be read independently. No suppression, severity edit, institutional waiver or production acceptance is implied. Current in-process synthetic recovery does not replace an actual deployment cutover or the older8036 external HTTP rehearsal. Real customer connectors, institutional identity, sustained load and NAWA agreement remain outside these tests.
+
+**Current hosted image result:** candidate `sha256:255a1fda200c47d5842c6a2e7a15c474f07228aa0124bb4654bab1eba95a0583`, test merge `65e6c9f8d4179bda4bdb76937c61a9c3f0aa348e` with the same source tree, passed24 runtime/native,21 governed API and39 encrypted SQLite recovery checks. Its40 measured native files match exact prior wheels; historical publisher checks remain historical and complete build inputs remain unverified. Syft1.57.2/Grype0.122.1 used the6Dec database `0a1374c49ff7d19ba620501b73b6316fcac293a89651ed2dd2bd01dcf15c7e3c`: candidate189 Medium/6 Low; default55 High/75 Medium/13 Low/55 Negligible. Finding tuples and fix metadata are unchanged against40901; no finding closed, waived or suppressed. Default and experimental image scopes remain separate. Full digest-bound artifacts and native hashes are linked in the receipt.
+
+Local Windows verifier/collector hashes differ from hosted hashes because the checkout has CRLF while committed blobs have LF. Both byte identities are preserved; direct normalization checks confirm equality after CRLF conversion. No exact-byte equivalence is claimed across those forms, and native binary hashes are compared without normalization.
+
+**Workspace and governance:** existing-account source c89707b, private configuration and UI fingerprints remain preserved. Read-only access to `http://127.0.0.1:8003` failed with ConnectError; no restart, upgrade, setup, account operation or actual-record backup was performed. Candidate adoption remains **HOLD**. Testing repository remains archived; its update and the Cloud/MLOps/System Design drafts remain local. No cloud resources or paid services were provisioned.
+
+[Sanitized source-bound receipt](evidence/xml-boundary-2026-12-07.json) records original red/green results, current CI, source/image/script hashes, recovery boundaries, failures and limitations. The receipt is unsigned review evidence, not a signed release or organizational acceptance.
+<!-- NEXUS_XML_BOUNDARY_20261207_END -->
+
+
+Historical records below retain their original source and scope.
+
 <!-- NEXUS_NATIVE_MANIFEST_20261207_START -->
 ## Measured native-file evidence from the current images — 7 December 2026
 

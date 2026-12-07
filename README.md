@@ -6,7 +6,7 @@ Each project name below opens its security and governance review in this reposit
 
 **Initial review:** 1 December 2026. This is a focused source review. Application security tests were not run for these documents; deployed enforcement and production readiness are not established by the inventory.
 
-**NEXUS update — 7 December 2026:** [Current-image native evidence](projects/nexus-ai-control/README.md) at `40901ff`: all11 [CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47757439021). Local and hosted images independently supplied40 native-file hashes;11 focused tests passed, including five new rejection cases. Unsigned RECORD consistency, historical publisher checks and incomplete build materials remain separate. No findings closed; adoption HOLD and PR unmerged. Existing workspace preserved; local portal currently unreachable.
+**NEXUS update — 7 December 2026:** [XML boundary correction](projects/nexus-ai-control/README.md) at `4e42cad`: all11 [CI jobs passed](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47766528240);116 local checks passed/1 OCR skip. Tiny fixtures reproduce and verify the DOCX/offline-evidence encoding fix. Hosted image/recovery pass; local inventory fails due disk space. Image findings remain open; adoption HOLD and PR unmerged. Existing workspace preserved; portal unreachable.
 
 ## Development projects
 
