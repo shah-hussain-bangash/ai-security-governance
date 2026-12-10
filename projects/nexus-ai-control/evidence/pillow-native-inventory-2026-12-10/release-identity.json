@@ -1,0 +1,105 @@
+{
+  "application_source": "9c9477b8356fc07cf4da5a589ecca4cbb272c1c5",
+  "actual_checkout": "6fd26b529f9fc706887d0f7931508819b6b327d6",
+  "tree": "d78c5843f0094f8cddc464e2bcbee2a3cf2412b6",
+  "schema_version": 12,
+  "console_version": "0.16.2",
+  "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+  "direct_runtime_pins": [
+    "fastapi==0.141.1",
+    "uvicorn==0.52.1",
+    "pydantic==2.13.4",
+    "SQLAlchemy==2.0.57",
+    "httpx[socks]==0.28.1",
+    "PyJWT[crypto]==2.15.0",
+    "psycopg[binary]==3.3.9",
+    "pypdfium2==5.13.0",
+    "Pillow==13.0.0",
+    "numpy==2.3.5"
+  ],
+  "experimental_observed_application_versions": {
+    "fastapi": "0.141.1",
+    "uvicorn": "0.52.1",
+    "pydantic": "2.13.4",
+    "SQLAlchemy": "2.0.57",
+    "httpx": "0.28.1",
+    "PyJWT": "2.15.0",
+    "psycopg": "3.3.9",
+    "pypdfium2": "5.13.0",
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5"
+  },
+  "images": {
+    "default": {
+      "local_image_id": "sha256:982d7253fcd9e61542e49f7313d0732d538f1f98968d76bdb8f387c46ced9c71",
+      "inventory_identity": {
+        "imageID": "sha256:3441e9f3a7962721926359af67cd5b46ad07cd4d4319156e0ecb514373ac96d9",
+        "manifestDigest": "sha256:2de66f201ed5fa2660e8e1ac701688a9dff65df98fe14324fc10b55d5dd64a19",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:982d7253fcd9e61542e49f7313d0732d538f1f98968d76bdb8f387c46ced9c71"
+        ]
+      },
+      "python": "3.12.16",
+      "openssl": "OpenSSL 3.5.10 1 Dec 2026",
+      "sqlite": "3.46.1",
+      "source_revision": "6fd26b529f9fc706887d0f7931508819b6b327d6",
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-10T06:26:23Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "valid": true
+      },
+      "findings": {
+        "High": 57,
+        "Low": 12,
+        "Medium": 68,
+        "Negligible": 55
+      }
+    },
+    "experimental": {
+      "local_image_id": "sha256:e1c8a316cbeb84d7714454612a5250babd167d0547e97968544a37074c6ed481",
+      "inventory_identity": {
+        "imageID": "sha256:27a40de842ddc6daf7e04886640389acf5805d3fa5e8d458afb105c37838677a",
+        "manifestDigest": "sha256:1cfb936b0716a01c9f315f0c2da56cf89f957630a24e6a925b8aa8dc1a160949",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:e1c8a316cbeb84d7714454612a5250babd167d0547e97968544a37074c6ed481"
+        ]
+      },
+      "python": "3.14.4",
+      "openssl": "OpenSSL 3.5.5 27 Jan 2026",
+      "sqlite": "3.46.1",
+      "source_revision": "6fd26b529f9fc706887d0f7931508819b6b327d6",
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "built": "2026-12-10T06:26:23Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "findings": {
+        "Low": 6,
+        "Medium": 180
+      }
+    }
+  },
+  "frontend_capture_source": "41d8cc0580d4c5c979affde80019ffb9557bd1b2",
+  "frontend_tree": "31747e0031b630ccc727bc31057043cfa01e8f3e",
+  "backend_runtime_tree": "5aa2c046e39a1416294b26d9692bedf11ae282ce",
+  "scope": "Identity record, not image adoption or deployment. Frontend/runtime tree equivalence does not assert new model/load measurements; historical measurements keep their own source. Native verification tests/scripts changed."
+}

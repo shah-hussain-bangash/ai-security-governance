@@ -1,5 +1,21 @@
 # Pillow-inclusive native image evidence — 10 December 2026
 
+## Completed prior Pillow-source CI
+
+All 11 jobs in run 48546889226 succeeded for `9c9477b8356fc07cf4da5a589ecca4cbb272c1c5`, actual checkout `6fd26b529f9fc706887d0f7931508819b6b327d6`, shared tree `d78c5843f0094f8cddc464e2bcbee2a3cf2412b6`. [Raw reports, exact skips and seven rehashed archives](ci-completion.json) · [Schema, runtime pins and separate image identities](release-identity.json). This is the completed prior native-inventory source, not the later ce54d0e contrast candidate. Earlier pending statements below retain their initial snapshot scope.
+
+| Report | Passed | Skipped | Failures/errors |
+| --- | --- | --- | --- |
+| ci-results/backend-tests-3.12/test-results.xml | 2735 | 22 | 0/0 |
+| ci-results/backend-tests-3.14/test-results.xml | 2735 | 22 | 0/0 |
+| ci-results/postgresql-tests/postgresql-ci-results.xml | 2716 | 17 | 0/0 |
+| ci-results/postgresql-tests/postgresql-recovery-ci-results.xml | 24 | 0 | 0/0 |
+| ci-results/windows-local-tests/windows-local-results.xml | 22 | 1 | 0/0 |
+| ci-results/browser-tests/browser-results.xml | 23 | 0 | 0/0 |
+
+Node 22/24 each passed 219 frontend checks and the production build. OPA, Compose and separate image jobs passed. Counts overlap and are not summed as unique coverage. Current findings, missing/native provenance and independent/customer gates remain HOLD.
+
+
 [Application PR 120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120) · [Fresh run 48546889226](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48546889226) · [Source/image/file receipt](receipt.json).
 
 Application source `9c9477b8356fc07cf4da5a589ecca4cbb272c1c5`; actual CI checkout `6fd26b529f9fc706887d0f7931508819b6b327d6`; equal tree `d78c5843f0094f8cddc464e2bcbee2a3cf2412b6`. The native collector now includes the omitted Pillow renderer, explicitly reporting five selected distributions. Four meaningful baseline regressions failed before the fix; all 15 focused collector/image-gate cases passed afterward. Raw local evidence remains in application PR 120.
