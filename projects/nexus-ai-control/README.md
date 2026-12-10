@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## Current-image native publisher recheck — 10 December 2026
+
+[Fresh native artifact-origin evidence](evidence/native-provenance-2026-12-10/README.md) binds the retained a93b255 experimental-image measurements to exact fresh public wheels: 40 file hashes match; 3 expected-publisher verifications cover 24 files; 6 wrong-publisher/changed-artifact controls reject as expected. Psycopg exact-wheel provenance remains HTTP 404 for 16 files. Three initial cache-permission failures are retained; supported task-local cache overrides enabled strict final verification. These are publish/v1 bindings, not complete compiler/header provenance or whole-image acceptance. Pillow/OS libraries and the default image are outside the selected manifest. Findings and adoption HOLD remain unchanged; no application/runtime dependency, primary upgrade, merge or deployment.
+
+
 ## Assessed procurement source: hosted CI completed
 
 [All 11 jobs passed with source-bound JUnit/skip evidence](evidence/procurement-publication-2026-12-10/ci-completion.json) for NEXUS application source `a93b255b2129d9588d2557cfd59d932798e9e5b1`, run 48531402656. [Current result scope](evidence/procurement-publication-2026-12-10/README.md) separates the later Markdown-only case-study correction from the tested application/image and keeps independent/customer gates pending. Historical pending statements below retain their earlier snapshot scope. Adoption HOLD; no merge, primary upgrade or deployment.
