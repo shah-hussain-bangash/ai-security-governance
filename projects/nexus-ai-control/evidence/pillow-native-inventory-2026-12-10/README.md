@@ -15,6 +15,8 @@ New default and experimental images were rebuilt and scanned for this source. Ar
 
 Syft 1.57.2; Grype 0.122.1; DB v6.1.10 built 2026-12-10T06:26:23Z, archive `802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac`. New scans retain their own source, timestamps and digests. Matching older severity totals do not carry an old scan forward. The Critical-only gate is not security acceptance. All findings remain; no suppression or waiver. Historical Debian/Ubuntu vendor reviews remain context, with current native applicability/build inputs and independent security review pending.
 
+[Fresh vendor-fix recheck](vendor-fix-recheck.json) binds selected SQLite/GCC/Expat advisories to these new scans: Debian still lists installed Trixie SQLite 3.46.1-7+deb13u2 and GCC 14.2.0-19 as vulnerable; Ubuntu still defers CVE-2025-66382 for 26.04. Upstream/newer-distribution fixes are not supported installed-release updates. Build flags, actual vulnerable paths and independent applicability remain open.
+
 ## Native bytes and publisher binding
 
 Fresh public registry downloads match all **66** current experimental-image measured shared objects by archive/member SHA-256 and size: NumPy 22, PDFium 1, cryptography 1, psycopg-binary 16 and Pillow 26. Linux wheel files were inspected as data, never imported or executed. Pillow's expected repository was selected from its [official project](https://python-pillow.org/) and registry source link before parsing its attestation.
@@ -22,6 +24,8 @@ Fresh public registry downloads match all **66** current experimental-image meas
 Strict production `pypi-attestations 0.0.32` / Sigstore 4.6.0 verification with online TUF refresh authenticated four expected publisher repositories, covering **50** file bindings. Four wrong-publisher and four altered-wheel controls rejected for the expected repository/digest reason. Psycopg's exact-wheel provenance endpoint returned HTTP 404 again: its 16 files have registry/archive/member binding only. No fallback weakened trust, identity, transparency or digest checks.
 
 [Wheel comparisons](publisher/wheel-comparison.json), [verification and negative controls](publisher/publisher-verification.json), raw provenance, sanitized verifier logs and tool versions are retained. Earlier a93b255 40-file proof and initial cache failures remain immutable in their own evidence directory; they are not this new image's proof. The existing isolated verifier environment was reused; its versions are recorded again. Supported cache path overrides use fresh disposable D: state.
+
+[Explicit remaining inventory boundary](selected-inventory-boundary.json): current SBOM Python RECORD metadata lists 76 shared objects across nine distributions. The selected collector covers 66; cffi (1), greenlet (3), pydantic-core (1) and SQLAlchemy (5) account for 10 additional listed objects outside the collector/publisher proof. This metadata cross-check is not a whole-image native census or independent authentication of those excluded files.
 
 Publish/v1 authenticates artifact subject and expected repository, not exact compilers, headers or all build inputs. Other unselected wheel distributions, OS/CPython libraries and the default image are outside this selected proof. Independent review and native applicability remain pending.
 
