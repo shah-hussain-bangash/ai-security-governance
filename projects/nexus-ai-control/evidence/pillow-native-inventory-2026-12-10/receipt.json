@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-10",
+  "checked_at_utc": "2026-12-10T12:39:46.564121+00:00",
+  "head": "9c9477b8356fc07cf4da5a589ecca4cbb272c1c5",
+  "actual_ci_checkout": "6fd26b529f9fc706887d0f7931508819b6b327d6",
+  "tree": "d78c5843f0094f8cddc464e2bcbee2a3cf2412b6",
+  "tree_equal_to_review_head": true,
+  "run": 48546889226,
+  "full_ci_status": "Pending backend/PostgreSQL at initial publication; consult subsequent ci-completion.json when available.",
+  "image_summaries": {
+    "candidate-image-evidence": {
+      "candidate": "ubuntu2604-assessment",
+      "adoption": "HOLD",
+      "scope": "Experimental image verification; no merge, adoption, deployment or risk acceptance.",
+      "verifier_sha256": "db71b53e803ad3b21ec85d2b884d555539b2f12c8817bb28555017bec3e8ac94",
+      "native_collector_sha256": "ae555c39f379cd4802086ba3a9b2ab6dd525c7e29f519f0a0d4356e6be1a2bce",
+      "source_revision": "6fd26b529f9fc706887d0f7931508819b6b327d6",
+      "source_tree": "d78c5843f0094f8cddc464e2bcbee2a3cf2412b6",
+      "candidate_dockerfile_sha256": "8c1784d3aea240e5160f4ae60e45712bcc4dd6c9d8a6f24d6db6f8210ffa65ae",
+      "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+      "source_archive_sha256": "b25648ef014dede554609d345c33fe0b49c6d93e973026ec05301429b3a8db5c",
+      "local_image_id": "sha256:e1c8a316cbeb84d7714454612a5250babd167d0547e97968544a37074c6ed481",
+      "platform": "linux/amd64",
+      "packages": 132,
+      "matches_by_severity": {
+        "Low": 6,
+        "Medium": 180
+      },
+      "critical_gate_passed": true,
+      "scan_policy": "Fail on Critical; retain all other findings without organizational acceptance.",
+      "sbom_sha256": "5335045a8f20dc8e22d8bee66274551a45cb044eb01853726dede0a8def21186",
+      "scan_sha256": "465206fdae850cee9ceb70f266f53cb922f760d7550dde8dd0113955160939b0",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "built": "2026-12-10T06:26:23Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "inventory_identity": {
+        "imageID": "sha256:27a40de842ddc6daf7e04886640389acf5805d3fa5e8d458afb105c37838677a",
+        "manifestDigest": "sha256:1cfb936b0716a01c9f315f0c2da56cf89f957630a24e6a925b8aa8dc1a160949",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:e1c8a316cbeb84d7714454612a5250babd167d0547e97968544a37074c6ed481"
+        ]
+      },
+      "suppression_inputs": false,
+      "passed": true,
+      "stages": {
+        "build": true,
+        "governed_api": true,
+        "runtime_native_recovery": true,
+        "inventory_and_scan": true
+      },
+      "failure": null,
+      "owned_container_cleanup_verified": true,
+      "owned_image_tag_cleanup_verified": true,
+      "elapsed_seconds": 105.608
+    },
+    "pilot-image-evidence": {
+      "source_revision": "6fd26b529f9fc706887d0f7931508819b6b327d6",
+      "local_image_id": "sha256:982d7253fcd9e61542e49f7313d0732d538f1f98968d76bdb8f387c46ced9c71",
+      "smoke_test": "passed",
+      "scan_policy": "fail on Critical; report High and below without risk acceptance",
+      "critical_gate_passed": true,
+      "packages": 123,
+      "matches_by_severity": {
+        "High": 57,
+        "Low": 12,
+        "Medium": 68,
+        "Negligible": 55
+      },
+      "sbom_sha256": "c0f441aaf7f658e8db40c121b088f8bd5702584414e8330723add7a73ab31fef",
+      "scan_sha256": "fdbf361b42d0bdbeaf194af85b32b8f4dc5784492a029cd582e7cf4c4e367472",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-10T06:26:23Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "valid": true
+      },
+      "image_inventory_identity": {
+        "imageID": "sha256:3441e9f3a7962721926359af67cd5b46ad07cd4d4319156e0ecb514373ac96d9",
+        "manifestDigest": "sha256:2de66f201ed5fa2660e8e1ac701688a9dff65df98fe14324fc10b55d5dd64a19",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:982d7253fcd9e61542e49f7313d0732d538f1f98968d76bdb8f387c46ced9c71"
+        ]
+      }
+    }
+  },
+  "native": {
+    "measured_file_bindings_passed": 66,
+    "publisher_authenticated_file_bindings": 50,
+    "index_hash_only_file_bindings": 16,
+    "valid_signature_checks": 4,
+    "wrong_publisher_controls_rejected": 4,
+    "changed_artifact_controls_rejected": 4,
+    "missing_provenance": [
+      {
+        "package": "psycopg-binary",
+        "http_status": 404,
+        "files": 16
+      }
+    ],
+    "predicate_types": {
+      "numpy": [
+        "https://docs.pypi.org/attestations/publish/v1"
+      ],
+      "pypdfium2": [
+        "https://docs.pypi.org/attestations/publish/v1"
+      ],
+      "cryptography": [
+        "https://docs.pypi.org/attestations/publish/v1"
+      ],
+      "Pillow": [
+        "https://docs.pypi.org/attestations/publish/v1"
+      ]
+    },
+    "verifier": "pypi-attestations 0.0.32 / sigstore 4.6.0, existing isolated verifier; fresh strict production/online checks, only supported task cache paths overridden",
+    "scope": "Five selected distributions only, experimental image. No default-image transfer, complete native census, compiler/header/build-input proof, vulnerability absence or independent acceptance."
+  },
+  "triage": {
+    "candidate-image-evidence": {
+      "counts": {
+        "Low": 6,
+        "Medium": 180
+      },
+      "high_matches": [],
+      "applicability": "Current scanner results retained. Historical vendor review is context only; installed-version applicability, native build inputs and independent acceptance remain pending. No suppression or acceptance."
+    },
+    "pilot-image-evidence": {
+      "counts": {
+        "High": 57,
+        "Low": 12,
+        "Medium": 68,
+        "Negligible": 55
+      },
+      "high_matches": [
+        {
+          "package": "gcc-14-base",
+          "installed": "14.2.0-19",
+          "id": "CVE-2026-95619",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libgcc-s1",
+          "installed": "14.2.0-19",
+          "id": "CVE-2026-95619",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libstdc++6",
+          "installed": "14.2.0-19",
+          "id": "CVE-2026-95619",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libncursesw6",
+          "installed": "6.5+20250216-2",
+          "id": "CVE-2025-69720",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libtinfo6",
+          "installed": "6.5+20250216-2",
+          "id": "CVE-2025-69720",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "ncurses-base",
+          "installed": "6.5+20250216-2",
+          "id": "CVE-2025-69720",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "ncurses-bin",
+          "installed": "6.5+20250216-2",
+          "id": "CVE-2025-69720",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "perl-base",
+          "installed": "5.40.1-6+deb13u1",
+          "id": "CVE-2026-82560",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "perl-base",
+          "installed": "5.40.1-6+deb13u1",
+          "id": "CVE-2026-9538",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "gcc-14-base",
+          "installed": "14.2.0-19",
+          "id": "CVE-2026-102010",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libgcc-s1",
+          "installed": "14.2.0-19",
+          "id": "CVE-2026-102010",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libstdc++6",
+          "installed": "14.2.0-19",
+          "id": "CVE-2026-102010",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libc-bin",
+          "installed": "2.41-12+deb13u6",
+          "id": "CVE-2026-146837",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libc6",
+          "installed": "2.41-12+deb13u6",
+          "id": "CVE-2026-146837",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libsqlite3-0",
+          "installed": "3.46.1-7+deb13u2",
+          "id": "CVE-2026-119373",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libsqlite3-0",
+          "installed": "3.46.1-7+deb13u2",
+          "id": "CVE-2026-119379",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "bsdutils",
+          "installed": "1:2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libblkid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "liblastlog2-2",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libmount1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libsmartcols1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libuuid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "login",
+          "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "mount",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "util-linux",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78408",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libsqlite3-0",
+          "installed": "3.46.1-7+deb13u2",
+          "id": "CVE-2026-119374",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "bsdutils",
+          "installed": "1:2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libblkid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "liblastlog2-2",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libmount1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libsmartcols1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libuuid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "login",
+          "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "mount",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "util-linux",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-76642",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "bsdutils",
+          "installed": "1:2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libblkid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "liblastlog2-2",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libmount1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libsmartcols1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libuuid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "login",
+          "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "mount",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "util-linux",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78409",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "bsdutils",
+          "installed": "1:2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libblkid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "liblastlog2-2",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libmount1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libsmartcols1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libuuid1",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "login",
+          "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "mount",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "util-linux",
+          "installed": "2.41.5-0+deb13u1",
+          "id": "CVE-2026-78410",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libc-bin",
+          "installed": "2.41-12+deb13u6",
+          "id": "CVE-2026-146838",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libc6",
+          "installed": "2.41-12+deb13u6",
+          "id": "CVE-2026-146838",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libacl1",
+          "installed": "2.3.2-2+b1",
+          "id": "CVE-2026-54369",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "package": "libacl1",
+          "installed": "2.3.2-2+b1",
+          "id": "CVE-2026-54370",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        }
+      ],
+      "applicability": "Current scanner results retained. Historical vendor review is context only; installed-version applicability, native build inputs and independent acceptance remain pending. No suppression or acceptance."
+    }
+  },
+  "files": {
+    "browser-tests/browser-results.xml": "cb0d6bedd8b011fedc7c4ddf26cf6fee8acebf4f674aec4175ca16a3ec9c9abe",
+    "browser-tests-archive.json": "e6054250bc8cad35799a2332966faa7d4be0dc60bd5466145de186fbfd984f89",
+    "candidate-image-evidence/candidate-build-evidence.json": "ac53e5673e71f73afa42caa6c7358ed11772a09cf5eb9818f31e97288173c945",
+    "candidate-image-evidence/governed-image-acceptance.json": "e27b6f009d9e9b3fd74442f45ab2f738ce8bfb7e8b3a6c0ebd68ab77099a6408",
+    "candidate-image-evidence/runtime-native-recovery.json": "8342ba654c385c77da605eacf05fb6cc2bdfedff4db792d4642ffae61c27c753",
+    "candidate-image-evidence/sbom.syft.json": "5335045a8f20dc8e22d8bee66274551a45cb044eb01853726dede0a8def21186",
+    "candidate-image-evidence/scan-config.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "candidate-image-evidence/vulnerabilities.json": "465206fdae850cee9ceb70f266f53cb922f760d7550dde8dd0113955160939b0",
+    "candidate-image-evidence-archive.json": "f29fb015ef69e8be7d48c4cea0724f490c69f52ad45a0528c176266e78297709",
+    "pilot-image-evidence/build-evidence.json": "5f6884c0945ed827910d1fd359ecc5a73aa0cd716f55f5a75e00e5951c0ee5b0",
+    "pilot-image-evidence/governed-image-acceptance.json": "51f2497743bf26efb70df840d92d1725cc56c0c45f2df547c0c8938cbdbd20d0",
+    "pilot-image-evidence/sbom.spdx.json": "90c45a57b4da25ca0332b8afe511702e09b7f066bd3013ff888be3c58d7c530f",
+    "pilot-image-evidence/sbom.syft.json": "c0f441aaf7f658e8db40c121b088f8bd5702584414e8330723add7a73ab31fef",
+    "pilot-image-evidence/vulnerabilities.json": "fdbf361b42d0bdbeaf194af85b32b8f4dc5784492a029cd582e7cf4c4e367472",
+    "pilot-image-evidence-archive.json": "34c0dedf96c9748df0fa081188c8ed2a63f5552f4be8b8ed0288cf94152723b5",
+    "windows-local-tests/windows-local-results.xml": "49e2687d2bd97256acab91e1fb1bf7e52258e0b6518535701feb43518d24752a",
+    "windows-local-tests-archive.json": "a85b252808f8627743ca6c82d37c9cdf95da7c9c773834cc1a614e0ecffddabd",
+    "publisher/numpy-valid.log": "5b74d8e2d2038fd202a92b47760391d72228694a5116778872d6eea6fb832bbc",
+    "publisher/numpy-wrong-publisher.log": "54c67b1c28daac3d18bc50da225110fa0457b03849ae144309005773e7644f69",
+    "publisher/numpy-changed-artifact.log": "187a68905c7aa60a7a63cfd0bc26f298fdc538bcff089797d7019ce68f6a09ae",
+    "publisher/pypdfium2-valid.log": "77f82d961303b0817912f6393d2f8c884238920c2790250cdb9d2c95a618f47c",
+    "publisher/pypdfium2-wrong-publisher.log": "52421e391ed22455b0333ea4f347c32454090ab6b17e9327382ce557d733335a",
+    "publisher/pypdfium2-changed-artifact.log": "16723296d60bf6ca3781bf67a83b39bd74c7b0670bcd22b1fdf9ed2509114f14",
+    "publisher/cryptography-valid.log": "ae1d458f66959fdf375b928c081504c25fb27326a22bc9741f4de90d2c67cee3",
+    "publisher/cryptography-wrong-publisher.log": "1edca2f851e9f33ec47a4285b578a1623ddf21ba7b33d3a207a1930117ae5459",
+    "publisher/cryptography-changed-artifact.log": "4c6636bddca6d3961030177b93a590a8c755fab84e5b09bb53dec345d1647e30",
+    "publisher/Pillow-valid.log": "9f72781c6a0cbb8e3786aa03c4aebd2959f8d465e6866d2c6427e0ae8dc5d390",
+    "publisher/Pillow-wrong-publisher.log": "d82cd1495bdad464236780bdb24308a317c1509e15b6f99c329118bf095e145d",
+    "publisher/Pillow-changed-artifact.log": "1830f9e2576ffae2c9ba7d602b9578b5736fd00a6b947ac501c1f508ad0eb37f",
+    "publisher/numpy-registry-selection.json": "48180e75e7db1bc80fec6f94b087cbec7cf3069d9f36781a7e5d20ad99aba9bb",
+    "publisher/numpy-provenance.json": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+    "publisher/pypdfium2-registry-selection.json": "2c1a5056dc523a7583cb8689b9f734155fef346fe9c3e01d6fac623f47df25b0",
+    "publisher/pypdfium2-provenance.json": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09",
+    "publisher/cryptography-registry-selection.json": "0f954370e957fdffb3defd1754c3402dffd00b202c474ce7387b6957e3855b33",
+    "publisher/cryptography-provenance.json": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2",
+    "publisher/psycopg-binary-registry-selection.json": "696cff8463ed706fbf786f266fcd240c829d82e6621c3cf6f301a7ac61434f02",
+    "publisher/psycopg-binary-provenance.json": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+    "publisher/Pillow-registry-selection.json": "b11a26e2fd8e5275ecefee435d769422b5dcef89f0abf92649c1f564c6e50615",
+    "publisher/Pillow-provenance.json": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+    "publisher/fetch_current_wheels.py": "4a889698702550eebbe4eb2ab408e0b1760b38462bc806e3d51d800b4a34ef68",
+    "publisher/verify_publishers.py": "bbc2e6dab03a0d617fc05063549b889e4d459acd86bfb6174362ce539f711dd6",
+    "publisher/verifier-packages.txt": "5e71ee6737303ddd70e30aec6082d0057a8bbb31e6a1a70f6fb54be491a0809b",
+    "publisher/resolved-verifier-cache.json": "1d95cd45774d6d79c259734741091057e9634f00a76cf1eb9a26ed027fa6ad97",
+    "publisher/wheel-comparison.json": "40d1960e9a20af8409cbdfe96033a0152747f065633aa41f2f45a73a80e930fc",
+    "publisher/publisher-verification.json": "df63a9f99a338fcd726a803f3e4054a92c10ade9e17442b94b3d417d9bcd8b4c"
+  },
+  "sanitized_files": [
+    {
+      "path": "publisher/resolved-verifier-cache.json",
+      "raw_local_sha256": "d5205162a05899523a924b200a87224a6164585e99649c78bf7ea33719ea2159",
+      "published_sha256": "1d95cd45774d6d79c259734741091057e9634f00a76cf1eb9a26ed027fa6ad97",
+      "scope": "Workspace/cache paths only."
+    }
+  ],
+  "acceptance": "HOLD. Critical-only scan success is not risk acceptance. Synthetic image/recovery checks are not customer or production acceptance. No merge, primary schema upgrade or deployment."
+}

@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## Pillow-inclusive image follow-up — 10 December 2026
+
+[New source-specific image and native publisher evidence](evidence/pillow-native-inventory-2026-12-10/README.md) for NEXUS `9c9477b` retains rebuilt default/experimental scans, 66 matching measured files, four publisher signatures covering 50 files, eight rejected negative controls and 16 psycopg index-only bindings (provenance HTTP 404). Full backend/PostgreSQL CI was pending at this initial snapshot. Adoption HOLD; all prior a93b255 evidence below remains historical. No merge, upgrade or deployment.
+
+
 ## Current-image native publisher recheck — 10 December 2026
 
 [Fresh native artifact-origin evidence](evidence/native-provenance-2026-12-10/README.md) binds the retained a93b255 experimental-image measurements to exact fresh public wheels: 40 file hashes match; 3 expected-publisher verifications cover 24 files; 6 wrong-publisher/changed-artifact controls reject as expected. Psycopg exact-wheel provenance remains HTTP 404 for 16 files. Three initial cache-permission failures are retained; supported task-local cache overrides enabled strict final verification. These are publish/v1 bindings, not complete compiler/header provenance or whole-image acceptance. Pillow/OS libraries and the default image are outside the selected manifest. Findings and adoption HOLD remain unchanged; no application/runtime dependency, primary upgrade, merge or deployment.
