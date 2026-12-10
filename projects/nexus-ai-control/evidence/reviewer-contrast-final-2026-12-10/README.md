@@ -1,5 +1,21 @@
 # Final reviewer-contrast candidate image evidence — 10 December 2026
 
+## Completed prior reviewer-source CI
+
+All 11 jobs in run 48552268879 succeeded for `ce54d0e0943ecfe4bf817592678c1b62c7cb6f92`, actual checkout `064a80e4a52ac4f5b1753fe7c205bd8a4e3d1eb7`, shared tree `2917e9d17be71309f63dfaa6901f156a90658db7`. [Raw reports, exact skips and seven rehashed archives](ci-completion.json) · [Schema, runtime pins and separate image identities](release-identity.json). Earlier pending statements below retain their initial snapshot scope.
+
+| Report | Passed | Skipped | Failures/errors |
+| --- | --- | --- | --- |
+| ci-results/backend-tests-3.12/test-results.xml | 2735 | 22 | 0/0 |
+| ci-results/backend-tests-3.14/test-results.xml | 2735 | 22 | 0/0 |
+| ci-results/postgresql-tests/postgresql-ci-results.xml | 2716 | 17 | 0/0 |
+| ci-results/postgresql-tests/postgresql-recovery-ci-results.xml | 24 | 0 | 0/0 |
+| ci-results/windows-local-tests/windows-local-results.xml | 22 | 1 | 0/0 |
+| ci-results/browser-tests/browser-results.xml | 27 | 0 | 0/0 |
+
+Node 22/24 each passed 219 frontend checks and the production build. OPA, Compose and separate image jobs passed. Counts overlap and are not summed as unique coverage. Current findings, missing/native provenance and independent/customer gates remain HOLD.
+
+
 [Application PR 120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120) · [Fresh run 48552268879](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48552268879) · [Source/image/file receipt](receipt.json).
 
 Application source `ce54d0e0943ecfe4bf817592678c1b62c7cb6f92` fixes reviewer label/disclosure contrast (1.20/1.58 to 11.38/9.02). All 27 local browser checks and 219 frontend checks/build passed; clean committed-source capture checks passed 11 and retained 24 sanitized images in application PR 120. This new source has its own rebuilt images, fresh wheel comparisons and publisher checks below; earlier 9c9477b evidence is not carried forward. Actual CI checkout follows; actual CI checkout `064a80e4a52ac4f5b1753fe7c205bd8a4e3d1eb7`; equal tree `2917e9d17be71309f63dfaa6901f156a90658db7`. The native collector now includes the omitted Pillow renderer, explicitly reporting five selected distributions. Four meaningful baseline regressions failed before the fix; all 15 focused collector/image-gate cases passed afterward. Raw local evidence remains in application PR 120.

@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## Prior reviewer source completed — 10 December 2026
+
+[All 11 prior-source CI jobs passed](evidence/reviewer-contrast-final-2026-12-10/ci-completion.json) for application `ce54d0e`, with six raw JUnit reports, exact skips and seven rehashed artifacts. [Release identity](evidence/reviewer-contrast-final-2026-12-10/release-identity.json) pins schema 12, runtime requirements and fresh default/experimental image identities. The explicit boundary still excludes 10 SBOM RECORD-listed objects in four other distributions; 66 selected files match wheels, 50 have publisher bindings, 16 psycopg bindings remain index-only. Adoption HOLD; independent and external acceptance pending. Earlier pending snapshots below remain historical.
+
+
 ## Pillow-inclusive image follow-up — 10 December 2026
 
 [New source-specific image and native publisher evidence](evidence/procurement-409cf90-2026-12-10/README.md) for NEXUS `409cf90` retains rebuilt default/experimental scans, 66 matching measured files, four publisher signatures covering 50 files, eight rejected negative controls and 16 psycopg index-only bindings (provenance HTTP 404). Full backend/PostgreSQL CI was pending at this initial snapshot. Adoption HOLD; all prior a93b255 evidence below remains historical. No merge, upgrade or deployment.
