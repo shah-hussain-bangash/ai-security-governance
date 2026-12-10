@@ -1,0 +1,177 @@
+{
+  "checked_at_utc": "2026-12-10T13:25:29.746014+00:00",
+  "tool": "pypi-attestations==0.0.32",
+  "packages": [
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "native_file_count": 22,
+      "provenance_http_status": 200,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "runs": [
+        {
+          "mode": "valid",
+          "exit_code": 0,
+          "elapsed_seconds": 2.284,
+          "expected_repository": "https://github.com/numpy/numpy-release",
+          "log": "numpy-valid.log",
+          "raw_log_sha256": "5b74d8e2d2038fd202a92b47760391d72228694a5116778872d6eea6fb832bbc",
+          "artifact_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+          "provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136"
+        },
+        {
+          "mode": "wrong-publisher",
+          "exit_code": 1,
+          "elapsed_seconds": 0.356,
+          "expected_repository": "https://github.com/nexus-negative-control/not-the-publisher",
+          "log": "numpy-wrong-publisher.log",
+          "raw_log_sha256": "54c67b1c28daac3d18bc50da225110fa0457b03849ae144309005773e7644f69",
+          "artifact_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+          "provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136"
+        },
+        {
+          "mode": "changed-artifact",
+          "exit_code": 1,
+          "elapsed_seconds": 1.735,
+          "expected_repository": "https://github.com/numpy/numpy-release",
+          "log": "numpy-changed-artifact.log",
+          "raw_log_sha256": "187a68905c7aa60a7a63cfd0bc26f298fdc538bcff089797d7019ce68f6a09ae",
+          "artifact_sha256": "33dec51f47db4372d04ce62a9c90d53e4a13c8c7f6ad18c40867139aa71a3035",
+          "provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136"
+        }
+      ],
+      "status": "verified_expected_repository_and_rejected_both_negative_controls"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.13.0",
+      "native_file_count": 1,
+      "provenance_http_status": 200,
+      "expected_repository": "https://github.com/pypdfium2-team/pypdfium2",
+      "runs": [
+        {
+          "mode": "valid",
+          "exit_code": 0,
+          "elapsed_seconds": 1.374,
+          "expected_repository": "https://github.com/pypdfium2-team/pypdfium2",
+          "log": "pypdfium2-valid.log",
+          "raw_log_sha256": "77f82d961303b0817912f6393d2f8c884238920c2790250cdb9d2c95a618f47c",
+          "artifact_sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8",
+          "provenance_sha256": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09"
+        },
+        {
+          "mode": "wrong-publisher",
+          "exit_code": 1,
+          "elapsed_seconds": 0.501,
+          "expected_repository": "https://github.com/nexus-negative-control/not-the-publisher",
+          "log": "pypdfium2-wrong-publisher.log",
+          "raw_log_sha256": "52421e391ed22455b0333ea4f347c32454090ab6b17e9327382ce557d733335a",
+          "artifact_sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8",
+          "provenance_sha256": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09"
+        },
+        {
+          "mode": "changed-artifact",
+          "exit_code": 1,
+          "elapsed_seconds": 1.373,
+          "expected_repository": "https://github.com/pypdfium2-team/pypdfium2",
+          "log": "pypdfium2-changed-artifact.log",
+          "raw_log_sha256": "16723296d60bf6ca3781bf67a83b39bd74c7b0670bcd22b1fdf9ed2509114f14",
+          "artifact_sha256": "f117deec70e8a7657b7a5755d8ff10a45bf59e2a9d21573caec8c756705278e4",
+          "provenance_sha256": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09"
+        }
+      ],
+      "status": "verified_expected_repository_and_rejected_both_negative_controls"
+    },
+    {
+      "package": "cryptography",
+      "version": "51.0.1",
+      "native_file_count": 1,
+      "provenance_http_status": 200,
+      "expected_repository": "https://github.com/pyca/cryptography",
+      "runs": [
+        {
+          "mode": "valid",
+          "exit_code": 0,
+          "elapsed_seconds": 1.349,
+          "expected_repository": "https://github.com/pyca/cryptography",
+          "log": "cryptography-valid.log",
+          "raw_log_sha256": "ae1d458f66959fdf375b928c081504c25fb27326a22bc9741f4de90d2c67cee3",
+          "artifact_sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54",
+          "provenance_sha256": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2"
+        },
+        {
+          "mode": "wrong-publisher",
+          "exit_code": 1,
+          "elapsed_seconds": 0.374,
+          "expected_repository": "https://github.com/nexus-negative-control/not-the-publisher",
+          "log": "cryptography-wrong-publisher.log",
+          "raw_log_sha256": "1edca2f851e9f33ec47a4285b578a1623ddf21ba7b33d3a207a1930117ae5459",
+          "artifact_sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54",
+          "provenance_sha256": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2"
+        },
+        {
+          "mode": "changed-artifact",
+          "exit_code": 1,
+          "elapsed_seconds": 1.894,
+          "expected_repository": "https://github.com/pyca/cryptography",
+          "log": "cryptography-changed-artifact.log",
+          "raw_log_sha256": "4c6636bddca6d3961030177b93a590a8c755fab84e5b09bb53dec345d1647e30",
+          "artifact_sha256": "5a6759f25c4a19c65ed8d2155153c5718716712373df3dbcf3a1536fd8adf04e",
+          "provenance_sha256": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2"
+        }
+      ],
+      "status": "verified_expected_repository_and_rejected_both_negative_controls"
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "native_file_count": 16,
+      "provenance_http_status": 404,
+      "expected_repository": "https://github.com/psycopg/psycopg",
+      "runs": [],
+      "status": "not_verified_missing_provenance"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "native_file_count": 26,
+      "provenance_http_status": 200,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "runs": [
+        {
+          "mode": "valid",
+          "exit_code": 0,
+          "elapsed_seconds": 1.302,
+          "expected_repository": "https://github.com/python-pillow/Pillow",
+          "log": "Pillow-valid.log",
+          "raw_log_sha256": "9f72781c6a0cbb8e3786aa03c4aebd2959f8d465e6866d2c6427e0ae8dc5d390",
+          "artifact_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+          "provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6"
+        },
+        {
+          "mode": "wrong-publisher",
+          "exit_code": 1,
+          "elapsed_seconds": 0.381,
+          "expected_repository": "https://github.com/nexus-negative-control/not-the-publisher",
+          "log": "Pillow-wrong-publisher.log",
+          "raw_log_sha256": "d82cd1495bdad464236780bdb24308a317c1509e15b6f99c329118bf095e145d",
+          "artifact_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+          "provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6"
+        },
+        {
+          "mode": "changed-artifact",
+          "exit_code": 1,
+          "elapsed_seconds": 1.331,
+          "expected_repository": "https://github.com/python-pillow/Pillow",
+          "log": "Pillow-changed-artifact.log",
+          "raw_log_sha256": "1830f9e2576ffae2c9ba7d602b9578b5736fd00a6b947ac501c1f508ad0eb37f",
+          "artifact_sha256": "c938476e31c48c68a370394636c46e3c2a7126b135f52e394e1b5688ceb8e9ed",
+          "provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6"
+        }
+      ],
+      "status": "verified_expected_repository_and_rejected_both_negative_controls"
+    }
+  ],
+  "security_settings": "Default production verification and online TUF refresh. No staging/offline/custom trust root; only cache paths redirected to the task workspace. Inspected Linux wheels are data, never imported or executed.",
+  "scope": "Publish attestations bind artifact subject and expected publisher repository; not complete compiler/header inputs, source security review or organization acceptance."
+}
