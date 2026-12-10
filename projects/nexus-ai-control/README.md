@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## Current assessed source completed — 10 December 2026
+
+[All 11 current-source CI jobs passed](evidence/procurement-409cf90-2026-12-10/ci-completion.json) for application `409cf90`, with six raw JUnit reports, exact skips and seven rehashed artifacts. [Release identity](evidence/procurement-409cf90-2026-12-10/release-identity.json) pins schema 12, runtime requirements and fresh default/experimental image identities. The explicit boundary still excludes 10 SBOM RECORD-listed objects in four other distributions; 66 selected files match wheels, 50 have publisher bindings, 16 psycopg bindings remain index-only. Adoption HOLD; independent and external acceptance pending. Earlier pending snapshots below remain historical.
+
+
 ## Prior reviewer source completed — 10 December 2026
 
 [All 11 prior-source CI jobs passed](evidence/reviewer-contrast-final-2026-12-10/ci-completion.json) for application `ce54d0e`, with six raw JUnit reports, exact skips and seven rehashed artifacts. [Release identity](evidence/reviewer-contrast-final-2026-12-10/release-identity.json) pins schema 12, runtime requirements and fresh default/experimental image identities. The explicit boundary still excludes 10 SBOM RECORD-listed objects in four other distributions; 66 selected files match wheels, 50 have publisher bindings, 16 psycopg bindings remain index-only. Adoption HOLD; independent and external acceptance pending. Earlier pending snapshots below remain historical.
