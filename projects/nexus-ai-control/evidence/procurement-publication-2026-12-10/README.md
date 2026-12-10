@@ -27,6 +27,10 @@ The [source-bound package facts](coreutils-mapping-review.json) show the `coreut
 
 [Ubuntu's provider documentation](https://ubuntu.com/server/docs/reference/other-tools/sudo-rs/) explains that provider packages choose implementations and some 26.04 commands still use GNU. Exact executable ownership/versions for sort/uniq and alternate GNU paths, plus independent matcher review, remain pending. The SBOM alone does not prove those file bytes or justify whole-image non-applicability. Both scanner rows are retained unchanged, without suppression or risk acceptance. Direct package-detail page fetches were unavailable; vendor CVE/provider documentation remained accessible. No package or image recipe was changed.
 
+## Default High-finding inventory
+
+The [current default-image row review](default-high-review.md) binds 57 High package/advisory matches across 21 package records and 16 CVE IDs to this source, image and feed. It includes four fresh Debian vendor checks, current Trixie/upstream fix distinctions and pending native applicability. Raw severities and rows remain unchanged; no independent acceptance is implied.
+
 ## Acceptance boundary
 
 Adoption HOLD. Independent security/native provenance, original native failure cause, qualified bilingual reference review, actual assistive-technology/device checks and authorized customer identity/secrets/sandbox/cloud/production acceptance remain open. Earlier unnamed restricted checks remain unverified. Testing stays archived; its labeled draft is carried in NEXUS PR 120. Only NEXUS security evidence changes here; Cloud/MLOps and System Design drafts remain local and unchanged. No merge, primary upgrade, deployment, paid provisioning or changes to existing credentials/databases/settings/services. Local/hosted synthetic acceptance is not production acceptance.
