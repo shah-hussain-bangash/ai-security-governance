@@ -1,0 +1,73 @@
+{
+  "run": 48531402656,
+  "head": "a93b255b2129d9588d2557cfd59d932798e9e5b1",
+  "scope": "Intermediate observed job snapshot; not a whole CI pass",
+  "jobs": [
+    {
+      "id": 149099461630,
+      "name": "candidate-image",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149099462158,
+      "name": "backend (3.12)",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 149099462199,
+      "name": "opa",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149099462202,
+      "name": "frontend (24)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149099462227,
+      "name": "browser",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149099462236,
+      "name": "postgresql",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 149099462275,
+      "name": "pilot-image",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 149099462291,
+      "name": "pilot-compose",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149099462306,
+      "name": "backend (3.14)",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 149099462333,
+      "name": "frontend (22)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149099462468,
+      "name": "windows-local",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ]
+}

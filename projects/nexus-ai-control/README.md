@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## Current hosted procurement evidence — 10 December 2026
+
+[Source-bound publication receipt and scans](evidence/procurement-publication-2026-12-10/README.md) records review head `a93b255b2129d9588d2557cfd59d932798e9e5b1`, matching CI test-merge tree, local/hosted 23 browser passes, retained earlier failure, new default/experimental scan identities and unresolved findings. These are new source-specific scans, not transferred older results. Backend/PostgreSQL CI remains pending at preparation. Adoption HOLD; no merge, primary upgrade or deployment. Older local-only statements below retain their dated scopes.
+
+
 ## GitHub publication - 10 December 2026
 
 The consolidated candidate is published for review as [NEXUS PR #120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120), not merged or deployed. Local source `41d8cc0580d4c5c979affde80019ffb9557bd1b2` passed 219 frontend/build and 23 browser scenarios; backend runtime/tests/pins/workflows remain unchanged from the historical 2,722-pass/31-skip source. [Current source-bound evidence](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/d28833f593a85e556bae7179c5c3fa16a5704411/docs/PROCUREMENT_FORM_READABILITY.md). Hosted candidate CI and newly built image/scan results must be assessed separately when complete. Historical local-only notices below retain their dated scopes. Adoption HOLD, independent security/native provenance and customer/production acceptance remain pending.

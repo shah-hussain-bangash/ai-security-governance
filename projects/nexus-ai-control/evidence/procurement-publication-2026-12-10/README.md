@@ -1,0 +1,26 @@
+# Published NEXUS procurement evidence — 10 December 2026
+
+[Candidate PR 120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120) · [Latest-head run 48531402656](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48531402656) · [Receipt](receipt.json).
+
+Review head `a93b255b2129d9588d2557cfd59d932798e9e5b1`; actual CI checkout `0bd26925b437d4bdc0ff662972e78bfc49499b1b`; both share tree `270cf27e211ed0f539d6e8119b0c85cc3259c170`. Local and hosted full browser checks each passed 23/23 with zero failures/errors/skips. The local log retains a pytest cache-write warning. Application UI, dependencies and workflows are unchanged by the final browser synchronization fix. Earlier frontend 219/build and backend 2,722/31 results retain their distinct source scopes.
+
+The earlier b076a15 hosted run's 22-pass/1-failure browser report remains in the NEXUS candidate history and repository evidence. The test yielded in `route.fetch()` before appending its held route; it now captures the route immediately, then fetches/fulfills the real API response after manual navigation. Existing assertions and deadlines remain. Superseded and duplicate workflow runs were cancelled to free runner slots; cancellations are not passes. Whole backend/PostgreSQL results remain pending at this record's preparation; see PR 120 for latest observed status.
+
+## Image and dependency scope
+
+The downloaded archives were hashed locally and matched GitHub's digest fields. Raw extracted SBOM/scan/native/recovery files are retained with byte hashes. These are new a93b255 scans, not older b076a15 or PR118 results applied to new source. Source revision, local image ID, configuration-image ID, manifest and repository digest identities are retained separately in each build record. No registry release is deployed.
+
+| Image scope | Local identity | Findings |
+| --- | --- | --- |
+| candidate | `sha256:a66a3e5fc261602ad6a3381c5572a42c35b83e1f47583dffc7a04acd0b942bac` | {'Low': 6, 'Medium': 180} |
+| default | `sha256:7d2a7d95b839611e0a15b789081a1a0e80073582d1821db75a82fae394b254b1` | {'High': 57, 'Low': 12, 'Medium': 68, 'Negligible': 55} |
+
+Default remains the root Dockerfile. The experimental Ubuntu recipe remains HOLD. Both image gates passed their fail-on-Critical policy; current High and lower findings remain and are not risk accepted. Syft 1.57.2, Grype 0.122.1; database v6.1.10 built 2026-12-10T06:26:23Z, archive 802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac. This date/feed is separate from older scans.
+
+Experimental 24 runtime/native assertions, 21 governed-image assertions and 39 encrypted disposable SQLite recovery steps passed. Ten application pins match; 40 measured native files match installed RECORD entries. That consistency is not publisher authenticity or exact compiler/header provenance. Active database restore, PostgreSQL restore, operator RPO/RTO, customer systems and production cutover are not accepted by this drill.
+
+Current experimental Expat 2.7.4-1ubuntu0.5 still has the Medium/not-fixed CVE-2025-66382 match. [Ubuntu](https://ubuntu.com/security/CVE-2025-66382), checked 10 December, lists 26.04 vulnerable/fix deferred. Existing intake controls do not establish a vendor patch or universal non-applicability. Two coreutils matches report inventory 9.5-1ubuntu2+0.0.0~ubuntu25 and vendor fix 9.7-3ubuntu2.1. Ubuntu lists the 26.04 fix for [sort key handling](https://ubuntu.com/security/CVE-2025-5278) and [uniq multibyte handling](https://ubuntu.com/security/CVE-2026-56391); installed-file/package applicability and supported remediation remain to be established. No package replacement, severity suppression or waiver occurred. Default High findings require current-scope technical review; earlier dispositions are not automatically reused.
+
+## Acceptance boundary
+
+Adoption HOLD. Independent security/native provenance, original native failure cause, qualified bilingual reference review, actual assistive-technology/device checks and authorized customer identity/secrets/sandbox/cloud/production acceptance remain open. Earlier unnamed restricted checks remain unverified. Testing stays archived; its labeled draft is carried in NEXUS PR 120. Only NEXUS security evidence changes here; Cloud/MLOps and System Design drafts remain local and unchanged. No merge, primary upgrade, deployment, paid provisioning or changes to existing credentials/databases/settings/services. Local/hosted synthetic acceptance is not production acceptance.
