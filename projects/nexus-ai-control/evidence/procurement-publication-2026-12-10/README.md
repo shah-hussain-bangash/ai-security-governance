@@ -1,5 +1,21 @@
 # Published NEXUS procurement evidence — 10 December 2026
 
+## Completed assessed-source CI
+
+All 11 jobs in [run 48531402656](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48531402656) completed successfully for application source `a93b255b2129d9588d2557cfd59d932798e9e5b1`, actual checkout `0bd26925b437d4bdc0ff662972e78bfc49499b1b`, shared tree `270cf27e211ed0f539d6e8119b0c85cc3259c170`. [Completion receipt with raw per-test skips](ci-completion.json) binds the newly downloaded/rehashed JUnit artifacts. Counts overlap across matrices and are not summed into unique coverage. Earlier pending statements below describe the pre-completion snapshot.
+
+| Report | Passed | Skipped | Failures/errors |
+| --- | --- | --- | --- |
+| backend-tests-3.12/test-results.xml | 2731 | 22 | 0/0 |
+| backend-tests-3.14/test-results.xml | 2731 | 22 | 0/0 |
+| postgresql-tests/postgresql-ci-results.xml | 2712 | 17 | 0/0 |
+| postgresql-tests/postgresql-recovery-ci-results.xml | 24 | 0 | 0/0 |
+| windows-local-tests/windows-local-results.xml | 22 | 1 | 0/0 |
+| browser-tests/browser-results.xml | 23 | 0 | 0/0 |
+
+Both Node 22/24 jobs passed 219 frontend checks and the production build. Image jobs retain the source-specific findings below; passing their Critical-only gate is not risk acceptance. The later [case study/evidence-map correction](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/715f3b93f33a846103c9082b0a37f5bff544025e/docs/RELEASE_EVIDENCE_MAP_2026_12_10.md) is Markdown-only, checked locally and explicitly uses skip-ci. It does not claim a new tested application/image or whole-tree hosted pass for that documentation head. No merge or deployment.
+
+
 [Candidate PR 120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120) · [Latest-head run 48531402656](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48531402656) · [Receipt](receipt.json).
 
 Review head `a93b255b2129d9588d2557cfd59d932798e9e5b1`; actual CI checkout `0bd26925b437d4bdc0ff662972e78bfc49499b1b`; both share tree `270cf27e211ed0f539d6e8119b0c85cc3259c170`. Local and hosted full browser checks each passed 23/23 with zero failures/errors/skips. The local log retains a pytest cache-write warning. Application UI, dependencies and workflows are unchanged by the final browser synchronization fix. Earlier frontend 219/build and backend 2,722/31 results retain their distinct source scopes.

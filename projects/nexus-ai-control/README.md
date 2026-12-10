@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## Assessed procurement source: hosted CI completed
+
+[All 11 jobs passed with source-bound JUnit/skip evidence](evidence/procurement-publication-2026-12-10/ci-completion.json) for NEXUS application source `a93b255b2129d9588d2557cfd59d932798e9e5b1`, run 48531402656. [Current result scope](evidence/procurement-publication-2026-12-10/README.md) separates the later Markdown-only case-study correction from the tested application/image and keeps independent/customer gates pending. Historical pending statements below retain their earlier snapshot scope. Adoption HOLD; no merge, primary upgrade or deployment.
+
+
 ## Current hosted procurement evidence — 10 December 2026
 
 [Source-bound publication receipt and scans](evidence/procurement-publication-2026-12-10/README.md) records review head `a93b255b2129d9588d2557cfd59d932798e9e5b1`, matching CI test-merge tree, local/hosted 23 browser passes, retained earlier failure, new default/experimental scan identities and unresolved findings. These are new source-specific scans, not transferred older results. Backend/PostgreSQL CI remains pending at preparation. Adoption HOLD; no merge, primary upgrade or deployment. Older local-only statements below retain their dated scopes.
