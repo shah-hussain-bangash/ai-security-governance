@@ -1,5 +1,38 @@
 # nexus-ai-control: Security and Governance
 
+## GitHub publication - 10 December 2026
+
+The consolidated candidate is published for review as [NEXUS PR #120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120), not merged or deployed. Local source `41d8cc0580d4c5c979affde80019ffb9557bd1b2` passed 219 frontend/build and 23 browser scenarios; backend runtime/tests/pins/workflows remain unchanged from the historical 2,722-pass/31-skip source. [Current source-bound evidence](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/d28833f593a85e556bae7179c5c3fa16a5704411/docs/PROCUREMENT_FORM_READABILITY.md). Hosted candidate CI and newly built image/scan results must be assessed separately when complete. Historical local-only notices below retain their dated scopes. Adoption HOLD, independent security/native provenance and customer/production acceptance remain pending.
+
+
+## Current procurement UI — 10 December 2026 (local draft)
+
+Source `41d8cc0580d4c5c979affde80019ffb9557bd1b2` passed 219 frontend/build and 23 browser scenarios. Light purchase labels previously measured 1.21:1; scoped color fix passes 4.5:1 threshold for all field labels at 1440/390 in both themes. Final captures retained. Submission retry/navigation regressions also pass. See `docs/PROCUREMENT_FORM_READABILITY.md`. Backend historical 2,722/31 at 1b8ea07 unchanged, not rerun. Exact-tree CI/image/independent/external acceptance pending, adoption HOLD. No publication, merge, primary upgrade or deployment. Testing remains archived; other project drafts unchanged.
+
+
+## Submission recovery — 10 December 2026 (local draft)
+
+UI source `a08a15983609b552a1a3644f54fcc9cc05885549` passed 219 frontend checks/build and 19 browser scenarios. Real disposable API acknowledgement loss followed by unchanged retry returns the same key/body/ID: one action, one approval, one policy and approval-required audit event each, zero receiver effects. Native validation blocks invalid input. Held-refresh regression preserves newer navigation. Guidance explains memory-only retry state and edited payload risk. This is admission recovery, not a downstream purchase or production acceptance. See `docs/PROCUREMENT_SUBMISSION_RECOVERY.md`. Backend full 2,722/31 remains historical at 1b8ea07. Current CI/image/independent/external gates remain open; adoption HOLD. No publication, merge, primary upgrade or deployment; testing stays archived and other project drafts unchanged.
+
+
+## Dialog header follow-up — 10 December 2026 (local draft)
+
+UI source `bdfd66ce1187b45eb388f44760ce28fc7266a980` resolves transparent sticky evidence headers with scoped opaque theme backgrounds and readable light-theme labels/close icon. 219 frontend checks/build and 17 browser scenarios passed. New cases cover both themes at 1440/390 widths, real denied-action evidence, opacity, contrast, sticky geometry, keyboard close/focus return, no overflow/page errors/downstream effects. Baseline four opacity failures and first focused close-focus failure are retained; final setup waits for navigation focus without removing assertions. Backend runtime/tests/dependencies/workflows unchanged from 1b8ea07 full 2,722 passes/31 skips, not rerun here. See `docs/CONSOLE_DIALOG_HEADER.md`.
+
+No new image/CI/security/model-quality/production acceptance, external write, merge, primary upgrade or deployment. Earlier restrictions remain pending. Testing stays archived; Cloud/MLOps/System Design drafts remain local and unchanged.
+
+
+## Integrated procurement candidate — 10 December 2026 (local draft)
+
+Candidate `1b8ea07dda765fe624620be0d5f3fc0a37369643`, schema 12, preserves PR115/116/118 and ports PR119 reviewer eligibility at dispatch. 2,722 backend passes/31 skips, 219 frontend checks/build and 13 browser cases passed on source-bound scopes. Original unsuccessful disk/memory runs remain in the record. Actual reference receiver rows/audit cover committed-response loss, deduplication/conflict, authoritative reconciliation and stale claims without blind replay. Current reviewer activity, role, membership and independence are checked at the persisted cutoff; later revocation cannot undo an effect.
+
+Four actual local qwen2.5:3b answers use frozen public developer English/Arabic fixtures, exact source metadata and narrow controls, with measured latency/provider usage; independent quality/citation/refusal review is pending. Mock controls remain separate. 34 backup and 39 isolated encrypted recovery checks and a 32-action/4-worker bounded SQLite workload passed, without a production/capacity/RPO-RTO claim. Keyboard/focus/contrast/narrow checks do not establish real screen-reader or whole accessibility acceptance.
+
+No final image/digest/scan under Docker engine denial. Historical PR118 CI/image results keep their exact old tree and feed scopes; no suppression, severity edit, risk waiver or native provenance acceptance. Exact integration-tree hosted CI, supported vendor/native inputs, qualified bilingual review, customer sandbox, real identity/managed secrets/cloud/load/recovery and earlier unnamed restricted checks remain open. See `docs/PROCUREMENT_RELEASE_CANDIDATE_2026_12_10.md` and its raw receipt.
+
+Prepared against remote `e01782d6e14e4af3c3a184c5641e76a3156c52de` and NEXUS README blob `a21ca33333cf7e199fa9d59188f38c18a298133b`. Local only; testing stays archived, no external write/PR edit/merge/deployment/primary upgrade. Other project/root ordering and Cloud/MLOps/System Design drafts remain unchanged.
+
+
 <!-- NEXUS_XML_BOUNDARY_20261207_START -->
 ## XML input-policy correction — 7 December 2026
 
