@@ -1,5 +1,9 @@
 # nexus-ai-control: Security and Governance
 
+## Additional current-source default UI verification — 11 December 2026
+
+[Eight supervised-procurement UI cases at unchanged 7649459](evidence/default-supervised-7649459-ui-2026-12-11/README.md) cover real form creation, supplier lookup, separate workflow/business review, natural OS-worker completion and pending-purchase cancellation. Thirty-six sanitized captures and actual mock calls/results/audit assertions. Eight initial selector errors are retained; no product code fix or new CI/image assessment. Existing 60-case hosted report and both image holds retain their scope.
+
 **Current assessed procurement source: 76494590b6fcb68de83003d1f895b21a9e9e1c8a.** [Durable cancellation UI, readable recovery guidance, all eleven CI jobs and fresh images](evidence/durable-cancellation-7649459-2026-12-11/README.md). Twelve new cases, 28 sanitized captures and exact stored mock outcome/audit assertions. Both images HOLD; earlier records keep original sources/dates.
 
 **Historical assessed procurement source: 45cd82fb84bc89be106fe7d50cce985b7876d763.** [Dispatch explanation, all eleven CI jobs, fresh images, 48 hosted browser cases, 40 screenshots, fresh local setup and recovery](evidence/dispatch-explanation-45cd82f-2026-12-11/README.md). Twelve new negative UI cases and distinct exact skips/scopes; both images HOLD. Earlier records retain original source/date.

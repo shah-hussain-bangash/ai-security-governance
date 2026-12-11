@@ -1,0 +1,62 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "documentation_checkout": "5f4deda910c5bb4d54aee754ee90641b3b1938c1",
+  "source_tree": "48827df713590ec6e738fc9545c48f24f37e7300",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "initial_selector": {
+      "report": "initial_selector.xml",
+      "counts": {
+        "tests": 8,
+        "failures": 8,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_sha256": "4db3f47eb2b8e95d5535e9ade1c505042979bb8308ae2ba681a604c08e6ce7b0",
+      "sanitized_sha256": "5399bd6d77109bdfca2fe89b458aac2488cfef2161de134fb7960fae4c2b5866"
+    },
+    "verified": {
+      "report": "verified.xml",
+      "counts": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 8
+      },
+      "raw_private_sha256": "1c8b797af707dde83d4e53730f7253c615a3c1e7a02e5427aa94ef78cb24166f",
+      "sanitized_sha256": "d7cf3481beab76241b2fbb2718692d4ecedf65f2920ea10f9e81627c4b396ff9"
+    }
+  },
+  "probe_files": [
+    "initial-probe.py",
+    "verified-probe.py"
+  ],
+  "worker_fixture_path": "backend/browser_tests/test_governed_purchase.py",
+  "worker_fixture_source_sha256": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88",
+  "runtime_subtrees_unchanged": 5,
+  "production_assets_sha256": {
+    "index.html": "5098f1a50e85ba56abc1b81444f51ca1a165b9acde43224a6dc1a0031996b186",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-qmEQ8jzT.js": "bb233a587432b18becbc406011de07632dd320a06616c9bf3e65b5156c1fccf4",
+    "assets/EnvironmentSetupPanel-D59ggQl6.js": "fdbb17f35328da1767f7028082c86578dcbcb31b79872e47ce9c59bb13773741",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-DkyeYFAv.js": "c340b141629debfebbf6b152f110aaa9c713ea32f889e0870a816f8ff0df1073",
+    "assets/IntakeQueue-BQQRuF_M.js": "231ff0805717b99d44cf54ad8f638b373d0b590ac50206bc6aecf807cf9644e2",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-DdAjBzEi.js": "00b83cd73b9290ce10320059f727d8ea32f501f7209092236c6e3e41085571d4",
+    "assets/RetrievalQuality-Kv2wo7aO.js": "52b11fe21de5f4d317ebaccf8b7b31878b9a0d0bf042aca7c28fd3bf992c2211",
+    "assets/RuntimeOperations-CQh_SwiX.js": "2c365b6beb8a11973a010e0db003d88de584882b8f02c38260f744d4b557362a"
+  },
+  "build_scope": "Production build before initial probe; corrected rerun reused those unchanged assets and dependencies. No fresh installation. Fourteen assets match the existing 7649459 capture build.",
+  "selector_correction": "Initial exact get_by_label Workflow found zero controls. The diagnostic exposed a combobox with accessible name Workflow. Semantic role/name selectors fix the probe; no product change. All eight initial failures stop at this same select lookup before run admission, not product acceptance failures.",
+  "ci_scope": "Existing source7649459 run48773652230 has 60 hosted browser cases and all11 jobs passed. These eight local cases are additional evidence, not added to hosted CI; no new runtime source/image build/scan/model/load/recovery run.",
+  "qualification": "No new claim about default-workflow unknown/cancellation after dispatch; earlier three-step uncertain cases keep their narrower scope. Actual screen-reader/device/RTL and external acceptance remain pending.",
+  "fixture_cleanup_passed": true,
+  "cleanup_scope": "Only three task-owned disposable fixture directories removed; reports, probes and screenshots retained. Existing credentials/data/settings/services unchanged."
+}

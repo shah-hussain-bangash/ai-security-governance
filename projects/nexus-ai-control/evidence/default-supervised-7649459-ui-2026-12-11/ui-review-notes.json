@@ -1,0 +1,26 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "selected_images": [
+    {
+      "file": "complete-390-light-create.png",
+      "sha256": "fb28e5149b7c0390bccd2710ccbf32fbbf83d9c486a04d18306a685d638d5d54",
+      "observation": "Narrow creation form shows supervised procurement, agent, supplier, USD amount and purpose. It is scrolled; header and footer are outside this viewport."
+    },
+    {
+      "file": "complete-1440-dark-workflow-review.png",
+      "sha256": "8726844425c432a60b43d9cd6b9ccb481b39eb48e8550691b0c1e07fad3eb9ac",
+      "observation": "Separate-reviewer workflow confirmation and decision note are visible in dark appearance."
+    },
+    {
+      "file": "complete-1440-light-final.png",
+      "sha256": "2fa38308e64c1860aa2d97ae37b1403c1d19978e96f673cbebbdffa2c4a660be",
+      "observation": "Desktop view shows succeeded run and five completed checkpoints count. Lower steps/references continue below the viewport; stored outcomes are asserted separately."
+    },
+    {
+      "file": "cancel_pending-390-dark-final.png",
+      "sha256": "6741415030bf533a55bb4242c91ae075b57db3c8c8bdb58957de40015f907aa0",
+      "observation": "Narrow final view shows cancelled run and completed supplier lookup. Lower cancelled purchase/output details continue below the viewport."
+    }
+  ],
+  "scope": "Four selected final views inspected, not every screenshot or actual screen-reader/device/RTL acceptance."
+}
