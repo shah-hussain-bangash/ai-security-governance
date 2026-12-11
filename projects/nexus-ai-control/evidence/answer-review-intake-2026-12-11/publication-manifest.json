@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "packet-pin.json": "13d00884b54b880daa83611fb2e31f94e24d25481220f9744a07dc91b93e710c",
+    "pending-intake-result.json": "2ba49baaa3e8836ce786ed33ffa85352ab8a840315aa8c8942ae4d0dee037e5a",
+    "README.md": "3bfc2ecac6dea8a0b79228343f3903c92a815aed3f297474892febbd3145751f",
+    "review_intake.py": "bfc485c4cc87c23d35248e869bf9122fb5a96293adde2926392c265dbc1707d2",
+    "tests.log": "a9516142b285d8a5901998bcb8ec0ba3d13f0761d5c78d4bb0afbf80dfa57b60",
+    "test_review_intake.py": "df9da48b1def04f19712b7f914d03b02c0effb79edf2bdf6d409d228e396b0c3",
+    "validation.json": "6bae998a3427d24f0bc1b9cf065409a88144414a35b322b275e82201acd75f2d"
+  },
+  "scope": "Excludes this manifest; pin immutable Git commit for integrity, not independent attestation."
+}
