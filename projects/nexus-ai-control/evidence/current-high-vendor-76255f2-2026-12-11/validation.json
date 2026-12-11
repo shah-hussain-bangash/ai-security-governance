@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "assessed_application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "source_security_evidence_commit": "f3266d55aa380bd5d6375da1ddb73dfc1c922a1d",
+  "exact_high_matches_reconciled": 58,
+  "advisories": 17,
+  "binary_packages": 21,
+  "vendor_http_200_and_parsed": 17,
+  "matching_strings_listed_vulnerable": 58,
+  "target_release_fixed_rows": 0,
+  "vendor_policy_counts_by_advisory": {
+    "no-dsa": 15,
+    "postponed": 1
+  },
+  "advisories_without_target_release_policy_marker": 1,
+  "explicit_sbom_source_version_rows": 10,
+  "binary_version_comparison_rows": 48,
+  "negative_controls": [
+    {
+      "name": "missing_scan_match",
+      "rejected": true
+    },
+    {
+      "name": "duplicate_scan_match",
+      "rejected": true
+    },
+    {
+      "name": "changed_scanner_fix",
+      "rejected": true
+    },
+    {
+      "name": "stale_application_source",
+      "rejected": true
+    },
+    {
+      "name": "changed_vendor_response_hash",
+      "rejected": true
+    },
+    {
+      "name": "wrong_vendor_source_mapping",
+      "rejected": true
+    }
+  ],
+  "new_scans_application_tests_builds": 0,
+  "configured_repository_candidate_queries": 0,
+  "runtime_applicability_checks": 0,
+  "findings_closed": 0,
+  "scope": "Vendor fact retrieval and offline evidence validation only; scanner severity/fix records intact. No vulnerability or production acceptance."
+}

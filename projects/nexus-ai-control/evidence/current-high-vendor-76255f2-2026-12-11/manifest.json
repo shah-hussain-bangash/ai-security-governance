@@ -1,0 +1,12 @@
+{
+  "application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "files_sha256": {
+    ".gitattributes": "50b8945a29c1090ea744b8f1b761eb4af6136f91203cf5850bc9a915270532eb",
+    "local-image-identifiers.json": "e6b4c68aa355ebaacabdab58635a68188496c066b4935c13cef51007a2088208",
+    "matrix-coverage-delta.json": "e0e2d668090ec60470ca11e586ef5086bcf11122b6c23793daa1a913db77d804",
+    "README.md": "24f460d5fca01d9e6f82f437c1a5ba7599ce98e23f0b488322e9bc80d32dc2b6",
+    "validation.json": "f8e2073454fccee5bf771455dfe9e59d0407eb533e9629143d1d5c5c94f98ab3",
+    "vendor-review.json": "1a71ea63a79ebc817b1d5550b734957bb26cd62fafc3e4a1b245a26314e56961"
+  },
+  "scope": "Excludes manifest itself. Prior evidence packets retain their dates and source/image identities."
+}

@@ -1,8 +1,12 @@
 # nexus-ai-control: Security and Governance
 
+## Current complete default-High vendor matrix — 11 December 2026
+
+[76255f2: all 58 High matches / 17 advisories](evidence/current-high-vendor-76255f2-2026-12-11/README.md) now have fresh official Debian rows and exact current scan/SBOM bindings. All matching comparison strings remain listed vulnerable; no fixed Trixie row shown. Six build/config/manifest lookups found no local image; filesystem applicability checks remain skipped. No new build/scan, package change, finding closure or risk acceptance. Both images HOLD. Earlier complete 16-advisory matrix retains its original source/date.
+
 **Current assessed procurement source: 76255f28b16475fdd494cb01539d8ca243ada7ce.** [Narrow supplier-display fix, all eleven CI jobs, fresh scans, setup/UI/recovery evidence and exact skips](evidence/supplier-layout-76255f2-2026-12-11/README.md). Thirty-nine fresh screenshots; both images HOLD. Earlier dated packets retain their original source/image scope.
 
-**Current assessed procurement source: b9570b05651f92b33231c5969d42b7cf3a996cdc.** [Tool-registration dispatch fix, all eleven CI jobs, fresh image scans and exact skips](evidence/tool-registration-b9570b0-2026-12-11/README.md). Default 58 High; experimental 188 Medium/6 Low; both HOLD. Earlier dated packets below retain their original revision/image scope.
+**Historical assessed procurement source: b9570b05651f92b33231c5969d42b7cf3a996cdc.** [Tool-registration dispatch fix, all eleven CI jobs, fresh image scans and exact skips](evidence/tool-registration-b9570b0-2026-12-11/README.md). Default 58 High; experimental 188 Medium/6 Low; both HOLD. Earlier dated packets below retain their original revision/image scope.
 
 [11 December signed Ubuntu archive follow-up](evidence/archive-auth-b676f65-2026-12-11/README.md) validates three release signatures, six signed indexes and the existing four binary/three Rust source archive hashes. Five tampering controls reject. No source-to-binary proof, finding acceptance or new image assessment; both images remain HOLD.
 
