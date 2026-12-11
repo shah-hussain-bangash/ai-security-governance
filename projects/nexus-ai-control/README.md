@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current assessed runtime ce645280d3252b027fe0e067264292825175ac88:** [Understandable procurement rejection, full default-UI completion, all eleven jobs and fresh image evidence](evidence/rejection-explanation-ce64528-2026-12-11/README.md). Both image paths HOLD. Earlier records below retain their own original sources/dates and meaning of current; they are not proof for this new revision. [Historical source 7649459 rejection baseline and observed copy defect](evidence/default-rejection-7649459-2026-12-11/README.md).
+
 [Bounded default procurement keyboard checks](evidence/default-dialog-keyboard-7649459-2026-12-11/README.md): four final local cases pass on unchanged runtime 7649459, with 384 tab observations, Escape/focus-return and keyboard submissions. Three earlier probe failures remain documented; native-field/manual and actual accessibility gates remain open. No new hosted CI or image assessment.
 
 Additional local proof on unchanged runtime 7649459: [default procurement across controlled worker replacement](evidence/default-worker-replacement-7649459-2026-12-11/README.md), four passing UI cases. Approved queue survives process replacement before dispatch; one purchase attempt/result follows. Existing 60 hosted cases, image holds and independent gates retain their scope.

@@ -1,0 +1,36 @@
+{
+  "application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "selected_images": [
+    {
+      "file": "reject_purchase-1440-dark-final.png",
+      "sha256": "7e421442746ab2c1b86316681d70a69344cdcc466ef8d902a467d6116c95dd04",
+      "observation": "Desktop dark view visibly shows failed run,3/5 checkpoints and corrected business-action rejection/not-sent/new-review explanation. Lower rejected purchase step is outside viewport.",
+      "capture_folder": "rejection-explanation-ce64528-captures-2026-12-11"
+    },
+    {
+      "file": "reject_workflow-390-light-final.png",
+      "sha256": "0e7ca42e7a239b43e7499cee1839ed505df3e700ddbe439dbb3cc62504dcec6a",
+      "observation": "Narrow light view shows rejected run,2/5 checkpoints, explicit workflow-rejection/later-checkpoints-will-not-run explanation and completed supplier lookup. Header is above viewport; rejected checkpoint below.",
+      "capture_folder": "rejection-explanation-ce64528-captures-2026-12-11"
+    },
+    {
+      "file": "reject_purchase-390-light-final.png",
+      "sha256": "a502b8442059b1998ec6b280e2f6c03ce1d2220b5bc7bfe9190638b597db49b5",
+      "observation": "Narrow light view shows failed run,3/5 and complete corrected rejection explanation. Completed supplier lookup remains visible; lower purchase/output checkpoints are outside viewport.",
+      "capture_folder": "rejection-explanation-ce64528-captures-2026-12-11"
+    },
+    {
+      "capture_folder": "rejection-explanation-ce64528-completion-captures-2026-12-11",
+      "file": "complete-390-light-create.png",
+      "sha256": "4110da55d6cd2de9fbc1fc53deee8ce0dc11db5281ca0b80dd7b05a1e853bb0c",
+      "observation": "Narrow creation view shows selected default supervised workflow, requesting agent, supplier, amount and part of purpose. Dialog header/footer are outside this scroll viewport; no full form visibility claim."
+    },
+    {
+      "capture_folder": "rejection-explanation-ce64528-completion-captures-2026-12-11",
+      "file": "complete-1440-dark-final.png",
+      "sha256": "5ae181d05e6d39eebe7c5e43f6c346d5240670e9e3ac1d018dc13179fa2deb84",
+      "observation": "Desktop dark view shows succeeded run,5/5 checkpoints and cursor5. Lower checkpoint/action details are below viewport; stored result/audit assertions are separate."
+    }
+  ],
+  "scope": "Five selected current views inspected, not all56 captures or complete accessibility acceptance. Separate opaque computed text-contrast probe covers only new outcome notices, not native-field/device/screen-reader/RTL."
+}

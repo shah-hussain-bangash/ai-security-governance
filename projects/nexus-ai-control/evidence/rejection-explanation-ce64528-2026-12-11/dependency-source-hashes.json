@@ -1,0 +1,12 @@
+{
+  "application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "files_sha256": {
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
+    "backend/requirements-browser.txt": "8943868bb4ace00a2e0deaa3cd77b16ead85524ed0c5207326b70881a9411a67",
+    "frontend/package.json": "a6cc920b9bdebe7763c0e68470ad73f8c9013a00fa94c78e21300204647a5086",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+    ".github/workflows/ci.yml": "0d3b22433f35f36e43324227d290347cfdf28386235ad49f1661be53320066c8"
+  },
+  "scope": "Exact source dependency/check definitions; actual image inventories and runtime pins remain in source-bound SBOM/build receipts. No dependency upgrades."
+}

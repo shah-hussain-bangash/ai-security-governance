@@ -1,0 +1,332 @@
+{
+  "application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "source_tree": "6b5138756ef5315be8cf5a64c94dd62f3cd05ec5",
+  "counts": {
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 8
+  },
+  "raw_private_junit_sha256": "24f2b9aebff69ef3b6683c6fdb0a61ce30091c9e998eb36ce62bf1b5eff469fa",
+  "sanitized_junit_sha256": "901a8b9b1f2c12e3b23e2df3587a246acbb8af8b6e72ec581fb5db091f78a7ba",
+  "probe_sha256": "abfa07016d1b85aecf69383ffa567353e22cd18121a745f50af7a639f0f78037",
+  "production_assets_sha256": {
+    "index.html": "c4513e2e402935703b5235e380d7efaf37bba04378ed36f5287840ce8c738200",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-CXJuEDSf.js": "0977a630038904bbdb9a3a729460720f485cd029766f7094306de39f5efda831",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-D_ZuacLd.js": "1be7f1473a1b8c7efb367457c0e8f5a18bca41ac47b96d4b33db370b971de564",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-CWYlvv8X.js": "09c4f27984e50776de96d60995c02d676cc6f42747cb2e281abc4eda18ba0782",
+    "assets/IntakeQueue-B3inHSyn.js": "739780c309de00971e28e82fdb0b7f24a2d81168e0e56e075b1e0069a630aca3",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CthBMqLR.js": "aee6163deb625f464e437f8a867ac36d81b8f2af651d52a8b20e000d12e4ade7",
+    "assets/RetrievalQuality-CPGhbDkh.js": "b3543d59a0acf6b773247c21412ae969ccc7769a721bd5a53346ba570a46f0db",
+    "assets/RuntimeOperations-DkzH0Tfw.js": "b133597fcace3bf6f1e2ba7c9fa5a1c707db291a0c63d9d76150575646524c84"
+  },
+  "minimum_ratio": 7.191431387560667,
+  "cases": [
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_workflow",
+      "outcome_explanation": "Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.",
+      "outcome_message_contrast": {
+        "background": "rgb(255, 240, 242)",
+        "background_alpha": 1,
+        "foreground": "rgb(146, 43, 64)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 7.191431387560667
+      },
+      "page_errors": [],
+      "purchase_actions": 0,
+      "purchase_approval_records": 0,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [],
+      "purchase_results": 0,
+      "purchase_status": "not_admitted",
+      "run_status": "rejected",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "rejected",
+        "pending",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 390,
+      "workflow_decision": "reject",
+      "workflow_review_events": 1
+    },
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_workflow",
+      "outcome_explanation": "Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.",
+      "outcome_message_contrast": {
+        "background": "rgb(58, 25, 48)",
+        "background_alpha": 1,
+        "foreground": "rgb(215, 229, 244)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 12.046843593750287
+      },
+      "page_errors": [],
+      "purchase_actions": 0,
+      "purchase_approval_records": 0,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [],
+      "purchase_results": 0,
+      "purchase_status": "not_admitted",
+      "run_status": "rejected",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "rejected",
+        "pending",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 390,
+      "workflow_decision": "reject",
+      "workflow_review_events": 1
+    },
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_workflow",
+      "outcome_explanation": "Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.",
+      "outcome_message_contrast": {
+        "background": "rgb(255, 240, 242)",
+        "background_alpha": 1,
+        "foreground": "rgb(146, 43, 64)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 7.191431387560667
+      },
+      "page_errors": [],
+      "purchase_actions": 0,
+      "purchase_approval_records": 0,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [],
+      "purchase_results": 0,
+      "purchase_status": "not_admitted",
+      "run_status": "rejected",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "rejected",
+        "pending",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_decision": "reject",
+      "workflow_review_events": 1
+    },
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_workflow",
+      "outcome_explanation": "Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.",
+      "outcome_message_contrast": {
+        "background": "rgb(58, 25, 48)",
+        "background_alpha": 1,
+        "foreground": "rgb(215, 229, 244)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 12.046843593750287
+      },
+      "page_errors": [],
+      "purchase_actions": 0,
+      "purchase_approval_records": 0,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [],
+      "purchase_results": 0,
+      "purchase_status": "not_admitted",
+      "run_status": "rejected",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "rejected",
+        "pending",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_decision": "reject",
+      "workflow_review_events": 1
+    },
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_purchase",
+      "outcome_explanation": "Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.",
+      "outcome_message_contrast": {
+        "background": "rgb(255, 240, 242)",
+        "background_alpha": 1,
+        "foreground": "rgb(146, 43, 64)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 7.191431387560667
+      },
+      "page_errors": [],
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "rejected",
+      "run_status": "failed",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "rejected",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 390,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    },
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_purchase",
+      "outcome_explanation": "Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.",
+      "outcome_message_contrast": {
+        "background": "rgb(58, 25, 48)",
+        "background_alpha": 1,
+        "foreground": "rgb(215, 229, 244)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 12.046843593750287
+      },
+      "page_errors": [],
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "rejected",
+      "run_status": "failed",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "rejected",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 390,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    },
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_purchase",
+      "outcome_explanation": "Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.",
+      "outcome_message_contrast": {
+        "background": "rgb(255, 240, 242)",
+        "background_alpha": 1,
+        "foreground": "rgb(146, 43, 64)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 7.191431387560667
+      },
+      "page_errors": [],
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "rejected",
+      "run_status": "failed",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "rejected",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    },
+    {
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "reject_purchase",
+      "outcome_explanation": "Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.",
+      "outcome_message_contrast": {
+        "background": "rgb(58, 25, 48)",
+        "background_alpha": 1,
+        "foreground": "rgb(215, 229, 244)",
+        "foreground_alpha": 1,
+        "opacity": "1",
+        "ratio": 12.046843593750287
+      },
+      "page_errors": [],
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "rejected",
+      "run_status": "failed",
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "rejected",
+        "pending"
+      ],
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    }
+  ],
+  "warning": "One local Python SyntaxWarning for the probe JS-regex string containing an unescaped backslash-d. Exact tested source preserved; JS regex executed and all8 checks passed. Not a product-source/build error or a claim of future interpreter compatibility.",
+  "fixture_cleanup_passed": true,
+  "scope": "Eight additional overlapping local rejection cases measure actual computed opaque foreground/background colors at the new notice. WCAG sRGB luminance ratio threshold4.5 applies only to this text, at390/1440 in tested themes. Same production assets/dependencies reused, no extra screenshots/build, not added to hosted CI or unique-case total. Not full contrast/focus/keyboard/device/RTL/screen-reader or production acceptance."
+}

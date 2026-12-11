@@ -1,0 +1,122 @@
+{
+  "application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "source_tree": "6b5138756ef5315be8cf5a64c94dd62f3cd05ec5",
+  "counts": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 4
+  },
+  "raw_private_junit_sha256": "f53a9030a82e702e7474bc2ec48d92f0b607648b9fd525a81dfa1c96c1cad38f",
+  "sanitized_junit_sha256": "3dede23f8e9f8891e6eededcc947d125640bdf45351821d63fb771cfd8d0615e",
+  "probe_sha256": "86625e7c17a95e826420c11e74b966177f4939922209fb510a5daf6fcf40897b",
+  "production_assets_sha256": {
+    "index.html": "c4513e2e402935703b5235e380d7efaf37bba04378ed36f5287840ce8c738200",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-CXJuEDSf.js": "0977a630038904bbdb9a3a729460720f485cd029766f7094306de39f5efda831",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-D_ZuacLd.js": "1be7f1473a1b8c7efb367457c0e8f5a18bca41ac47b96d4b33db370b971de564",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-CWYlvv8X.js": "09c4f27984e50776de96d60995c02d676cc6f42747cb2e281abc4eda18ba0782",
+    "assets/IntakeQueue-B3inHSyn.js": "739780c309de00971e28e82fdb0b7f24a2d81168e0e56e075b1e0069a630aca3",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CthBMqLR.js": "aee6163deb625f464e437f8a867ac36d81b8f2af651d52a8b20e000d12e4ade7",
+    "assets/RetrievalQuality-CPGhbDkh.js": "b3543d59a0acf6b773247c21412ae969ccc7769a721bd5a53346ba570a46f0db",
+    "assets/RuntimeOperations-DkzH0Tfw.js": "b133597fcace3bf6f1e2ba7c9fa5a1c707db291a0c63d9d76150575646524c84"
+  },
+  "cases": [
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 2,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 2,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 2,
+      "width": 1440,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 2,
+      "width": 1440,
+      "workflow_review_events": 1
+    }
+  ],
+  "fixture_cleanup_passed": true,
+  "scope": "Four additional local full default-UI successful completions on ce64528: UI creation, supplier lookup, separate workflow/business approvals, natural separate OS worker and read-only SQL/stored MockBusiness effect/audit assertions. Reuses the fresh rejection production build and dependencies; not a second build, install or hosted addition. No external/customer/production acceptance."
+}
