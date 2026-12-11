@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+[11 December portfolio reproduction alignment](evidence/portfolio-alignment-b676f65-2026-12-11/README.md) corrects the README checkout, screenshots and hosted-CI row to assessed b676f65. Four document hashes and 27 retained capture files checked; no runtime/setup rerun or new acceptance.
+
 [11 December current-source operational report audit](evidence/operations-b676f65-2026-12-11/README.md) separates actual PostgreSQL fixture restore from safety cases, controlled worker replacement and native shutdown. No rerun or production acceptance; all gates remain pending as recorded.
 
 **Coreutils four-package review — 11 December:** [Exact archive/control/payload and Rust source correlation](evidence/coreutils-provider-b676f65-2026-12-11/README.md) expands the current b19ba298 provider graph to include GNU payload 9.7-3ubuntu2.1, already at the vendor released version. Four exact binary archives and eight selected payload SHA-256 matches support review of the two compatibility-record matches. Current Rust source supports the vendor 35371 not-affected note; 35370 remains needed. Four proposed dispositions remain unaccepted, with no scanner/count changes, signature/source-to-binary proof or runtime execution. Both images HOLD; qualified bilingual review stays pending.
