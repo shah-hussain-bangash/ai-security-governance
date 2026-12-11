@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "original_scan_date": "2026-12-10",
+  "original_high_rows_reconciled": 57,
+  "vendor_advisories_checked": 16,
+  "binary_packages": 21,
+  "source_families": 7,
+  "http_200_and_parsed": 16,
+  "blocked_or_unmapped": 0,
+  "exact_comparison_strings_listed_vulnerable": 57,
+  "fixed_target_release_rows_shown": 0,
+  "policy_advisories": {
+    "no-dsa": 15,
+    "postponed": 1
+  },
+  "scanner_severity_and_fix_records_preserved": true,
+  "configured_repository_candidates_checked": false,
+  "debian_version_ordering_performed": false,
+  "runtime_applicability_measured": false,
+  "new_scanner_or_application_runs": 0,
+  "first_attempt": {
+    "failure": "AttributeError on blank source-package continuation cell",
+    "published_completed_result": false,
+    "correction": "Carry the preceding source for blank cells; reject orphan/ambiguous rows. Fresh retrievals kept separate from first attempt."
+  },
+  "files": {
+    "vendor-review.json": "8bbbad01c608352f3e9ae7a968f5e03bbb1b1d9b5989552cbc3e76aaac499a87",
+    "README.md": "fd84a36fb962c831929551dd4eff250a029497022e241190b7e91dce9bb3317b"
+  },
+  "scope": "Offline scan/SBOM/vendor evidence reconciliation plus fresh public vendor HTTP reads only. All findings OPEN; no risk acceptance or production acceptance."
+}

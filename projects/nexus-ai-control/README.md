@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## All default-image High advisories reviewed against vendor tables — 11 December 2026
+
+[Complete vendor matrix](evidence/default-high-vendor-2026-12-11/README.md) reconciles all 57 stored High matches/16 advisories/21 binary packages to fresh official Debian tables. Matching Trixie version strings remain listed vulnerable; 15 tracker policies are no-dsa and one postponed, with no fixed Trixie row shown. Repository candidate versions and actual runtime applicability were not checked. Original 10 December scan/image identities remain fixed; no new scan, suppression or acceptance. Adoption HOLD.
+
+
 ## Qualified bilingual review preparation — 11 December 2026
 
 [Four-output review packet readiness](evidence/bilingual-review-readiness-2026-12-11/README.md) binds historical actual English/Arabic answers and source contexts to blank reference/candidate worksheets. Qualified labels, judgments and identity verification remain pending; no new inference, quality score, scan or acceptance. The original citation-envelope/provider-prompt evidence gap is explicit. Assessed procurement source remains 409cf90; existing image/security HOLD gates remain.
