@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="13" skipped="0" tests="13" time="1.600" timestamp="2026-12-11T09:34:09.176361+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-invoke]" time="0.014"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-lookup]" time="0.008"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-invoke]" time="0.008"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-lookup]" time="0.008"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-invoke]" time="0.009"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-lookup]" time="0.009"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-invoke]" time="0.009"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-lookup]" time="0.009"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-invoke]" time="0.009"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-lookup]" time="0.008"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-invoke]" time="0.008"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_business_connector" name="test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-lookup]" time="0.008"><failure message="Failed: DID NOT RAISE UncertainOutcome">tests\test_business_connector.py:142: in test_ambiguous_receipt_json_is_not_authoritative_and_never_retries
+    with pytest.raises(UncertainOutcome):getattr(adapter,operation)('operation-001',envelope(business))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE UncertainOutcome</failure></testcase><testcase classname="tests.test_flagship_purchase_workflow" name="test_committed_purchase_with_ambiguous_json_waits_for_unambiguous_receipt" time="1.094"><failure message="AssertionError: assert 'verified' == 'outcome_unknown'&#10;  &#10;  - outcome_unknown&#10;  + verified">tests\test_flagship_purchase_workflow.py:197: in test_committed_purchase_with_ambiguous_json_waits_for_unambiguous_receipt
+    with ctx['db']() as db:assert db.get(Action,action['id']).status=='outcome_unknown'
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 'verified' == 'outcome_unknown'
+E     
+E     - outcome_unknown
+E     + verified</failure></testcase></testsuite></testsuites>

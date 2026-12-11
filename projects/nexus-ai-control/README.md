@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current procurement assessment — 11 December:** [Receipt hardening, all 11 passing CI jobs, fresh image scans and bounded local workload](evidence/receipt-json-b676f65-2026-12-11/README.md) bind application `b676f65654c2c2e881230622f9043b797e005767`. Both Python suites: 2,750 passed/22 skipped; PostgreSQL: 2,731/17 plus 24 recovery passes. All 15 new receipt cases passed in these suites. Fresh default image retains 57 High findings; experimental adoption and independent/external acceptance HOLD. Earlier native signatures/vendor/file traces keep their original image/source scopes. No merge or deployment.
+
 **11 December retained-inventory follow-up:** [Default-image file/identity trace](evidence/default-inventory-trace-2026-12-11/README.md) links all 57 High rows to 21 package identities, checks embedded manifest/config hashes, and records seven exact utility/library paths. No matching Perl-module records is not runtime absence. Exact image unavailable locally; runtime/APT checks skipped, no findings closed, adoption HOLD.
 
 ## All default-image High advisories reviewed against vendor tables — 11 December 2026
