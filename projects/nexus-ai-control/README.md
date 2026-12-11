@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+Additional local proof on unchanged runtime 7649459: [default procurement across controlled worker replacement](evidence/default-worker-replacement-7649459-2026-12-11/README.md), four passing UI cases. Approved queue survives process replacement before dispatch; one purchase attempt/result follows. Existing 60 hosted cases, image holds and independent gates retain their scope.
+
 ## Additional current-source default UI verification — 11 December 2026
 
 [Eight supervised-procurement UI cases at unchanged 7649459](evidence/default-supervised-7649459-ui-2026-12-11/README.md) cover real form creation, supplier lookup, separate workflow/business review, natural OS-worker completion and pending-purchase cancellation. Thirty-six sanitized captures and actual mock calls/results/audit assertions. Eight initial selector errors are retained; no product code fix or new CI/image assessment. Existing 60-case hosted report and both image holds retain their scope.
