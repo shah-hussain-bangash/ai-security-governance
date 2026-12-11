@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current assessed procurement source: 76255f28b16475fdd494cb01539d8ca243ada7ce.** [Narrow supplier-display fix, all eleven CI jobs, fresh scans, setup/UI/recovery evidence and exact skips](evidence/supplier-layout-76255f2-2026-12-11/README.md). Thirty-nine fresh screenshots; both images HOLD. Earlier dated packets retain their original source/image scope.
+
 **Current assessed procurement source: b9570b05651f92b33231c5969d42b7cf3a996cdc.** [Tool-registration dispatch fix, all eleven CI jobs, fresh image scans and exact skips](evidence/tool-registration-b9570b0-2026-12-11/README.md). Default 58 High; experimental 188 Medium/6 Low; both HOLD. Earlier dated packets below retain their original revision/image scope.
 
 [11 December signed Ubuntu archive follow-up](evidence/archive-auth-b676f65-2026-12-11/README.md) validates three release signatures, six signed indexes and the existing four binary/three Rust source archive hashes. Five tampering controls reject. No source-to-binary proof, finding acceptance or new image assessment; both images remain HOLD.

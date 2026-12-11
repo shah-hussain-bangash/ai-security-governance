@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "selected_images": [
+    {
+      "file": "purchase-value-light-390.png",
+      "sha256": "2f6496acc8b0a2799db585ac283e35838b9062ef6b3e5779fe542c50d1ea85f9",
+      "observation": "Full SUP-DEMO-104 is visible in a full-width supplier select; amount is below it."
+    },
+    {
+      "file": "purchase-value-dark-320.png",
+      "sha256": "98d1d36817a582f4707e9aa28aa5747f656c4958884709c9cd413a45938623ba",
+      "observation": "Full synthetic supplier reference is visible at 320px in dark appearance; form remains vertically scrollable."
+    },
+    {
+      "file": "narrow-independent-review.png",
+      "sha256": "d0a29c0cd7d4516cff33e38a27fcd928ab030433bb4383fe2fcecb43d4940907",
+      "observation": "Narrow independent decision controls, note, expiry and fingerprint are readable in the inspected scrolled view."
+    },
+    {
+      "file": "narrow-verified-action-normal.png",
+      "sha256": "0a3117fa3c7cfc5ddf0fbbc47ee4bc297e0393a8e09826c2ca292c3de6c751d2",
+      "observation": "Narrow evidence shows Verified, a synthetic business reference and one execution attempt. Timeline continues below the capture."
+    }
+  ],
+  "previous_390px_supplier_clipping": "corrected_in_tested_width_theme_cases_and_selected_captures",
+  "scope": "Four selected retained images inspected, not every state or actual screen-reader/device/RTL acceptance. Standard long text inputs may scroll; this finding concerns the complete synthetic supplier references."
+}
