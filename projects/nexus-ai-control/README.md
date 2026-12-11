@@ -1,5 +1,10 @@
 # nexus-ai-control: Security and Governance
 
+## Qualified bilingual review preparation — 11 December 2026
+
+[Four-output review packet readiness](evidence/bilingual-review-readiness-2026-12-11/README.md) binds historical actual English/Arabic answers and source contexts to blank reference/candidate worksheets. Qualified labels, judgments and identity verification remain pending; no new inference, quality score, scan or acceptance. The original citation-envelope/provider-prompt evidence gap is explicit. Assessed procurement source remains 409cf90; existing image/security HOLD gates remain.
+
+
 ## Current assessed source completed — 10 December 2026
 
 [All 11 current-source CI jobs passed](evidence/procurement-409cf90-2026-12-10/ci-completion.json) for application `409cf90`, with six raw JUnit reports, exact skips and seven rehashed artifacts. [Release identity](evidence/procurement-409cf90-2026-12-10/release-identity.json) pins schema 12, runtime requirements and fresh default/experimental image identities. The explicit boundary still excludes 10 SBOM RECORD-listed objects in four other distributions; 66 selected files match wheels, 50 have publisher bindings, 16 psycopg bindings remain index-only. Adoption HOLD; independent and external acceptance pending. Earlier pending snapshots below remain historical.
