@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="5.195" timestamp="2026-12-11T16:50:08.784358+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="work.test_default_procurement_dialog_keyboard" name="test_default_procurement_dialog_keyboard[complete-390-light]" time="4.410"><failure message="AssertionError: Focus escaped the creation dialog during Tab: {'inside': False, 'tag': 'BODY', 'label': '\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD &amp; ORCHES', 'focusVisible': False, 'outlineStyle': 'none', 'outlineWidth': '3px', 'boxShadow': 'none'}&#10;assert False">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 390
+theme = 'light', outcome = 'complete'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x00000272E564F770&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[390,1440])
+    @pytest.mark.parametrize('outcome',['complete'])
+    def test_default_procurement_dialog_keyboard(workspace,width,theme,outcome,record_testsuite_property):
+        origin,password,ledger,_,_=workspace
+        prefix=f'keyboard-{width}-{theme}';keyboard_checks=[]
+        purpose='Synthetic keyboard default procurement acceptance'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':1000})
+            reviewer=browser.new_page(viewport={'width':width,'height':1000})
+            errors=[]
+            for page in [owner,reviewer]:
+                page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+                page.on('pageerror',lambda e:errors.append(str(e)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            navigate(owner,'Agent execution')
+            owner.get_by_role('button',name='Start durable run',exact=True).focus()
+            owner.get_by_role('button',name='Start durable run',exact=True).press('Enter')
+            form=owner.get_by_role('dialog',name='Start a persisted agent run',exact=True)
+&gt;           check_dialog(owner,form,owner.get_by_role('button',name='Start durable run',exact=True),'creation',keyboard_checks)
+
+..\..\..\work\test_default_procurement_dialog_keyboard.py:94: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+page = &lt;Page url='http://127.0.0.1:62218/#agentRuns'&gt;
+dialog = &lt;Locator frame=&lt;Frame name= url='http://127.0.0.1:62218/#agentRuns'&gt; selector='internal:role=dialog[name="Start a persisted agent run"s]'&gt;
+trigger = &lt;Locator frame=&lt;Frame name= url='http://127.0.0.1:62218/#agentRuns'&gt; selector='internal:role=button[name="Start durable run"s]'&gt;
+label = 'creation', checks = []
+
+    def check_dialog(page,dialog,trigger,label,checks):
+        expect(dialog).to_be_visible()
+        assert dialog.evaluate('(el)=&gt;el.contains(document.activeElement)')
+        steps=[]
+        for key in ['Tab']*24+['Shift+Tab']*24:
+            page.keyboard.press(key)
+            state=dialog.evaluate("""el=&gt;({inside:el.contains(document.activeElement),tag:document.activeElement.tagName,label:document.activeElement.getAttribute('aria-label')||document.activeElement.closest('label')?.innerText||document.activeElement.textContent?.slice(0,100),focusVisible:document.activeElement.matches(':focus-visible'),outlineStyle:getComputedStyle(document.activeElement).outlineStyle,outlineWidth:getComputedStyle(document.activeElement).outlineWidth,boxShadow:getComputedStyle(document.activeElement).boxShadow})""")
+&gt;           assert state['inside'],f'Focus escaped the {label} dialog during {key}: {state}'
+E           AssertionError: Focus escaped the creation dialog during Tab: {'inside': False, 'tag': 'BODY', 'label': '\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD &amp; ORCHES', 'focusVisible': False, 'outlineStyle': 'none', 'outlineWidth': '3px', 'boxShadow': 'none'}
+E           assert False
+
+..\..\..\work\test_default_procurement_dialog_keyboard.py:66: AssertionError</failure></testcase></testsuite></testsuites>

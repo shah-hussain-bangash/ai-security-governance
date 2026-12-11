@@ -1,0 +1,20 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "focus-observations.json": "14137c387fa4f1bc21bd428f8a5152bbd853245e12fecd5c691eed4df7a8f294",
+    "initial-probe.py": "dcb8bdf348513722c7e9259401a22c0bf3b4d06744f5cb4d30bab0f1223e217c",
+    "initial.xml": "e3b3e90831ac7f6274ca838756dd065018b8920834f2024613368cd2b9533f87",
+    "intermediate-probe.py": "163626320aabbe0136013cec67d5c2860f0a1c27ea0f281b24318850e393d4da",
+    "intermediate.xml": "a4f51e5fab1bbfe5bf86f0d3262e0b98f5d4e87355318c2debb619035505d2a4",
+    "native-dialog-control.json": "c59ab4c5d2dc3134472e6d6230a75d9dd50f9975574d8f466851ccc1d8cae2b2",
+    "navigation-wait-probe.py": "b27b304412e58756d587a69056e13493a683edef3ea8c74772835fe1c45aac19",
+    "navigation_wait.xml": "16b0e6057f8296b87ece1293cacf4b94ae64b65a06272107ae1333502cd965fa",
+    "observed-facts.json": "4b449c0615e0b555f1a7e697764211ce2648c2c5ffa5e9b6718b6ff9a58f1655",
+    "README.md": "f3743e70f86ff22ac0de3dd8036378a8040124962708df82da3f305ca72ad30f",
+    "ui-review-notes.json": "240ab3669ac825fb1cf1cf633b895c59dcba29775412ab8c3ceb099cd25ff788",
+    "validation.json": "0122975cab2cb82e4f69273195f59962fdaf946c956c2b2e83aaeb6ee9426c8e",
+    "verified-probe.py": "97d2c5ce1209fd2d5961adaf469b65ed50cc32f80d2165c1e503478b7a85203d",
+    "verified.xml": "0cd39fa7a770fbb05e987cbaf99f92ac86e60aecfbd8aa9013270a67aa5b2016"
+  }
+}

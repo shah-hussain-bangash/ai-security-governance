@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+[Bounded default procurement keyboard checks](evidence/default-dialog-keyboard-7649459-2026-12-11/README.md): four final local cases pass on unchanged runtime 7649459, with 384 tab observations, Escape/focus-return and keyboard submissions. Three earlier probe failures remain documented; native-field/manual and actual accessibility gates remain open. No new hosted CI or image assessment.
+
 Additional local proof on unchanged runtime 7649459: [default procurement across controlled worker replacement](evidence/default-worker-replacement-7649459-2026-12-11/README.md), four passing UI cases. Approved queue survives process replacement before dispatch; one purchase attempt/result follows. Existing 60 hosted cases, image holds and independent gates retain their scope.
 
 ## Additional current-source default UI verification — 11 December 2026
