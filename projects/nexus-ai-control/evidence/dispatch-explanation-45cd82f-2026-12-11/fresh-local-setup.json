@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-11",
+  "checked_at_utc": "2026-12-11T10:52:07.795289+00:00",
+  "application_source": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "source_tree": "522ec1b8d0f68bbe84badcc67c1f86ac82b70fdb",
+  "source_copy": "Fresh local clone --no-local/--no-checkout from existing repository, detached exact commit. No operator .env, databases, dependencies or untracked files copied. Not a fresh GitHub network download.",
+  "stages": [
+    {
+      "name": "local_source_clone",
+      "exit_code": 0,
+      "elapsed_seconds": 13.515
+    },
+    {
+      "name": "exact_source_checkout",
+      "exit_code": 0,
+      "elapsed_seconds": 0.877
+    },
+    {
+      "name": "fresh_python_environment",
+      "exit_code": 0,
+      "elapsed_seconds": 2.861
+    },
+    {
+      "name": "documented_npm_setup",
+      "exit_code": 0,
+      "elapsed_seconds": 88.832
+    },
+    {
+      "name": "fresh_environment_api_governance_smoke",
+      "exit_code": 0,
+      "elapsed_seconds": 1.492
+    },
+    {
+      "name": "installed_runtime_versions",
+      "exit_code": 0,
+      "elapsed_seconds": 0.228
+    },
+    {
+      "name": "python_version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.015
+    },
+    {
+      "name": "node_version",
+      "exit_code": 0,
+      "elapsed_seconds": 0.021
+    }
+  ],
+  "python": "Python 3.14.8",
+  "node": "v24.21.0",
+  "installed_distributions": [
+    "annotated-doc==0.0.7",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "click==8.5.1",
+    "cryptography==51.0.1",
+    "fastapi==0.141.1",
+    "greenlet==3.5.6",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.28.1",
+    "idna==3.22",
+    "numpy==2.3.5",
+    "pillow==13.0.0",
+    "pip==26.2.1",
+    "psycopg==3.3.9",
+    "psycopg-binary==3.3.9",
+    "pycparser==3.12",
+    "pydantic==2.13.4",
+    "pydantic_core==2.46.4",
+    "PyJWT==2.15.0",
+    "pypdfium2==5.13.0",
+    "socksio==1.0.0",
+    "SQLAlchemy==2.0.57",
+    "starlette==1.10.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6",
+    "uvicorn==0.52.1"
+  ],
+  "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+  "frontend_lock_sha256": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+  "production_assets_sha256": {
+    "index.html": "13073a5881aed3b39e47610dadde1261c5d35529f9b9e3cafa5cf7a2c74db0e3",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-BXmA0HUS.js": "d8b56426b4da76149b31dd52489de0a06c0f2b57a9c36abda12b0caabea21fa9",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-MJibqBJA.js": "6e727288896d0062516c02560abd15e110fe0f988c7738297a72fd8dd906f73b",
+    "assets/index-CdyB21X1.css": "3226325816efce2d51658be763c75d4f9c4fbcec2352020afb05a4e0c5298478",
+    "assets/index-DGEuN0R8.js": "8826118d1139d036a750c716d92bb586be49078318676ad1547c048e2dfe19a0",
+    "assets/IntakeQueue-Bwi4pyf9.js": "2678e2afc4e9f430a3ef462d3f8de26d83013c12f468a994c7f28463f55a076c",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-Dm-JrGZZ.js": "6dbd2ca1bdea0c0204f9444cbc748e4651b4a1cdbe7238d4bd1cdc5eacc3125e",
+    "assets/RetrievalQuality-CFF-1HEw.js": "99b3680709c62057daf57bbe6405ad56cab36efe077a1de18167c80bb4c99849",
+    "assets/RuntimeOperations-DvmvoEPL.js": "161b41639750ae857664b40fd373de4a016093ac27fad554eefdb35b5601cb27"
+  },
+  "smoke": {
+    "passed": true,
+    "schema": 12,
+    "local_users": 3,
+    "anonymous_denied": true,
+    "production_index_and_svg_served": true,
+    "self_approval_denied": true,
+    "independent_review": true,
+    "stored_mock_dispatch_calls": 1,
+    "effect_measurement_scope": "One built-in MockBusiness calls-ledger row plus verified action/audit. No independent receiver purchase table directly asserted in this setup smoke.",
+    "dispatch_attempts": 1,
+    "audit_events": [
+      "policy.require_approval",
+      "approval.required",
+      "approval.approved",
+      "execution.started",
+      "execution.verified"
+    ],
+    "worker_scope": "in-process run_once, not OS-process restart or live customer dispatch",
+    "live_model_calls": 0
+  },
+  "private_state": "New task-owned source clone, environment, caches, generated credentials and synthetic databases removed after successful checks. Sanitized receipt retained; existing credentials/accounts/data/settings/services unchanged.",
+  "process_config": "NEXUS variables/PYTHONPATH removed only from child environment; task-owned pip/npm configs/caches and public registries. Existing user credentials/configs not used for package installation.",
+  "scope": "Fresh local Windows Python/Node dependency install, production build and schema-12 init, plus in-process synthetic governance smoke. No OS-worker restart here, backup/restore/customer/provider/network acceptance or production readiness; separate browser/CI results retain their scopes.",
+  "cleanup_passed": true,
+  "fresh_setup_assets_match_capture_build": true,
+  "matched_asset_files": 14
+}

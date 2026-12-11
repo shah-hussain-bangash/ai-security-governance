@@ -1,10 +1,12 @@
 # nexus-ai-control: Security and Governance
 
+**Current assessed procurement source: 45cd82fb84bc89be106fe7d50cce985b7876d763.** [Dispatch explanation, all eleven CI jobs, fresh images, 48 hosted browser cases, 40 screenshots, fresh local setup and recovery](evidence/dispatch-explanation-45cd82f-2026-12-11/README.md). Twelve new negative UI cases and distinct exact skips/scopes; both images HOLD. Earlier records retain original source/date.
+
 ## Current complete default-High vendor matrix — 11 December 2026
 
 [76255f2: all 58 High matches / 17 advisories](evidence/current-high-vendor-76255f2-2026-12-11/README.md) now have fresh official Debian rows and exact current scan/SBOM bindings. All matching comparison strings remain listed vulnerable; no fixed Trixie row shown. Six build/config/manifest lookups found no local image; filesystem applicability checks remain skipped. No new build/scan, package change, finding closure or risk acceptance. Both images HOLD. Earlier complete 16-advisory matrix retains its original source/date.
 
-**Current assessed procurement source: 76255f28b16475fdd494cb01539d8ca243ada7ce.** [Narrow supplier-display fix, all eleven CI jobs, fresh scans, setup/UI/recovery evidence and exact skips](evidence/supplier-layout-76255f2-2026-12-11/README.md). Thirty-nine fresh screenshots; both images HOLD. Earlier dated packets retain their original source/image scope.
+**Historical assessed procurement source: 76255f28b16475fdd494cb01539d8ca243ada7ce.** [Narrow supplier-display fix, all eleven CI jobs, fresh scans, setup/UI/recovery evidence and exact skips](evidence/supplier-layout-76255f2-2026-12-11/README.md). Thirty-nine fresh screenshots; both images HOLD. Earlier dated packets retain their original source/image scope.
 
 **Historical assessed procurement source: b9570b05651f92b33231c5969d42b7cf3a996cdc.** [Tool-registration dispatch fix, all eleven CI jobs, fresh image scans and exact skips](evidence/tool-registration-b9570b0-2026-12-11/README.md). Default 58 High; experimental 188 Medium/6 Low; both HOLD. Earlier dated packets below retain their original revision/image scope.
 

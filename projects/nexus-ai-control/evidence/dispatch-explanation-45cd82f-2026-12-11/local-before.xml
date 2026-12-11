@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="6" time="37.863" timestamp="2026-12-11T14:36:26.961503+04:00" hostname="LOCAL_TEST_HOST"><properties><property name="negative_purchase.rejected-390" value="{&quot;action_status&quot;: &quot;rejected&quot;, &quot;approval_status&quot;: &quot;rejected&quot;, &quot;attempts&quot;: 0, &quot;audit_events&quot;: [&quot;policy.require_approval&quot;, &quot;approval.required&quot;, &quot;approval.rejected&quot;], &quot;browser_errors&quot;: [], &quot;fixture_change&quot;: &quot;none; UI reviewer rejection&quot;, &quot;mock_dispatch_calls&quot;: 0, &quot;scenario&quot;: &quot;rejected&quot;, &quot;width&quot;: 390}" /><property name="negative_purchase.rejected-1440" value="{&quot;action_status&quot;: &quot;rejected&quot;, &quot;approval_status&quot;: &quot;rejected&quot;, &quot;attempts&quot;: 0, &quot;audit_events&quot;: [&quot;policy.require_approval&quot;, &quot;approval.required&quot;, &quot;approval.rejected&quot;], &quot;browser_errors&quot;: [], &quot;fixture_change&quot;: &quot;none; UI reviewer rejection&quot;, &quot;mock_dispatch_calls&quot;: 0, &quot;scenario&quot;: &quot;rejected&quot;, &quot;width&quot;: 1440}" /><property name="negative_purchase.expired-390" value="{&quot;action_status&quot;: &quot;expired&quot;, &quot;approval_status&quot;: &quot;expired&quot;, &quot;attempts&quot;: 0, &quot;audit_events&quot;: [&quot;policy.require_approval&quot;, &quot;approval.required&quot;, &quot;approval.expired&quot;], &quot;browser_errors&quot;: [], &quot;fixture_change&quot;: &quot;Approval.expires set before current time after submission&quot;, &quot;mock_dispatch_calls&quot;: 0, &quot;scenario&quot;: &quot;expired&quot;, &quot;width&quot;: 390}" /><property name="negative_purchase.expired-1440" value="{&quot;action_status&quot;: &quot;expired&quot;, &quot;approval_status&quot;: &quot;expired&quot;, &quot;attempts&quot;: 0, &quot;audit_events&quot;: [&quot;policy.require_approval&quot;, &quot;approval.required&quot;, &quot;approval.expired&quot;], &quot;browser_errors&quot;: [], &quot;fixture_change&quot;: &quot;Approval.expires set before current time after submission&quot;, &quot;mock_dispatch_calls&quot;: 0, &quot;scenario&quot;: &quot;expired&quot;, &quot;width&quot;: 1440}" /></properties><testcase classname="work.test_procurement_negative_ui_20261211" name="test_negative_purchase_outcome[rejected-390]" time="5.470" /><testcase classname="work.test_procurement_negative_ui_20261211" name="test_negative_purchase_outcome[rejected-1440]" time="4.153" /><testcase classname="work.test_procurement_negative_ui_20261211" name="test_negative_purchase_outcome[expired-390]" time="4.296" /><testcase classname="work.test_procurement_negative_ui_20261211" name="test_negative_purchase_outcome[expired-1440]" time="3.922" /><testcase classname="work.test_procurement_negative_ui_20261211" name="test_negative_purchase_outcome[reviewer_revoked-390]" time="9.657"><failure message="AssertionError: Locator expected to be visible&#10;Actual value: None&#10;Error: element(s) not found &#10;Call log:&#10;  - Expect &quot;to_be_visible&quot; with timeout 5000ms&#10;  - waiting for get_by_text(&quot;DISPATCH_AUTHORIZATION_CHANGED&quot;, exact=True)&#10;&#10;Aria snapshot:&#10;- link &quot;Skip to workspace content&quot;:&#10;  - /url: &quot;#workspace-content&quot;&#10;- complementary:&#10;  - img&#10;  - text: NEXUS AI CONTROL N&#10;  - strong: Northstar Operations&#10;  - text: Governance workspace&#10;  - img&#10;  - text: BUILD &amp; ORCHESTRATE&#10;  - navigation:&#10;[+209 more lines; full report in element text]">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 390
+scenario = 'reviewer_revoked'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x000001AAF686B770&gt;&gt;
+
+    @pytest.mark.parametrize('width',[390,1440])
+    @pytest.mark.parametrize('scenario',['rejected','expired','reviewer_revoked'])
+    def test_negative_purchase_outcome(workspace,width,scenario,record_testsuite_property):
+        origin,password,ledger,stop_worker,restart_worker=workspace
+        stop_worker()
+        expected='blocked' if scenario=='reviewer_revoked' else scenario
+        prefix=f'{scenario}-{width}'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':1000})
+            reviewer=browser.new_page(viewport={'width':width,'height':1000})
+            errors=[]
+            for page in [owner,reviewer]:page.on('pageerror',lambda error:errors.append(str(error)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            owner.get_by_role('button',name='Run governed action',exact=True).click()
+            owner.locator('select[name="agent"]').select_option(label='Procurement Atlas')
+            owner.locator('select[name="tool"]').select_option(label='Purchase requests')
+            owner.locator('input[name="amount"]').fill('12500.00')
+            owner.locator('input[name="purpose"]').fill(f'Synthetic {scenario} acceptance')
+            with owner.expect_response(lambda r:r.url==origin+'/v1/console/actions' and r.request.method=='POST') as submitted:
+                owner.get_by_role('button',name='Submit for policy evaluation',exact=True).click()
+            assert submitted.value.status==202
+            action=submitted.value.json();assert action['status']=='awaiting_approval'
+            sign_in(reviewer,origin,'reviewer@nexus.local',password)
+            navigate(reviewer,re.compile(r'^Human approvals'))
+            if scenario=='expired':
+                with workspace.factory.begin() as db:
+                    approval=db.scalar(select(Approval).where(Approval.action_id==action['id']))
+                    approval.expires=time.time()-1
+                reviewer.reload()
+                reviewer.get_by_label('Review status',exact=True).select_option('expired')
+            card=reviewer.locator('.approval-card').filter(has_text='ACT-'+action['id'][:8].upper())
+            # Cards expose approval refs, so inspect the one isolated fixture request.
+            card=reviewer.locator('.approval-card')
+            expect(card).to_have_count(1)
+            if scenario=='expired':
+                expect(card).to_contain_text('Review window closed')
+            card.get_by_role('button',name='Review request',exact=True).click()
+            if scenario=='expired':
+                expect(reviewer.get_by_role('button',name='Approve action',exact=True)).to_be_disabled()
+                expect(reviewer.get_by_role('button',name='Reject',exact=True)).to_be_disabled()
+                capture_evidence(reviewer,prefix+'-review.png')
+                reviewer.get_by_role('button',name='Close dialog',exact=True).click()
+            else:
+                reviewer.locator('textarea[name="comment"]').fill('Independent synthetic negative-outcome review.')
+                capture_evidence(reviewer,prefix+'-review.png')
+                with reviewer.expect_response(lambda r:r.url.endswith('/decision') and r.request.method=='POST') as decided:
+                    button='Reject' if scenario=='rejected' else 'Approve action'
+                    reviewer.get_by_role('button',name=button,exact=True).click()
+                assert decided.value.status==200
+                if scenario=='reviewer_revoked':
+                    with workspace.factory.begin() as db:
+                        user=db.scalar(select(User).where(User.email=='reviewer@nexus.local'))
+                        user.active=0
+            assert ledger.count()==0
+            restart_worker()
+            # Worker restart is controlled, before dispatch; not abrupt-crash evidence.
+            deadline=time.monotonic()+15
+            while time.monotonic()&lt;deadline:
+                with workspace.factory() as db:status=db.get(Action,action['id']).status
+                if status==expected:break
+                time.sleep(.1)
+            assert status==expected
+            navigate(owner,'Execution ledger')
+            row=owner.get_by_role('row').filter(has_text='ACT-'+action['id'][:8].upper())
+            expect(row).to_contain_text(expected.replace('_',' ').title())
+            owner.get_by_label('Outcome',exact=True).select_option(expected)
+            expect(row).to_be_visible()
+            row.focus();row.press('Enter')
+            expect(owner.get_by_text('Action evidence',exact=True)).to_be_visible()
+            event={'rejected':'approval.rejected','expired':'approval.expired','reviewer_revoked':'execution.blocked'}[scenario]
+            expect(owner.get_by_text(event.replace('.',' ').title(),exact=True)).to_be_visible()
+            expect(owner.locator('.timeline-event.evidence-verified')).to_have_count(0)
+&gt;           if scenario=='reviewer_revoked':expect(owner.get_by_text('DISPATCH_AUTHORIZATION_CHANGED',exact=True)).to_be_visible()
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Locator expected to be visible
+E           Actual value: None
+E           Error: element(s) not found 
+E           Call log:
+E             - Expect "to_be_visible" with timeout 5000ms
+E             - waiting for get_by_text("DISPATCH_AUTHORIZATION_CHANGED", exact=True)
+E           
+E           Aria snapshot:
+E           - link "Skip to workspace content":
+E             - /url: "#workspace-content"
+E           - complementary:
+E             - img
+E             - text: NEXUS AI CONTROL N
+E             - strong: Northstar Operations
+E             - text: Governance workspace
+E             - img
+E             - text: BUILD &amp; ORCHESTRATE
+E             - navigation:
+E               - link "AI command center":
+E                 - /url: "#overview"
+E                 - img
+E                 - text: AI command center
+E               - link "Product UI walkthrough":
+E                 - /url: "#product"
+E                 - img
+E                 - text: Product UI walkthrough
+E               - link "Platform function map":
+E                 - /url: "#scope"
+E                 - img
+E                 - text: Platform function map
+E               - link "Enterprise design studio":
+E                 - /url: "#studio"
+E                 - img
+E                 - text: Enterprise design studio
+E               - link "Agent registry":
+E                 - /url: "#agents"
+E                 - img
+E                 - text: Agent registry
+E               - link "Agent execution":
+E                 - /url: "#agentRuns"
+E                 - img
+E                 - text: Agent execution
+E               - link "Workflow Studio":
+E                 - /url: "#workflows"
+E                 - img
+E                 - text: Workflow Studio
+E               - link "Prompt registry":
+E                 - /url: "#prompts"
+E                 - img
+E                 - text: Prompt registry
+E               - link "Document library":
+E                 - /url: "#documents"
+E                 - img
+E                 - text: Document library
+E               - link "Knowledge &amp; RAG":
+E                 - /url: "#knowledge"
+E                 - img
+E                 - text: Knowledge &amp; RAG
+E               - link "Model gateway":
+E                 - /url: "#models"
+E                 - img
+E                 - text: Model gateway
+E               - link "Integration catalog":
+E                 - /url: "#connectors"
+E                 - img
+E                 - text: Integration catalog
+E               - text: GOVERN &amp; PROTECT
+E               - link "Tools &amp; grants":
+E                 - /url: "#tools"
+E                 - img
+E                 - text: Tools &amp; grants
+E               - link "Safety workbench":
+E                 - /url: "#guardrails"
+E                 - img
+E                 - text: Safety workbench
+E               - link "Policy engine":
+E                 - /url: "#policies"
+E                 - img
+E                 - text: Policy engine
+E               - link "Human approvals 1":
+E                 - /url: "#approvals"
+E                 - img
+E                 - text: Human approvals 1
+E               - text: OPERATE &amp; ASSURE
+E               - link "Execution ledger":
+E                 - /url: "#executions"
+E                 - img
+E                 - text: Execution ledger
+E               - link "Traces &amp; observability":
+E                 - /url: "#observability"
+E                 - img
+E                 - text: Traces &amp; observability
+E               - link "Evaluation lab":
+E                 - /url: "#evaluationlab"
+E                 - img
+E                 - text: Evaluation lab
+E               - link "Policy regression":
+E                 - /url: "#evaluations"
+E                 - img
+E                 - text: Policy regression
+E               - link "AI FinOps":
+E                 - /url: "#usage"
+E                 - img
+E                 - text: AI FinOps
+E               - link "Security center":
+E                 - /url: "#incidents"
+E                 - img
+E                 - text: Security center
+E               - link "Audit explorer":
+E                 - /url: "#audit"
+E                 - img
+E                 - text: Audit explorer
+E               - link "Release readiness":
+E                 - /url: "#operations"
+E                 - img
+E                 - text: Release readiness
+E               - link "Workspace settings":
+E                 - /url: "#settings"
+E                 - img
+E                 - text: Workspace settings
+E             - img
+E             - strong: Policy configuration
+E             - text: Reference policy engine AM
+E             - strong: Alex Morgan
+E             - text: Owner
+E             - button "Sign out":
+E               - img
+E           - banner:
+E             - button "Open navigation":
+E               - img
+E             - text: Workspace
+E             - img
+E             - strong: Execution ledger
+E             - button "Aa"
+E             - button "Search workspace navigation":
+E               - img
+E             - button "Switch workspace appearance": Light theme
+E             - button "1 pending approvals":
+E               - img
+E             - text: AM
+E           - main:
+E             - text: NEXUS / CONTROL PLANE
+E             - heading "Execution ledger" [level=1]
+E             - paragraph: Follow every action from intent to verified outcome.
+E             - button "Run governed action":
+E               - img
+E               - text: Run governed action
+E             - region "Action ledger":
+E               - heading "Action ledger" [level=2]
+E               - paragraph: Search all recorded requests in this workspace and environment.
+E               - button "Refresh action history":
+E                 - img
+E                 - text: Latest requests
+E               - text: Search actions
+E               - searchbox "Search actions"
+E               - text: Outcome
+E               - combobox "Outcome":
+E                 - option "All outcomes"
+E                 - option "Awaiting approval"
+E                 - option "Queued"
+E                 - option "Executing"
+E                 - option "Denied by policy"
+E                 - option "Rejected"
+E                 - option "Changes requested"
+E                 - option "Expired"
+E                 - option "Failed"
+E                 - option "Blocked at dispatch" [selected]
+E                 - option "Outcome unknown"
+E                 - option "Verified"
+E               - button "Search history"
+E               - group: Find by request reference
+E               - paragraph: Select Search history to apply text. Refresh to include new or changed requests.
+E               - status: Page 1 · 1 request · End of results
+E               - table:
+E                 - rowgroup:
+E                   - row "Action / reference Agent Policy decision Outcome Created":
+E                     - columnheader "Action / reference"
+E                     - columnheader "Agent"
+E                     - columnheader "Policy decision"
+E                     - columnheader "Outcome"
+E                     - columnheader "Created"
+E                     - columnheader
+E                 - rowgroup:
+E                   - row "Purchase request ACT-01073886 Procurement Atlas Require Approval Blocked Dec 11, 02:36 PM":
+E                     - cell "Purchase request ACT-01073886":
+E                       - img
+E                       - strong: Purchase request
+E                       - text: ACT-01073886
+E                     - cell "Procurement Atlas"
+E                     - cell "Require Approval"
+E                     - cell "Blocked"
+E                     - cell "Dec 11, 02:36 PM"
+E                     - cell:
+E                       - img
+E               - navigation "Action history pages":
+E                 - button "Previous page" [disabled]
+E                 - button "Next page" [disabled]
+E             - img
+E             - text: NEXUS AI Control · Governed actions. Verifiable outcomes. Overview snapshot
+E             - time: 12/11/2026, 2:36:47 PM
+E             - text: Console v0.16.2
+E           - dialog "Action evidence":
+E             - text: NEXUS WORKSPACE
+E             - heading "Action evidence" [level=2]
+E             - button "Close dialog":
+E               - img
+E             - group: Full request references
+E             - img
+E             - heading "Purchase Create" [level=3]
+E             - code: ACT-01073886 · Policy v1
+E             - text: Blocked Business reference
+E             - strong: Not verified yet
+E             - text: Execution attempts
+E             - strong: "1"
+E             - text: Trace
+E             - code: 3A5012A1
+E             - heading "The evidence timeline" [level=3]
+E             - strong: Policy Require Approval
+E             - paragraph: Dec 11, 02:36 PM · HUMAN:4E
+E             - code: AMOUNT_REQUIRES_APPROVAL
+E             - strong: Approval Required
+E             - paragraph: Dec 11, 02:36 PM · HUMAN:4E
+E             - strong: Approval Approved
+E             - paragraph: Dec 11, 02:36 PM · 1A99F9B1
+E             - strong: Execution Blocked
+E             - paragraph: Dec 11, 02:36 PM · Execution worker
+E             - group: Immutable request &amp; verification
+
+..\..\..\work\test_procurement_negative_ui_20261211.py:101: AssertionError</failure></testcase><testcase classname="work.test_procurement_negative_ui_20261211" name="test_negative_purchase_outcome[reviewer_revoked-1440]" time="9.141"><failure message="AssertionError: Locator expected to be visible&#10;Actual value: None&#10;Error: element(s) not found &#10;Call log:&#10;  - Expect &quot;to_be_visible&quot; with timeout 5000ms&#10;  - waiting for get_by_text(&quot;DISPATCH_AUTHORIZATION_CHANGED&quot;, exact=True)&#10;&#10;Aria snapshot:&#10;- link &quot;Skip to workspace content&quot;:&#10;  - /url: &quot;#workspace-content&quot;&#10;- complementary:&#10;  - img&#10;  - text: NEXUS AI CONTROL N&#10;  - strong: Northstar Operations&#10;  - text: Governance workspace&#10;  - img&#10;  - text: BUILD &amp; ORCHESTRATE&#10;  - navigation:&#10;[+212 more lines; full report in element text]">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 1440
+scenario = 'reviewer_revoked'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x000001AAF686B770&gt;&gt;
+
+    @pytest.mark.parametrize('width',[390,1440])
+    @pytest.mark.parametrize('scenario',['rejected','expired','reviewer_revoked'])
+    def test_negative_purchase_outcome(workspace,width,scenario,record_testsuite_property):
+        origin,password,ledger,stop_worker,restart_worker=workspace
+        stop_worker()
+        expected='blocked' if scenario=='reviewer_revoked' else scenario
+        prefix=f'{scenario}-{width}'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':1000})
+            reviewer=browser.new_page(viewport={'width':width,'height':1000})
+            errors=[]
+            for page in [owner,reviewer]:page.on('pageerror',lambda error:errors.append(str(error)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            owner.get_by_role('button',name='Run governed action',exact=True).click()
+            owner.locator('select[name="agent"]').select_option(label='Procurement Atlas')
+            owner.locator('select[name="tool"]').select_option(label='Purchase requests')
+            owner.locator('input[name="amount"]').fill('12500.00')
+            owner.locator('input[name="purpose"]').fill(f'Synthetic {scenario} acceptance')
+            with owner.expect_response(lambda r:r.url==origin+'/v1/console/actions' and r.request.method=='POST') as submitted:
+                owner.get_by_role('button',name='Submit for policy evaluation',exact=True).click()
+            assert submitted.value.status==202
+            action=submitted.value.json();assert action['status']=='awaiting_approval'
+            sign_in(reviewer,origin,'reviewer@nexus.local',password)
+            navigate(reviewer,re.compile(r'^Human approvals'))
+            if scenario=='expired':
+                with workspace.factory.begin() as db:
+                    approval=db.scalar(select(Approval).where(Approval.action_id==action['id']))
+                    approval.expires=time.time()-1
+                reviewer.reload()
+                reviewer.get_by_label('Review status',exact=True).select_option('expired')
+            card=reviewer.locator('.approval-card').filter(has_text='ACT-'+action['id'][:8].upper())
+            # Cards expose approval refs, so inspect the one isolated fixture request.
+            card=reviewer.locator('.approval-card')
+            expect(card).to_have_count(1)
+            if scenario=='expired':
+                expect(card).to_contain_text('Review window closed')
+            card.get_by_role('button',name='Review request',exact=True).click()
+            if scenario=='expired':
+                expect(reviewer.get_by_role('button',name='Approve action',exact=True)).to_be_disabled()
+                expect(reviewer.get_by_role('button',name='Reject',exact=True)).to_be_disabled()
+                capture_evidence(reviewer,prefix+'-review.png')
+                reviewer.get_by_role('button',name='Close dialog',exact=True).click()
+            else:
+                reviewer.locator('textarea[name="comment"]').fill('Independent synthetic negative-outcome review.')
+                capture_evidence(reviewer,prefix+'-review.png')
+                with reviewer.expect_response(lambda r:r.url.endswith('/decision') and r.request.method=='POST') as decided:
+                    button='Reject' if scenario=='rejected' else 'Approve action'
+                    reviewer.get_by_role('button',name=button,exact=True).click()
+                assert decided.value.status==200
+                if scenario=='reviewer_revoked':
+                    with workspace.factory.begin() as db:
+                        user=db.scalar(select(User).where(User.email=='reviewer@nexus.local'))
+                        user.active=0
+            assert ledger.count()==0
+            restart_worker()
+            # Worker restart is controlled, before dispatch; not abrupt-crash evidence.
+            deadline=time.monotonic()+15
+            while time.monotonic()&lt;deadline:
+                with workspace.factory() as db:status=db.get(Action,action['id']).status
+                if status==expected:break
+                time.sleep(.1)
+            assert status==expected
+            navigate(owner,'Execution ledger')
+            row=owner.get_by_role('row').filter(has_text='ACT-'+action['id'][:8].upper())
+            expect(row).to_contain_text(expected.replace('_',' ').title())
+            owner.get_by_label('Outcome',exact=True).select_option(expected)
+            expect(row).to_be_visible()
+            row.focus();row.press('Enter')
+            expect(owner.get_by_text('Action evidence',exact=True)).to_be_visible()
+            event={'rejected':'approval.rejected','expired':'approval.expired','reviewer_revoked':'execution.blocked'}[scenario]
+            expect(owner.get_by_text(event.replace('.',' ').title(),exact=True)).to_be_visible()
+            expect(owner.locator('.timeline-event.evidence-verified')).to_have_count(0)
+&gt;           if scenario=='reviewer_revoked':expect(owner.get_by_text('DISPATCH_AUTHORIZATION_CHANGED',exact=True)).to_be_visible()
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Locator expected to be visible
+E           Actual value: None
+E           Error: element(s) not found 
+E           Call log:
+E             - Expect "to_be_visible" with timeout 5000ms
+E             - waiting for get_by_text("DISPATCH_AUTHORIZATION_CHANGED", exact=True)
+E           
+E           Aria snapshot:
+E           - link "Skip to workspace content":
+E             - /url: "#workspace-content"
+E           - complementary:
+E             - img
+E             - text: NEXUS AI CONTROL N
+E             - strong: Northstar Operations
+E             - text: Governance workspace
+E             - img
+E             - text: BUILD &amp; ORCHESTRATE
+E             - navigation:
+E               - link "AI command center":
+E                 - /url: "#overview"
+E                 - img
+E                 - text: AI command center
+E               - link "Product UI walkthrough":
+E                 - /url: "#product"
+E                 - img
+E                 - text: Product UI walkthrough
+E               - link "Platform function map":
+E                 - /url: "#scope"
+E                 - img
+E                 - text: Platform function map
+E               - link "Enterprise design studio":
+E                 - /url: "#studio"
+E                 - img
+E                 - text: Enterprise design studio
+E               - link "Agent registry":
+E                 - /url: "#agents"
+E                 - img
+E                 - text: Agent registry
+E               - link "Agent execution":
+E                 - /url: "#agentRuns"
+E                 - img
+E                 - text: Agent execution
+E               - link "Workflow Studio":
+E                 - /url: "#workflows"
+E                 - img
+E                 - text: Workflow Studio
+E               - link "Prompt registry":
+E                 - /url: "#prompts"
+E                 - img
+E                 - text: Prompt registry
+E               - link "Document library":
+E                 - /url: "#documents"
+E                 - img
+E                 - text: Document library
+E               - link "Knowledge &amp; RAG":
+E                 - /url: "#knowledge"
+E                 - img
+E                 - text: Knowledge &amp; RAG
+E               - link "Model gateway":
+E                 - /url: "#models"
+E                 - img
+E                 - text: Model gateway
+E               - link "Integration catalog":
+E                 - /url: "#connectors"
+E                 - img
+E                 - text: Integration catalog
+E               - text: GOVERN &amp; PROTECT
+E               - link "Tools &amp; grants":
+E                 - /url: "#tools"
+E                 - img
+E                 - text: Tools &amp; grants
+E               - link "Safety workbench":
+E                 - /url: "#guardrails"
+E                 - img
+E                 - text: Safety workbench
+E               - link "Policy engine":
+E                 - /url: "#policies"
+E                 - img
+E                 - text: Policy engine
+E               - link "Human approvals 1":
+E                 - /url: "#approvals"
+E                 - img
+E                 - text: Human approvals 1
+E               - text: OPERATE &amp; ASSURE
+E               - link "Execution ledger":
+E                 - /url: "#executions"
+E                 - img
+E                 - text: Execution ledger
+E               - link "Traces &amp; observability":
+E                 - /url: "#observability"
+E                 - img
+E                 - text: Traces &amp; observability
+E               - link "Evaluation lab":
+E                 - /url: "#evaluationlab"
+E                 - img
+E                 - text: Evaluation lab
+E               - link "Policy regression":
+E                 - /url: "#evaluations"
+E                 - img
+E                 - text: Policy regression
+E               - link "AI FinOps":
+E                 - /url: "#usage"
+E                 - img
+E                 - text: AI FinOps
+E               - link "Security center":
+E                 - /url: "#incidents"
+E                 - img
+E                 - text: Security center
+E               - link "Audit explorer":
+E                 - /url: "#audit"
+E                 - img
+E                 - text: Audit explorer
+E               - link "Release readiness":
+E                 - /url: "#operations"
+E                 - img
+E                 - text: Release readiness
+E               - link "Workspace settings":
+E                 - /url: "#settings"
+E                 - img
+E                 - text: Workspace settings
+E             - img
+E             - strong: Policy configuration
+E             - text: Reference policy engine AM
+E             - strong: Alex Morgan
+E             - text: Owner
+E             - button "Sign out":
+E               - img
+E           - banner:
+E             - text: Workspace
+E             - img
+E             - strong: Execution ledger
+E             - button "Aa Text size"
+E             - button "Search workspace navigation":
+E               - img
+E               - text: Jump to a view ⌘ / Ctrl K
+E             - button "Choose runtime environment": staging · Switch
+E             - button "Switch workspace appearance": Light theme
+E             - text: SYNTHETIC DATA
+E             - button "1 pending approvals":
+E               - img
+E             - text: AM
+E           - main:
+E             - text: NEXUS / CONTROL PLANE
+E             - heading "Execution ledger" [level=1]
+E             - paragraph: Follow every action from intent to verified outcome.
+E             - button "Refresh workspace":
+E               - img
+E             - button "Run governed action":
+E               - img
+E               - text: Run governed action
+E             - region "Action ledger":
+E               - heading "Action ledger" [level=2]
+E               - paragraph: Search all recorded requests in this workspace and environment.
+E               - button "Refresh action history":
+E                 - img
+E                 - text: Latest requests
+E               - text: Search actions
+E               - searchbox "Search actions"
+E               - text: Outcome
+E               - combobox "Outcome":
+E                 - option "All outcomes"
+E                 - option "Awaiting approval"
+E                 - option "Queued"
+E                 - option "Executing"
+E                 - option "Denied by policy"
+E                 - option "Rejected"
+E                 - option "Changes requested"
+E                 - option "Expired"
+E                 - option "Failed"
+E                 - option "Blocked at dispatch" [selected]
+E                 - option "Outcome unknown"
+E                 - option "Verified"
+E               - button "Search history"
+E               - group: Find by request reference
+E               - paragraph: Select Search history to apply text. Refresh to include new or changed requests.
+E               - status: Page 1 · 1 request · End of results
+E               - table:
+E                 - rowgroup:
+E                   - row "Action / reference Agent Policy decision Outcome Created":
+E                     - columnheader "Action / reference"
+E                     - columnheader "Agent"
+E                     - columnheader "Policy decision"
+E                     - columnheader "Outcome"
+E                     - columnheader "Created"
+E                     - columnheader
+E                 - rowgroup:
+E                   - row "Purchase request ACT-F62FF514 Procurement Atlas Require Approval Blocked Dec 11, 02:36 PM":
+E                     - cell "Purchase request ACT-F62FF514":
+E                       - img
+E                       - strong: Purchase request
+E                       - text: ACT-F62FF514
+E                     - cell "Procurement Atlas"
+E                     - cell "Require Approval"
+E                     - cell "Blocked"
+E                     - cell "Dec 11, 02:36 PM"
+E                     - cell:
+E                       - img
+E               - navigation "Action history pages":
+E                 - button "Previous page" [disabled]
+E                 - button "Next page" [disabled]
+E             - img
+E             - text: NEXUS AI Control · Governed actions. Verifiable outcomes. Overview snapshot
+E             - time: 12/11/2026, 2:36:57 PM
+E             - text: Console v0.16.2
+E           - dialog "Action evidence":
+E             - text: NEXUS WORKSPACE
+E             - heading "Action evidence" [level=2]
+E             - button "Close dialog":
+E               - img
+E             - group: Full request references
+E             - img
+E             - heading "Purchase Create" [level=3]
+E             - code: ACT-F62FF514 · Policy v1
+E             - text: Blocked Business reference
+E             - strong: Not verified yet
+E             - text: Execution attempts
+E             - strong: "1"
+E             - text: Trace
+E             - code: "980956E7"
+E             - heading "The evidence timeline" [level=3]
+E             - strong: Policy Require Approval
+E             - paragraph: Dec 11, 02:36 PM · HUMAN:B4
+E             - code: AMOUNT_REQUIRES_APPROVAL
+E             - strong: Approval Required
+E             - paragraph: Dec 11, 02:36 PM · HUMAN:B4
+E             - strong: Approval Approved
+E             - paragraph: Dec 11, 02:36 PM · 0427CF07
+E             - strong: Execution Blocked
+E             - paragraph: Dec 11, 02:36 PM · Execution worker
+E             - group: Immutable request &amp; verification
+
+..\..\..\work\test_procurement_negative_ui_20261211.py:101: AssertionError</failure></testcase></testsuite></testsuites>

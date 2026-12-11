@@ -1,0 +1,28 @@
+{
+  "application_source": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "counts": {
+    "tests": 53,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 52
+  },
+  "skips": [
+    {
+      "class": "tests.test_isolated_recovery_copy",
+      "name": "test_dangling_destination_link_is_not_followed",
+      "reason": "Creating symlinks requires Windows privileges on this host."
+    }
+  ],
+  "canonical_test_sha256": {
+    "backend/tests/test_backup_drill.py": "8a5595a7b59643d893b29094f02098fb032c3fd2dbad3f30eb25e3bb498e6c5d",
+    "backend/tests/test_encrypted_backup.py": "ca9d3f6a094ebf630da5aa36f606fe607e5f3a5a94bdc61d69f3dfd6249aaa22",
+    "backend/tests/test_recovery_drill.py": "0ba8f1e08d2574e1b52459128ab9345aca253680655252eb6d24156e9b4636da",
+    "backend/tests/test_isolated_recovery_copy.py": "17fd6cd57f507f57ac9229f223f3dc2f3390712f3d93339cce55e1bd42872204"
+  },
+  "report": "local-backup-recovery.xml",
+  "raw_private_sha256": "ec090833457165da0fb804f16accf3f7a233566ee70b6ce95bedd7b486f69fae",
+  "published_sanitized_sha256": "e4a9385035a5be3da0e4c3e1991651b7051113e58ec721cae02931eb4f382861",
+  "observed_warning": "One existing Starlette TestClient/httpx deprecation warning in reused local dependencies; no dependency upgrade performed.",
+  "scope": "Four existing modules against disposable local Windows SQLite, reused Python dependencies. Includes negative/control cases and overlaps CI; not one restore per test, PostgreSQL/customer cutover, key custody, abrupt-crash or measured RPO/RTO. One symlink case skipped for missing privilege; no host privilege/settings change."
+}
