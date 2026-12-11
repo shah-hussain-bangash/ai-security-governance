@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+[11 December signed Ubuntu archive follow-up](evidence/archive-auth-b676f65-2026-12-11/README.md) validates three release signatures, six signed indexes and the existing four binary/three Rust source archive hashes. Five tampering controls reject. No source-to-binary proof, finding acceptance or new image assessment; both images remain HOLD.
+
 [11 December portfolio reproduction alignment](evidence/portfolio-alignment-b676f65-2026-12-11/README.md) corrects the README checkout, screenshots and hosted-CI row to assessed b676f65. Four document hashes and 27 retained capture files checked; no runtime/setup rerun or new acceptance.
 
 [11 December current-source operational report audit](evidence/operations-b676f65-2026-12-11/README.md) separates actual PostgreSQL fixture restore from safety cases, controlled worker replacement and native shutdown. No rerun or production acceptance; all gates remain pending as recorded.

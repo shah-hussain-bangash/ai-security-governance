@@ -1,0 +1,190 @@
+{
+  "signer": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "releases": [
+    {
+      "suite": "resolute",
+      "status": [
+        "[GNUPG:] PLAINTEXT 74 0 ",
+        "[GNUPG:] NEWSIG",
+        "[GNUPG:] KEY_CONSIDERED F6ECB3762474EDA9D21B7022871920D1991BC93C 0",
+        "[GNUPG:] SIG_ID u7N3KdZlUUFKlEUkoinMi3cQWWU 2026-04-23 1776964050",
+        "[GNUPG:] GOODSIG 871920D1991BC93C Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>",
+        "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2026-04-23 1776964050 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C"
+      ],
+      "inrelease_sha256": "45f95ce276cdba3e41870516a130e03c58b8b7a79e9546b0efe9e526d255740c",
+      "release_sha256": "f16e7e689f5c811a2646226c3e160dd7275d451dc87bc21b3483827a119672a3",
+      "fields": {
+        "Origin": "Ubuntu",
+        "Suite": "resolute",
+        "Codename": "resolute",
+        "Date": "Thu, 23 Apr 2026 17:07:15 UTC"
+      },
+      "indexes": [
+        {
+          "path": "main/binary-amd64/Packages.xz",
+          "sha256": "ed9ac41cb263efaecc5a06a0742dc56570e2fb5ff94c4f2e4b2fbdcddd73cf24",
+          "bytes": 1480032,
+          "uncompressed_sha256": "92eb335c0ed27983d41a5a0efdf0edce3e67bfa34e8e987af9df260ca72d9bf9",
+          "uncompressed_bytes": 7581722
+        },
+        {
+          "path": "main/source/Sources.xz",
+          "sha256": "dce0fc8e2a473b26f729b1204fd4c12ae068428f743f96761392a059ab7bbfcd",
+          "bytes": 1001572,
+          "uncompressed_sha256": "f54e264953689edeeb3e7d741ee94bc81aada8059ee62108500dda6392410446",
+          "uncompressed_bytes": 4890187
+        }
+      ]
+    },
+    {
+      "suite": "resolute-updates",
+      "status": [
+        "[GNUPG:] PLAINTEXT 74 0 ",
+        "[GNUPG:] NEWSIG",
+        "[GNUPG:] KEY_CONSIDERED F6ECB3762474EDA9D21B7022871920D1991BC93C 0",
+        "[GNUPG:] SIG_ID Y7WWDFYB56JtaGZbqUKPKNhzVbo 2026-12-11 1796971459",
+        "[GNUPG:] GOODSIG 871920D1991BC93C Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>",
+        "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2026-12-11 1796971459 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C"
+      ],
+      "inrelease_sha256": "9b00bae96bec59244c0252eb85f274ba9b94a1c8ff32e85ca89ad66f71f6fb7c",
+      "release_sha256": "799e25dd3b01b1419b8acb657127dc56ec16853aae6f0a9c66aac7ef3a946454",
+      "fields": {
+        "Origin": "Ubuntu",
+        "Suite": "resolute-updates",
+        "Codename": "resolute",
+        "Date": "Fri, 11 Dec 2026  6:43:55 UTC"
+      },
+      "indexes": [
+        {
+          "path": "main/binary-amd64/Packages.xz",
+          "sha256": "d60b4593a807599c2b9af66ff3f7903fdcf048328f396f1ff6c5e678c13a4c3b",
+          "bytes": 990404,
+          "uncompressed_sha256": "06878dfdd7f132f19dac8dcee8ffbfcad35aad4e6adc18d19bac965b152d03c6",
+          "uncompressed_bytes": 5284577
+        },
+        {
+          "path": "main/source/Sources.xz",
+          "sha256": "627c5ffa85a1f61c867f182f6e7960cca6b3c0b5fabe4efd22e1be1b943626d6",
+          "bytes": 394052,
+          "uncompressed_sha256": "ac4b5ee813f434807f61ca459ba3b0c705414f5cd764ad1c3f28e9f9426a53c4",
+          "uncompressed_bytes": 1851551
+        }
+      ]
+    },
+    {
+      "suite": "resolute-security",
+      "status": [
+        "[GNUPG:] PLAINTEXT 74 0 ",
+        "[GNUPG:] NEWSIG",
+        "[GNUPG:] KEY_CONSIDERED F6ECB3762474EDA9D21B7022871920D1991BC93C 0",
+        "[GNUPG:] SIG_ID 8QgjL9+p7EXAWajzwpmzeahob+Q 2026-12-11 1796957565",
+        "[GNUPG:] GOODSIG 871920D1991BC93C Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>",
+        "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2026-12-11 1796957565 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C"
+      ],
+      "inrelease_sha256": "974ff04c41a7f5d48615a4b5c9b6c4655cc508f994cf110e747be16f7a4dfd15",
+      "release_sha256": "ca2e989ec6c84228a305c39ba2cebaf87ea886916ae137fdc7d2f1d56bd24754",
+      "fields": {
+        "Origin": "Ubuntu",
+        "Suite": "resolute-security",
+        "Codename": "resolute",
+        "Date": "Fri, 11 Dec 2026  2:52:27 UTC"
+      },
+      "indexes": [
+        {
+          "path": "main/binary-amd64/Packages.xz",
+          "sha256": "9d853ee3f983e0766087044f4aaf848373cd203a5571bec10aa7f9f446229260",
+          "bytes": 828124,
+          "uncompressed_sha256": "3bcc49f32b52807be80b0d17d098782300a6d569e5cd95c1dcf7478204d8970e",
+          "uncompressed_bytes": 4376631
+        },
+        {
+          "path": "main/source/Sources.xz",
+          "sha256": "5d764353066408cd4eed81d6512effab4141291d84e43edc0d4857e13182789d",
+          "bytes": 238620,
+          "uncompressed_sha256": "d683362b4f79b30e92e76675204bdcbd5d536e770aa9ede15896cce1b25bbd60",
+          "uncompressed_bytes": 1121970
+        }
+      ]
+    }
+  ],
+  "binary_index_bindings": [
+    {
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "architecture": "amd64",
+      "filename": "pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb",
+      "sha256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+      "bytes": 4515460,
+      "suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "architecture": "amd64",
+      "filename": "pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb",
+      "sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+      "bytes": 1338766,
+      "suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    },
+    {
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "architecture": "all",
+      "filename": "pool/main/c/coreutils-from/coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb",
+      "sha256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+      "bytes": 3060,
+      "suites": [
+        "resolute"
+      ]
+    },
+    {
+      "package": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "architecture": "all",
+      "filename": "pool/main/c/coreutils-from/coreutils-from-uutils_0.0.0~ubuntu25_all.deb",
+      "sha256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+      "bytes": 7124,
+      "suites": [
+        "resolute"
+      ]
+    }
+  ],
+  "source_index_bindings": [
+    {
+      "filename": "rust-coreutils_0.10.0.orig.tar.gz",
+      "sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+      "bytes": 2671039,
+      "suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    },
+    {
+      "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz",
+      "sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+      "bytes": 22541108,
+      "suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    },
+    {
+      "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.dsc",
+      "sha256": "c7eb62e7d2a07ec84c18bb2a6694331bb32bd0bde316261cfbe2f90acb2b6d28",
+      "bytes": 8746,
+      "suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    }
+  ],
+  "binary_archives_rehashed": 4,
+  "source_archives_rehashed": 3,
+  "scope": "Pinned vendor key and signed snapshot/index integrity. No Valid-Until field in these snapshots; no anti-rollback/latest-repository guarantee. Optional archives are only rehashed when directories supplied. No source-to-binary proof, configured APT resolution, finding disposition or new image assessment."
+}
