@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**11 December retained-inventory follow-up:** [Default-image file/identity trace](evidence/default-inventory-trace-2026-12-11/README.md) links all 57 High rows to 21 package identities, checks embedded manifest/config hashes, and records seven exact utility/library paths. No matching Perl-module records is not runtime absence. Exact image unavailable locally; runtime/APT checks skipped, no findings closed, adoption HOLD.
+
 ## All default-image High advisories reviewed against vendor tables — 11 December 2026
 
 [Complete vendor matrix](evidence/default-high-vendor-2026-12-11/README.md) reconciles all 57 stored High matches/16 advisories/21 binary packages to fresh official Debian tables. Matching Trixie version strings remain listed vulnerable; 15 tracker policies are no-dsa and one postponed, with no fixed Trixie row shown. Repository candidate versions and actual runtime applicability were not checked. Original 10 December scan/image identities remain fixed; no new scan, suppression or acceptance. Adoption HOLD.
