@@ -1,0 +1,377 @@
+{
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "experimental_image": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "immutable_scan_sbom_commit": "2cedc31693a5eec79373b82572e087b105db063c",
+  "scan_sha256": "44bd2b98df4f37676d2d71ad379a199113a941864e0ea7eb3a524001c2e6ca15",
+  "sbom_sha256": "3c4096f8c10905e4e00a91c7861713182c5a1e1953f5589fa1def35fb9b69e34",
+  "packages": [
+    {
+      "name": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "source": "coreutils-from (0.0.0~ubuntu25)",
+      "artifact_id": "3241626449a80bf7",
+      "json_pointer": "/artifacts/12",
+      "control_fields": {
+        "Package": "coreutils",
+        "Source": "coreutils-from (0.0.0~ubuntu25)",
+        "Version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+        "Architecture": "all",
+        "Pre-Depends": "coreutils-from-uutils | coreutils-from-gnu",
+        "Essential": "yes"
+      },
+      "payload_matches": [
+        {
+          "path": "/usr/share/doc/coreutils/changelog.gz",
+          "size": 1546,
+          "sha256": "d5716237adce0c64560904970d1e445a3b0a0a410b6753757b4fba2836ec083e",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3384",
+              "sha256": "d5716237adce0c64560904970d1e445a3b0a0a410b6753757b4fba2836ec083e",
+              "size": 1546
+            }
+          ]
+        },
+        {
+          "path": "/usr/share/doc/coreutils/copyright",
+          "size": 869,
+          "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3385",
+              "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+              "size": 869
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "source": "coreutils-from",
+      "artifact_id": "d279c982703148c3",
+      "json_pointer": "/artifacts/13",
+      "control_fields": {
+        "Package": "coreutils-from-uutils",
+        "Source": "coreutils-from",
+        "Version": "0.0.0~ubuntu25",
+        "Architecture": "all",
+        "Pre-Depends": "rust-coreutils (>> 0.1.0+git20250813), gnu-coreutils",
+        "Provides": "coreutils, coreutils-from",
+        "Protected": "yes"
+      },
+      "payload_matches": [
+        {
+          "path": "/usr/share/doc/coreutils-from-uutils/changelog.gz",
+          "size": 1547,
+          "sha256": "12080975f325017943901a626250824d84becbd9da4737b0f75dae102f6094ba",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3382",
+              "sha256": "12080975f325017943901a626250824d84becbd9da4737b0f75dae102f6094ba",
+              "size": 1547
+            }
+          ]
+        },
+        {
+          "path": "/usr/share/doc/coreutils-from-uutils/copyright",
+          "size": 869,
+          "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3383",
+              "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+              "size": 869
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "source": "coreutils",
+      "artifact_id": "0a4c414ed0f3ddc6",
+      "json_pointer": "/artifacts/24",
+      "control_fields": {
+        "Package": "gnu-coreutils",
+        "Source": "coreutils",
+        "Version": "9.7-3ubuntu2.1",
+        "Architecture": "amd64",
+        "Pre-Depends": "libacl1 (>= 2.2.23), libattr1 (>= 1:2.4.48), libc6 (>= 2.42), libgmp10 (>= 2:6.3.0+dfsg), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0), libsystemd0 (>= 254)"
+      },
+      "payload_matches": [
+        {
+          "path": "/usr/bin/gnuid",
+          "size": 43616,
+          "sha256": "85bc7368ba0463e8dff0312965ffd8fc0e43cdb9f25e4210e11842465a4a6e3c",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/135",
+              "sha256": "85bc7368ba0463e8dff0312965ffd8fc0e43cdb9f25e4210e11842465a4a6e3c",
+              "size": 43616
+            }
+          ]
+        },
+        {
+          "path": "/usr/bin/gnusort",
+          "size": 105360,
+          "sha256": "b0f4d5cfb6075cdc51962cb3abc93fa76cb842e9bbeeec44189992749af8c4ea",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/176",
+              "sha256": "b0f4d5cfb6075cdc51962cb3abc93fa76cb842e9bbeeec44189992749af8c4ea",
+              "size": 105360
+            }
+          ]
+        },
+        {
+          "path": "/usr/bin/gnuuniq",
+          "size": 47728,
+          "sha256": "e894b68944a7a807a09effb0299b40971e31e4f9ce7a28acf17bb57a7b5b0aa5",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/196",
+              "sha256": "e894b68944a7a807a09effb0299b40971e31e4f9ce7a28acf17bb57a7b5b0aa5",
+              "size": 47728
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "source": "rust-coreutils",
+      "artifact_id": "48fc41f2df97abc4",
+      "json_pointer": "/artifacts/117",
+      "control_fields": {
+        "Package": "rust-coreutils",
+        "Version": "0.10.0-1ubuntu2~26.04.1",
+        "Architecture": "amd64",
+        "Depends": "libc6 (>= 2.43), libgcc-s1 (>= 4.2), libselinux1 (>= 3.1~), libsystemd0 (>= 254)"
+      },
+      "payload_matches": [
+        {
+          "path": "/usr/bin/coreutils",
+          "size": 11807104,
+          "sha256": "f84e76ea4da1e0c4e92254bd0d7dccdabe2c8b3098e734f27997dae3ee5d8e02",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/74",
+              "sha256": "f84e76ea4da1e0c4e92254bd0d7dccdabe2c8b3098e734f27997dae3ee5d8e02",
+              "size": 11807104
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "retained_matches": [
+    {
+      "cve": "CVE-2025-5278",
+      "severity": "Low",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "artifact": {
+        "id": "3241626449a80bf7",
+        "name": "coreutils",
+        "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+        "type": "deb",
+        "purl": "pkg:deb/ubuntu/coreutils@9.5-1ubuntu2%2B0.0.0~ubuntu25?arch=all&distro=ubuntu-26.04&upstream=coreutils-from%400.0.0~ubuntu25",
+        "upstreams": [
+          {
+            "name": "coreutils-from",
+            "version": "0.0.0~ubuntu25"
+          }
+        ]
+      },
+      "fix": {
+        "versions": [
+          "9.7-3ubuntu2.1"
+        ],
+        "state": "fixed",
+        "available": [
+          {
+            "version": "9.7-3ubuntu2.1",
+            "date": "2026-08-31",
+            "kind": "advisory"
+          }
+        ]
+      },
+      "match_details": [
+        {
+          "type": "exact-direct-match",
+          "matcher": "dpkg-matcher",
+          "searchedBy": {
+            "distro": {
+              "type": "ubuntu",
+              "version": "26.04"
+            },
+            "package": {
+              "name": "coreutils",
+              "version": "9.5-1ubuntu2+0.0.0~ubuntu25"
+            },
+            "namespace": "ubuntu:distro:ubuntu:26.04"
+          },
+          "found": {
+            "vulnerabilityID": "CVE-2025-5278",
+            "versionConstraint": "< 9.7-3ubuntu2.1 (deb)"
+          },
+          "fix": {
+            "suggestedVersion": "9.7-3ubuntu2.1"
+          }
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-56391",
+      "severity": "Medium",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "artifact": {
+        "id": "3241626449a80bf7",
+        "name": "coreutils",
+        "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+        "type": "deb",
+        "purl": "pkg:deb/ubuntu/coreutils@9.5-1ubuntu2%2B0.0.0~ubuntu25?arch=all&distro=ubuntu-26.04&upstream=coreutils-from%400.0.0~ubuntu25",
+        "upstreams": [
+          {
+            "name": "coreutils-from",
+            "version": "0.0.0~ubuntu25"
+          }
+        ]
+      },
+      "fix": {
+        "versions": [
+          "9.7-3ubuntu2.1"
+        ],
+        "state": "fixed",
+        "available": [
+          {
+            "version": "9.7-3ubuntu2.1",
+            "date": "2026-08-31",
+            "kind": "advisory"
+          }
+        ]
+      },
+      "match_details": [
+        {
+          "type": "exact-direct-match",
+          "matcher": "dpkg-matcher",
+          "searchedBy": {
+            "distro": {
+              "type": "ubuntu",
+              "version": "26.04"
+            },
+            "package": {
+              "name": "coreutils",
+              "version": "9.5-1ubuntu2+0.0.0~ubuntu25"
+            },
+            "namespace": "ubuntu:distro:ubuntu:26.04"
+          },
+          "found": {
+            "vulnerabilityID": "CVE-2026-56391",
+            "versionConstraint": "< 9.7-3ubuntu2.1 (deb)"
+          },
+          "fix": {
+            "suggestedVersion": "9.7-3ubuntu2.1"
+          }
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-35371",
+      "severity": "Medium",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "artifact": {
+        "id": "48fc41f2df97abc4",
+        "name": "rust-coreutils",
+        "version": "0.10.0-1ubuntu2~26.04.1",
+        "type": "deb",
+        "purl": "pkg:deb/ubuntu/rust-coreutils@0.10.0-1ubuntu2~26.04.1?arch=amd64&distro=ubuntu-26.04",
+        "upstreams": []
+      },
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "match_details": [
+        {
+          "type": "exact-direct-match",
+          "matcher": "dpkg-matcher",
+          "searchedBy": {
+            "distro": {
+              "type": "ubuntu",
+              "version": "26.04"
+            },
+            "package": {
+              "name": "rust-coreutils",
+              "version": "0.10.0-1ubuntu2~26.04.1"
+            },
+            "namespace": "ubuntu:distro:ubuntu:26.04"
+          },
+          "found": {
+            "vulnerabilityID": "CVE-2026-35371",
+            "versionConstraint": "none (unknown)"
+          }
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-35370",
+      "severity": "Medium",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "artifact": {
+        "id": "48fc41f2df97abc4",
+        "name": "rust-coreutils",
+        "version": "0.10.0-1ubuntu2~26.04.1",
+        "type": "deb",
+        "purl": "pkg:deb/ubuntu/rust-coreutils@0.10.0-1ubuntu2~26.04.1?arch=amd64&distro=ubuntu-26.04",
+        "upstreams": []
+      },
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "match_details": [
+        {
+          "type": "exact-direct-match",
+          "matcher": "dpkg-matcher",
+          "searchedBy": {
+            "distro": {
+              "type": "ubuntu",
+              "version": "26.04"
+            },
+            "package": {
+              "name": "rust-coreutils",
+              "version": "0.10.0-1ubuntu2~26.04.1"
+            },
+            "namespace": "ubuntu:distro:ubuntu:26.04"
+          },
+          "found": {
+            "vulnerabilityID": "CVE-2026-35370",
+            "versionConstraint": "none (unknown)"
+          }
+        }
+      ]
+    }
+  ],
+  "observation": "Two GNU advisories match the coreutils compatibility binary name/version, while its declared source is coreutils-from. A separate installed gnu-coreutils/source coreutils package is already exactly 9.7-3ubuntu2.1, matching current vendor fixed-version text. Its selected gnusort/gnuuniq/gnuid archive bytes match retained image catalog SHA-256; the Rust coreutils binary and both documentation-only package payloads also match. Both GNU and Rust payloads are present; no blanket GNU absence claim.",
+  "qualification": "Package/control/payload/retained-catalog correlation, not new filesystem inspection, configured alternatives resolution, archive-key authentication, exploitability or independent disposition."
+}
