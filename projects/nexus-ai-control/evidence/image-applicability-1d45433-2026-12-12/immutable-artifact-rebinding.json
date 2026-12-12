@@ -1,0 +1,1034 @@
+{
+  "date": "2026-12-12",
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "actual_ci_checkout": "5190326a37d619beea8ed6592749cc75c21dd597",
+  "current_experimental_image": "sha256:152520b15f2a2a585676a8757c5ee4b772b6c0e418424936ecbb01d54ecc320c",
+  "current_sbom_sha256": "48fa1e906b1e2416c9bbdbbf64621cf6ddc2c7ebd59013327a1d0f6aef3fb670",
+  "current_runtime_measurement_sha256": "540d1a1ed652e51a73bc55d23b16f90401fa1c938ea12d1509a481f49541bce2",
+  "immutable_prior_packet_inputs": {
+    "projects/nexus-ai-control/evidence/image-remediation-b676f65-2026-12-11/wheel-comparison.json": {
+      "commit": "6f90a8f6ee4ded490c6bacd37ab8ae671fa4f6b0",
+      "sha256": "4d6e120b298ffff59b1d79020fdea377ef3986a7ae316820537d42cc9615d83a"
+    },
+    "projects/nexus-ai-control/evidence/image-remediation-b676f65-2026-12-11/publisher-verification.json": {
+      "commit": "6f90a8f6ee4ded490c6bacd37ab8ae671fa4f6b0",
+      "sha256": "213d513828f067133526835396651e2f458b6d88dbafd86d936ad7a1fb16dd80"
+    },
+    "projects/nexus-ai-control/evidence/coreutils-provider-b676f65-2026-12-11/binary-payload-correlation.json": {
+      "commit": "ce185df727a26d6de6e56094c1e7bce327cab2f3",
+      "sha256": "f5d4042f5aec5b8e01dd2dc3cef08b19376ed24c69c82aac694c6d953f843004"
+    },
+    "projects/nexus-ai-control/evidence/archive-auth-b676f65-2026-12-11/portable-verification.json": {
+      "commit": "e8e40def7e7e4b209635f1e93452f1722caa0e4b",
+      "sha256": "2de545d6174e44721e4d44f1725eea2a324b67018d0802a7748c9bc2e838414b"
+    }
+  },
+  "native_current_to_prior_wheel_matches": [
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+      "current_sha256": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+      "current_bytes": 2833617,
+      "prior_wheel_member": "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+      "current_sha256": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+      "current_bytes": 250985,
+      "prior_wheel_member": "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "current_sha256": "ee2039cf13a45e1e89f04d0cea9585657d93ffaa425594e1935161013fdf4e12",
+      "current_bytes": 25034001,
+      "prior_wheel_member": "numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "3feea367b8255d95f15f7fba53b744dcc460dd97a898ca698dc9bffe94fa7db4",
+      "current_bytes": 141784,
+      "prior_wheel_member": "numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "61052ef771d926665ca135b1840662516f058d5c98843aa429ef2abdd7f46a04",
+      "current_bytes": 10800697,
+      "prior_wheel_member": "numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "559782780e07a8c30b803bf13c970639def8dd4a142dd73ce606a10c4ebeb285",
+      "current_bytes": 16800,
+      "prior_wheel_member": "numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "4954272da8a4eca78ee8dd28ed0cc6d8f0f99a2e9ccb1194a038c01a5f2ff31a",
+      "current_bytes": 59592,
+      "prior_wheel_member": "numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "1d7c394a8123928d832361e18cfaf2a515cdbbfbf107a921c495102e49c286b9",
+      "current_bytes": 2882368,
+      "prior_wheel_member": "numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "35444b4cc677b34b99099db3859581930cf6f90a75d4471685aa4a500702166b",
+      "current_bytes": 16928,
+      "prior_wheel_member": "numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "f79260e2f5d3461deb0be77d9a8b5e5d519e854d27dd6a31c3714755c3e5d46d",
+      "current_bytes": 50304,
+      "prior_wheel_member": "numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "91b9d342ade664c164039a20700fb062299e55ed7359185534580fe9c88daedb",
+      "current_bytes": 539072,
+      "prior_wheel_member": "numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "ce9f59d6d4adf07b7ad262400d87484af53a3c3bafbfcca10c25327cbc75f5e9",
+      "current_bytes": 231833,
+      "prior_wheel_member": "numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "12c8585b6342c78d06cfbafd58e6f7f2dbea4cef2fa4da6822b193464287aa20",
+      "current_bytes": 29985,
+      "prior_wheel_member": "numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "bbcdcd9e4d0f6ee9f1e838a188e60db65ff0c7b59850a52e263f8f4329c3a0c8",
+      "current_bytes": 311864,
+      "prior_wheel_member": "numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "15f6b44633cb382139e5471bffa67d8bc32401ed7bacd3d7c56de01d3f2691ab",
+      "current_bytes": 241304,
+      "prior_wheel_member": "numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "e0be61876f9a32008477174de2fef9e559bb14d4a76f9639fd11c45edee1c23f",
+      "current_bytes": 813416,
+      "prior_wheel_member": "numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "53d2ea7472112313cf3e12542eeeaeffa859f1ba010ae302341052e7571f594c",
+      "current_bytes": 130336,
+      "prior_wheel_member": "numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "f1a2cbe33d6cf51cc266436801ce006e63656877f8cba7bf710178a9611a4a34",
+      "current_bytes": 141312,
+      "prior_wheel_member": "numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "425ab97eeb9c98b7872288bf269d7969634661a7fc74263e171e71d959003a3a",
+      "current_bytes": 117920,
+      "prior_wheel_member": "numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "a932a1a983901972ebd15a16e5939959279768823dc32dee40b249294df2daa8",
+      "current_bytes": 87408,
+      "prior_wheel_member": "numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "cd3a8d37c8213c57c1db81429cd12d34558789667d89188836b4d16ce8b5b497",
+      "current_bytes": 222000,
+      "prior_wheel_member": "numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "path_in_current_image": "lib/python3.14/site-packages/numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "0aced4f75a7d2209d0813f927bc160c2584650540493cd0b58b529dd4b19d7b1",
+      "current_bytes": 623680,
+      "prior_wheel_member": "numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "prior_provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.13.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pypdfium2_raw/libpdfium.so",
+      "current_sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d",
+      "current_bytes": 7669256,
+      "prior_wheel_member": "pypdfium2_raw/libpdfium.so",
+      "prior_wheel_sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/pypdfium2-team/pypdfium2",
+      "prior_provenance_sha256": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "cryptography",
+      "version": "51.0.1",
+      "path_in_current_image": "lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+      "current_sha256": "a4293d463889c7d16c69908e36d32a3ee2c983cfe76eb24ff207bdf9a1a3d424",
+      "current_bytes": 14884664,
+      "prior_wheel_member": "cryptography/hazmat/bindings/_rust.abi3.so",
+      "prior_wheel_sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/pyca/cryptography",
+      "prior_provenance_sha256": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libcom_err-2abe824b.so.2.1",
+      "current_sha256": "5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257",
+      "current_bytes": 17497,
+      "prior_wheel_member": "psycopg_binary.libs/libcom_err-2abe824b.so.2.1",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libcom_err-55c5739a.so.3.0",
+      "current_sha256": "c4455194ec84307401ae1dc0049e53703d383c1f1094e613e4a54b19f90094e3",
+      "current_bytes": 25257,
+      "prior_wheel_member": "psycopg_binary.libs/libcom_err-55c5739a.so.3.0",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libcrypt-bc2db45e.so.1",
+      "current_sha256": "e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65",
+      "current_bytes": 221657,
+      "prior_wheel_member": "psycopg_binary.libs/libcrypt-bc2db45e.so.1",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libcrypto-3a0647ea.so.3",
+      "current_sha256": "e1a48391f48cb5f8392140b43ef9f2fa52f58321f8eadd8a83dc20f7fe398b9e",
+      "current_bytes": 5863273,
+      "prior_wheel_member": "psycopg_binary.libs/libcrypto-3a0647ea.so.3",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libgssapi_krb5-923083ce.so.2.2",
+      "current_sha256": "7355c441d02abe41d34959c6f51caa5fac17014799935673ad3cb987b03226e4",
+      "current_bytes": 329425,
+      "prior_wheel_member": "psycopg_binary.libs/libgssapi_krb5-923083ce.so.2.2",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libk5crypto-459efceb.so.3.1",
+      "current_sha256": "f4901987c99506969fb156c455d3774fad5aad7bff950fd572dfab8a59a901a6",
+      "current_bytes": 178817,
+      "prior_wheel_member": "psycopg_binary.libs/libk5crypto-459efceb.so.3.1",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libkeyutils-dfe70bd6.so.1.5",
+      "current_sha256": "c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488",
+      "current_bytes": 17913,
+      "prior_wheel_member": "psycopg_binary.libs/libkeyutils-dfe70bd6.so.1.5",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libkrb5-f18b4d11.so.3.3",
+      "current_sha256": "066e6f8c94967fa3f91f0c723834bde429a18a387e8ec791d34ac56c05bf975b",
+      "current_bytes": 821993,
+      "prior_wheel_member": "psycopg_binary.libs/libkrb5-f18b4d11.so.3.3",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libkrb5support-93fbab13.so.0.1",
+      "current_sha256": "3404c3db9216ffbbe10f13e5b65b122e1ac6744082c639891f69f0ef28711a2f",
+      "current_bytes": 55905,
+      "prior_wheel_member": "psycopg_binary.libs/libkrb5support-93fbab13.so.0.1",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/liblber-7b3e3cc5.so.2.0.200",
+      "current_sha256": "42e1b323980f325b3fc45b888d026a8fd8cb669997b54885f863f50e48f8f6ef",
+      "current_bytes": 56881,
+      "prior_wheel_member": "psycopg_binary.libs/liblber-7b3e3cc5.so.2.0.200",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libldap-fb847fea.so.2.0.200",
+      "current_sha256": "841d1b8a667ab165835b08203fb10cf18904e161d5c3a8b1e4b2c623b04ad505",
+      "current_bytes": 402281,
+      "prior_wheel_member": "psycopg_binary.libs/libldap-fb847fea.so.2.0.200",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libpq-e9b5c9ac.so.5.18",
+      "current_sha256": "ee8ad7e6497816c693acc1a9691528e3600db2dc0f5f97634653ec5c025ac565",
+      "current_bytes": 420153,
+      "prior_wheel_member": "psycopg_binary.libs/libpq-e9b5c9ac.so.5.18",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libsasl2-84219a89.so.3.0.0",
+      "current_sha256": "a01821d4716316892f28751616ad586f679ec66bc18a775205e1a0fab579f00b",
+      "current_bytes": 142953,
+      "prior_wheel_member": "psycopg_binary.libs/libsasl2-84219a89.so.3.0.0",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary.libs/libssl-6a9b88ec.so.3",
+      "current_sha256": "5b9d9f1923a0ffd4fd2666819846d61c5bad31f1bf3a16c65bf1fccf5aa37d17",
+      "current_bytes": 1048985,
+      "prior_wheel_member": "psycopg_binary.libs/libssl-6a9b88ec.so.3",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary/_psycopg.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "46d47fe3e1a509caca98f8ff4e1d3f45f92b3872f5b4c9352fd6d0c06614cd00",
+      "current_bytes": 825057,
+      "prior_wheel_member": "psycopg_binary/_psycopg.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "path_in_current_image": "lib/python3.14/site-packages/psycopg_binary/pq.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "0ff188f70e7050e21e6eb4e4f1932473994c6314efb96f8a21645f9d0d80ed40",
+      "current_bytes": 354009,
+      "prior_wheel_member": "psycopg_binary/pq.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "prior_publisher_verification_bound": false,
+      "expected_repository": null,
+      "prior_provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "prior_verification_time": null
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_avif.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "e5a30b964816159559d639be5b35aba6ec312c3c2e5232a379af3002fab93db0",
+      "current_bytes": 97873,
+      "prior_wheel_member": "PIL/_avif.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_imaging.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "ab913e97d2dd06360033e26a2af3a28fd7d8980f6b103c1d498ec119b35a3ba2",
+      "current_bytes": 3486065,
+      "prior_wheel_member": "PIL/_imaging.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_imagingcms.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "bb9a2459261d5eb238af21feda5f5ae10aeadfc1525cbb50c2d34865dae1f33e",
+      "current_bytes": 163721,
+      "prior_wheel_member": "PIL/_imagingcms.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_imagingft.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "dbd7d3f53e94b1503de8b2111f613593489aac7458867814a8d2b608973ae21b",
+      "current_bytes": 345257,
+      "prior_wheel_member": "PIL/_imagingft.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_imagingmath.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "c48c80c879ac57373af368c4dc4d2c1e8dd6a4e31844abeb745134a8dc0ae14d",
+      "current_bytes": 142464,
+      "prior_wheel_member": "PIL/_imagingmath.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_imagingmorph.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "9e79386a8b4b38c1c38c045d346f512af1c70c7f5dc6b4e7f20c150fd4e530f9",
+      "current_bytes": 39536,
+      "prior_wheel_member": "PIL/_imagingmorph.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_imagingtk.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "cf6031c484aab36ec3af1dd3fd2432631f60c59d4a1972001bfbd44cdae6c38b",
+      "current_bytes": 47456,
+      "prior_wheel_member": "PIL/_imagingtk.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/PIL/_webp.cpython-314-x86_64-linux-gnu.so",
+      "current_sha256": "a43dc8018f754a58ed5348c1285a83a18ded63f3fbba7aa75e495b18c4e58b8f",
+      "current_bytes": 106505,
+      "prior_wheel_member": "PIL/_webp.cpython-314-x86_64-linux-gnu.so",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libXau-154567c4.so.6.0.0",
+      "current_sha256": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+      "current_bytes": 2100545,
+      "prior_wheel_member": "pillow.libs/libXau-154567c4.so.6.0.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libavif-c6062d5f.so.16.4.2",
+      "current_sha256": "d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a",
+      "current_bytes": 4918457,
+      "prior_wheel_member": "pillow.libs/libavif-c6062d5f.so.16.4.2",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+      "current_sha256": "72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe",
+      "current_bytes": 146089,
+      "prior_wheel_member": "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+      "current_sha256": "1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c",
+      "current_bytes": 68105,
+      "prior_wheel_member": "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libfreetype-57f805ba.so.6.20.6",
+      "current_sha256": "5be086dea47fd1c3fadd431ee79fe0b5e5a0c6c38e78f1db55cf2dad17dea430",
+      "current_bytes": 1179825,
+      "prior_wheel_member": "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+      "current_sha256": "4a30b9e3a12a72691b70b14945f3e8adaa8c2bc191bd8b706aae6ed0f0fa9fc0",
+      "current_bytes": 1529553,
+      "prior_wheel_member": "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+      "current_sha256": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+      "current_bytes": 859489,
+      "prior_wheel_member": "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+      "current_sha256": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+      "current_bytes": 422689,
+      "prior_wheel_member": "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/liblzma-de26b416.so.5.8.4",
+      "current_sha256": "ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9",
+      "current_bytes": 202625,
+      "prior_wheel_member": "pillow.libs/liblzma-de26b416.so.5.8.4",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+      "current_sha256": "eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24",
+      "current_bytes": 476905,
+      "prior_wheel_member": "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libpng16-1d1ba958.so.16.58.0",
+      "current_sha256": "38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f",
+      "current_bytes": 226481,
+      "prior_wheel_member": "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+      "current_sha256": "8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996",
+      "current_bytes": 47841,
+      "prior_wheel_member": "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libtiff-20b7e810.so.6.3.0",
+      "current_sha256": "729883f61144533eb3215d405e4daad528a68f89e9a1fccf51e9862819f30020",
+      "current_bytes": 617449,
+      "prior_wheel_member": "pillow.libs/libtiff-20b7e810.so.6.3.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+      "current_sha256": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259",
+      "current_bytes": 745233,
+      "prior_wheel_member": "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+      "current_sha256": "5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7",
+      "current_bytes": 35985,
+      "prior_wheel_member": "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+      "current_sha256": "6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820",
+      "current_bytes": 65921,
+      "prior_wheel_member": "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libxcb-9065bb12.so.1.1.0",
+      "current_sha256": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+      "current_bytes": 228569,
+      "prior_wheel_member": "pillow.libs/libxcb-9065bb12.so.1.1.0",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "path_in_current_image": "lib/python3.14/site-packages/pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+      "current_sha256": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea",
+      "current_bytes": 815025,
+      "prior_wheel_member": "pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+      "prior_wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "prior_publisher_verification_bound": true,
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "prior_provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "prior_verification_time": "2026-12-11T07:04:16.045363+00:00"
+    }
+  ],
+  "native_files_matched": 66,
+  "native_files_linked_to_prior_expected_publisher_verification": 50,
+  "native_files_index_only": 16,
+  "current_catalog_to_prior_signed_archive_payload_matches": [
+    {
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "path_in_current_image": "/usr/share/doc/coreutils/changelog.gz",
+      "current_observations": [
+        {
+          "json_pointer": "/files/3382",
+          "sha256": "d5716237adce0c64560904970d1e445a3b0a0a410b6753757b4fba2836ec083e",
+          "bytes": 1546
+        }
+      ],
+      "prior_exact_archive_sha256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+      "prior_exact_archive_bytes": 3060,
+      "signed_index_suites": [
+        "resolute"
+      ]
+    },
+    {
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "path_in_current_image": "/usr/share/doc/coreutils/copyright",
+      "current_observations": [
+        {
+          "json_pointer": "/files/3383",
+          "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+          "bytes": 869
+        }
+      ],
+      "prior_exact_archive_sha256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+      "prior_exact_archive_bytes": 3060,
+      "signed_index_suites": [
+        "resolute"
+      ]
+    },
+    {
+      "package": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "path_in_current_image": "/usr/share/doc/coreutils-from-uutils/changelog.gz",
+      "current_observations": [
+        {
+          "json_pointer": "/files/3380",
+          "sha256": "12080975f325017943901a626250824d84becbd9da4737b0f75dae102f6094ba",
+          "bytes": 1547
+        }
+      ],
+      "prior_exact_archive_sha256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+      "prior_exact_archive_bytes": 7124,
+      "signed_index_suites": [
+        "resolute"
+      ]
+    },
+    {
+      "package": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "path_in_current_image": "/usr/share/doc/coreutils-from-uutils/copyright",
+      "current_observations": [
+        {
+          "json_pointer": "/files/3381",
+          "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+          "bytes": 869
+        }
+      ],
+      "prior_exact_archive_sha256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+      "prior_exact_archive_bytes": 7124,
+      "signed_index_suites": [
+        "resolute"
+      ]
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "path_in_current_image": "/usr/bin/gnuid",
+      "current_observations": [
+        {
+          "json_pointer": "/files/135",
+          "sha256": "85bc7368ba0463e8dff0312965ffd8fc0e43cdb9f25e4210e11842465a4a6e3c",
+          "bytes": 43616
+        }
+      ],
+      "prior_exact_archive_sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+      "prior_exact_archive_bytes": 1338766,
+      "signed_index_suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "path_in_current_image": "/usr/bin/gnusort",
+      "current_observations": [
+        {
+          "json_pointer": "/files/176",
+          "sha256": "b0f4d5cfb6075cdc51962cb3abc93fa76cb842e9bbeeec44189992749af8c4ea",
+          "bytes": 105360
+        }
+      ],
+      "prior_exact_archive_sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+      "prior_exact_archive_bytes": 1338766,
+      "signed_index_suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "path_in_current_image": "/usr/bin/gnuuniq",
+      "current_observations": [
+        {
+          "json_pointer": "/files/196",
+          "sha256": "e894b68944a7a807a09effb0299b40971e31e4f9ce7a28acf17bb57a7b5b0aa5",
+          "bytes": 47728
+        }
+      ],
+      "prior_exact_archive_sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+      "prior_exact_archive_bytes": 1338766,
+      "signed_index_suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    },
+    {
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "path_in_current_image": "/usr/bin/coreutils",
+      "current_observations": [
+        {
+          "json_pointer": "/files/74",
+          "sha256": "f84e76ea4da1e0c4e92254bd0d7dccdabe2c8b3098e734f27997dae3ee5d8e02",
+          "bytes": 11807104
+        }
+      ],
+      "prior_exact_archive_sha256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+      "prior_exact_archive_bytes": 4515460,
+      "signed_index_suites": [
+        "resolute-updates",
+        "resolute-security"
+      ]
+    }
+  ],
+  "archive_payload_files_matched": 8,
+  "archive_packages_matched": 4,
+  "scope": "Fresh explicit identity/path/size/SHA256 correlations for this CI image. Earlier cryptographic packet verification times and vendor trust anchors remain their own scope; no new publisher/Ubuntu signature verification or online revocation freshness claim. This does not transfer old scans, dispositions or whole-image trust. Publish/v1 is not compiler/header/source-to-binary build provenance. Selected denominators only; independent review and both image holds remain."
+}

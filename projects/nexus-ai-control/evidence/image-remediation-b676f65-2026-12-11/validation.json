@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "actual_ci_checkout": "a8da6a055f326c37ed4b08dc1afd38f82c9c6ac9",
+  "experimental_image": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "immutable_input_commit": "2cedc31693a5eec79373b82572e087b105db063c",
+  "input_files_sha256": {
+    "candidate-image-evidence/sbom.syft.json": "3c4096f8c10905e4e00a91c7861713182c5a1e1953f5589fa1def35fb9b69e34",
+    "candidate-image-evidence/vulnerabilities.json": "44bd2b98df4f37676d2d71ad379a199113a941864e0ea7eb3a524001c2e6ca15",
+    "candidate-image-evidence/runtime-native-recovery.json": "2413485ed20edcc71377d8d6bddebd3965a2ec670f1bd9bed7b369031fce64db",
+    "candidate-image-evidence/candidate-build-evidence.json": "d6fe9a7b5e4546129d8995dea6704548dbada59db1f0596870013dc7fade9e1b",
+    "pilot-image-evidence/build-evidence.json": "842403fd7be4a21127637013f0c79f176024014f9ebce3ab9d0932dd843fdd78",
+    "pilot-image-evidence/vulnerabilities.json": "b21030e0764588d8a7e32f7b1eb2779b6206e6e85b6fd392c4bb9fe75d410eae"
+  },
+  "fresh_wheel_file_matches": 66,
+  "publisher_bound_files": 50,
+  "publisher_signatures_verified": 4,
+  "expected_wrong_publisher_rejections": 4,
+  "expected_tampered_artifact_rejections": 4,
+  "psycopg_provenance_http": 404,
+  "psycopg_index_only_files": 16,
+  "fresh_vendor_pages_http_200": 6,
+  "vendor_target_source_rows_parsed": 6,
+  "findings_closed": 0,
+  "suppressions_added": 0,
+  "new_application_ci_image_build_or_scan_runs": 0,
+  "sanitization": [
+    {
+      "path": "wheel-comparison.json",
+      "raw_private_sha256": "37addb3b2143dee916d17800e7a7d95e596e52aeb936014b82165c758d0dbea8",
+      "published_sha256": "4d6e120b298ffff59b1d79020fdea377ef3986a7ae316820537d42cc9615d83a",
+      "scope": "Local workspace labels only."
+    },
+    {
+      "path": "resolved-verifier-cache.json",
+      "raw_private_sha256": "b2cdada97e1ec137bd58e76e1d0e85020d7ad05d68f476f5da009898a662c576",
+      "published_sha256": "dace3b0789a6c93fbc741fa74521fbd5ce1034b8b69274cc6beb307efc30dcd3",
+      "scope": "Local workspace labels only."
+    }
+  ],
+  "boundaries": "Fresh registry/wheel/signature verification against retained exact b676f65 CI measurements only, not a new container measurement or scan. Signature subject/publisher binding does not recover exact compiler/header inputs or grant independent applicability/security acceptance. Both image choices and bilingual/accessibility/external acceptance HOLD."
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "assessed_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "pinned_packet_commit": "133598f22d282058e478d4f81e0a9be163bf5816",
+  "user_direction": "Keep independent review pending",
+  "offline_canned_tests": {
+    "passed": 20,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python": "3.14.8",
+  "real_template_cli_exit": 2,
+  "real_template_status": "pending_labels",
+  "actual_reference_rows_completed": 0,
+  "actual_answer_rows_completed": 0,
+  "original_packet_artifact_hashes_unchanged": 50,
+  "quality_accepted": false,
+  "independent_review_accepted": false,
+  "new_model_calls_application_ci_image_builds_scans": 0,
+  "scope": "Local standard-library offline intake tests. Canned supported labels are test fixtures only; complete status never authenticates reviewer/owner metadata or approves quality."
+}

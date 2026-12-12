@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "source_tree": "0a660dc4e77a9dc2e84ca050074146264d369ca6",
+  "runtime_and_test_sha256": {
+    "backend/nexus/business_connector.py": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d",
+    "backend/tests/test_business_connector.py": "c5a7119d5de538f146a7241f445c68b135090e7463e2d7f2455f8f90d14229c4",
+    "backend/tests/test_flagship_purchase_workflow.py": "54f62b65bfcae11597587ff7b24c18582340a1c478ae959367eede451d15e014"
+  },
+  "reports": {
+    "before": {
+      "counts": {
+        "tests": 13,
+        "failures": 13,
+        "errors": 0,
+        "skipped": 0
+      },
+      "raw_private_sha256": "a91fed77675f00a6d491b725d18a3484e9d073d161efb67b0ef43e3e1149e4e4",
+      "published_sanitized_sha256": "ef0bd965be5e9528f3c15d0586868dfe6eece4c4c0283bf314fc67fec3b6d434",
+      "sanitization": "Local hostname replaced; any project workspace string replaced. Synthetic fixtures only.",
+      "scope": "Added regression tests on pre-fix runtime from 0c822a3; uncommitted test harness, not a clean baseline full-suite run."
+    },
+    "final": {
+      "counts": {
+        "tests": 62,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "raw_private_sha256": "de22571a3d259a2c4d21cde811a7e701938cb44cde7ad97c0b934c37b321b894",
+      "published_sanitized_sha256": "b6d07c92c704345cd6078f22ea29297589151acd08abe29e63d85e7b535fcda5",
+      "sanitization": "Local hostname replaced; any project workspace string replaced. Synthetic fixtures only.",
+      "scope": "Targeted Windows existing-environment run; canonical runtime/test files match committed source. Not clean-checkout or image acceptance."
+    }
+  },
+  "fix": "Business v1 POST and authoritative GET use the existing strict UTF-8/unique-key/finite-number/depth decoder. Invalid receipts preserve uncertainty.",
+  "new_regression_scope": {
+    "malformed_receipts": 12,
+    "unambiguous_utf8_arabic_and_quoted_brackets": 2,
+    "durable_committed_purchase_and_audit_recovery": 1
+  },
+  "receiver_assertions": {
+    "transport": "MockTransport into disposable persistent reference gateway; no customer network",
+    "stored_operations": 1,
+    "stored_purchases": 1,
+    "dispatch_attempts": 1,
+    "methods": [
+      "POST",
+      "GET",
+      "GET"
+    ],
+    "audit": "one outcome_unknown and one reconciled; no immediate execution.verified"
+  },
+  "hosted_ci": {
+    "run": 48721936306,
+    "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48721936306",
+    "scope": "Completion and fresh images must be assessed separately; no older image scan transferred."
+  },
+  "unchanged": [
+    "schema 12",
+    "direct runtime dependency pins",
+    "frontend source",
+    "primary user workspace/database/credentials/settings/services"
+  ],
+  "gates": "Adoption HOLD; independent security/native/applicability, qualified bilingual/accessibility and external acceptance pending. Synthetic acceptance is not production acceptance."
+}

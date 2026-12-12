@@ -1,0 +1,21 @@
+# Procurement outcome visibility — scroll/capture diagnosis
+
+Assessed source **7d9b010ccf1f366c03af475cf9291d08a00dfe60**, schema 12/console 0.16.2, executed documentation checkout 5b26e7d. Product runtime/build/dependency inputs are unchanged. This corrects the earlier keyboard probe's transient-geometry/capture method, not a confirmed application defect. Prior evidence remains unchanged at its original publication.
+
+Two 320x800 light/dark production-built Chromium 158.0.8127.108 routes pass: **2 passed, 0 failures/errors/skips**, 67.64s pytest suite duration (not purchase latency/SLO). Local requester sign-in/navigation and separate reviewer workflow/exact-request approval use page keyboard only. Each verifies five completed checkpoints, independent reviewer, exact USD 12500.00 purchase, one purchase attempt/result, one supplier result, two stored MockBusiness calls and matching audit. A natural separate OS worker and read-only SQL verify disposable synthetic state; not an independent external receiver.
+
+## Reproduced limitation and corrected observation
+
+The prior rapid PageDown/PageUp loop accepts a transient header position: light top305.42px/bottom461.80px at scrollY1067; dark143.42px/299.80px at1229. Immediate screenshots reproduce a blank upper region even though ordinary DOM content is returned by point hit tests. After scrollY remains stable for 12 requestAnimationFrame samples, both settle at 2448 with header entirely above viewport (top−1075.58/bottom−919.20). Thus the earlier geometry assertion did not establish settled final visibility.
+
+Bounded ArrowUp inputs with the same settling condition bring both to scrollY1208, header top164.42/bottom320.80. Geometry is equal immediately before and after the final screenshot. Both selected final views visibly show succeeded and Checkpoint5of5 without the blank region. No CSS, focus, input value, clock, poll interval or production behavior was changed. This local reproduction demonstrates an evidence-method timing defect; it does not assign a universal browser-compositor cause or prove no other UI issue exists.
+
+[Validation](validation.json) retains all 72 read-only view samples and the raw case assertions. [As-run probe](probe.py), [sanitized JUnit](verified.xml) and [six selected visual reviews](visual-review.json) retain current and failing-method scopes. Six selected diagnostic screenshots (immediate/settled-overshoot/corrected for each theme) have a source/14-asset receipt in application docs. Other 14 captured images are not published or counted as visual reviews. Earlier 16/58 captures are not replaced or relabelled.
+
+## Limits and reproduction
+
+Use a separate disposable checkout pinned to the assessed source, its production frontend build and Python dev dependencies with Playwright/Chromium. Set PYTHONPATH to backend plus backend/browser_tests; run pytest on this probe with a new explicit temporary directory and optional NEXUS_TEST_CHROMIUM/NEXUS_BROWSER_EVIDENCE_DIR. It imports the repository's disposable workspace fixture. Never point the probe at primary state. The executed local build reused the same 14 previously hashed production assets, not a fresh dependency install or image-rendered build.
+
+Keyboard-only rejection/cancellation/recovery, full human keyboard/visible focus/contrast, actual zoom/device/screen-reader/dynamic announcements and independent accessibility acceptance remain pending. Existing 11-job CI run 48946709803 and fresh image evidence retain original source/dates/scope; this adds no CI/image/model/native/load/backup run. Both images HOLD (default 58 High; experimental 187 Medium/6 Low); independent English–Arabic reference/answer review remains pending. No suppression, waiver, supported-remediation/native-provenance or risk acceptance.
+
+Owned fixtures were removed after API/worker cleanup; reports/probes remain. Mains, primary installation/schema/database/credentials/settings/services and archived testing status remain unchanged; Cloud/MLOps and System Design drafts remain local. No merge, upgrade, paid resource or deployment. Synthetic observations are not production acceptance. [Manifest](manifest.json) hashes all packet files except itself.

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="8.705" timestamp="2026-12-12T11:16:46.225123+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="browser_tests.test_procurement_condition_checkbox" name="test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[320-light]" time="7.950"><failure message="AssertionError: Locator expected to be visible&#10;Actual value: None&#10;Error: element(s) not found &#10;Call log:&#10;  - Expect &quot;to_be_visible&quot; with timeout 5000ms&#10;  - waiting for get_by_role(&quot;dialog&quot;, name=&quot;Start a persisted agent run&quot;, exact=True).get_by_label(&quot;Allowed supplier references (comma separated)&quot;, exact=True)&#10;&#10;Aria snapshot:&#10;- link &quot;Skip to workspace content&quot;:&#10;  - /url: &quot;#workspace-content&quot;&#10;- complementary:&#10;  - img&#10;  - text: NEXUS AI CONTROL N&#10;  - strong: Northstar Operations&#10;[+185 more lines; full report in element text]">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 320
+theme = 'light'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[320,390])
+    def test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard(workspace,width,theme,record_testsuite_property):
+        origin,password,ledger,stop_worker,_=workspace;stop_worker()
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            page=browser.new_page(viewport={'width':width,'height':800});page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+            errors=[];admissions=[];page.on('pageerror',lambda e:errors.append(str(e)))
+            page.on('request',lambda request:admissions.append(request.url) if request.method=='POST' and request.url==origin+'/v1/agent-runs' else None)
+            sign_in(page,origin,'owner@nexus.local',password)
+            menu=page.get_by_role('button',name='Open navigation',exact=True)
+            if menu.is_visible():menu.click()
+            page.get_by_role('link',name='Agent execution',exact=True).click();expect(page.locator('#workspace-content')).to_be_focused()
+            trigger=page.get_by_role('button',name='Start durable run',exact=True);trigger.focus();page.keyboard.press('Enter')
+            dialog=page.get_by_role('dialog',name='Start a persisted agent run',exact=True);dialog.get_by_role('combobox',name='Workflow',exact=True).select_option('procurement')
+            checkbox=dialog.get_by_role('checkbox',name='Continue only for listed suppliers',exact=True);expect(checkbox).not_to_be_checked()
+            def reflow():
+                result=dialog.locator('form').evaluate("""el=&gt;({clientWidth:el.clientWidth,scrollWidth:el.scrollWidth,documentWidth:document.documentElement.scrollWidth,viewport:innerWidth})""")
+                assert result['scrollWidth']&lt;=result['clientWidth']+1 and result['documentWidth']&lt;=result['viewport']+1,result
+                return result
+            unchecked=reflow();checkbox.focus();page.keyboard.press('Space');expect(checkbox).to_be_checked()
+&gt;           allowlist=dialog.get_by_label('Allowed supplier references (comma separated)',exact=True);expect(allowlist).to_be_visible();checked=reflow()
+                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Locator expected to be visible
+E           Actual value: None
+E           Error: element(s) not found 
+E           Call log:
+E             - Expect "to_be_visible" with timeout 5000ms
+E             - waiting for get_by_role("dialog", name="Start a persisted agent run", exact=True).get_by_label("Allowed supplier references (comma separated)", exact=True)
+E           
+E           Aria snapshot:
+E           - link "Skip to workspace content":
+E             - /url: "#workspace-content"
+E           - complementary:
+E             - img
+E             - text: NEXUS AI CONTROL N
+E             - strong: Northstar Operations
+E             - text: Governance workspace
+E             - img
+E             - text: BUILD &amp; ORCHESTRATE
+E             - navigation:
+E               - link "AI command center":
+E                 - /url: "#overview"
+E                 - img
+E                 - text: AI command center
+E               - link "Product UI walkthrough":
+E                 - /url: "#product"
+E                 - img
+E                 - text: Product UI walkthrough
+E               - link "Platform function map":
+E                 - /url: "#scope"
+E                 - img
+E                 - text: Platform function map
+E               - link "Enterprise design studio":
+E                 - /url: "#studio"
+E                 - img
+E                 - text: Enterprise design studio
+E               - link "Agent registry":
+E                 - /url: "#agents"
+E                 - img
+E                 - text: Agent registry
+E               - link "Agent execution":
+E                 - /url: "#agentRuns"
+E                 - img
+E                 - text: Agent execution
+E               - link "Workflow Studio":
+E                 - /url: "#workflows"
+E                 - img
+E                 - text: Workflow Studio
+E               - link "Prompt registry":
+E                 - /url: "#prompts"
+E                 - img
+E                 - text: Prompt registry
+E               - link "Document library":
+E                 - /url: "#documents"
+E                 - img
+E                 - text: Document library
+E               - link "Knowledge &amp; RAG":
+E                 - /url: "#knowledge"
+E                 - img
+E                 - text: Knowledge &amp; RAG
+E               - link "Model gateway":
+E                 - /url: "#models"
+E                 - img
+E                 - text: Model gateway
+E               - link "Integration catalog":
+E                 - /url: "#connectors"
+E                 - img
+E                 - text: Integration catalog
+E               - text: GOVERN &amp; PROTECT
+E               - link "Tools &amp; grants":
+E                 - /url: "#tools"
+E                 - img
+E                 - text: Tools &amp; grants
+E               - link "Safety workbench":
+E                 - /url: "#guardrails"
+E                 - img
+E                 - text: Safety workbench
+E               - link "Policy engine":
+E                 - /url: "#policies"
+E                 - img
+E                 - text: Policy engine
+E               - link "Human approvals":
+E                 - /url: "#approvals"
+E                 - img
+E                 - text: Human approvals
+E               - text: OPERATE &amp; ASSURE
+E               - link "Execution ledger":
+E                 - /url: "#executions"
+E                 - img
+E                 - text: Execution ledger
+E               - link "Traces &amp; observability":
+E                 - /url: "#observability"
+E                 - img
+E                 - text: Traces &amp; observability
+E               - link "Evaluation lab":
+E                 - /url: "#evaluationlab"
+E                 - img
+E                 - text: Evaluation lab
+E               - link "Policy regression":
+E                 - /url: "#evaluations"
+E                 - img
+E                 - text: Policy regression
+E               - link "AI FinOps":
+E                 - /url: "#usage"
+E                 - img
+E                 - text: AI FinOps
+E               - link "Security center":
+E                 - /url: "#incidents"
+E                 - img
+E                 - text: Security center
+E               - link "Audit explorer":
+E                 - /url: "#audit"
+E                 - img
+E                 - text: Audit explorer
+E               - link "Release readiness":
+E                 - /url: "#operations"
+E                 - img
+E                 - text: Release readiness
+E               - link "Workspace settings":
+E                 - /url: "#settings"
+E                 - img
+E                 - text: Workspace settings
+E             - img
+E             - strong: Policy configuration
+E             - text: Reference policy engine AM
+E             - strong: Alex Morgan
+E             - text: Owner
+E             - button "Sign out":
+E               - img
+E           - banner:
+E             - button "Open navigation":
+E               - img
+E             - text: Workspace
+E             - img
+E             - strong: Agent execution
+E             - button "Aa"
+E             - button "Search workspace navigation":
+E               - img
+E             - button "Switch workspace appearance": Light theme
+E             - button "0 pending approvals":
+E               - img
+E             - text: AM
+E           - main:
+E             - text: NEXUS / CONTROL PLANE
+E             - heading "Agent execution" [level=1]
+E             - paragraph: Execute persisted workflows with independent review and recoverable checkpoints.
+E             - region "Durable execution workspace":
+E               - text: PERSISTENT EXECUTION / CONNECTED TO THE BACKEND
+E               - heading "Run. Review. Recover." [level=2]
+E               - paragraph: Database-backed checkpoints and governed actions. Business tools use the local synthetic connector. Autonomous model planning remains disabled.
+E               - button "Refresh runs":
+E                 - img
+E                 - text: Refresh runs
+E               - button "Start durable run":
+E                 - img
+E                 - text: Start durable run
+E               - group: Review a saved model workflow proposal
+E               - checkbox "Needs attention only"
+E               - text: Needs attention only
+E               - img
+E               - heading "No runs on this page" [level=3]
+E               - paragraph: Create a supplier lookup or supervised procurement run. Keep the execution worker running.
+E               - text: Page 1
+E               - button "Previous runs" [disabled]
+E               - button "Next runs" [disabled]
+E               - dialog "Start a persisted agent run":
+E                 - heading "Start a persisted agent run" [level=2]
+E                 - button "Close runtime dialog":
+E                   - img
+E                 - text: Start once at (this computer’s local time; leave empty to start now)
+E                 - textbox "Start once at (this computer’s local time; leave empty to start now)"
+E                 - paragraph: Choose a future time within seven days. This does not create a recurring schedule or guarantee an exact start time.
+E                 - paragraph: This creates real database records and sends authorized work tothe synthetic business connector. It is separate from design studio rehearsals.
+E                 - text: Workflow
+E                 - combobox "Workflow":
+E                   - option "Supplier lookup"
+E                   - option "Supervised procurement" [selected]
+E                 - text: Active requesting agent
+E                 - combobox "Active requesting agent":
+E                   - option "Select agent"
+E                   - option "Procurement Atlas" [selected]
+E                   - option "Supplier Scout"
+E                 - text: Supplier reference
+E                 - combobox "Supplier reference":
+E                   - option "SUP-DEMO-104" [selected]
+E                   - option "SUP-DEMO-205"
+E                 - checkbox "Continue only for listed suppliers" [checked]
+E                 - text: Continue only for listed suppliers Allowed supplier references (comma separated)
+E                 - textbox "Allowed supplier references (comma separated) A verified non-match skips the remaining purchase steps. A match still requires the existing approvals.":
+E                   - /placeholder: SUP-DEMO-104, SUP-DEMO-205
+E                 - text: A verified non-match skips the remaining purchase steps. A match still requires the existing approvals. Amount USD
+E                 - textbox "Amount USD": "12500.00"
+E                 - text: Purchase purpose
+E                 - textbox "Purchase purpose": Synthetic replacement equipment
+E                 - paragraph: Supplier lookup → independent workflow review → purchase policy evaluation → execution verification. The requester cannot approve their own checkpoints.
+E                 - button "Cancel"
+E                 - button "Create and queue run"
+E             - img
+E             - text: NEXUS AI Control · Governed actions. Verifiable outcomes. Overview snapshot
+E             - time: 12/12/2026, 11:16:48 AM
+E             - text: Console v0.16.2
+
+browser_tests\test_procurement_condition_checkbox.py:30: AssertionError</failure></testcase></testsuite></testsuites>

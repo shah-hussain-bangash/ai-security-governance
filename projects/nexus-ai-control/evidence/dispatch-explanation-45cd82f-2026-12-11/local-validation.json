@@ -1,0 +1,73 @@
+{
+  "application_source": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "tree": "522ec1b8d0f68bbe84badcc67c1f86ac82b70fdb",
+  "schema": 12,
+  "console_version": "0.16.2",
+  "source_sha256": {
+    "frontend/src/main.tsx": "0aa038ec192a5ea74939d3534234df17ebf02dc021a91720e365e7d9ab6a86a7",
+    "frontend/src/styles.css": "2f2c5fdde60792c4c31ef79f96cae5263ca34017cb467ce89ec7ec6cc49db9b5",
+    "backend/browser_tests/test_purchase_controls.py": "6e2922094416b27c846b66c870e9930c2e5b8b2e907fde57e8d2cacf9007f89d",
+    "backend/browser_tests/test_governed_purchase.py": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88"
+  },
+  "reports": {
+    "before": {
+      "report": "local-before.xml",
+      "counts": {
+        "tests": 6,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "raw_private_sha256": "7bee87e91d2716fdacbbf5461dde7adb09b51ed10446dd54c260052a0eb4ce57",
+      "published_sanitized_sha256": "ceee22c84fdae5d439aea48b769b074f6b36fc77defdbc1487aaa6c3224dfd5c",
+      "scope": "Only host/user/workspace/temp labels sanitized; assertions/counts retained."
+    },
+    "committed": {
+      "report": "local-committed.xml",
+      "counts": {
+        "tests": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 15
+      },
+      "raw_private_sha256": "5c83ddd7cff8096401046547030c9195e44fbe05d99bddd330c6c69e3581f701",
+      "published_sanitized_sha256": "803919a7a242af0bf071926715f7c9150f417b4a1befa42df4753864284d5085",
+      "scope": "Only host/user/workspace/temp labels sanitized; assertions/counts retained."
+    }
+  },
+  "before_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "before_documentation_checkout": "6f7f76022fab6aae057fba12c25b52099e42ef2b",
+  "before_probe_sha256": "a22682b34e398f0b8c7c0edbfb4166ec914265bb6b6958a9d5bb4b6cdb476861",
+  "before_observation": "Two real browser assertions failed because the recorded dispatch reason was absent from the evidence dialog. Four rejected/expired cases passed. Backend correctly blocked the two revoked-reviewer actions; this was an explanation gap, not unauthorized execution.",
+  "committed_case_scope": "Twelve negative cases across three scenarios, two widths and two themes, plus three existing normal/lost-response/fail-before-commit journeys.",
+  "fresh_production_build": true,
+  "production_assets_sha256": {
+    "index.html": "13073a5881aed3b39e47610dadde1261c5d35529f9b9e3cafa5cf7a2c74db0e3",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-BXmA0HUS.js": "d8b56426b4da76149b31dd52489de0a06c0f2b57a9c36abda12b0caabea21fa9",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-MJibqBJA.js": "6e727288896d0062516c02560abd15e110fe0f988c7738297a72fd8dd906f73b",
+    "assets/index-CdyB21X1.css": "3226325816efce2d51658be763c75d4f9c4fbcec2352020afb05a4e0c5298478",
+    "assets/index-DGEuN0R8.js": "8826118d1139d036a750c716d92bb586be49078318676ad1547c048e2dfe19a0",
+    "assets/IntakeQueue-Bwi4pyf9.js": "2678e2afc4e9f430a3ef462d3f8de26d83013c12f468a994c7f28463f55a076c",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-Dm-JrGZZ.js": "6dbd2ca1bdea0c0204f9444cbc748e4651b4a1cdbe7238d4bd1cdc5eacc3125e",
+    "assets/RetrievalQuality-CFF-1HEw.js": "99b3680709c62057daf57bbe6405ad56cab36efe077a1de18167c80bb4c99849",
+    "assets/RuntimeOperations-DvmvoEPL.js": "161b41639750ae857664b40fd373de4a016093ac27fad554eefdb35b5601cb27"
+  },
+  "production_assets_match_precommit_fixed_build": true,
+  "dependencies": "Reused existing frontend/Python dependencies; no new clean install.",
+  "backend_runtime_unchanged_from": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "cancellation_scope": "Existing CI cancellation cases exercise durable /v1/agent-runs controls, not a console-purchase cancel button; no new cancellation UI acceptance.",
+  "hosted_ci": {
+    "id": 48766001321,
+    "status_at_local_packaging": "in_progress"
+  },
+  "scope": "Local synthetic browser evidence. Historical operations/vendor/model traces retain earlier sources/dates; no actual screen-reader/device/RTL, real identity, managed-secret, customer or production acceptance. Both images HOLD.",
+  "before_probe_file": "before-browser-probe.py",
+  "before_assertion_scope": "The two failing cases reached a stored blocked action and the missing-reason UI assertion; their later post-UI effect/audit assertions did not run. The final twelve negative cases separately assert stored action/approval/audit and zero calls after worker dispatch checks."
+}

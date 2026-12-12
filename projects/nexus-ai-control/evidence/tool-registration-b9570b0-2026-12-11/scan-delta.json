@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-11",
+  "previous_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "current_application_source": "b9570b05651f92b33231c5969d42b7cf3a996cdc",
+  "previous_security_evidence_commit": "2cedc31693a5eec79373b82572e087b105db063c",
+  "images": {
+    "pilot-image-evidence": {
+      "previous_scan_sha256": "b21030e0764588d8a7e32f7b1eb2779b6206e6e85b6fd392c4bb9fe75d410eae",
+      "current_scan_sha256": "ba01d5f9c16d4bb9de8877ed7dcfe8e597486488c01e15570871422cf77e1730",
+      "previous_sbom_sha256": "0815226d05457164faaa391a908a2d1db25f042a347795dda87425de8035f7ab",
+      "current_sbom_sha256": "e49aa76684e29fdb6617299f63b65d329f984f70e61879daea5c060f4691a3ff",
+      "previous_counts": {
+        "Medium": 68,
+        "High": 57,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "current_counts": {
+        "High": 58,
+        "Medium": 68,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "catalog_package_identities_added": [],
+      "catalog_package_identities_removed": [],
+      "added_rows": [
+        {
+          "identity": [
+            "perl-base",
+            "5.40.1-6+deb13u1",
+            "deb",
+            "CVE-2026-148636",
+            "debian:distro:debian:13"
+          ],
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://security-tracker.debian.org/tracker/CVE-2026-148636"
+        }
+      ],
+      "removed_rows": [],
+      "changed_rows": []
+    },
+    "candidate-image-evidence": {
+      "previous_scan_sha256": "44bd2b98df4f37676d2d71ad379a199113a941864e0ea7eb3a524001c2e6ca15",
+      "current_scan_sha256": "e6aaf54924c7d612508aef99c3c7a0fb0eaad472076bbb221de1db701c285218",
+      "previous_sbom_sha256": "3c4096f8c10905e4e00a91c7861713182c5a1e1953f5589fa1def35fb9b69e34",
+      "current_sbom_sha256": "720f901c4947307c21b779ed724b920429ebcffc39ce25458bfcb537457f90ee",
+      "previous_counts": {
+        "Medium": 180,
+        "Low": 6
+      },
+      "current_counts": {
+        "Medium": 188,
+        "Low": 6
+      },
+      "catalog_package_identities_added": [],
+      "catalog_package_identities_removed": [],
+      "added_rows": [
+        {
+          "identity": [
+            "libc-bin",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-145112",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-145112"
+        },
+        {
+          "identity": [
+            "libc-bin",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-146837",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-146837"
+        },
+        {
+          "identity": [
+            "libc-bin",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-146838",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-146838"
+        },
+        {
+          "identity": [
+            "libc-gconv-modules-extra",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-145112",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-145112"
+        },
+        {
+          "identity": [
+            "libc-gconv-modules-extra",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-146837",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-146837"
+        },
+        {
+          "identity": [
+            "libc-gconv-modules-extra",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-146838",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-146838"
+        },
+        {
+          "identity": [
+            "libc6",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-145112",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-145112"
+        },
+        {
+          "identity": [
+            "libc6",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-146837",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-146837"
+        },
+        {
+          "identity": [
+            "libc6",
+            "2.43-2ubuntu2.8",
+            "deb",
+            "CVE-2026-146838",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-146838"
+        }
+      ],
+      "removed_rows": [
+        {
+          "identity": [
+            "rust-coreutils",
+            "0.10.0-1ubuntu2~26.04.1",
+            "deb",
+            "CVE-2026-35371",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-35371"
+        }
+      ],
+      "changed_rows": []
+    }
+  },
+  "scope": "Fresh new-source image scans, not older results relabelled. Catalog name/version/type sets match; file/build equivalence is not inferred. Scanner database changed from 10 to 11 December. No same-image dual-database causal experiment. One new default High row; experimental nine new Medium rows and one no-longer-reported Rust row. No project finding closure, suppression, accepted disposition or waiver."
+}

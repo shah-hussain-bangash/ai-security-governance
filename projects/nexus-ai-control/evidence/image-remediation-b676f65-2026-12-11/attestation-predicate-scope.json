@@ -1,0 +1,77 @@
+{
+  "packages": [
+    {
+      "package": "numpy",
+      "statements": [
+        {
+          "statement_sha256": "8c33c2770551a738d170e2c6864a8113e8b7d28780474ff2ad7315d711725a03",
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "subject": [
+            {
+              "name": "numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+              "digest": {
+                "sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520"
+              }
+            }
+          ],
+          "predicate_keys": []
+        }
+      ]
+    },
+    {
+      "package": "pypdfium2",
+      "statements": [
+        {
+          "statement_sha256": "34efd45296f79b95c59c143a1a4c5fda46edee0c2266f1150d6db67d197200e3",
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "subject": [
+            {
+              "name": "pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+              "digest": {
+                "sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8"
+              }
+            }
+          ],
+          "predicate_keys": []
+        }
+      ]
+    },
+    {
+      "package": "cryptography",
+      "statements": [
+        {
+          "statement_sha256": "2b4f584cb0c2e99f4140f89f2c077d014391e25ec5fdabf1b0f889bdf76a467f",
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "subject": [
+            {
+              "name": "cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+              "digest": {
+                "sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54"
+              }
+            }
+          ],
+          "predicate_keys": []
+        }
+      ]
+    },
+    {
+      "package": "Pillow",
+      "statements": [
+        {
+          "statement_sha256": "d5870a2b5182233be33e0b21534e4edb90fde4aaae082383417fc6f66066c551",
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "subject": [
+            {
+              "name": "pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+              "digest": {
+                "sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d"
+              }
+            }
+          ],
+          "predicate_keys": []
+        }
+      ]
+    }
+  ],
+  "scope": "Observed statements contain only the PyPI publish/v1 predicate type; no SLSA build predicate is present in these records. Do not infer effective compiler/header inputs from publisher binding."
+}

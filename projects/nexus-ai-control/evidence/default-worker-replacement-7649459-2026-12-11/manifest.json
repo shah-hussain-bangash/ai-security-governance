@@ -1,0 +1,12 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "observed-facts.json": "e5958895165e9816e390200b748d94c1cd9c330025c8a375c6e63e95e5806a7a",
+    "probe.py": "ca7ff244939c91f32ebebc9f6311725022f933a49f569467f3a7a1fe31afe142",
+    "README.md": "ef9cff520ff274f4dc4c630910402e3bea343ece261005963297d0db03d6c98f",
+    "ui-review-notes.json": "101f7b7a8ce3998f1bf689fbf75d7a04864abe91be1b84e9875c3c1a07e43438",
+    "validation.json": "eaf5d00a89f10afa2d37c3b9fcc38add99efc577e4c9c5109845592e4f04fe21",
+    "verified.xml": "a03d463c0d3cba6d03f4afe58e880d86416c0e37aee0310761a89ef6c0b6db5a"
+  }
+}

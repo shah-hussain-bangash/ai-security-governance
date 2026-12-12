@@ -1,0 +1,30 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "selected_visual_reviews": [
+    {
+      "capture": "docs/evidence/image-applicability-1d45433-completion-captures-2026-12-12/complete-1440-dark-final.png",
+      "capture_sha256": "f673fc8d21b4bf9cb4acc53656199d22ee2ac55aed3f3a44e1bb060dcd6d6c27",
+      "receipt_sha256": "5d9a17de8dc5f54765614ce26136310ecc870a8c2e1ec05cfb784cdef15c380e",
+      "observed": "Succeeded, 5/5 checkpoints and cursor 5 visible; lower steps extend below the viewport."
+    },
+    {
+      "capture": "docs/evidence/image-applicability-1d45433-completion-captures-2026-12-12/complete-390-light-create.png",
+      "capture_sha256": "4110da55d6cd2de9fbc1fc53deee8ce0dc11db5281ca0b80dd7b05a1e853bb0c",
+      "receipt_sha256": "5d9a17de8dc5f54765614ce26136310ecc870a8c2e1ec05cfb784cdef15c380e",
+      "observed": "Supervised mode, agent, supplier and amount visible, purpose partially visible; dialog header/footer outside this scroll viewport."
+    },
+    {
+      "capture": "docs/evidence/image-applicability-1d45433-rejection-samples-captures-2026-12-12/reject_workflow-390-light-final.png",
+      "capture_sha256": "e844ce4f4f3d005f696e306a29b0b709d07cd703f12f001e1a9b49a13f2cc1cf",
+      "receipt_sha256": "f3939013d5cf73f4290431d7a90e2e87a7704103382f2b3610ee290b4b866bc3",
+      "observed": "Rejected, 2/5 checkpoints and explanation that later checkpoints will not run visible; supplier completed, rejected checkpoint below viewport."
+    },
+    {
+      "capture": "docs/evidence/image-applicability-1d45433-rejection-samples-captures-2026-12-12/reject_purchase-1440-dark-final.png",
+      "capture_sha256": "e668fe8fc44ba77bac45a9d8fb436c5c590d846df521ade2f30447076631e983",
+      "receipt_sha256": "f3939013d5cf73f4290431d7a90e2e87a7704103382f2b3610ee290b4b866bc3",
+      "observed": "Failed, 3/5 checkpoints and explanation that business action was rejected/not sent and needs new review visible; lower rejected checkpoint below viewport."
+    }
+  ],
+  "scope": "Four selected captures actually viewed; not manual review of all29 captures or full keyboard, focus, contrast, screen-reader, device or RTL acceptance. Automated case assertions and read-only stored effect/audit checks are separately reported."
+}

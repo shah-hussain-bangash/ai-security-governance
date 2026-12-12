@@ -1,0 +1,5121 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "source_tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "before_narrow": {
+      "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "unexecuted_combinations_not_skipped": 1,
+      "probe_sha256": "0b94fa89304a287565e7b882c5ab7399bcf0ef317e06f7f916a3adf28826f27a",
+      "raw_private_report_sha256": "cab08c45e937482acea246d53e3074551b6808f29b219f266eb35289e55d8d74",
+      "sanitized_report_sha256": "9ab34d6787dec5d36989e747ccf84d910bae6eab07cf986807509e895bba7b7f",
+      "runner_elapsed_seconds": 6.711,
+      "cases": []
+    },
+    "before_diagnostic": {
+      "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "unexecuted_combinations_not_skipped": 1,
+      "probe_sha256": "11fdd16f39b7fba4671bcff71cebb2c06e1fa8e834b45226d937096b424b0ca2",
+      "raw_private_report_sha256": "5f621472cbf7da6706d298299e38209e754d538be21a41d6634daf1094879b2b",
+      "sanitized_report_sha256": "55db1cb02b0f1cc772fe6276174dc59ab2d6de6e68d5745e276d36d0760e1a20",
+      "runner_elapsed_seconds": 8.753,
+      "cases": []
+    },
+    "checkbox_regression_before": {
+      "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "unexecuted_combinations_not_skipped": 3,
+      "probe_sha256": "3867c532a39bad0bab73356977996d1a25f41bc6b1a4ea340a6c050c7450e31d",
+      "raw_private_report_sha256": "85d88b187f37dae146d6ee74be8c37252c22cc4fbe1cda5deed5b2580e47fbbe",
+      "sanitized_report_sha256": "39601155f5052b214958ae786d271c71d57b0a0f5d22de24ef5fc065fbf34405",
+      "runner_elapsed_seconds": 6.164,
+      "cases": []
+    },
+    "intermediate_label_locator": {
+      "application_source": "1b6f026ce81f0c3fd57103c73107ce6269b70942",
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "unexecuted_combinations_not_skipped": 3,
+      "probe_sha256": "3867c532a39bad0bab73356977996d1a25f41bc6b1a4ea340a6c050c7450e31d",
+      "raw_private_report_sha256": "1efdb0215b6481925f7cd37cf58de7770fd26088077cf26f8806a5746ec40b3e",
+      "sanitized_report_sha256": "88df115d16e8557cbeb19120d8fc3e60cd95eb420c8cea37d5a4a59d2c6ed668",
+      "runner_elapsed_seconds": 9.802,
+      "cases": []
+    },
+    "intermediate_checkbox_pass": {
+      "application_source": "c511f7a1d320e2306fa59edaa9817e9237336507",
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "unexecuted_combinations_not_skipped": 0,
+      "probe_sha256": "d309cfb9bdab7f58f4c819615559f019b5f82f4e4f5de37205f374f93d0c6eb7",
+      "raw_private_report_sha256": "51e836190ae016dd868e77247c774dccafa765be301897f7e44d4be2d03e7d7c",
+      "sanitized_report_sha256": "669c4096878e7a068e561d0ec8b0945b99293c5c9634a3c12134dd328587d553",
+      "runner_elapsed_seconds": 14.261,
+      "cases": [
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "light",
+          "unchecked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "width": 320
+        },
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "dark",
+          "unchecked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "width": 320
+        },
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "light",
+          "unchecked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "width": 390
+        },
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "dark",
+          "unchecked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "width": 390
+        }
+      ]
+    },
+    "before_review_reflow": {
+      "application_source": "c511f7a1d320e2306fa59edaa9817e9237336507",
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "unexecuted_combinations_not_skipped": 1,
+      "probe_sha256": "0b94fa89304a287565e7b882c5ab7399bcf0ef317e06f7f916a3adf28826f27a",
+      "raw_private_report_sha256": "b028d4b0e16ddd6bfb51b125d207e6698609628310a7e00c1e765ebb52355015",
+      "sanitized_report_sha256": "b6e8c67490d6b629aa6dd7ab9a5083205419fc05381888ef92aa4cbe8b205423",
+      "runner_elapsed_seconds": 19.682,
+      "cases": []
+    },
+    "checkbox": {
+      "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "unexecuted_combinations_not_skipped": 0,
+      "probe_sha256": "d309cfb9bdab7f58f4c819615559f019b5f82f4e4f5de37205f374f93d0c6eb7",
+      "raw_private_report_sha256": "a0420c89c15a36950c23d9de4dc0b56eb9852c780936c099f465f0ab71f66dd9",
+      "sanitized_report_sha256": "92a3638d2d9b2544e6d6a0e6f71010885fdbbe3f6c82a975f62f481b216459f4",
+      "runner_elapsed_seconds": 19.138,
+      "cases": [
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "light",
+          "unchecked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "width": 320
+        },
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "dark",
+          "unchecked": {
+            "clientWidth": 244,
+            "documentWidth": 320,
+            "scrollWidth": 244,
+            "viewport": 320
+          },
+          "width": 320
+        },
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "light",
+          "unchecked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "width": 390
+        },
+        {
+          "business_calls": 0,
+          "checked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "escape_restored_trigger": true,
+          "final": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "keyboard_space_toggled_both_states": true,
+          "new_run_admissions": 0,
+          "page_errors": [],
+          "scope": "Default condition checkbox at320/390 CSS px, native role/name and keyboard toggle plus bounded form reflow. No actual zoom/device/screen-reader/full accessibility acceptance.",
+          "theme": "dark",
+          "unchecked": {
+            "clientWidth": 314,
+            "documentWidth": 390,
+            "scrollWidth": 314,
+            "viewport": 390
+          },
+          "width": 390
+        }
+      ]
+    },
+    "narrow": {
+      "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "counts": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "unexecuted_combinations_not_skipped": 0,
+      "probe_sha256": "0b94fa89304a287565e7b882c5ab7399bcf0ef317e06f7f916a3adf28826f27a",
+      "raw_private_report_sha256": "0b648fb9984b15bad7fb8b66f9b375c039b7fbb07ce66dc55bfe396622ea5fba",
+      "sanitized_report_sha256": "8e423d646e87799a51065b3024bfa81973a5e1df15cf04bf6d8df0bbc5db298f",
+      "runner_elapsed_seconds": 49.292,
+      "cases": [
+        {
+          "browser_semantic_checks": [
+            {
+              "controls": [
+                {
+                  "disabled": null,
+                  "modal": true,
+                  "name": "Start a persisted agent run",
+                  "required": null,
+                  "role": "dialog"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Workflow",
+                  "required": null,
+                  "role": "combobox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Active requesting agent",
+                  "required": null,
+                  "role": "combobox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Supplier reference",
+                  "required": null,
+                  "role": "combobox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Amount USD",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Purchase purpose",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Create and queue run",
+                  "required": null,
+                  "role": "button"
+                }
+              ],
+              "scope": "Browser semantics prerequisite only; no spoken announcement, reading order, virtual cursor or actual screen-reader acceptance.",
+              "source": "Chromium Accessibility.getFullAXTree, selected exact names/roles; other nodes and values withheld",
+              "stage": "creation"
+            },
+            {
+              "controls": [
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Operator / decision note",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Confirm approve",
+                  "required": null,
+                  "role": "button"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Close runtime dialog",
+                  "required": null,
+                  "role": "button"
+                }
+              ],
+              "scope": "Browser semantics prerequisite only; no spoken announcement, reading order, virtual cursor or actual screen-reader acceptance.",
+              "source": "Chromium Accessibility.getFullAXTree, selected exact names/roles; other nodes and values withheld",
+              "stage": "workflow_review"
+            },
+            {
+              "controls": [
+                {
+                  "disabled": null,
+                  "modal": true,
+                  "name": "Review requested action",
+                  "required": null,
+                  "role": "dialog"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Decision note",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Approve action",
+                  "required": null,
+                  "role": "button"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Reject",
+                  "required": null,
+                  "role": "button"
+                }
+              ],
+              "scope": "Browser semantics prerequisite only; no spoken announcement, reading order, virtual cursor or actual screen-reader acceptance.",
+              "source": "Chromium Accessibility.getFullAXTree, selected exact names/roles; other nodes and values withheld",
+              "stage": "business_review"
+            }
+          ],
+          "browser_version": "158.0.8127.108",
+          "business_status": "verified",
+          "checkpoints": 5,
+          "css_viewport_only_not_actual_zoom": true,
+          "independent_reviewer": true,
+          "keyboard_choices": [
+            {
+              "confirmed_after_tab": true,
+              "observed_choices": [
+                "Supplier lookup",
+                "Supervised procurement"
+              ],
+              "target": "Supervised procurement"
+            },
+            {
+              "confirmed_after_tab": true,
+              "observed_choices": [
+                "Select agent",
+                "Procurement Atlas"
+              ],
+              "target": "Procurement Atlas"
+            },
+            {
+              "confirmed_after_tab": true,
+              "observed_choices": [
+                "SUP-DEMO-104"
+              ],
+              "target": "SUP-DEMO-104"
+            }
+          ],
+          "keyboard_dialog_checks": [
+            {
+              "background_controls_focused": false,
+              "browser_chrome_boundaries": 1,
+              "dialog": "creation",
+              "escape_closed": true,
+              "escape_restored_trigger": true,
+              "initial_focus_inside": true,
+              "tab_steps": [
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Active requesting agent\nSelect agent\nProcurement Atlas\nSupplier Scout",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Supplier reference\nSUP-DEMO-104\nSUP-DEMO-205",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Cancel",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Create and queue run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0.6) 0px 30px 100px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start a persisted agent run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Active requesting agent\nSelect agent\nProcurement Atlas\nSupplier Scout",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0.6) 0px 30px 100px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start a persisted agent run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Create and queue run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Cancel",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Supplier reference\nSUP-DEMO-104\nSUP-DEMO-205",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Active requesting agent\nSelect agent\nProcurement Atlas\nSupplier Scout",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0.6) 0px 30px 100px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start a persisted agent run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                }
+              ]
+            },
+            {
+              "background_controls_focused": false,
+              "browser_chrome_boundaries": 8,
+              "dialog": "workflow_review",
+              "escape_closed": true,
+              "escape_restored_trigger": true,
+              "initial_focus_inside": true,
+              "tab_steps": [
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.004) 0px 0px 0px 0.0918098px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.339004px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                }
+              ]
+            },
+            {
+              "background_controls_focused": false,
+              "browser_chrome_boundaries": 5,
+              "dialog": "business_review",
+              "escape_closed": true,
+              "escape_restored_trigger": true,
+              "initial_focus_inside": true,
+              "tab_steps": [
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.339004px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0) 0px 0px 0px 0.000735091px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                }
+              ]
+            }
+          ],
+          "narrow_layout_checks": [
+            {
+              "dialog": {
+                "clientWidth": 280,
+                "left": 19,
+                "right": 301,
+                "scrollWidth": 280,
+                "width": 282
+              },
+              "documentWidth": 320,
+              "stage": "creation",
+              "surfaces": [
+                {
+                  "classes": "ops-dialog-body",
+                  "clientWidth": 280,
+                  "scrollWidth": 280,
+                  "tag": "DIV"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FORM"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FOOTER"
+                }
+              ],
+              "viewport": 320
+            },
+            {
+              "dialog": {
+                "clientWidth": 280,
+                "left": 19,
+                "right": 301,
+                "scrollWidth": 280,
+                "width": 282
+              },
+              "documentWidth": 320,
+              "stage": "workflow_review",
+              "surfaces": [
+                {
+                  "classes": "ops-dialog-body",
+                  "clientWidth": 280,
+                  "scrollWidth": 280,
+                  "tag": "DIV"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FORM"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FOOTER"
+                }
+              ],
+              "viewport": 320
+            },
+            {
+              "dialog": {
+                "clientWidth": 280,
+                "left": 19,
+                "right": 301,
+                "scrollWidth": 280,
+                "width": 282
+              },
+              "documentWidth": 320,
+              "stage": "business_review",
+              "surfaces": [
+                {
+                  "classes": "dialog-body",
+                  "clientWidth": 280,
+                  "scrollWidth": 280,
+                  "tag": "DIV"
+                },
+                {
+                  "classes": "hash",
+                  "clientWidth": 238,
+                  "scrollWidth": 238,
+                  "tag": "CODE"
+                },
+                {
+                  "classes": "review-controls",
+                  "clientWidth": 238,
+                  "scrollWidth": 238,
+                  "tag": "SECTION"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 196,
+                  "scrollWidth": 196,
+                  "tag": "FORM"
+                }
+              ],
+              "viewport": 320
+            }
+          ],
+          "native_focus_samples": [
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 0,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.08) 0px 0px 0px 2.55679px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 1,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.08) 0px 0px 0px 2.55679px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 2,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 3,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 4,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 5,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": false,
+              "focusVisible": false,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(36, 65, 91)",
+              "outlineStyle": "none",
+              "outlineWidth": "3px",
+              "right": 282,
+              "tab_slot": 6,
+              "top": 284.9375,
+              "valueEmpty": true
+            }
+          ],
+          "outcome": "complete",
+          "page_errors": [],
+          "purchase_attempts": 1,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.approved",
+            "execution.started",
+            "execution.verified"
+          ],
+          "purchase_results": 1,
+          "run_status": "succeeded",
+          "supplier_results": 1,
+          "theme": "light",
+          "total_mock_calls": 2,
+          "viewport_height": 800,
+          "width": 320,
+          "workflow_review_events": 1
+        },
+        {
+          "browser_semantic_checks": [
+            {
+              "controls": [
+                {
+                  "disabled": null,
+                  "modal": true,
+                  "name": "Start a persisted agent run",
+                  "required": null,
+                  "role": "dialog"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Workflow",
+                  "required": null,
+                  "role": "combobox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Active requesting agent",
+                  "required": null,
+                  "role": "combobox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Supplier reference",
+                  "required": null,
+                  "role": "combobox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Amount USD",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Purchase purpose",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Create and queue run",
+                  "required": null,
+                  "role": "button"
+                }
+              ],
+              "scope": "Browser semantics prerequisite only; no spoken announcement, reading order, virtual cursor or actual screen-reader acceptance.",
+              "source": "Chromium Accessibility.getFullAXTree, selected exact names/roles; other nodes and values withheld",
+              "stage": "creation"
+            },
+            {
+              "controls": [
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Operator / decision note",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Confirm approve",
+                  "required": null,
+                  "role": "button"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Close runtime dialog",
+                  "required": null,
+                  "role": "button"
+                }
+              ],
+              "scope": "Browser semantics prerequisite only; no spoken announcement, reading order, virtual cursor or actual screen-reader acceptance.",
+              "source": "Chromium Accessibility.getFullAXTree, selected exact names/roles; other nodes and values withheld",
+              "stage": "workflow_review"
+            },
+            {
+              "controls": [
+                {
+                  "disabled": null,
+                  "modal": true,
+                  "name": "Review requested action",
+                  "required": null,
+                  "role": "dialog"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Decision note",
+                  "required": true,
+                  "role": "textbox"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Approve action",
+                  "required": null,
+                  "role": "button"
+                },
+                {
+                  "disabled": null,
+                  "modal": null,
+                  "name": "Reject",
+                  "required": null,
+                  "role": "button"
+                }
+              ],
+              "scope": "Browser semantics prerequisite only; no spoken announcement, reading order, virtual cursor or actual screen-reader acceptance.",
+              "source": "Chromium Accessibility.getFullAXTree, selected exact names/roles; other nodes and values withheld",
+              "stage": "business_review"
+            }
+          ],
+          "browser_version": "158.0.8127.108",
+          "business_status": "verified",
+          "checkpoints": 5,
+          "css_viewport_only_not_actual_zoom": true,
+          "independent_reviewer": true,
+          "keyboard_choices": [
+            {
+              "confirmed_after_tab": true,
+              "observed_choices": [
+                "Supplier lookup",
+                "Supervised procurement"
+              ],
+              "target": "Supervised procurement"
+            },
+            {
+              "confirmed_after_tab": true,
+              "observed_choices": [
+                "Select agent",
+                "Procurement Atlas"
+              ],
+              "target": "Procurement Atlas"
+            },
+            {
+              "confirmed_after_tab": true,
+              "observed_choices": [
+                "SUP-DEMO-104"
+              ],
+              "target": "SUP-DEMO-104"
+            }
+          ],
+          "keyboard_dialog_checks": [
+            {
+              "background_controls_focused": false,
+              "browser_chrome_boundaries": 1,
+              "dialog": "creation",
+              "escape_closed": true,
+              "escape_restored_trigger": true,
+              "initial_focus_inside": true,
+              "tab_steps": [
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Active requesting agent\nSelect agent\nProcurement Atlas\nSupplier Scout",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Supplier reference\nSUP-DEMO-104\nSUP-DEMO-205",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Cancel",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Create and queue run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0.6) 0px 30px 100px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start a persisted agent run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Active requesting agent\nSelect agent\nProcurement Atlas\nSupplier Scout",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0.6) 0px 30px 100px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start a persisted agent run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Create and queue run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Cancel",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Supplier reference\nSUP-DEMO-104\nSUP-DEMO-205",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Active requesting agent\nSelect agent\nProcurement Atlas\nSupplier Scout",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Workflow\nSupplier lookup\nSupervised procurement",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "SELECT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": false,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "INPUT"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0.6) 0px 30px 100px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Start a persisted agent run",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                }
+              ]
+            },
+            {
+              "background_controls_focused": false,
+              "browser_chrome_boundaries": 8,
+              "dialog": "workflow_review",
+              "escape_closed": true,
+              "escape_restored_trigger": true,
+              "initial_focus_inside": true,
+              "tab_steps": [
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337934px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.339004px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337934px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Confirm approve",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Keep current state",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Operator / decision note",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "2px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close runtime dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                }
+              ]
+            },
+            {
+              "background_controls_focused": false,
+              "browser_chrome_boundaries": 5,
+              "dialog": "business_review",
+              "escape_closed": true,
+              "escape_restored_trigger": true,
+              "initial_focus_inside": true,
+              "tab_steps": [
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": false,
+                  "focusVisible": false,
+                  "inside": false,
+                  "key": "Shift+Tab",
+                  "label": "\n    Skip to workspace contentNEXUSAI CONTROLNNorthstar OperationsGovernance workspaceBUILD & ORCHES",
+                  "outlineStyle": "none",
+                  "outlineWidth": "3px",
+                  "tag": "BODY"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(32, 221, 255, 0.01) 0px 0px 0px 0.337868px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                },
+                {
+                  "boxShadow": "rgba(22, 137, 255, 0.208) 0px 0px 20px 0px, rgba(255, 255, 255, 0.133) 0px 1px 0px 0px inset",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Approve action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Reject",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Decision note",
+                  "outlineStyle": "none",
+                  "outlineWidth": "0px",
+                  "tag": "TEXTAREA"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Inspect canonical action",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Full request references",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "SUMMARY"
+                },
+                {
+                  "boxShadow": "none",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "Close dialog",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "BUTTON"
+                },
+                {
+                  "boxShadow": "rgba(25, 191, 255, 0.133) 0px 0px 45px 0px, rgba(0, 0, 0, 0.733) 0px 25px 90px 0px",
+                  "documentHasFocus": true,
+                  "focusVisible": true,
+                  "inside": true,
+                  "key": "Shift+Tab",
+                  "label": "NEXUS WORKSPACEReview requested actionPendingPurchase request \u00b7 USD 12,500SupplierSUP-DEMO-104Purpos",
+                  "outlineStyle": "solid",
+                  "outlineWidth": "3px",
+                  "tag": "DIALOG"
+                }
+              ]
+            }
+          ],
+          "narrow_layout_checks": [
+            {
+              "dialog": {
+                "clientWidth": 280,
+                "left": 19,
+                "right": 301,
+                "scrollWidth": 280,
+                "width": 282
+              },
+              "documentWidth": 320,
+              "stage": "creation",
+              "surfaces": [
+                {
+                  "classes": "ops-dialog-body",
+                  "clientWidth": 280,
+                  "scrollWidth": 280,
+                  "tag": "DIV"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FORM"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FOOTER"
+                }
+              ],
+              "viewport": 320
+            },
+            {
+              "dialog": {
+                "clientWidth": 280,
+                "left": 19,
+                "right": 301,
+                "scrollWidth": 280,
+                "width": 282
+              },
+              "documentWidth": 320,
+              "stage": "workflow_review",
+              "surfaces": [
+                {
+                  "classes": "ops-dialog-body",
+                  "clientWidth": 280,
+                  "scrollWidth": 280,
+                  "tag": "DIV"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FORM"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 244,
+                  "scrollWidth": 244,
+                  "tag": "FOOTER"
+                }
+              ],
+              "viewport": 320
+            },
+            {
+              "dialog": {
+                "clientWidth": 280,
+                "left": 19,
+                "right": 301,
+                "scrollWidth": 280,
+                "width": 282
+              },
+              "documentWidth": 320,
+              "stage": "business_review",
+              "surfaces": [
+                {
+                  "classes": "dialog-body",
+                  "clientWidth": 280,
+                  "scrollWidth": 280,
+                  "tag": "DIV"
+                },
+                {
+                  "classes": "hash",
+                  "clientWidth": 238,
+                  "scrollWidth": 238,
+                  "tag": "CODE"
+                },
+                {
+                  "classes": "review-controls",
+                  "clientWidth": 238,
+                  "scrollWidth": 238,
+                  "tag": "SECTION"
+                },
+                {
+                  "classes": "",
+                  "clientWidth": 196,
+                  "scrollWidth": 196,
+                  "tag": "FORM"
+                }
+              ],
+              "viewport": 320
+            }
+          ],
+          "native_focus_samples": [
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 0,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.086) 0px 0px 0px 2.77445px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 1,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.086) 0px 0px 0px 2.77445px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 2,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 3,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 4,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": true,
+              "focusVisible": true,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(117, 233, 252)",
+              "outlineStyle": "solid",
+              "outlineWidth": "2px",
+              "right": 282,
+              "tab_slot": 5,
+              "top": 284.9375,
+              "valueEmpty": true
+            },
+            {
+              "active": true,
+              "bottom": 334.9375,
+              "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+              "documentHasFocus": true,
+              "focus": false,
+              "focusVisible": false,
+              "focusWithin": true,
+              "left": 38,
+              "outlineColor": "rgb(237, 246, 255)",
+              "outlineStyle": "none",
+              "outlineWidth": "3px",
+              "right": 282,
+              "tab_slot": 6,
+              "top": 284.9375,
+              "valueEmpty": true
+            }
+          ],
+          "outcome": "complete",
+          "page_errors": [],
+          "purchase_attempts": 1,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.approved",
+            "execution.started",
+            "execution.verified"
+          ],
+          "purchase_results": 1,
+          "run_status": "succeeded",
+          "supplier_results": 1,
+          "theme": "dark",
+          "total_mock_calls": 2,
+          "viewport_height": 800,
+          "width": 320,
+          "workflow_review_events": 1
+        }
+      ]
+    },
+    "completion": {
+      "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "unexecuted_combinations_not_skipped": 0,
+      "probe_sha256": "86625e7c17a95e826420c11e74b966177f4939922209fb510a5daf6fcf40897b",
+      "raw_private_report_sha256": "8a993a4403e8d991b69d17dee492121a78350788bef8ecc86174d87a1b9872d1",
+      "sanitized_report_sha256": "9e93667198eb6547f563e965d180e8b6a9f4fbb0b3b379c814bf6cc07b3bc9ec",
+      "runner_elapsed_seconds": 82.138,
+      "cases": [
+        {
+          "business_status": "verified",
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "complete",
+          "page_errors": [],
+          "purchase_attempts": 1,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.approved",
+            "execution.started",
+            "execution.verified"
+          ],
+          "purchase_results": 1,
+          "run_status": "succeeded",
+          "supplier_results": 1,
+          "theme": "light",
+          "total_mock_calls": 2,
+          "width": 390,
+          "workflow_review_events": 1
+        },
+        {
+          "business_status": "verified",
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "complete",
+          "page_errors": [],
+          "purchase_attempts": 1,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.approved",
+            "execution.started",
+            "execution.verified"
+          ],
+          "purchase_results": 1,
+          "run_status": "succeeded",
+          "supplier_results": 1,
+          "theme": "dark",
+          "total_mock_calls": 2,
+          "width": 390,
+          "workflow_review_events": 1
+        },
+        {
+          "business_status": "verified",
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "complete",
+          "page_errors": [],
+          "purchase_attempts": 1,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.approved",
+            "execution.started",
+            "execution.verified"
+          ],
+          "purchase_results": 1,
+          "run_status": "succeeded",
+          "supplier_results": 1,
+          "theme": "light",
+          "total_mock_calls": 2,
+          "width": 1440,
+          "workflow_review_events": 1
+        },
+        {
+          "business_status": "verified",
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "complete",
+          "page_errors": [],
+          "purchase_attempts": 1,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.approved",
+            "execution.started",
+            "execution.verified"
+          ],
+          "purchase_results": 1,
+          "run_status": "succeeded",
+          "supplier_results": 1,
+          "theme": "dark",
+          "total_mock_calls": 2,
+          "width": 1440,
+          "workflow_review_events": 1
+        }
+      ]
+    },
+    "rejection": {
+      "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "unexecuted_combinations_not_skipped": 0,
+      "probe_sha256": "a91e8d9b1e34d8faf64f962eb7d8f13e263eb489913022c6d6787c1da34d357c",
+      "raw_private_report_sha256": "13e66f7805bba5a435c9ee2ff4bc1048bf47a20c808e5bf8292c0df07b92af30",
+      "sanitized_report_sha256": "d04d9ac92f2742db9a5cbab95ef4e182eac9ffa61069af25f746eedb701ee5b2",
+      "runner_elapsed_seconds": 66.792,
+      "cases": [
+        {
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "reject_workflow",
+          "outcome_explanation": "Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.",
+          "page_errors": [],
+          "purchase_actions": 0,
+          "purchase_approval_records": 0,
+          "purchase_attempts": 0,
+          "purchase_audit_events": [],
+          "purchase_results": 0,
+          "purchase_status": "not_admitted",
+          "run_status": "rejected",
+          "step_statuses": [
+            "completed",
+            "completed",
+            "rejected",
+            "pending",
+            "pending"
+          ],
+          "supplier_results": 1,
+          "theme": "light",
+          "total_mock_calls": 1,
+          "width": 320,
+          "workflow_decision": "reject",
+          "workflow_review_events": 1
+        },
+        {
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "reject_workflow",
+          "outcome_explanation": "Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.",
+          "page_errors": [],
+          "purchase_actions": 0,
+          "purchase_approval_records": 0,
+          "purchase_attempts": 0,
+          "purchase_audit_events": [],
+          "purchase_results": 0,
+          "purchase_status": "not_admitted",
+          "run_status": "rejected",
+          "step_statuses": [
+            "completed",
+            "completed",
+            "rejected",
+            "pending",
+            "pending"
+          ],
+          "supplier_results": 1,
+          "theme": "dark",
+          "total_mock_calls": 1,
+          "width": 320,
+          "workflow_decision": "reject",
+          "workflow_review_events": 1
+        },
+        {
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "reject_purchase",
+          "outcome_explanation": "Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.",
+          "page_errors": [],
+          "purchase_actions": 1,
+          "purchase_approval_records": 1,
+          "purchase_attempts": 0,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.rejected"
+          ],
+          "purchase_results": 0,
+          "purchase_status": "rejected",
+          "run_status": "failed",
+          "step_statuses": [
+            "completed",
+            "completed",
+            "completed",
+            "rejected",
+            "pending"
+          ],
+          "supplier_results": 1,
+          "theme": "light",
+          "total_mock_calls": 1,
+          "width": 320,
+          "workflow_decision": "approve",
+          "workflow_review_events": 1
+        },
+        {
+          "checkpoints": 5,
+          "independent_reviewer": true,
+          "outcome": "reject_purchase",
+          "outcome_explanation": "Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.",
+          "page_errors": [],
+          "purchase_actions": 1,
+          "purchase_approval_records": 1,
+          "purchase_attempts": 0,
+          "purchase_audit_events": [
+            "policy.require_approval",
+            "approval.required",
+            "approval.rejected"
+          ],
+          "purchase_results": 0,
+          "purchase_status": "rejected",
+          "run_status": "failed",
+          "step_statuses": [
+            "completed",
+            "completed",
+            "completed",
+            "rejected",
+            "pending"
+          ],
+          "supplier_results": 1,
+          "theme": "dark",
+          "total_mock_calls": 1,
+          "width": 320,
+          "workflow_decision": "approve",
+          "workflow_review_events": 1
+        }
+      ]
+    }
+  },
+  "production_assets_sha256": {
+    "index.html": "1ac4fe173b15db8a4db637485d3ad4729e007b7407216e808a870d62cbe1c276",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-CKB9-H-7.js": "b1352110ab769efdc1e478e27dc9d2b8cae81bf80af1646517c712e9edadf80a",
+    "assets/EnvironmentSetupPanel-Ba2kyhRi.js": "1cfa43aa22c12cc5c4929e54be3cc223fc28ca5388c12614d21da40231962c0e",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-p2mbGCYJ.css": "2e5cec29ad5fa8751925d5d59a73aad14b8f99cc2637164d57b8b4c40951f515",
+    "assets/index-pGAiwr4Z.js": "e2d8bbfd361d03c21ac90f50f7aef5cf389a3229aca1d0267026f8eff1f0e292",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/IntakeQueue-D74gkq6q.js": "21953c6ea5941e2e184445dd9db88a7166f9d99ea7caa12f724ffe8b9f4f54ba",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-BklfQDGg.js": "2c7896dee20ef00779a7eb37a3e6ae2ab02409088ff02fa1a6700dbfcdf205b5",
+    "assets/RetrievalQuality-soyW_kGZ.js": "cff447316fc151ebdf5d1c28270bfbf1e6ac4ac2f4535899af3a54169cad5cf8",
+    "assets/RuntimeOperations-BvBlfU1L.js": "78ea0ffd04a3db3489c8b40ae4f9953946ada60fb041129851f2c1f7a24d13e4"
+  },
+  "capture_receipts": {
+    "checkbox": {
+      "path": "docs/evidence/procurement-reflow-7d9b010-checkbox-captures-2026-12-12/receipt.json",
+      "sha256": "f22749517210323495dcfe1cfffe7e3927faa1f5d4a88480a8c851586c4b2a37",
+      "screenshots": 4
+    },
+    "narrow": {
+      "path": "docs/evidence/procurement-reflow-7d9b010-narrow-captures-2026-12-12/receipt.json",
+      "sha256": "23d5c1c38e88aee416b5496e6b26301142d0093a3e292cb59c50990ef3339359",
+      "screenshots": 16
+    },
+    "completion": {
+      "path": "docs/evidence/procurement-reflow-7d9b010-completion-captures-2026-12-12/receipt.json",
+      "sha256": "592cec6e0929773a03e2369531019ed6a09f49c56883568864527d0470f61086",
+      "screenshots": 20
+    },
+    "rejection": {
+      "path": "docs/evidence/procurement-reflow-7d9b010-rejection-captures-2026-12-12/receipt.json",
+      "sha256": "91fa1562219e7443ba1ece93a3e8cff7a6a8156877b23e5fc8050f1a20407c3b",
+      "screenshots": 18
+    }
+  },
+  "current_screenshots": 58,
+  "historical_selected_baseline_screenshots": 2,
+  "native_tab_focus_samples": [
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 0,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.08) 0px 0px 0px 2.55679px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 1,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.08) 0px 0px 0px 2.55679px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 2,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 3,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 4,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 5,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": false,
+      "focusVisible": false,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(36, 65, 91)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "right": 282,
+      "tab_slot": 6,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 0,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.086) 0px 0px 0px 2.77445px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 1,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.086) 0px 0px 0px 2.77445px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 2,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 3,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 4,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": true,
+      "focusVisible": true,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(117, 233, 252)",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "right": 282,
+      "tab_slot": 5,
+      "top": 284.9375,
+      "valueEmpty": true
+    },
+    {
+      "active": true,
+      "bottom": 334.9375,
+      "boxShadow": "rgba(32, 221, 255, 0.094) 0px 0px 0px 3px",
+      "documentHasFocus": true,
+      "focus": false,
+      "focusVisible": false,
+      "focusWithin": true,
+      "left": 38,
+      "outlineColor": "rgb(237, 246, 255)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "right": 282,
+      "tab_slot": 6,
+      "top": 284.9375,
+      "valueEmpty": true
+    }
+  ],
+  "bounded_layout_observations": [
+    {
+      "dialog": {
+        "clientWidth": 280,
+        "left": 19,
+        "right": 301,
+        "scrollWidth": 280,
+        "width": 282
+      },
+      "documentWidth": 320,
+      "stage": "creation",
+      "surfaces": [
+        {
+          "classes": "ops-dialog-body",
+          "clientWidth": 280,
+          "scrollWidth": 280,
+          "tag": "DIV"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FORM"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FOOTER"
+        }
+      ],
+      "viewport": 320
+    },
+    {
+      "dialog": {
+        "clientWidth": 280,
+        "left": 19,
+        "right": 301,
+        "scrollWidth": 280,
+        "width": 282
+      },
+      "documentWidth": 320,
+      "stage": "workflow_review",
+      "surfaces": [
+        {
+          "classes": "ops-dialog-body",
+          "clientWidth": 280,
+          "scrollWidth": 280,
+          "tag": "DIV"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FORM"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FOOTER"
+        }
+      ],
+      "viewport": 320
+    },
+    {
+      "dialog": {
+        "clientWidth": 280,
+        "left": 19,
+        "right": 301,
+        "scrollWidth": 280,
+        "width": 282
+      },
+      "documentWidth": 320,
+      "stage": "business_review",
+      "surfaces": [
+        {
+          "classes": "dialog-body",
+          "clientWidth": 280,
+          "scrollWidth": 280,
+          "tag": "DIV"
+        },
+        {
+          "classes": "hash",
+          "clientWidth": 238,
+          "scrollWidth": 238,
+          "tag": "CODE"
+        },
+        {
+          "classes": "review-controls",
+          "clientWidth": 238,
+          "scrollWidth": 238,
+          "tag": "SECTION"
+        },
+        {
+          "classes": "",
+          "clientWidth": 196,
+          "scrollWidth": 196,
+          "tag": "FORM"
+        }
+      ],
+      "viewport": 320
+    },
+    {
+      "dialog": {
+        "clientWidth": 280,
+        "left": 19,
+        "right": 301,
+        "scrollWidth": 280,
+        "width": 282
+      },
+      "documentWidth": 320,
+      "stage": "creation",
+      "surfaces": [
+        {
+          "classes": "ops-dialog-body",
+          "clientWidth": 280,
+          "scrollWidth": 280,
+          "tag": "DIV"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FORM"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FOOTER"
+        }
+      ],
+      "viewport": 320
+    },
+    {
+      "dialog": {
+        "clientWidth": 280,
+        "left": 19,
+        "right": 301,
+        "scrollWidth": 280,
+        "width": 282
+      },
+      "documentWidth": 320,
+      "stage": "workflow_review",
+      "surfaces": [
+        {
+          "classes": "ops-dialog-body",
+          "clientWidth": 280,
+          "scrollWidth": 280,
+          "tag": "DIV"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FORM"
+        },
+        {
+          "classes": "",
+          "clientWidth": 244,
+          "scrollWidth": 244,
+          "tag": "FOOTER"
+        }
+      ],
+      "viewport": 320
+    },
+    {
+      "dialog": {
+        "clientWidth": 280,
+        "left": 19,
+        "right": 301,
+        "scrollWidth": 280,
+        "width": 282
+      },
+      "documentWidth": 320,
+      "stage": "business_review",
+      "surfaces": [
+        {
+          "classes": "dialog-body",
+          "clientWidth": 280,
+          "scrollWidth": 280,
+          "tag": "DIV"
+        },
+        {
+          "classes": "hash",
+          "clientWidth": 238,
+          "scrollWidth": 238,
+          "tag": "CODE"
+        },
+        {
+          "classes": "review-controls",
+          "clientWidth": 238,
+          "scrollWidth": 238,
+          "tag": "SECTION"
+        },
+        {
+          "classes": "",
+          "clientWidth": 196,
+          "scrollWidth": 196,
+          "tag": "FORM"
+        }
+      ],
+      "viewport": 320
+    }
+  ],
+  "fixture_cleanup_passed": true,
+  "local_frontend_unit_tests": {
+    "passed": 219,
+    "failed": 0,
+    "skipped": 0,
+    "evidence_scope": "Observed local npm test tool result at final source; no separate raw local Node log retained. Hosted Node22/24 results are separately source-verified."
+  },
+  "build_scope": "Fresh final-source local production build using existing dependencies;14 assets differ from1d45433. Existing >500kB chunk warning remains. No new dependency installation or local native/model/load/recovery/backup run.",
+  "preparation_scope": "Three old-source checkbox-overflow reproductions, one intermediate descriptive-label test-locator failure, one passing checkbox precursor and one intermediate approval-dialog overflow failure retained. Five failed preparations are not current passes; unexecuted combinations are not skips.",
+  "scope": "Four final local UI reports14 cases, no failures/errors/skips, with separate roles and natural OS worker/read-only effects/audit for completed/rejected workflows. Cases overlap hosted fixtures, not unique operation totals. No actual browser zoom, real device, assistive technology, complete focus/contrast or production acceptance."
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "experimental_image": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "immutable_input_commit": "2cedc31693a5eec79373b82572e087b105db063c",
+  "input_scan_sha256": "44bd2b98df4f37676d2d71ad379a199113a941864e0ea7eb3a524001c2e6ca15",
+  "input_sbom_sha256": "3c4096f8c10905e4e00a91c7861713182c5a1e1953f5589fa1def35fb9b69e34",
+  "binary_archives_http_200": 4,
+  "binary_control_version_architecture_matches": 4,
+  "selected_payload_sha256_matches": 8,
+  "source_archives_and_descriptor_http_200": 3,
+  "source_archives_matching_descriptor_sha256": 2,
+  "active_quilt_patches_inspected": 14,
+  "direct_id_source_patch_headers": 0,
+  "fresh_vendor_tracker_records": 4,
+  "package_browser_reads_blocked": 3,
+  "risk_acceptances": 0,
+  "findings_closed": 0,
+  "suppression_changes": 0,
+  "packages_installed": 0,
+  "new_application_ci_image_builds_scans": 0,
+  "independent_review": "pending",
+  "qualified_bilingual_review": "pending_per_user_instruction",
+  "scope": "Read-only bounded archive/source/retained-catalog correlation. Archive signatures, compiled source equivalence and runtime alternatives/privilege behavior unverified; both image paths remain HOLD.",
+  "portable_offline_replay_matches": true,
+  "portable_guard_checks": {
+    "wrong_sbom_rejected": true,
+    "optimized_python_rejected": true,
+    "rejected_run_output_not_created": true
+  },
+  "archive_programs_or_maintainer_scripts_executed": 0
+}

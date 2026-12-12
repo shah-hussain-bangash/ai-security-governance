@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "fingerprint": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "trust_bootstrap": "Vendor fingerprint from official Ubuntu Security/FAQ over validated HTTPS; retrieved public key must have exactly this primary fingerprint. Not an independent organizational approval or a local preinstalled Ubuntu keyring.",
+  "official_sources": [
+    {
+      "file": "ubuntu-key-faq.html",
+      "url": "https://wiki.ubuntu.com/SecurityTeam/FAQ",
+      "retrieved_at_utc": "2026-12-11T08:11:17.165859+00:00",
+      "http_status": 200,
+      "final_url": "https://wiki.ubuntu.com/SecurityTeam/FAQ",
+      "bytes": 135424,
+      "sha256": "dd8942690955a415a4671a26223e8ccd03a6fc91649bb5ecccdbd2c87e72e4de"
+    },
+    {
+      "file": "ubuntu-archive-verification.html",
+      "url": "https://documentation.ubuntu.com/security/software-integrity/archive-verification/",
+      "retrieved_at_utc": "2026-12-11T08:11:17.166180+00:00",
+      "http_status": 200,
+      "final_url": "https://documentation.ubuntu.com/security/software-integrity/archive-verification/",
+      "bytes": 52446,
+      "sha256": "6f5151cc85910714d327e0079ccccdb480eb9a203271d0903e9fb5785c6b28b0"
+    }
+  ],
+  "documentation_scope": "HTML not republished. Source URLs, retrieval times, hashes and selected trust-anchor fingerprint retained.",
+  "freshness": "No Valid-Until field in any of the three signed snapshots. Base Date 23 April 2026; updates/security Date 11 December 2026. No anti-rollback, latest-repository or APT candidate guarantee.",
+  "corrected_local_attempts": [
+    "Initial restricted network requests all returned URLError; subsequent authorized public metadata reads returned HTTP 200.",
+    "First Git-for-Windows GPG invocation rejected Windows absolute homedir syntax; using task-relative paths in a task-owned home succeeded. No operator keyring used.",
+    "First source-index parser encountered a blank multiline checksum header value; blank line handling was corrected before any correlation success.",
+    "Initial portable verifier used system temp on another drive, making MSYS relative paths unavailable; task-parent scratch directory corrected this. These failed attempts are not counted as passes."
+  ]
+}

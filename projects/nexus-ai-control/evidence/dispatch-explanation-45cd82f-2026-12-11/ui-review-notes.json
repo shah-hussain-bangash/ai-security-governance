@@ -1,0 +1,21 @@
+{
+  "application_source": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "selected_images": [
+    {
+      "file": "reviewer_revoked-390-light-evidence.png",
+      "sha256": "d20ae6c9a8c4bbf0d49ec9d2ea155ff7cdb023653411586f0f75fd4f0d2dc0ac",
+      "observation": "Narrow light appearance shows the plain-language dispatch stop explanation and recorded authorization reason, with no horizontal overflow."
+    },
+    {
+      "file": "expired-390-dark-review.png",
+      "sha256": "af4d788885c86ef00c2800e2ec850127ab7a376ef6b38aeec0a4ebc7b6e0283d",
+      "observation": "Scrolled narrow dark review shows disabled Reject/Approve controls after fixture-forced expiry; dialog header/close remain visible."
+    },
+    {
+      "file": "verified-action-timeout_after_commit.png",
+      "sha256": "3b92ba4baeddd79675f53b4af155848137678df4bf7181a53f5c8202e49d3bee",
+      "observation": "Current-source evidence shows Verified with one attempt and a synthetic reference after authoritative reconciliation. The timeline continues below the selected viewport; the test asserts Execution Reconciled separately."
+    }
+  ],
+  "scope": "Three selected final committed-source images visually inspected. Forty captures retained; not a claim that all images or real screen-reader/device/RTL behaviors were manually reviewed."
+}

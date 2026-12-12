@@ -1,0 +1,25 @@
+test_all_canned_supported_labels_still_cannot_accept_quality_or_reviewer (__main__.IntakeTests.test_all_canned_supported_labels_still_cannot_accept_quality_or_reviewer) ... ok
+test_arabic_span_uses_unicode_codepoints (__main__.IntakeTests.test_arabic_span_uses_unicode_codepoints) ... ok
+test_blank_published_templates_stay_pending (__main__.IntakeTests.test_blank_published_templates_stay_pending) ... ok
+test_candidate_binding_changes_and_bool_version_reject (__main__.IntakeTests.test_candidate_binding_changes_and_bool_version_reject) ... ok
+test_changed_pinned_packet_is_rejected (__main__.IntakeTests.test_changed_pinned_packet_is_rejected) ... ok
+test_changed_reference_bytes_reject_even_when_only_formatting_changes (__main__.IntakeTests.test_changed_reference_bytes_reject_even_when_only_formatting_changes) ... ok
+test_changed_reference_row_with_rebound_file_hash_rejects (__main__.IntakeTests.test_changed_reference_row_with_rebound_file_hash_rejects) ... ok
+test_cli_complete_is_unverified_and_optimized_python_still_rejects_false_completion (__main__.IntakeTests.test_cli_complete_is_unverified_and_optimized_python_still_rejects_false_completion) ... ok
+test_cli_pending_is_nonzero_and_private_invalid_input_not_echoed (__main__.IntakeTests.test_cli_pending_is_nonzero_and_private_invalid_input_not_echoed) ... ok
+test_completed_uncertain_judgments_remain_unresolved (__main__.IntakeTests.test_completed_uncertain_judgments_remain_unresolved) ... ok
+test_forged_answer_or_source_quote_and_boolean_offset_reject (__main__.IntakeTests.test_forged_answer_or_source_quote_and_boolean_offset_reject) ... ok
+test_labels_before_frozen_references_reject (__main__.IntakeTests.test_labels_before_frozen_references_reject) ... ok
+test_nulls_marked_complete_reject (__main__.IntakeTests.test_nulls_marked_complete_reject) ... ok
+test_reference_source_or_query_mutation_rejects (__main__.IntakeTests.test_reference_source_or_query_mutation_rejects) ... ok
+test_reordered_rows_are_allowed (__main__.IntakeTests.test_reordered_rows_are_allowed) ... ok
+test_strict_json_input_bounds_and_encoding (__main__.IntakeTests.test_strict_json_input_bounds_and_encoding) ... ok
+test_supported_citation_requires_source_span (__main__.IntakeTests.test_supported_citation_requires_source_span) ... ok
+test_supported_judgment_requires_matching_answer_span (__main__.IntakeTests.test_supported_judgment_requires_matching_answer_span) ... ok
+test_unknown_approval_field_and_boolean_owner_verification_reject (__main__.IntakeTests.test_unknown_approval_field_and_boolean_owner_verification_reject) ... ok
+test_unknown_case_duplicate_missing_and_eight_case_formats_reject (__main__.IntakeTests.test_unknown_case_duplicate_missing_and_eight_case_formats_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.630s
+
+OK

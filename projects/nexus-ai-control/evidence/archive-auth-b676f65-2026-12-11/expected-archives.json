@@ -1,0 +1,53 @@
+{
+  "binary": [
+    {
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "architecture": "amd64",
+      "filename": "pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb",
+      "sha256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+      "bytes": 4515460
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "architecture": "amd64",
+      "filename": "pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb",
+      "sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+      "bytes": 1338766
+    },
+    {
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "architecture": "all",
+      "filename": "pool/main/c/coreutils-from/coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb",
+      "sha256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+      "bytes": 3060
+    },
+    {
+      "package": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "architecture": "all",
+      "filename": "pool/main/c/coreutils-from/coreutils-from-uutils_0.0.0~ubuntu25_all.deb",
+      "sha256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+      "bytes": 7124
+    }
+  ],
+  "source": [
+    {
+      "filename": "rust-coreutils_0.10.0.orig.tar.gz",
+      "sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+      "bytes": 2671039
+    },
+    {
+      "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz",
+      "sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+      "bytes": 22541108
+    },
+    {
+      "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.dsc",
+      "sha256": "c7eb62e7d2a07ec84c18bb2a6694331bb32bd0bde316261cfbe2f90acb2b6d28",
+      "bytes": 8746
+    }
+  ]
+}

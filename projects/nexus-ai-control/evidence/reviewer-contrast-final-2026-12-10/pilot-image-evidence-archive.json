@@ -1,0 +1,20 @@
+{
+  "id": 16408741665,
+  "node_id": "MDg6QXJ0aWZhY3QxNjQwODc0MTY2NQ==",
+  "name": "pilot-image-evidence",
+  "size_in_bytes": 1033315,
+  "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16408741665/zip",
+  "expired": false,
+  "digest": "sha256:13f7df963069aacdd4fd8a2666275e5e0911b5c7d723fe2362a8cc6ec1933c53",
+  "created_at": "2026-12-10T13:06:30Z",
+  "updated_at": "2026-12-10T13:06:30Z",
+  "expires_at": "2027-03-10T13:04:32Z",
+  "workflow_run": {
+    "id": 48552268879,
+    "repository_id": 1462469625,
+    "head_repository_id": 1462469625,
+    "head_branch": "codex/nexus-procurement-candidate-20261210",
+    "head_sha": "ce54d0e0943ecfe4bf817592678c1b62c7cb6f92"
+  },
+  "archive_hash_verified": true
+}

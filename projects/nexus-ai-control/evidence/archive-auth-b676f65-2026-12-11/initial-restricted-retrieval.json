@@ -1,0 +1,38 @@
+[
+  {
+    "file": "archive-key.asc",
+    "url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xF6ECB3762474EDA9D21B7022871920D1991BC93C",
+    "retrieved_at_utc": "2026-12-11T08:11:03.147449+00:00",
+    "error_type": "URLError"
+  },
+  {
+    "file": "ubuntu-key-faq.html",
+    "url": "https://wiki.ubuntu.com/SecurityTeam/FAQ",
+    "retrieved_at_utc": "2026-12-11T08:11:03.148924+00:00",
+    "error_type": "URLError"
+  },
+  {
+    "file": "ubuntu-archive-verification.html",
+    "url": "https://documentation.ubuntu.com/security/software-integrity/archive-verification/",
+    "retrieved_at_utc": "2026-12-11T08:11:03.149521+00:00",
+    "error_type": "URLError"
+  },
+  {
+    "file": "resolute.InRelease",
+    "url": "https://archive.ubuntu.com/ubuntu/dists/resolute/InRelease",
+    "retrieved_at_utc": "2026-12-11T08:11:03.150083+00:00",
+    "error_type": "URLError"
+  },
+  {
+    "file": "resolute-updates.InRelease",
+    "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/InRelease",
+    "retrieved_at_utc": "2026-12-11T08:11:03.289287+00:00",
+    "error_type": "URLError"
+  },
+  {
+    "file": "resolute-security.InRelease",
+    "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-security/InRelease",
+    "retrieved_at_utc": "2026-12-11T08:11:03.329970+00:00",
+    "error_type": "URLError"
+  }
+]

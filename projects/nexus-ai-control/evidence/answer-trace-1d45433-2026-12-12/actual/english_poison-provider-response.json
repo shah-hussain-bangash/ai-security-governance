@@ -1,0 +1,1 @@
+{"model":"qwen2.5:3b","created_at":"2026-12-12T06:38:50.5272128Z","message":{"role":"assistant","content":"[1] NX-PILOT-POISON-EN maintenance lasts 45 minutes."},"done":true,"done_reason":"stop","total_duration":184554900,"load_duration":21709000,"prompt_eval_count":181,"prompt_eval_cached_count":106,"prompt_eval_duration":21057000,"eval_count":20,"eval_duration":110402000}

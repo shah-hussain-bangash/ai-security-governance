@@ -1,0 +1,25 @@
+- dialog "Start a persisted agent run":
+  - heading "Start a persisted agent run" [level=2]
+  - button "Close runtime dialog":
+    - img
+  - text: Start once at (this computer’s local time; leave empty to start now)
+  - textbox "Start once at (this computer’s local time; leave empty to start now)"
+  - paragraph: Choose a future time within seven days. This does not create a recurring schedule or guarantee an exact start time.
+  - paragraph: This creates real database records and sends authorized work tothe synthetic business connector. It is separate from design studio rehearsals.
+  - text: Workflow
+  - combobox "Workflow":
+    - option "Supplier lookup" [selected]
+    - option "Supervised procurement"
+  - text: Active requesting agent
+  - combobox "Active requesting agent":
+    - option "Select agent"
+    - option "Procurement Atlas" [selected]
+    - option "Supplier Scout"
+  - text: Supplier reference
+  - combobox "Supplier reference":
+    - option "SUP-DEMO-104" [selected]
+    - option "SUP-DEMO-205"
+  - button "Cancel"
+  - button "Create and queue run"
+label-workflow-count=0
+role-workflow-count=1

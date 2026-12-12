@@ -1,5 +1,167 @@
 # nexus-ai-control: Security and Governance
 
+**SQLite applicability follow-up:** [source-bound vendor rows and two benign host path observations](evidence/sqlite-path-cf1ff88-2026-12-12/README.md) retain three High findings OPEN. The host uses SQLite 3.50.4 versus image 3.46.1; Docker config/engine access denial blocks exact-image tracing. No product change, native unreachability/VEX/risk verdict, new scan or image adoption. Both holds remain.
+
+---
+
+**Current assessed candidate cf1ff88:** [native agent default fix, all 11 successful CI jobs, 80 browser passes, 16 local cases, 20 current captures and fresh image bindings](evidence/native-agent-fix-cf1ff88-2026-12-12/README.md). One-time initialization preserves deliberate Home/empty choices; independent manual/native accessibility remains pending. Earlier open finding/type-ahead records keep original source/scope. Both fresh images HOLD; no security finding waiver or production acceptance.
+
+---
+
+**Keyboard rejection/cancellation:** [six current-source native type-ahead stop routes](evidence/keyboard-stop-7d9b010-2026-12-12/README.md) preserve supplier lookup and verify zero purchase attempts/effects. Initial 3-pass/1-failure preparation and two unexecuted cases are retained; recurring Home/Arrow selection finding remains OPEN. No product fix, new CI/image assessment or full accessibility acceptance. Both images HOLD.
+
+---
+
+**Outcome visibility diagnosis:** [two current-source scroll/capture reproductions and corrected settled views](evidence/outcome-view-7d9b010-2026-12-12/README.md). The rapid-key probe accepted transient geometry; settled keyboard framing shows succeeded/checkpoint 5 of 5 in both themes. Prior captures remain unchanged; no product defect/remediation, new CI/image assessment or full accessibility acceptance is claimed. Both images HOLD.
+
+---
+
+**Additional keyboard route evidence:** [two current-source automated sign-in/navigation/approval completions](evidence/complete-keyboard-route-7d9b010-2026-12-12/README.md), with initial failed probe,16 captures and explicit visual/manual limits. Product source7d9b010 and existing CI/images remain unchanged; both images HOLD.
+
+---
+
+**Current assessed candidate 7d9b010ccf1f366c03af475cf9291d08a00dfe60:** [Narrow checkbox/reviewer reflow fixes, all eleven CI jobs,76 browser cases,14 final local cases and fresh images](evidence/procurement-reflow-7d9b010-2026-12-12/README.md). Both images HOLD: default58 High, experimental187 Medium/6 Low. Database changes (two removed tar/one added Perl match) and three still-open GCC proposals retain explicit vendor/applicability limits. Earlier dated records below keep original sources/dates and meaning of current; they are not relabelled as this candidate.
+
+**Bounded approved-purchase observations at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Two final bursts:8 actions/2 threads and16/4](evidence/approved-purchase-burst-1d45433-2026-12-12/README.md) pass with actual receiver arguments/rows/audit and GET-only reconciliation after one lost response per batch. Initial approval-list probe failure is retained. Local timings are not production capacity/SLOs; zero failure signals can coexist with uncertainty. No new runtime/CI/image/native/model assessment; both images HOLD.
+
+**Current-source bounded AI replay — 12 December 2026:** [Six frozen English–Arabic actual local-model outputs](evidence/answer-trace-1d45433-2026-12-12/README.md) at unchanged assessed 1d4543386d4da6818c2dd55799a99fab01c95cd4 follow a pushed pre-dispatch freeze. Separate fixture35 and actual36 pipeline controls pass; original prompt/response/API/citation traces and unfilled independent-review worksheets are retained. Grounding/citation/refusal/language quality stays unaccepted; both images HOLD. No new runtime, CI/image/native assessment or production acceptance.
+
+**Additional local procurement recovery at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Three encrypted-copy purchase cases](evidence/procurement-encrypted-recovery-1d45433-2026-12-12/README.md) verify queued continuation, restored reviewer revocation and GET-only reconciliation of a committed unknown outcome, with actual receiver rows/audit. Component timings are local observations, not production RPO/RTO. No new runtime/CI/image assessment; both images HOLD.
+
+**Additional local accessibility evidence at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Four procurement cases now cover all three dialogs](evidence/procurement-keyboard-semantics-1d45433-2026-12-12/README.md), 576 Tab/Shift+Tab observations and 56 selected Chromium AX role/name matches. Actual screen-reader/full accessibility and manual native-field focus remain pending. No new runtime, CI/image assessment or adoption decision; both images HOLD.
+
+**Current assessed candidate 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Exact-image applicability facts, all eleven CI jobs, fresh images and six local default UI cases](evidence/image-applicability-1d45433-2026-12-12/README.md). Bounded default-image metadata/hashes corroborate the 58 High vendor comparison rows. Experimental GCC version drift yields three proposed scan/vendor discrepancies, not accepted closure. Both images HOLD. Earlier dated records below retain their original sources, dates and meaning of current; they are historical evidence, not proof for this revision.
+
+**Vendor refresh, 12 December 2026 (unchanged ce64528):** [17 fresh official pages bind the frozen 58 default High matches](evidence/vendor-refresh-ce64528-2026-12-12/README.md). Matching versions remain listed vulnerable; no target Trixie fixed row reported. Relevant rows/policy unchanged, 3 raw pages changed. No new build/scan or acceptance; both images HOLD.
+
+**Current assessed runtime ce645280d3252b027fe0e067264292825175ac88:** [Understandable procurement rejection, full default-UI completion, all eleven jobs and fresh image evidence](evidence/rejection-explanation-ce64528-2026-12-11/README.md). Both image paths HOLD. Earlier records below retain their own original sources/dates and meaning of current; they are not proof for this new revision. [Historical source 7649459 rejection baseline and observed copy defect](evidence/default-rejection-7649459-2026-12-11/README.md).
+
+[Bounded default procurement keyboard checks](evidence/default-dialog-keyboard-7649459-2026-12-11/README.md): four final local cases pass on unchanged runtime 7649459, with 384 tab observations, Escape/focus-return and keyboard submissions. Three earlier probe failures remain documented; native-field/manual and actual accessibility gates remain open. No new hosted CI or image assessment.
+
+Additional local proof on unchanged runtime 7649459: [default procurement across controlled worker replacement](evidence/default-worker-replacement-7649459-2026-12-11/README.md), four passing UI cases. Approved queue survives process replacement before dispatch; one purchase attempt/result follows. Existing 60 hosted cases, image holds and independent gates retain their scope.
+
+## Additional current-source default UI verification — 11 December 2026
+
+[Eight supervised-procurement UI cases at unchanged 7649459](evidence/default-supervised-7649459-ui-2026-12-11/README.md) cover real form creation, supplier lookup, separate workflow/business review, natural OS-worker completion and pending-purchase cancellation. Thirty-six sanitized captures and actual mock calls/results/audit assertions. Eight initial selector errors are retained; no product code fix or new CI/image assessment. Existing 60-case hosted report and both image holds retain their scope.
+
+**Current assessed procurement source: 76494590b6fcb68de83003d1f895b21a9e9e1c8a.** [Durable cancellation UI, readable recovery guidance, all eleven CI jobs and fresh images](evidence/durable-cancellation-7649459-2026-12-11/README.md). Twelve new cases, 28 sanitized captures and exact stored mock outcome/audit assertions. Both images HOLD; earlier records keep original sources/dates.
+
+**Historical assessed procurement source: 45cd82fb84bc89be106fe7d50cce985b7876d763.** [Dispatch explanation, all eleven CI jobs, fresh images, 48 hosted browser cases, 40 screenshots, fresh local setup and recovery](evidence/dispatch-explanation-45cd82f-2026-12-11/README.md). Twelve new negative UI cases and distinct exact skips/scopes; both images HOLD. Earlier records retain original source/date.
+
+## Current complete default-High vendor matrix — 11 December 2026
+
+[76255f2: all 58 High matches / 17 advisories](evidence/current-high-vendor-76255f2-2026-12-11/README.md) now have fresh official Debian rows and exact current scan/SBOM bindings. All matching comparison strings remain listed vulnerable; no fixed Trixie row shown. Six build/config/manifest lookups found no local image; filesystem applicability checks remain skipped. No new build/scan, package change, finding closure or risk acceptance. Both images HOLD. Earlier complete 16-advisory matrix retains its original source/date.
+
+**Historical assessed procurement source: 76255f28b16475fdd494cb01539d8ca243ada7ce.** [Narrow supplier-display fix, all eleven CI jobs, fresh scans, setup/UI/recovery evidence and exact skips](evidence/supplier-layout-76255f2-2026-12-11/README.md). Thirty-nine fresh screenshots; both images HOLD. Earlier dated packets retain their original source/image scope.
+
+**Historical assessed procurement source: b9570b05651f92b33231c5969d42b7cf3a996cdc.** [Tool-registration dispatch fix, all eleven CI jobs, fresh image scans and exact skips](evidence/tool-registration-b9570b0-2026-12-11/README.md). Default 58 High; experimental 188 Medium/6 Low; both HOLD. Earlier dated packets below retain their original revision/image scope.
+
+[11 December signed Ubuntu archive follow-up](evidence/archive-auth-b676f65-2026-12-11/README.md) validates three release signatures, six signed indexes and the existing four binary/three Rust source archive hashes. Five tampering controls reject. No source-to-binary proof, finding acceptance or new image assessment; both images remain HOLD.
+
+[11 December portfolio reproduction alignment](evidence/portfolio-alignment-b676f65-2026-12-11/README.md) corrects the README checkout, screenshots and hosted-CI row to assessed b676f65. Four document hashes and 27 retained capture files checked; no runtime/setup rerun or new acceptance.
+
+[11 December current-source operational report audit](evidence/operations-b676f65-2026-12-11/README.md) separates actual PostgreSQL fixture restore from safety cases, controlled worker replacement and native shutdown. No rerun or production acceptance; all gates remain pending as recorded.
+
+**Coreutils four-package review — 11 December:** [Exact archive/control/payload and Rust source correlation](evidence/coreutils-provider-b676f65-2026-12-11/README.md) expands the current b19ba298 provider graph to include GNU payload 9.7-3ubuntu2.1, already at the vendor released version. Four exact binary archives and eight selected payload SHA-256 matches support review of the two compatibility-record matches. Current Rust source supports the vendor 35371 not-affected note; 35370 remains needed. Four proposed dispositions remain unaccepted, with no scanner/count changes, signature/source-to-binary proof or runtime execution. Both images HOLD; qualified bilingual review stays pending.
+
+**Current-image remediation follow-up — 11 December:** [Fresh publisher checks and six vendor/provider rows](evidence/image-remediation-b676f65-2026-12-11/README.md) bind retained b676f65 experimental image b19ba298. Fresh wheel bytes match 66 selected CI files; four expected-publisher signatures cover 50, eight negative controls reject correctly, psycopg 404 leaves 16 index-only. Current SBOM cross-check retains 10 additional excluded RECORD objects. Six official pages distinguish GNU compatibility/Rust provider mapping and one vendor/scanner discrepancy. No finding closed/suppressed, new image build/scan or adoption; both images HOLD.
+
+**Offline review intake — 11 December:** [Six-case frozen-reference/answer checks](evidence/answer-review-intake-2026-12-11/README.md) passed 20 canned offline tests. Actual blank worksheets still return pending_labels with zero completed rows. Changed references, false completion and mismatched quotes/bindings reject; even complete canned supported labels remain structurally complete but unverified, with no quality score or approval. Independent review stays pending per user instruction. No new model/application/image runs.
+
+**New source-bound AI replay — 11 December:** [Six actual local-model outputs, complete provider bodies and original citation metadata](evidence/answer-trace-b676f65-2026-12-11/README.md) follow a public protocol freeze before dispatch. Separate six-dispatch canned fixture; 36 actual pipeline/trace controls and 35 fixture controls, no quality score. Two unsupported-question outputs are ungraded; an Arabic-requested answer contains the literal Latin token excerpts. All independent reference/answer judgments remain pending. App runtime remains assessed b676f65; CI/images are unchanged and separately scoped.
+
+**Current procurement assessment — 11 December:** [Receipt hardening, all 11 passing CI jobs, fresh image scans and bounded local workload](evidence/receipt-json-b676f65-2026-12-11/README.md) bind application `b676f65654c2c2e881230622f9043b797e005767`. Both Python suites: 2,750 passed/22 skipped; PostgreSQL: 2,731/17 plus 24 recovery passes. All 15 new receipt cases passed in these suites. Fresh default image retains 57 High findings; experimental adoption and independent/external acceptance HOLD. Earlier native signatures/vendor/file traces keep their original image/source scopes. No merge or deployment.
+
+**11 December retained-inventory follow-up:** [Default-image file/identity trace](evidence/default-inventory-trace-2026-12-11/README.md) links all 57 High rows to 21 package identities, checks embedded manifest/config hashes, and records seven exact utility/library paths. No matching Perl-module records is not runtime absence. Exact image unavailable locally; runtime/APT checks skipped, no findings closed, adoption HOLD.
+
+## All default-image High advisories reviewed against vendor tables — 11 December 2026
+
+[Complete vendor matrix](evidence/default-high-vendor-2026-12-11/README.md) reconciles all 57 stored High matches/16 advisories/21 binary packages to fresh official Debian tables. Matching Trixie version strings remain listed vulnerable; 15 tracker policies are no-dsa and one postponed, with no fixed Trixie row shown. Repository candidate versions and actual runtime applicability were not checked. Original 10 December scan/image identities remain fixed; no new scan, suppression or acceptance. Adoption HOLD.
+
+
+## Qualified bilingual review preparation — 11 December 2026
+
+[Four-output review packet readiness](evidence/bilingual-review-readiness-2026-12-11/README.md) binds historical actual English/Arabic answers and source contexts to blank reference/candidate worksheets. Qualified labels, judgments and identity verification remain pending; no new inference, quality score, scan or acceptance. The original citation-envelope/provider-prompt evidence gap is explicit. Assessed procurement source remains 409cf90; existing image/security HOLD gates remain.
+
+
+## Current assessed source completed — 10 December 2026
+
+[All 11 current-source CI jobs passed](evidence/procurement-409cf90-2026-12-10/ci-completion.json) for application `409cf90`, with six raw JUnit reports, exact skips and seven rehashed artifacts. [Release identity](evidence/procurement-409cf90-2026-12-10/release-identity.json) pins schema 12, runtime requirements and fresh default/experimental image identities. The explicit boundary still excludes 10 SBOM RECORD-listed objects in four other distributions; 66 selected files match wheels, 50 have publisher bindings, 16 psycopg bindings remain index-only. Adoption HOLD; independent and external acceptance pending. Earlier pending snapshots below remain historical.
+
+
+## Prior reviewer source completed — 10 December 2026
+
+[All 11 prior-source CI jobs passed](evidence/reviewer-contrast-final-2026-12-10/ci-completion.json) for application `ce54d0e`, with six raw JUnit reports, exact skips and seven rehashed artifacts. [Release identity](evidence/reviewer-contrast-final-2026-12-10/release-identity.json) pins schema 12, runtime requirements and fresh default/experimental image identities. The explicit boundary still excludes 10 SBOM RECORD-listed objects in four other distributions; 66 selected files match wheels, 50 have publisher bindings, 16 psycopg bindings remain index-only. Adoption HOLD; independent and external acceptance pending. Earlier pending snapshots below remain historical.
+
+
+## Pillow-inclusive image follow-up — 10 December 2026
+
+[New source-specific image and native publisher evidence](evidence/procurement-409cf90-2026-12-10/README.md) for NEXUS `409cf90` retains rebuilt default/experimental scans, 66 matching measured files, four publisher signatures covering 50 files, eight rejected negative controls and 16 psycopg index-only bindings (provenance HTTP 404). Full backend/PostgreSQL CI was pending at this initial snapshot. Adoption HOLD; all prior a93b255 evidence below remains historical. No merge, upgrade or deployment.
+
+
+## Prior Pillow source completed — 10 December 2026
+
+[All 11 prior-source CI jobs passed](evidence/pillow-native-inventory-2026-12-10/ci-completion.json) for application `9c9477b`, with six raw JUnit reports, exact skips and seven rehashed artifacts. [Release identity](evidence/pillow-native-inventory-2026-12-10/release-identity.json) pins schema 12, runtime requirements and fresh default/experimental image identities. The explicit boundary still excludes 10 SBOM RECORD-listed objects in four other distributions; 66 selected files match wheels, 50 have publisher bindings, 16 psycopg bindings remain index-only. Adoption HOLD; independent and external acceptance pending. Earlier pending snapshots below remain historical.
+
+
+## Pillow-inclusive image follow-up — 10 December 2026
+
+[New source-specific image and native publisher evidence](evidence/reviewer-contrast-final-2026-12-10/README.md) for NEXUS `ce54d0e` retains rebuilt default/experimental scans, 66 matching measured files, four publisher signatures covering 50 files, eight rejected negative controls and 16 psycopg index-only bindings (provenance HTTP 404). Full backend/PostgreSQL CI was pending at this initial snapshot. Adoption HOLD; all prior a93b255 evidence below remains historical. No merge, upgrade or deployment.
+
+
+## Pillow-inclusive image follow-up — 10 December 2026
+
+[New source-specific image and native publisher evidence](evidence/pillow-native-inventory-2026-12-10/README.md) for NEXUS `9c9477b` retains rebuilt default/experimental scans, 66 matching measured files, four publisher signatures covering 50 files, eight rejected negative controls and 16 psycopg index-only bindings (provenance HTTP 404). Full backend/PostgreSQL CI was pending at this initial snapshot. Adoption HOLD; all prior a93b255 evidence below remains historical. No merge, upgrade or deployment.
+
+
+## Current-image native publisher recheck — 10 December 2026
+
+[Fresh native artifact-origin evidence](evidence/native-provenance-2026-12-10/README.md) binds the retained a93b255 experimental-image measurements to exact fresh public wheels: 40 file hashes match; 3 expected-publisher verifications cover 24 files; 6 wrong-publisher/changed-artifact controls reject as expected. Psycopg exact-wheel provenance remains HTTP 404 for 16 files. Three initial cache-permission failures are retained; supported task-local cache overrides enabled strict final verification. These are publish/v1 bindings, not complete compiler/header provenance or whole-image acceptance. Pillow/OS libraries and the default image are outside the selected manifest. Findings and adoption HOLD remain unchanged; no application/runtime dependency, primary upgrade, merge or deployment.
+
+
+## Assessed procurement source: hosted CI completed
+
+[All 11 jobs passed with source-bound JUnit/skip evidence](evidence/procurement-publication-2026-12-10/ci-completion.json) for NEXUS application source `a93b255b2129d9588d2557cfd59d932798e9e5b1`, run 48531402656. [Current result scope](evidence/procurement-publication-2026-12-10/README.md) separates the later Markdown-only case-study correction from the tested application/image and keeps independent/customer gates pending. Historical pending statements below retain their earlier snapshot scope. Adoption HOLD; no merge, primary upgrade or deployment.
+
+
+## Current hosted procurement evidence — 10 December 2026
+
+[Source-bound publication receipt and scans](evidence/procurement-publication-2026-12-10/README.md) records review head `a93b255b2129d9588d2557cfd59d932798e9e5b1`, matching CI test-merge tree, local/hosted 23 browser passes, retained earlier failure, new default/experimental scan identities and unresolved findings. These are new source-specific scans, not transferred older results. Backend/PostgreSQL CI remains pending at preparation. Adoption HOLD; no merge, primary upgrade or deployment. Older local-only statements below retain their dated scopes.
+
+
+## GitHub publication - 10 December 2026
+
+The consolidated candidate is published for review as [NEXUS PR #120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120), not merged or deployed. Local source `41d8cc0580d4c5c979affde80019ffb9557bd1b2` passed 219 frontend/build and 23 browser scenarios; backend runtime/tests/pins/workflows remain unchanged from the historical 2,722-pass/31-skip source. [Current source-bound evidence](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/d28833f593a85e556bae7179c5c3fa16a5704411/docs/PROCUREMENT_FORM_READABILITY.md). Hosted candidate CI and newly built image/scan results must be assessed separately when complete. Historical local-only notices below retain their dated scopes. Adoption HOLD, independent security/native provenance and customer/production acceptance remain pending.
+
+
+## Current procurement UI — 10 December 2026 (local draft)
+
+Source `41d8cc0580d4c5c979affde80019ffb9557bd1b2` passed 219 frontend/build and 23 browser scenarios. Light purchase labels previously measured 1.21:1; scoped color fix passes 4.5:1 threshold for all field labels at 1440/390 in both themes. Final captures retained. Submission retry/navigation regressions also pass. See `docs/PROCUREMENT_FORM_READABILITY.md`. Backend historical 2,722/31 at 1b8ea07 unchanged, not rerun. Exact-tree CI/image/independent/external acceptance pending, adoption HOLD. No publication, merge, primary upgrade or deployment. Testing remains archived; other project drafts unchanged.
+
+
+## Submission recovery — 10 December 2026 (local draft)
+
+UI source `a08a15983609b552a1a3644f54fcc9cc05885549` passed 219 frontend checks/build and 19 browser scenarios. Real disposable API acknowledgement loss followed by unchanged retry returns the same key/body/ID: one action, one approval, one policy and approval-required audit event each, zero receiver effects. Native validation blocks invalid input. Held-refresh regression preserves newer navigation. Guidance explains memory-only retry state and edited payload risk. This is admission recovery, not a downstream purchase or production acceptance. See `docs/PROCUREMENT_SUBMISSION_RECOVERY.md`. Backend full 2,722/31 remains historical at 1b8ea07. Current CI/image/independent/external gates remain open; adoption HOLD. No publication, merge, primary upgrade or deployment; testing stays archived and other project drafts unchanged.
+
+
+## Dialog header follow-up — 10 December 2026 (local draft)
+
+UI source `bdfd66ce1187b45eb388f44760ce28fc7266a980` resolves transparent sticky evidence headers with scoped opaque theme backgrounds and readable light-theme labels/close icon. 219 frontend checks/build and 17 browser scenarios passed. New cases cover both themes at 1440/390 widths, real denied-action evidence, opacity, contrast, sticky geometry, keyboard close/focus return, no overflow/page errors/downstream effects. Baseline four opacity failures and first focused close-focus failure are retained; final setup waits for navigation focus without removing assertions. Backend runtime/tests/dependencies/workflows unchanged from 1b8ea07 full 2,722 passes/31 skips, not rerun here. See `docs/CONSOLE_DIALOG_HEADER.md`.
+
+No new image/CI/security/model-quality/production acceptance, external write, merge, primary upgrade or deployment. Earlier restrictions remain pending. Testing stays archived; Cloud/MLOps/System Design drafts remain local and unchanged.
+
+
+## Integrated procurement candidate — 10 December 2026 (local draft)
+
+Candidate `1b8ea07dda765fe624620be0d5f3fc0a37369643`, schema 12, preserves PR115/116/118 and ports PR119 reviewer eligibility at dispatch. 2,722 backend passes/31 skips, 219 frontend checks/build and 13 browser cases passed on source-bound scopes. Original unsuccessful disk/memory runs remain in the record. Actual reference receiver rows/audit cover committed-response loss, deduplication/conflict, authoritative reconciliation and stale claims without blind replay. Current reviewer activity, role, membership and independence are checked at the persisted cutoff; later revocation cannot undo an effect.
+
+Four actual local qwen2.5:3b answers use frozen public developer English/Arabic fixtures, exact source metadata and narrow controls, with measured latency/provider usage; independent quality/citation/refusal review is pending. Mock controls remain separate. 34 backup and 39 isolated encrypted recovery checks and a 32-action/4-worker bounded SQLite workload passed, without a production/capacity/RPO-RTO claim. Keyboard/focus/contrast/narrow checks do not establish real screen-reader or whole accessibility acceptance.
+
+No final image/digest/scan under Docker engine denial. Historical PR118 CI/image results keep their exact old tree and feed scopes; no suppression, severity edit, risk waiver or native provenance acceptance. Exact integration-tree hosted CI, supported vendor/native inputs, qualified bilingual review, customer sandbox, real identity/managed secrets/cloud/load/recovery and earlier unnamed restricted checks remain open. See `docs/PROCUREMENT_RELEASE_CANDIDATE_2026_12_10.md` and its raw receipt.
+
+Prepared against remote `e01782d6e14e4af3c3a184c5641e76a3156c52de` and NEXUS README blob `a21ca33333cf7e199fa9d59188f38c18a298133b`. Local only; testing stays archived, no external write/PR edit/merge/deployment/primary upgrade. Other project/root ordering and Cloud/MLOps/System Design drafts remain unchanged.
+
+
 <!-- NEXUS_XML_BOUNDARY_20261207_START -->
 ## XML input-policy correction — 7 December 2026
 

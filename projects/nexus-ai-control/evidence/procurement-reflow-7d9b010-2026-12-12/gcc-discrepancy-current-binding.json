@@ -1,0 +1,61 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "experimental_image": "sha256:2021ffd02f05d949ba24c706b5ed35a599d61a82658b42cbd50ee1f7354aa2c9",
+  "scan_sha256": "afd9fd91b06108b3078e0cbd1e9121f0e0e92f3a86f705d163eabbc731fb0da4",
+  "sbom_sha256": "21f4e75dd675eef4b64000f72061be8d0330fb755b87a9aab33874d3160e71c4",
+  "prior_proposal_commit": "d28f2a432c3aeedcb430fe8c536a8928fefe50b2",
+  "prior_proposal_path": "projects/nexus-ai-control/evidence/image-applicability-1d45433-2026-12-12/experimental-gcc-discrepancy-proposal.json",
+  "prior_proposal_sha256": "07d58a7083d2179e08b50c3d90c5725054298acb35aff005005e8f66d8c53487",
+  "prior_vendor_notice": {
+    "url": "https://ubuntu.com/security/notices/USN-9787-1",
+    "retrieved_at_utc": "2026-12-12T05:39:02.442423+00:00",
+    "response_sha256": "ab4febb190ce1743a5ea2b6adf07341339ac2cdbe0e05c2f41501f124ae0aa94",
+    "selected_release": "Ubuntu26.04 LTS resolute",
+    "selected_source_package": "gcc-16",
+    "fixed_version_reported": "16-20260322-1ubuntu1.1"
+  },
+  "current_raw_matches": [
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "gcc-16-base",
+      "version": "16-20260322-1ubuntu1.1",
+      "current_sbom_id": "e637479ac2694694",
+      "current_scanner_severity": "Medium",
+      "current_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "prior_vendor_status_text": "Fixed in 16-20260322-1ubuntu1.1",
+      "status": "OPEN: prior discrepancy proposal remains unaccepted in this current raw scan."
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "libgcc-s1",
+      "version": "16-20260322-1ubuntu1.1",
+      "current_sbom_id": "373987fada4f5286",
+      "current_scanner_severity": "Medium",
+      "current_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "prior_vendor_status_text": "Fixed in 16-20260322-1ubuntu1.1",
+      "status": "OPEN: prior discrepancy proposal remains unaccepted in this current raw scan."
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "libstdc++6",
+      "version": "16-20260322-1ubuntu1.1",
+      "current_sbom_id": "644cd9736cdae11c",
+      "current_scanner_severity": "Medium",
+      "current_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "prior_vendor_status_text": "Fixed in 16-20260322-1ubuntu1.1",
+      "status": "OPEN: prior discrepancy proposal remains unaccepted in this current raw scan."
+    }
+  ],
+  "new_gcc_vendor_fetches": 0,
+  "accepted_dispositions": 0,
+  "scope": "Current scan binding to prior dated GCC vendor observations only; original dates and binary/source/compiler/header limitations retained. No new vendor query, suppression, accepted VEX/risk, default-image transfer or finding closure."
+}

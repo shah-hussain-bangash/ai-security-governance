@@ -1,0 +1,109 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "tab_observations": 384,
+  "inside_dialog": 344,
+  "browser_chrome_boundaries": 40,
+  "inside_focus_visible_flag_true": 328,
+  "inside_without_outer_outline_or_shadow": [
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Shift+Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Shift+Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Shift+Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Shift+Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Shift+Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Shift+Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    },
+    {
+      "boxShadow": "none",
+      "documentHasFocus": true,
+      "focusVisible": false,
+      "inside": true,
+      "key": "Shift+Tab",
+      "label": "Start once at (this computer\u2019s local time; leave empty to start now)",
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "tag": "INPUT"
+    }
+  ],
+  "qualification": "Computed outer CSS and :focus-visible observations only. Native date/time subfield highlight is not captured by outer metrics; no invisible-focus finding or contrast/complete accessibility acceptance is inferred. Manual native-field focus and actual screen-reader/device/RTL remain pending."
+}

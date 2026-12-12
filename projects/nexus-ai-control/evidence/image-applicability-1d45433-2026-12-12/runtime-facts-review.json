@@ -1,0 +1,68 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "actual_ci_checkout": "5190326a37d619beea8ed6592749cc75c21dd597",
+  "tree": "1f02bac1a0eac443b64001c49292604125cc77cc",
+  "default_build_receipt_image": "sha256:59216493d6fd37d3e065230cdab02ed5cccd1d0a48f026ccca892c9df31ea2c8",
+  "runtime_facts_sha256": "01c8bfefcb5aac984a8368928b280f4bf534cf115b056946f1766f38e349fd67",
+  "scan_sha256": "91e12b2205fc94670861ae6ba602939559e194e32595a087d3137124b116d772",
+  "sbom_sha256": "154dbb67e4e0dfd3d740399b654b230a2f984e1831b50187dd63443bab85198e",
+  "selected_package_records": 21,
+  "frozen_current_high_match_rows": 58,
+  "selected_file_entries": 274,
+  "selected_hashed_entries": 274,
+  "unique_resolved_selected_paths": 250,
+  "startup_profile_loaded_libraries": 56,
+  "startup_loaded_library_hashed_entries": 56,
+  "truncated_packages": [
+    {
+      "package": "libc6",
+      "candidate_paths": 274,
+      "selected_limit": 128
+    }
+  ],
+  "hash_bounds": {
+    "per_file_bytes": 33554432,
+    "total_bytes": 134217728,
+    "bytes_hashed": 74568817
+  },
+  "sqlite_version": "3.46.1",
+  "sqlite_fts5_compile_option_present": true,
+  "setuid_entry_paths": [
+    "/usr/bin/newgrp",
+    "/usr/bin/sg",
+    "/usr/bin/mount",
+    "/usr/bin/umount",
+    "/usr/bin/su"
+  ],
+  "unique_resolved_setuid_paths": 4,
+  "uid": 10001,
+  "probe_security_context": {
+    "Uid": "10001\t10001\t10001\t10001",
+    "Gid": "10001\t10001\t10001\t10001",
+    "Groups": "10001",
+    "CapInh": "0000000000000000",
+    "CapPrm": "0000000000000000",
+    "CapEff": "0000000000000000",
+    "CapBnd": "0000000000000000",
+    "CapAmb": "0000000000000000",
+    "NoNewPrivs": "1",
+    "Seccomp": "2"
+  },
+  "probe_container_profile": [
+    "--network",
+    "none",
+    "--read-only",
+    "--cap-drop",
+    "ALL",
+    "--security-opt",
+    "no-new-privileges",
+    "--tmpfs",
+    "/tmp:rw,noexec,nosuid,size=32m",
+    "--memory",
+    "512m",
+    "--cpus",
+    "1"
+  ],
+  "owned_container_cleanup_verified": true,
+  "scope": "274 selected entries include aliases, not274 unique files or a complete filesystem. Standalone startup import profile, not an actual service request workload. Feature/presence/mode/loaded-path facts do not establish API-input reachability, exploitability, effective native build inputs or production posture. Probe restrictions were imposed by CI. Every finding remains OPEN."
+}

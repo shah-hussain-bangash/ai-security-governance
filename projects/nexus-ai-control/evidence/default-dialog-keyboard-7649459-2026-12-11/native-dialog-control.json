@@ -1,0 +1,53 @@
+{
+  "control": "Unmodified native HTML dialog in same headless Chrome binary, no product styles/scripts",
+  "states": [
+    {
+      "tag": "BUTTON",
+      "text": "First",
+      "inside": true,
+      "documentHasFocus": true
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Last",
+      "inside": true,
+      "documentHasFocus": true
+    },
+    {
+      "tag": "BODY",
+      "text": "OutsideFirstLastd.showModal()",
+      "inside": false,
+      "documentHasFocus": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "First",
+      "inside": true,
+      "documentHasFocus": true
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Last",
+      "inside": true,
+      "documentHasFocus": true
+    },
+    {
+      "tag": "BODY",
+      "text": "OutsideFirstLastd.showModal()",
+      "inside": false,
+      "documentHasFocus": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "First",
+      "inside": true,
+      "documentHasFocus": true
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Last",
+      "inside": true,
+      "documentHasFocus": true
+    }
+  ]
+}

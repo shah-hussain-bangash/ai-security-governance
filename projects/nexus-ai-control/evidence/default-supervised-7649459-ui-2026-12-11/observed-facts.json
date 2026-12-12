@@ -1,0 +1,170 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "cases": [
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 2,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 2,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 2,
+      "width": 1440,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "complete",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "run_status": "succeeded",
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 2,
+      "width": 1440,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "cancelled",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "cancel_pending",
+      "page_errors": [],
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "run_status": "cancelled",
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "cancelled",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "cancel_pending",
+      "page_errors": [],
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "run_status": "cancelled",
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "cancelled",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "cancel_pending",
+      "page_errors": [],
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "run_status": "cancelled",
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "cancelled",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "cancel_pending",
+      "page_errors": [],
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "run_status": "cancelled",
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_review_events": 1
+    }
+  ],
+  "scope": "Default UI creation, supplier lookup, separate-session workflow/business review, natural separate OS worker progression. Probe uses read-only SQL observation and stored MockBusiness calls/results; no API fixture admission, worker-function invocation or forced poll/clock writes. No independent external receiver, real IdP, abrupt crash or production acceptance."
+}

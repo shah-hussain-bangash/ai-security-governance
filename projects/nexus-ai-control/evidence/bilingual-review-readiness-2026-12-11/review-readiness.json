@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-11",
+  "application_packet_commit": "f09713a78977512a399c5cc0ad44165efc7c3102",
+  "assessed_procurement_application": "409cf909b45505c3028e57ade63c28e815c6a32c",
+  "historical_model_run_source": "1b8ea07dda765fe624620be0d5f3fc0a37369643",
+  "packet_path": "docs/evidence/bilingual-review-packet-2026-12-11",
+  "application_artifacts": {
+    "candidate-answers.json": {
+      "sha256": "07a22df53f780e4050dfc1168f65fdeab751d6c9750145187277f2f2a20ad97f",
+      "git_blob": "2de3cf7faeccb4b7aa3414b0544b67bf56813004"
+    },
+    "candidate-review-template.json": {
+      "sha256": "0c8a87e3276e25f584876a6d47b08029d633668c765c0b2d1e34d0e1620f5dba",
+      "git_blob": "57775df0a4c08ab7b3c41d412179652c0b31a1b6"
+    },
+    "measurement-and-case-crosswalk.json": {
+      "sha256": "63b3abd0bf07d2e0e208666061574218bc4da1cb0988f59f4f9f782345e04d5f",
+      "git_blob": "3c14dbb03e6c5030b569d37cc425ef54c9541a8a"
+    },
+    "README.md": {
+      "sha256": "18922b26c40e5f6d7dca2a8493ea01affc434f71c31f02f4e9e3e05300b741cb",
+      "git_blob": "71cfa14a68f49ef599726014fb53f5d02cacbe7f"
+    },
+    "receipt.json": {
+      "sha256": "cc44781ff60d69345ac72e0b122213249590ce302719754c86ab5f56358736fb",
+      "git_blob": "fb6b461f8ac9844a8791c78cffd3d36d060523b2"
+    },
+    "reference-contexts.json": {
+      "sha256": "3433c03f8ebc3bc2dc3de25742822102124f704f6cc1de791e8e54cf8d48b29a",
+      "git_blob": "9ab4ec67e8eb83b1834d46cd35f91157115ac938"
+    },
+    "reference-review-template.json": {
+      "sha256": "2c91ccde8daa92f406d1a08889568fc508c95764feecfee89b87a85b2ff1824b",
+      "git_blob": "a38fe35e5c0f67ae35c85f4f6433f5cdd20f7ff4"
+    },
+    "validation.json": {
+      "sha256": "32967426b5c116b30e28ebb502a20253508378e5028c5fae6e53809670201d69",
+      "git_blob": "e3d1a1c4f29eba8fedee1ba943feb6c7521a3bf1"
+    }
+  },
+  "copied_artifacts": {
+    "application-packet-receipt.json": "cc44781ff60d69345ac72e0b122213249590ce302719754c86ab5f56358736fb",
+    "packet-validation.json": "32967426b5c116b30e28ebb502a20253508378e5028c5fae6e53809670201d69"
+  },
+  "actual_outputs_available_for_review": 4,
+  "qualified_reference_labels": false,
+  "candidate_judgments": false,
+  "reviewer_identity_authenticated": false,
+  "new_model_calls": 0,
+  "new_image_or_dependency_assessment": false,
+  "acceptance": "HOLD. Offline preparation and integrity validation only; model quality/refusal rates remain unmeasured. Historical missing-source controls are application gates, not model refusals. Original citation envelopes/provider wire prompts are not retained, so reconstructed context review is not live authorization/citation-freshness proof. No production acceptance."
+}

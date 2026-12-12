@@ -1,0 +1,58 @@
+[
+  {
+    "package": "rust-coreutils",
+    "attempts": [
+      {
+        "name": "rust-coreutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.544022+00:00",
+        "http_status": 200,
+        "size": 4515460,
+        "sha256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb"
+      }
+    ]
+  },
+  {
+    "package": "gnu-coreutils",
+    "attempts": [
+      {
+        "name": "gnu-coreutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.544374+00:00",
+        "http_status": 200,
+        "size": 1338766,
+        "sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb"
+      }
+    ]
+  },
+  {
+    "package": "coreutils",
+    "attempts": [
+      {
+        "name": "coreutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.544670+00:00",
+        "http_status": 200,
+        "size": 3060,
+        "sha256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb"
+      }
+    ]
+  },
+  {
+    "package": "coreutils-from-uutils",
+    "attempts": [
+      {
+        "name": "coreutils-from-uutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils-from-uutils_0.0.0~ubuntu25_all.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.545061+00:00",
+        "http_status": 200,
+        "size": 7124,
+        "sha256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils-from-uutils_0.0.0~ubuntu25_all.deb"
+      }
+    ]
+  }
+]

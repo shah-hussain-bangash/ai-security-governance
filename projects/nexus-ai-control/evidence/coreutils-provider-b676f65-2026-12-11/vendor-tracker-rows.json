@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "records": [
+    {
+      "name": "35371-tracker",
+      "url": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-35371",
+      "retrieved_at_utc": "2026-12-11T07:19:04.920635+00:00",
+      "http_status": 200,
+      "sha256": "e261c4a7c578c1ce7ed4b735708a8bce15fa6c4e761c0801e49b3c31f2e76339",
+      "final_url": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-35371",
+      "cve": "CVE-2026-35371",
+      "selected_release_line": "resolute_rust-coreutils: not-affected (code not vulnerable - bot)",
+      "selected_upstream_line": "upstream_rust-coreutils: released (0.11.0)",
+      "patch_urls": [
+        "https://github.com/uutils/coreutils/commit/ff382f527994b8a021ec0a086dec4c5cafa34f2a"
+      ]
+    },
+    {
+      "name": "35370-tracker",
+      "url": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-35370",
+      "retrieved_at_utc": "2026-12-11T07:19:05.552011+00:00",
+      "http_status": 200,
+      "sha256": "8bd002619deb4c017dc5468635a2e93e99ce0d9c2dc899ac0b900931c2c791b1",
+      "final_url": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-35370",
+      "cve": "CVE-2026-35370",
+      "selected_release_line": "resolute_rust-coreutils: needed",
+      "selected_upstream_line": "upstream_rust-coreutils: released (0.11.0)",
+      "patch_urls": [
+        "https://github.com/uutils/coreutils/commit/ff382f527994b8a021ec0a086dec4c5cafa34f2a"
+      ]
+    },
+    {
+      "url": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2025-5278",
+      "retrieved_at_utc": "2026-12-11T07:29:10.237082+00:00",
+      "http_status": 200,
+      "sha256": "358617d0c3ce1da815ddef6738c0da9cd5dcb6522abdec6fde41b2ca8555158c",
+      "selected_lines": [
+        "Candidate: CVE-2025-5278",
+        "Patches_coreutils:",
+        "upstream_coreutils: needs-triage",
+        "resolute_coreutils: released (9.7-3ubuntu2.1)"
+      ],
+      "cve": "CVE-2025-5278",
+      "selected_release_line": "resolute_coreutils: released (9.7-3ubuntu2.1)"
+    },
+    {
+      "url": "https://git.launchpad.net/ubuntu-cve-tracker/plain/retired/CVE-2026-56391",
+      "retrieved_at_utc": "2026-12-11T07:29:10.871452+00:00",
+      "http_status": 200,
+      "sha256": "12cc4200814d5d12498de4cd25b189fdbbb20d657913c280ec8a19d6c409c237",
+      "selected_lines": [
+        "Candidate: CVE-2026-56391",
+        "Patches_coreutils:",
+        "upstream_coreutils: needs-triage",
+        "resolute_coreutils: released (9.7-3ubuntu2.1)"
+      ],
+      "cve": "CVE-2026-56391",
+      "selected_release_line": "resolute_coreutils: released (9.7-3ubuntu2.1)"
+    }
+  ],
+  "retrieval_failures": [
+    {
+      "name": "rust-package",
+      "url": "https://packages.ubuntu.com/resolute-updates/rust-coreutils",
+      "retrieved_at_utc": "2026-12-11T07:19:04.919453+00:00",
+      "error": "URLError"
+    },
+    {
+      "name": "compat-package",
+      "url": "https://packages.ubuntu.com/resolute/coreutils",
+      "retrieved_at_utc": "2026-12-11T07:19:04.920071+00:00",
+      "error": "URLError"
+    },
+    {
+      "name": "provider-package",
+      "url": "https://packages.ubuntu.com/resolute/coreutils-from-uutils",
+      "retrieved_at_utc": "2026-12-11T07:19:04.920380+00:00",
+      "error": "URLError"
+    }
+  ],
+  "fallback_notes": "Three packages.ubuntu.com reads failed with URLError. Exact archive.ubuntu.com pool packages and Launchpad source descriptors succeeded. GNU CVE-2026-56391 active path returned 404, then retired path returned 200. No failed lookup is a pass or finding closure."
+}

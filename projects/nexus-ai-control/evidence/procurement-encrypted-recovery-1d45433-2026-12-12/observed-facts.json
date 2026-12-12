@@ -1,0 +1,139 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "cases": [
+    {
+      "all_snapshot_rows_equal_before_activation": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "checkpoint": "approved_queue",
+      "encrypted_archive_bytes": 593957,
+      "existing_destination_rejected": true,
+      "final_status": "verified",
+      "independent_reviewer": true,
+      "original_action_audit_ids_preserved": true,
+      "preexisting_committed_receiver_rows_unchanged": null,
+      "receiver_counts_before_copy_activation": [
+        0,
+        0
+      ],
+      "receiver_exact_arguments_and_receipt_verified": true,
+      "receiver_operation_count": 1,
+      "receiver_outside_snapshot": true,
+      "receiver_purchase_rows": 1,
+      "restored_transport_methods": [
+        "POST",
+        "GET"
+      ],
+      "schema": 12,
+      "scope": "Synthetic API/MockTransport reference receiver and synchronous worker components; quiesced encrypted SQLite copy, no restored migration/seed, no real network/TLS/UI/OS-process restart or production cutover/RPO/RTO. Revocation case uses explicit restored-fixture DB change; worker claim counter is not external dispatch count.",
+      "source_rows_unchanged": true,
+      "source_transport_methods": [],
+      "timings_ms": {
+        "authenticated_copy_ms": 23.03,
+        "authoritative_lookup_reconciliation_ms": 23.346,
+        "encrypted_backup_ms": 43.261,
+        "restored_component_ready_login_ms": 170.256
+      },
+      "total_case_ms": 710.663,
+      "transport_methods": [
+        "POST",
+        "GET"
+      ],
+      "worker_claim_attempts": 1,
+      "wrong_key_no_destination": true
+    },
+    {
+      "all_snapshot_rows_equal_before_activation": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.blocked"
+      ],
+      "checkpoint": "revoked_reviewer",
+      "encrypted_archive_bytes": 593957,
+      "existing_destination_rejected": true,
+      "final_status": "blocked",
+      "independent_reviewer": true,
+      "original_action_audit_ids_preserved": true,
+      "preexisting_committed_receiver_rows_unchanged": null,
+      "receiver_counts_before_copy_activation": [
+        0,
+        0
+      ],
+      "receiver_exact_arguments_and_receipt_verified": false,
+      "receiver_operation_count": 0,
+      "receiver_outside_snapshot": true,
+      "receiver_purchase_rows": 0,
+      "restored_transport_methods": [],
+      "schema": 12,
+      "scope": "Synthetic API/MockTransport reference receiver and synchronous worker components; quiesced encrypted SQLite copy, no restored migration/seed, no real network/TLS/UI/OS-process restart or production cutover/RPO/RTO. Revocation case uses explicit restored-fixture DB change; worker claim counter is not external dispatch count.",
+      "source_rows_unchanged": true,
+      "source_transport_methods": [],
+      "timings_ms": {
+        "authenticated_copy_ms": 23.157,
+        "encrypted_backup_ms": 49.328,
+        "restored_component_ready_login_ms": 171.179
+      },
+      "total_case_ms": 568.906,
+      "transport_methods": [],
+      "worker_claim_attempts": 1,
+      "wrong_key_no_destination": true
+    },
+    {
+      "all_snapshot_rows_equal_before_activation": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "checkpoint": "committed_unknown",
+      "encrypted_archive_bytes": 593957,
+      "existing_destination_rejected": true,
+      "final_status": "verified",
+      "independent_reviewer": true,
+      "original_action_audit_ids_preserved": true,
+      "preexisting_committed_receiver_rows_unchanged": true,
+      "receiver_counts_before_copy_activation": [
+        1,
+        1
+      ],
+      "receiver_exact_arguments_and_receipt_verified": true,
+      "receiver_operation_count": 1,
+      "receiver_outside_snapshot": true,
+      "receiver_purchase_rows": 1,
+      "restored_transport_methods": [
+        "GET"
+      ],
+      "schema": 12,
+      "scope": "Synthetic API/MockTransport reference receiver and synchronous worker components; quiesced encrypted SQLite copy, no restored migration/seed, no real network/TLS/UI/OS-process restart or production cutover/RPO/RTO. Revocation case uses explicit restored-fixture DB change; worker claim counter is not external dispatch count.",
+      "source_rows_unchanged": true,
+      "source_transport_methods": [
+        "POST"
+      ],
+      "timings_ms": {
+        "authenticated_copy_ms": 26.02,
+        "authoritative_lookup_reconciliation_ms": 24.846,
+        "encrypted_backup_ms": 39.143,
+        "restored_component_ready_login_ms": 169.158
+      },
+      "total_case_ms": 633.096,
+      "transport_methods": [
+        "POST",
+        "GET"
+      ],
+      "worker_claim_attempts": 1,
+      "wrong_key_no_destination": true
+    }
+  ],
+  "scope": "Three distinct local synthetic scenarios; preparatory reports overlap and must not be summed. API/MockTransport/synchronous-worker component exercise with an independent persisted receiver store; no real network/TLS/UI/OS restart or production restore."
+}

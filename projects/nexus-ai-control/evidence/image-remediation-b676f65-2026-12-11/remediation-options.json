@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "images": {
+    "default": "sha256:aabaf923431eac1d3f4fd7417be0d4ef4d25ab899730aafb94a204adb2abac82",
+    "experimental": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4"
+  },
+  "vendor_checks": [
+    {
+      "cve": "CVE-2026-119373",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+      "checked_at_utc": "2026-12-11T07:00:24.526645+00:00",
+      "http_status": 200,
+      "html_sha256": "c36b18f0b8095c84a546a983264dd4fa8931446454f01e722538916f01598725",
+      "target_source_row": {
+        "source_package": "sqlite3",
+        "release": "trixie",
+        "version": "3.46.1-7+deb13u2",
+        "status": "vulnerable"
+      },
+      "image_scope": "default"
+    },
+    {
+      "cve": "CVE-2025-66382",
+      "url": "https://ubuntu.com/security/CVE-2025-66382",
+      "checked_at_utc": "2026-12-11T07:00:24.643364+00:00",
+      "http_status": 200,
+      "html_sha256": "09aec63de3b7963007208f778f081b71925c04b1d704a4bb3d4b8f19335caa48",
+      "target_source_row": {
+        "source_package": "expat",
+        "release": "26.04 LTS resolute",
+        "status": "Vulnerable, fix deferred"
+      },
+      "image_scope": "experimental"
+    },
+    {
+      "cve": "CVE-2025-5278",
+      "url": "https://ubuntu.com/security/CVE-2025-5278",
+      "checked_at_utc": "2026-12-11T07:00:37.984766+00:00",
+      "http_status": 200,
+      "html_sha256": "16271415207bd477b31abd77387d1721c25421b7b65730878c4e6039d959d413",
+      "target_source_row": {
+        "source_package": "coreutils",
+        "release": "26.04 LTS resolute",
+        "status": "Fixed in 9.7-3ubuntu2.1"
+      },
+      "image_scope": "experimental"
+    },
+    {
+      "cve": "CVE-2026-56391",
+      "url": "https://ubuntu.com/security/CVE-2026-56391",
+      "checked_at_utc": "2026-12-11T07:00:39.147845+00:00",
+      "http_status": 200,
+      "html_sha256": "7fea5b7fd884184e0997fb4e9c85d1f4396ee78f490b9d302deefcca0730a62a",
+      "target_source_row": {
+        "source_package": "coreutils",
+        "release": "26.04 LTS resolute",
+        "status": "Fixed in 9.7-3ubuntu2.1"
+      },
+      "image_scope": "experimental"
+    },
+    {
+      "cve": "CVE-2026-35371",
+      "url": "https://ubuntu.com/security/CVE-2026-35371",
+      "checked_at_utc": "2026-12-11T07:01:05.124039+00:00",
+      "http_status": 200,
+      "html_sha256": "1dd9b96f9971696cfb468bfe71bd480ba6c9dcbd4139b7391a720cea608a18ba",
+      "target_source_row": {
+        "source_package": "rust-coreutils",
+        "release": "26.04 LTS resolute",
+        "status": "Not affected"
+      },
+      "image_scope": "experimental"
+    },
+    {
+      "cve": "CVE-2026-35370",
+      "url": "https://ubuntu.com/security/CVE-2026-35370",
+      "checked_at_utc": "2026-12-11T07:01:20.658159+00:00",
+      "http_status": 200,
+      "html_sha256": "9d365a75eebbcb20dc239dd60db7b1f7e0442d655b254592b65b2a383651410a",
+      "target_source_row": {
+        "source_package": "rust-coreutils",
+        "release": "26.04 LTS resolute",
+        "status": "Vulnerable"
+      },
+      "image_scope": "experimental"
+    }
+  ],
+  "current_selected_finding_rows": [
+    {
+      "image_scope": "default",
+      "cve": "CVE-2026-119373",
+      "package": "libsqlite3-0",
+      "version": "3.46.1-7+deb13u2",
+      "artifact_id": "4bf5c63b07c21ab3",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "namespace": "debian:distro:debian:13"
+    },
+    {
+      "image_scope": "experimental",
+      "cve": "CVE-2025-66382",
+      "package": "libexpat1",
+      "version": "2.7.4-1ubuntu0.5",
+      "artifact_id": "e125e6a153e90fcc",
+      "severity": "Medium",
+      "scanner_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "namespace": "ubuntu:distro:ubuntu:26.04"
+    },
+    {
+      "image_scope": "experimental",
+      "cve": "CVE-2025-5278",
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "artifact_id": "3241626449a80bf7",
+      "severity": "Low",
+      "scanner_fix": {
+        "versions": [
+          "9.7-3ubuntu2.1"
+        ],
+        "state": "fixed",
+        "available": [
+          {
+            "version": "9.7-3ubuntu2.1",
+            "date": "2026-08-31",
+            "kind": "advisory"
+          }
+        ]
+      },
+      "namespace": "ubuntu:distro:ubuntu:26.04"
+    },
+    {
+      "image_scope": "experimental",
+      "cve": "CVE-2026-56391",
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "artifact_id": "3241626449a80bf7",
+      "severity": "Medium",
+      "scanner_fix": {
+        "versions": [
+          "9.7-3ubuntu2.1"
+        ],
+        "state": "fixed",
+        "available": [
+          {
+            "version": "9.7-3ubuntu2.1",
+            "date": "2026-08-31",
+            "kind": "advisory"
+          }
+        ]
+      },
+      "namespace": "ubuntu:distro:ubuntu:26.04"
+    },
+    {
+      "image_scope": "experimental",
+      "cve": "CVE-2026-35371",
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "artifact_id": "48fc41f2df97abc4",
+      "severity": "Medium",
+      "scanner_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "namespace": "ubuntu:distro:ubuntu:26.04"
+    },
+    {
+      "image_scope": "experimental",
+      "cve": "CVE-2026-35370",
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "artifact_id": "48fc41f2df97abc4",
+      "severity": "Medium",
+      "scanner_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "namespace": "ubuntu:distro:ubuntu:26.04"
+    }
+  ],
+  "coreutils_inventory_mapping": [
+    {
+      "name": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "artifact_id": "3241626449a80bf7",
+      "json_pointer": "/artifacts/12",
+      "source_package": "coreutils-from",
+      "source_version": "0.0.0~ubuntu25",
+      "package_file_record_count": 2,
+      "selected_package_file_records": [
+        {
+          "path": "/usr/share/doc/coreutils/changelog.gz",
+          "digest": {
+            "algorithm": "md5",
+            "value": "35bffc2134207a22591b40843d78602d"
+          },
+          "isConfigFile": false
+        },
+        {
+          "path": "/usr/share/doc/coreutils/copyright",
+          "digest": {
+            "algorithm": "md5",
+            "value": "0afd86d97f20c14cce6c76d1d20f054a"
+          },
+          "isConfigFile": false
+        }
+      ]
+    },
+    {
+      "name": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "artifact_id": "48fc41f2df97abc4",
+      "json_pointer": "/artifacts/117",
+      "source_package": "",
+      "source_version": "",
+      "package_file_record_count": 3246,
+      "selected_package_file_records": [
+        {
+          "path": "/usr/bin/coreutils",
+          "digest": {
+            "algorithm": "md5",
+            "value": "56aced94aca2aeebb4ac0bf8f40a18f6"
+          },
+          "isConfigFile": false
+        }
+      ]
+    }
+  ],
+  "catalog_coreutils_records": [
+    {
+      "json_pointer": "/files/74",
+      "record": {
+        "id": "f31276c7b0d4690a",
+        "location": {
+          "path": "/usr/bin/coreutils",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676"
+        },
+        "metadata": {
+          "mode": 755,
+          "type": "RegularFile",
+          "userID": 0,
+          "groupID": 0,
+          "mimeType": "application/x-sharedlib",
+          "size": 11807104
+        },
+        "digests": [
+          {
+            "algorithm": "sha1",
+            "value": "d7613e3ebe31cb31fce4f06797aa09cf32743040"
+          },
+          {
+            "algorithm": "sha256",
+            "value": "f84e76ea4da1e0c4e92254bd0d7dccdabe2c8b3098e734f27997dae3ee5d8e02"
+          }
+        ],
+        "executable": {
+          "format": "elf",
+          "hasExports": false,
+          "hasEntrypoint": true,
+          "importedLibraries": [
+            "libsystemd.so.0",
+            "libselinux.so.1",
+            "libgcc_s.so.1",
+            "libm.so.6",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "elfSecurityFeatures": {
+            "symbolTableStripped": true,
+            "stackCanary": true,
+            "nx": true,
+            "relRO": "full",
+            "pie": true,
+            "dso": true,
+            "safeStack": false
+          },
+          "identifiers": [
+            {
+              "kind": "elf-gnu-build-id",
+              "value": "1fb6b102c123cbc300395919f1c5072c745dd8aa"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "parser_correction": "Ubuntu status tables use two-cell rowspan continuation rows. Corrected using the same retained HTTP 200 responses, preserving retrieval timestamps/hashes; first reader did not parse those target rows.",
+  "initial_parser_result": "All six HTTP 200; first reader missed five Ubuntu target rows because rowspan continuations had two cells. Corrected from the same retained responses; no completed vendor conclusion relied on missing rows.",
+  "interpretation": [
+    "Trixie SQLite remains vendor-listed vulnerable; fixes shown for other releases/upstream are not a verified configured Trixie candidate.",
+    "Ubuntu Expat selected advisory remains deferred. No supported fix for this advisory was demonstrated here.",
+    "GNU coreutils advisories list fixed 9.7-3ubuntu2.1, but the current compat package source is coreutils-from; its version string is not a measured GNU binary version. Package metadata lists only two doc files; rust-coreutils owns the recorded /usr/bin/coreutils. This is inventory evidence, not fresh runtime/absence proof.",
+    "Ubuntu 26.04 rust-coreutils CVE-2026-35371 is listed Not affected while the retained scan reports a finding; CVE-2026-35370 remains Vulnerable. Independent source/provider/version applicability review is required; raw findings/severity are unchanged.",
+    "No configured APT candidate query, Debian version ordering, current filesystem or exploit/reachability probe was performed. No supported drop-in upgrade was verified; no finding closed or suppressed."
+  ],
+  "recommendation": "Continue review of the already-assessed Ubuntu candidate with exact provider/advisory reconciliation and native gaps; do not switch default, invent a waiver, substitute an unsupported source patch or add another candidate based on these counts. Default and experimental adoption remain HOLD."
+}

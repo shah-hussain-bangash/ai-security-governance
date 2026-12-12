@@ -1,0 +1,268 @@
+{
+  "assessed_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "experimental_image": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "indexes": [
+    {
+      "file": "resolute-Packages.xz",
+      "suite": "resolute",
+      "compressed_sha256": "ed9ac41cb263efaecc5a06a0742dc56570e2fb5ff94c4f2e4b2fbdcddd73cf24",
+      "uncompressed_bytes": 7581722,
+      "uncompressed_sha256": "92eb335c0ed27983d41a5a0efdf0edce3e67bfa34e8e987af9df260ca72d9bf9"
+    },
+    {
+      "file": "resolute-Sources.xz",
+      "suite": "resolute",
+      "compressed_sha256": "dce0fc8e2a473b26f729b1204fd4c12ae068428f743f96761392a059ab7bbfcd",
+      "uncompressed_bytes": 4890187,
+      "uncompressed_sha256": "f54e264953689edeeb3e7d741ee94bc81aada8059ee62108500dda6392410446"
+    },
+    {
+      "file": "resolute-updates-Packages.xz",
+      "suite": "resolute-updates",
+      "compressed_sha256": "d60b4593a807599c2b9af66ff3f7903fdcf048328f396f1ff6c5e678c13a4c3b",
+      "uncompressed_bytes": 5284577,
+      "uncompressed_sha256": "06878dfdd7f132f19dac8dcee8ffbfcad35aad4e6adc18d19bac965b152d03c6"
+    },
+    {
+      "file": "resolute-updates-Sources.xz",
+      "suite": "resolute-updates",
+      "compressed_sha256": "627c5ffa85a1f61c867f182f6e7960cca6b3c0b5fabe4efd22e1be1b943626d6",
+      "uncompressed_bytes": 1851551,
+      "uncompressed_sha256": "ac4b5ee813f434807f61ca459ba3b0c705414f5cd764ad1c3f28e9f9426a53c4"
+    },
+    {
+      "file": "resolute-security-Packages.xz",
+      "suite": "resolute-security",
+      "compressed_sha256": "9d853ee3f983e0766087044f4aaf848373cd203a5571bec10aa7f9f446229260",
+      "uncompressed_bytes": 4376631,
+      "uncompressed_sha256": "3bcc49f32b52807be80b0d17d098782300a6d569e5cd95c1dcf7478204d8970e"
+    },
+    {
+      "file": "resolute-security-Sources.xz",
+      "suite": "resolute-security",
+      "compressed_sha256": "5d764353066408cd4eed81d6512effab4141291d84e43edc0d4857e13182789d",
+      "uncompressed_bytes": 1121970,
+      "uncompressed_sha256": "d683362b4f79b30e92e76675204bdcbd5d536e770aa9ede15896cce1b25bbd60"
+    }
+  ],
+  "binary_archives": [
+    {
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "local_sha256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+      "local_bytes": 4515460,
+      "signed_index_matches": [
+        {
+          "Package": "rust-coreutils",
+          "Version": "0.10.0-1ubuntu2~26.04.1",
+          "Architecture": "amd64",
+          "Filename": "pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb",
+          "Size": "4515460",
+          "SHA256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+          "suite": "resolute-updates",
+          "source": "rust-coreutils",
+          "matches_local_archive": true
+        },
+        {
+          "Package": "rust-coreutils",
+          "Version": "0.10.0-1ubuntu2~26.04.1",
+          "Architecture": "amd64",
+          "Filename": "pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb",
+          "Size": "4515460",
+          "SHA256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+          "suite": "resolute-security",
+          "source": "rust-coreutils",
+          "matches_local_archive": true
+        }
+      ],
+      "available_in_fetched_indexes": [
+        {
+          "suite": "resolute",
+          "version": "0.8.0-0ubuntu3",
+          "architecture": "amd64"
+        },
+        {
+          "suite": "resolute-updates",
+          "version": "0.10.0-1ubuntu2~26.04.1",
+          "architecture": "amd64"
+        },
+        {
+          "suite": "resolute-security",
+          "version": "0.10.0-1ubuntu2~26.04.1",
+          "architecture": "amd64"
+        }
+      ],
+      "authenticated": true
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "local_sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+      "local_bytes": 1338766,
+      "signed_index_matches": [
+        {
+          "Package": "gnu-coreutils",
+          "Version": "9.7-3ubuntu2.1",
+          "Architecture": "amd64",
+          "Filename": "pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb",
+          "Size": "1338766",
+          "SHA256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+          "suite": "resolute-updates",
+          "source": "coreutils",
+          "matches_local_archive": true
+        },
+        {
+          "Package": "gnu-coreutils",
+          "Version": "9.7-3ubuntu2.1",
+          "Architecture": "amd64",
+          "Filename": "pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb",
+          "Size": "1338766",
+          "SHA256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+          "suite": "resolute-security",
+          "source": "coreutils",
+          "matches_local_archive": true
+        }
+      ],
+      "available_in_fetched_indexes": [
+        {
+          "suite": "resolute",
+          "version": "9.7-3ubuntu2",
+          "architecture": "amd64"
+        },
+        {
+          "suite": "resolute-updates",
+          "version": "9.7-3ubuntu2.1",
+          "architecture": "amd64"
+        },
+        {
+          "suite": "resolute-security",
+          "version": "9.7-3ubuntu2.1",
+          "architecture": "amd64"
+        }
+      ],
+      "authenticated": true
+    },
+    {
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "local_sha256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+      "local_bytes": 3060,
+      "signed_index_matches": [
+        {
+          "Package": "coreutils",
+          "Version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+          "Architecture": "all",
+          "Filename": "pool/main/c/coreutils-from/coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb",
+          "Size": "3060",
+          "SHA256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+          "suite": "resolute",
+          "source": "coreutils-from (0.0.0~ubuntu25)",
+          "matches_local_archive": true
+        }
+      ],
+      "available_in_fetched_indexes": [
+        {
+          "suite": "resolute",
+          "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+          "architecture": "all"
+        }
+      ],
+      "authenticated": true
+    },
+    {
+      "package": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "local_sha256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+      "local_bytes": 7124,
+      "signed_index_matches": [
+        {
+          "Package": "coreutils-from-uutils",
+          "Version": "0.0.0~ubuntu25",
+          "Architecture": "all",
+          "Filename": "pool/main/c/coreutils-from/coreutils-from-uutils_0.0.0~ubuntu25_all.deb",
+          "Size": "7124",
+          "SHA256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+          "suite": "resolute",
+          "source": "coreutils-from",
+          "matches_local_archive": true
+        }
+      ],
+      "available_in_fetched_indexes": [
+        {
+          "suite": "resolute",
+          "version": "0.0.0~ubuntu25",
+          "architecture": "all"
+        }
+      ],
+      "authenticated": true
+    }
+  ],
+  "rust_source_records": [
+    {
+      "suite": "resolute-updates",
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "directory": "pool/main/r/rust-coreutils",
+      "selected_archive_matches": [
+        {
+          "filename": "rust-coreutils_0.10.0.orig.tar.gz",
+          "signed_sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+          "signed_bytes": 2671039,
+          "local_sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+          "local_bytes": 2671039,
+          "match": true
+        },
+        {
+          "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz",
+          "signed_sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+          "signed_bytes": 22541108,
+          "local_sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+          "local_bytes": 22541108,
+          "match": true
+        },
+        {
+          "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.dsc",
+          "signed_sha256": "c7eb62e7d2a07ec84c18bb2a6694331bb32bd0bde316261cfbe2f90acb2b6d28",
+          "signed_bytes": 8746,
+          "local_sha256": "c7eb62e7d2a07ec84c18bb2a6694331bb32bd0bde316261cfbe2f90acb2b6d28",
+          "local_bytes": 8746,
+          "match": true
+        }
+      ]
+    },
+    {
+      "suite": "resolute-security",
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "directory": "pool/main/r/rust-coreutils",
+      "selected_archive_matches": [
+        {
+          "filename": "rust-coreutils_0.10.0.orig.tar.gz",
+          "signed_sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+          "signed_bytes": 2671039,
+          "local_sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+          "local_bytes": 2671039,
+          "match": true
+        },
+        {
+          "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz",
+          "signed_sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+          "signed_bytes": 22541108,
+          "local_sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+          "local_bytes": 22541108,
+          "match": true
+        },
+        {
+          "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.dsc",
+          "signed_sha256": "c7eb62e7d2a07ec84c18bb2a6694331bb32bd0bde316261cfbe2f90acb2b6d28",
+          "signed_bytes": 8746,
+          "local_sha256": "c7eb62e7d2a07ec84c18bb2a6694331bb32bd0bde316261cfbe2f90acb2b6d28",
+          "local_bytes": 8746,
+          "match": true
+        }
+      ]
+    }
+  ],
+  "authenticated_binary_archives": 4,
+  "scope": "Archive-index integrity under pinned Ubuntu key; not source-to-binary build equivalence, vulnerability acceptance, configured APT resolution or new image measurement."
+}

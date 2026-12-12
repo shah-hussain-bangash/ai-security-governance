@@ -1,0 +1,44 @@
+{
+  "source_url": "https://pypi.org/pypi/psycopg-binary/3.3.9/json",
+  "raw_response_sha256": "40ebec39421929f8ca01161cb90b9cc959c6b1c11f3b0ee82198f5ca387b3ac2",
+  "selection_scope": "Technical asset/project identity fields only; long package description and author contact fields omitted. Raw registry response retained locally.",
+  "info": {
+    "name": "psycopg-binary",
+    "version": "3.3.9",
+    "project_urls": {
+      "Changes": "https://psycopg.org/psycopg3/docs/news.html",
+      "Code": "https://github.com/psycopg/psycopg",
+      "Documentation": "https://psycopg.org/psycopg3/docs/",
+      "Funding": "https://github.com/sponsors/dvarrazzo",
+      "Homepage": "https://psycopg.org/",
+      "Issue Tracker": "https://github.com/psycopg/psycopg/issues"
+    },
+    "requires_python": ">=3.10"
+  },
+  "urls": [
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "5629904f63468f67eb828f3119d0436948015e96d924d18a5a800ed33b902a83"
+      },
+      "digests": {
+        "blake2b_256": "2ad5ba4839c38d9d35daa815cb18dfe462582f783ba83b9d932692bb903fba01",
+        "md5": "4f1f1ebac09addcb4c1d5ca8747919fc",
+        "sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7"
+      },
+      "downloads": -1,
+      "filename": "psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "has_sig": false,
+      "md5_digest": "4f1f1ebac09addcb4c1d5ca8747919fc",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp314",
+      "requires_python": ">=3.10",
+      "size": 3918359,
+      "upload_time": "2026-11-12T09:02:19",
+      "upload_time_iso_8601": "2026-11-12T09:02:19.433804Z",
+      "url": "https://files.pythonhosted.org/packages/2a/d5/ba4839c38d9d35daa815cb18dfe462582f783ba83b9d932692bb903fba01/psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ]
+}

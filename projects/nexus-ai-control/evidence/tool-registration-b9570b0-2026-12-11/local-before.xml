@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="3.193" timestamp="2026-12-11T12:23:16.917586+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="tests.test_flagship_purchase_workflow" name="test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_status]" time="1.293"><failure message="assert ((1, 1) == (0, 0)&#10;  &#10;  At index 0 diff: 1 != 0&#10;  Use -v to get more diff)">ctx = {'app': &lt;fastapi.applications.FastAPI object at 0x000001AD5A534980&gt;, 'db': sessionmaker(class_='Session', bind=Engine(..._token='', operational_metrics_workspace='', operational_metrics_environment='', operational_metrics_owner_id=''), ...}
+reference = (&lt;nexus.business_reference.ReferenceBusinessStore object at 0x000001AD5AAD3B60&gt;, &lt;starlette.testclient.TestClient object at 0x000001AD5AD79BD0&gt;, (ReferenceCredential(tenant_id='demo-tenant', organization_id='northstar'),))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001AD5AAC6780&gt;
+change = 'tool_status'
+
+    @pytest.mark.parametrize('change',['expiry','payload','policy','grant','tool_status','tool_version','reviewer_inactive','reviewer_permission','reviewer_membership','reviewer_missing','self_review'])
+    def test_flagship_dispatch_revalidation_never_reaches_reference_effect(ctx,reference,monkeypatch,change):
+        store,gateway,_=reference;settings,connector,calls=binding(ctx,gateway,monkeypatch,mode='normal')
+        client=ctx['client'];owner=login(client,'owner@nexus.local')
+        action=client.post('/v1/console/actions',headers={**owner,'Idempotency-Key':'flagship-revalidation-0001'},json=request_body(ctx)).json()
+        with TestClient(ctx['app']) as reviewer:
+            headers=login(reviewer,'reviewer@nexus.local');approval=reviewer.get('/v1/approvals').json()[0]
+            assert decision(reviewer,headers,approval).status_code==200
+        with ctx['db'].begin() as db:
+            row=db.get(Action,action['id'])
+            if change=='expiry':db.scalar(select(Approval).where(Approval.action_id==row.id)).expires=now()-1
+            if change=='payload':row.envelope={**row.envelope,'arguments':{**row.envelope['arguments'],'amount':'1.00'}}
+            if change=='policy':db.scalar(select(Policy).where(Policy.org_id==row.org_id,Policy.active==1)).version+=1
+            if change=='grant':db.delete(db.scalar(select(Grant).where(Grant.agent_id==row.agent_id,Grant.tool_id==row.tool_id,Grant.scope=='purchase:create')))
+            if change=='tool_status':db.get(Tool,row.tool_id).status='disabled'
+            if change=='tool_version':db.get(Tool,row.tool_id).version='2.0'
+            if change.startswith('reviewer_') or change=='self_review':
+                approved=db.scalar(select(Approval).where(Approval.action_id==row.id))
+                reviewer=db.get(User,approved.approver_id)
+                if change=='reviewer_inactive':reviewer.active=0
+                if change=='reviewer_permission':reviewer.role='auditor'
+                if change=='reviewer_membership':db.delete(db.get(EnvironmentAssignment,(reviewer.id,row.org_id,row.env)))
+                if change=='reviewer_missing':approved.approver_id='missing-synthetic-reviewer'
+                if change=='self_review':approved.approver_id=row.requester_id
+        assert run_once(ctx['db'],settings,connector)
+&gt;       assert counts(store)==(0,0) and calls==[]
+E       assert ((1, 1) == (0, 0)
+E         
+E         At index 0 diff: 1 != 0
+E         Use -v to get more diff)
+
+tests\test_flagship_purchase_workflow.py:166: AssertionError</failure></testcase><testcase classname="tests.test_flagship_purchase_workflow" name="test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_version]" time="1.597"><failure message="assert ((1, 1) == (0, 0)&#10;  &#10;  At index 0 diff: 1 != 0&#10;  Use -v to get more diff)">ctx = {'app': &lt;fastapi.applications.FastAPI object at 0x000001AD5A534440&gt;, 'db': sessionmaker(class_='Session', bind=Engine(..._token='', operational_metrics_workspace='', operational_metrics_environment='', operational_metrics_owner_id=''), ...}
+reference = (&lt;nexus.business_reference.ReferenceBusinessStore object at 0x000001AD5B562AD0&gt;, &lt;starlette.testclient.TestClient object at 0x000001AD5ADE5480&gt;, (ReferenceCredential(tenant_id='demo-tenant', organization_id='northstar'),))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001AD5ADE49D0&gt;
+change = 'tool_version'
+
+    @pytest.mark.parametrize('change',['expiry','payload','policy','grant','tool_status','tool_version','reviewer_inactive','reviewer_permission','reviewer_membership','reviewer_missing','self_review'])
+    def test_flagship_dispatch_revalidation_never_reaches_reference_effect(ctx,reference,monkeypatch,change):
+        store,gateway,_=reference;settings,connector,calls=binding(ctx,gateway,monkeypatch,mode='normal')
+        client=ctx['client'];owner=login(client,'owner@nexus.local')
+        action=client.post('/v1/console/actions',headers={**owner,'Idempotency-Key':'flagship-revalidation-0001'},json=request_body(ctx)).json()
+        with TestClient(ctx['app']) as reviewer:
+            headers=login(reviewer,'reviewer@nexus.local');approval=reviewer.get('/v1/approvals').json()[0]
+            assert decision(reviewer,headers,approval).status_code==200
+        with ctx['db'].begin() as db:
+            row=db.get(Action,action['id'])
+            if change=='expiry':db.scalar(select(Approval).where(Approval.action_id==row.id)).expires=now()-1
+            if change=='payload':row.envelope={**row.envelope,'arguments':{**row.envelope['arguments'],'amount':'1.00'}}
+            if change=='policy':db.scalar(select(Policy).where(Policy.org_id==row.org_id,Policy.active==1)).version+=1
+            if change=='grant':db.delete(db.scalar(select(Grant).where(Grant.agent_id==row.agent_id,Grant.tool_id==row.tool_id,Grant.scope=='purchase:create')))
+            if change=='tool_status':db.get(Tool,row.tool_id).status='disabled'
+            if change=='tool_version':db.get(Tool,row.tool_id).version='2.0'
+            if change.startswith('reviewer_') or change=='self_review':
+                approved=db.scalar(select(Approval).where(Approval.action_id==row.id))
+                reviewer=db.get(User,approved.approver_id)
+                if change=='reviewer_inactive':reviewer.active=0
+                if change=='reviewer_permission':reviewer.role='auditor'
+                if change=='reviewer_membership':db.delete(db.get(EnvironmentAssignment,(reviewer.id,row.org_id,row.env)))
+                if change=='reviewer_missing':approved.approver_id='missing-synthetic-reviewer'
+                if change=='self_review':approved.approver_id=row.requester_id
+        assert run_once(ctx['db'],settings,connector)
+&gt;       assert counts(store)==(0,0) and calls==[]
+E       assert ((1, 1) == (0, 0)
+E         
+E         At index 0 diff: 1 != 0
+E         Use -v to get more diff)
+
+tests\test_flagship_purchase_workflow.py:166: AssertionError</failure></testcase></testsuite></testsuites>

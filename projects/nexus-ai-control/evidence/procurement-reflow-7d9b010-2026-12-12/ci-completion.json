@@ -1,0 +1,2019 @@
+{
+  "date": "2026-12-12",
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "actual_checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+  "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122",
+  "tree_equal_to_application": true,
+  "run": {
+    "id": 48946709803,
+    "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+    "created_at": "2026-12-12T07:23:55Z",
+    "updated_at": "2026-12-12T07:50:20Z",
+    "run_started_at": "2026-12-12T07:23:55Z",
+    "run_number": 410
+  },
+  "jobs": [
+    {
+      "id": 150544141930,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFOag",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544141930",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544141930",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:25:00Z",
+      "name": "windows-local",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:24:00Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:24:00Z",
+          "completed_at": "2026-12-12T07:24:09Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:09Z",
+          "completed_at": "2026-12-12T07:24:15Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:15Z",
+          "completed_at": "2026-12-12T07:24:15Z"
+        },
+        {
+          "name": "Create a Windows virtual environment for direct-worker identity coverage",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:15Z",
+          "completed_at": "2026-12-12T07:24:23Z"
+        },
+        {
+          "name": "Run ./.venv-windows-tests/Scripts/python.exe -m pip install -r backend/requirements-dev.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T07:24:23Z",
+          "completed_at": "2026-12-12T07:24:39Z"
+        },
+        {
+          "name": "Run ../.venv-windows-tests/Scripts/python.exe -m pytest tests/test_local_worker_identity.py tests/test_windows_process_scope.py tests/test_windows_local_shutdown.py tests/test_local_runtime.py --junitxml=windows-local-results.xml",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-12T07:24:39Z",
+          "completed_at": "2026-12-12T07:24:56Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:24:56Z",
+          "completed_at": "2026-12-12T07:24:57Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T07:24:57Z",
+          "completed_at": "2026-12-12T07:24:57Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T07:24:57Z",
+          "completed_at": "2026-12-12T07:24:59Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T07:24:59Z",
+          "completed_at": "2026-12-12T07:24:59Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544141930",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": 1000019484,
+      "runner_name": "GitHub Actions 1000019484",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142076,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFO_A",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142076",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142076",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:26:04Z",
+      "name": "pilot-image",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:23:59Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:23:59Z",
+          "completed_at": "2026-12-12T07:24:03Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:03Z",
+          "completed_at": "2026-12-12T07:24:03Z"
+        },
+        {
+          "name": "Run anchore/sbom-action/download-syft@dfcb83b97731532d72be422cbc51ee64adb6fd56",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:03Z",
+          "completed_at": "2026-12-12T07:24:04Z"
+        },
+        {
+          "name": "Run anchore/scan-action/download-grype@11983a512817154c80a9db660c1a184be7513ed6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:04Z",
+          "completed_at": "2026-12-12T07:24:05Z"
+        },
+        {
+          "name": "Run bash scripts/smoke_pilot_image.sh",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T07:24:05Z",
+          "completed_at": "2026-12-12T07:26:01Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-12T07:26:01Z",
+          "completed_at": "2026-12-12T07:26:02Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-12T07:26:02Z",
+          "completed_at": "2026-12-12T07:26:02Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T07:26:02Z",
+          "completed_at": "2026-12-12T07:26:02Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142076",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019483,
+      "runner_name": "GitHub Actions 1000019483",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142158,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPTg",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142158",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142158",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:24:05Z",
+      "name": "pilot-compose",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:23:58Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:24:02Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:02Z",
+          "completed_at": "2026-12-12T07:24:02Z"
+        },
+        {
+          "name": "Validate pilot Compose configuration and service boundaries",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:02Z",
+          "completed_at": "2026-12-12T07:24:03Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:24:03Z",
+          "completed_at": "2026-12-12T07:24:04Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-12T07:24:04Z",
+          "completed_at": "2026-12-12T07:24:04Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142158",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019485,
+      "runner_name": "GitHub Actions 1000019485",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142176,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPYA",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142176",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142176",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:24:25Z",
+      "name": "frontend (24)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:24:00Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:24:00Z",
+          "completed_at": "2026-12-12T07:24:05Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:05Z",
+          "completed_at": "2026-12-12T07:24:05Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:05Z",
+          "completed_at": "2026-12-12T07:24:11Z"
+        },
+        {
+          "name": "Run npm ci && npm test && npm run build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:11Z",
+          "completed_at": "2026-12-12T07:24:24Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-12T07:24:24Z",
+          "completed_at": "2026-12-12T07:24:24Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-12T07:24:24Z",
+          "completed_at": "2026-12-12T07:24:24Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-12T07:24:24Z",
+          "completed_at": "2026-12-12T07:24:24Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142176",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019486,
+      "runner_name": "GitHub Actions 1000019486",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142199,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPdw",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142199",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142199",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:27:16Z",
+      "name": "candidate-image",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:23:59Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:23:59Z",
+          "completed_at": "2026-12-12T07:24:03Z"
+        },
+        {
+          "name": "Record candidate verification source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:03Z",
+          "completed_at": "2026-12-12T07:24:03Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:03Z",
+          "completed_at": "2026-12-12T07:24:04Z"
+        },
+        {
+          "name": "Run anchore/sbom-action/download-syft@dfcb83b97731532d72be422cbc51ee64adb6fd56",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:04Z",
+          "completed_at": "2026-12-12T07:24:06Z"
+        },
+        {
+          "name": "Run anchore/scan-action/download-grype@11983a512817154c80a9db660c1a184be7513ed6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T07:24:06Z",
+          "completed_at": "2026-12-12T07:24:08Z"
+        },
+        {
+          "name": "Build and exercise the experimental minimal candidate",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-12T07:24:08Z",
+          "completed_at": "2026-12-12T07:27:12Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:27:12Z",
+          "completed_at": "2026-12-12T07:27:13Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T07:27:13Z",
+          "completed_at": "2026-12-12T07:27:13Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T07:27:13Z",
+          "completed_at": "2026-12-12T07:27:13Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T07:27:13Z",
+          "completed_at": "2026-12-12T07:27:14Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142199",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019488,
+      "runner_name": "GitHub Actions 1000019488",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142204,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPfA",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142204",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142204",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:31:38Z",
+      "name": "browser",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:23:59Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:23:59Z",
+          "completed_at": "2026-12-12T07:24:02Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:02Z",
+          "completed_at": "2026-12-12T07:24:02Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:02Z",
+          "completed_at": "2026-12-12T07:24:02Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:02Z",
+          "completed_at": "2026-12-12T07:24:03Z"
+        },
+        {
+          "name": "Run npm ci && npm run build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T07:24:03Z",
+          "completed_at": "2026-12-12T07:24:17Z"
+        },
+        {
+          "name": "Run python -m pip install -r backend/requirements-browser.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-12T07:24:17Z",
+          "completed_at": "2026-12-12T07:24:29Z"
+        },
+        {
+          "name": "Run python -m playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:24:29Z",
+          "completed_at": "2026-12-12T07:24:49Z"
+        },
+        {
+          "name": "Run python -m pytest browser_tests --junitxml=browser-results.xml",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-12T07:24:49Z",
+          "completed_at": "2026-12-12T07:31:35Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-12T07:31:35Z",
+          "completed_at": "2026-12-12T07:31:35Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-12T07:31:35Z",
+          "completed_at": "2026-12-12T07:31:35Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-12T07:31:35Z",
+          "completed_at": "2026-12-12T07:31:36Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-12T07:31:36Z",
+          "completed_at": "2026-12-12T07:31:36Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-12T07:31:36Z",
+          "completed_at": "2026-12-12T07:31:36Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142204",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019487,
+      "runner_name": "GitHub Actions 1000019487",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142230,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPlg",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142230",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142230",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:24:24Z",
+      "name": "frontend (22)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:24:00Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:24:00Z",
+          "completed_at": "2026-12-12T07:24:05Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:05Z",
+          "completed_at": "2026-12-12T07:24:05Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:05Z",
+          "completed_at": "2026-12-12T07:24:10Z"
+        },
+        {
+          "name": "Run npm ci && npm test && npm run build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:10Z",
+          "completed_at": "2026-12-12T07:24:23Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-12T07:24:23Z",
+          "completed_at": "2026-12-12T07:24:23Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-12T07:24:23Z",
+          "completed_at": "2026-12-12T07:24:23Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-12T07:24:23Z",
+          "completed_at": "2026-12-12T07:24:23Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142230",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019489,
+      "runner_name": "GitHub Actions 1000019489",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142240,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPoA",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142240",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142240",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:24:05Z",
+      "name": "opa",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:23:58Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:24:02Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:02Z",
+          "completed_at": "2026-12-12T07:24:02Z"
+        },
+        {
+          "name": "Run docker run --rm -v \"$PWD/policies:/policies:ro\" openpolicyagent/opa:1.0.1-static test /policies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:02Z",
+          "completed_at": "2026-12-12T07:24:04Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:24:04Z",
+          "completed_at": "2026-12-12T07:24:04Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-12T07:24:04Z",
+          "completed_at": "2026-12-12T07:24:04Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142240",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019490,
+      "runner_name": "GitHub Actions 1000019490",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142252,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPrA",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142252",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142252",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:24:06Z",
+      "completed_at": "2026-12-12T07:37:55Z",
+      "name": "backend (3.12)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:24:07Z",
+          "completed_at": "2026-12-12T07:24:09Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:24:09Z",
+          "completed_at": "2026-12-12T07:24:16Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:16Z",
+          "completed_at": "2026-12-12T07:24:17Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:17Z",
+          "completed_at": "2026-12-12T07:24:17Z"
+        },
+        {
+          "name": "Run pip install -r backend/requirements-dev.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:17Z",
+          "completed_at": "2026-12-12T07:24:29Z"
+        },
+        {
+          "name": "Run python scripts/export_production_roadmap.py --check",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T07:24:29Z",
+          "completed_at": "2026-12-12T07:24:30Z"
+        },
+        {
+          "name": "Run python -m pytest --junitxml=test-results.xml",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-12T07:24:30Z",
+          "completed_at": "2026-12-12T07:37:50Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:37:50Z",
+          "completed_at": "2026-12-12T07:37:52Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T07:37:52Z",
+          "completed_at": "2026-12-12T07:37:52Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T07:37:52Z",
+          "completed_at": "2026-12-12T07:37:52Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T07:37:52Z",
+          "completed_at": "2026-12-12T07:37:52Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142252",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019492,
+      "runner_name": "GitHub Actions 1000019492",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142262,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPtg",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142262",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142262",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:23:57Z",
+      "completed_at": "2026-12-12T07:50:19Z",
+      "name": "postgresql",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:23:58Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:23:58Z",
+          "completed_at": "2026-12-12T07:24:11Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:11Z",
+          "completed_at": "2026-12-12T07:24:13Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:13Z",
+          "completed_at": "2026-12-12T07:24:13Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:13Z",
+          "completed_at": "2026-12-12T07:24:13Z"
+        },
+        {
+          "name": "Run pip install -r backend/requirements-dev.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T07:24:13Z",
+          "completed_at": "2026-12-12T07:24:24Z"
+        },
+        {
+          "name": "Run python -m pytest tests/test_ci_postgresql_recovery.py --junitxml=../docs/postgresql-recovery-ci-results.xml",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-12T07:24:24Z",
+          "completed_at": "2026-12-12T07:24:31Z"
+        },
+        {
+          "name": "Run python -m pytest --ignore=tests/test_ci_postgresql_recovery.py --junitxml=../docs/postgresql-ci-results.xml",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:24:31Z",
+          "completed_at": "2026-12-12T07:50:16Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-12T07:50:16Z",
+          "completed_at": "2026-12-12T07:50:17Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T07:50:17Z",
+          "completed_at": "2026-12-12T07:50:17Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T07:50:17Z",
+          "completed_at": "2026-12-12T07:50:17Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-12T07:50:17Z",
+          "completed_at": "2026-12-12T07:50:18Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-12T07:50:18Z",
+          "completed_at": "2026-12-12T07:50:18Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142262",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019491,
+      "runner_name": "GitHub Actions 1000019491",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    },
+    {
+      "id": 150544142263,
+      "run_id": 48946709803,
+      "workflow_name": "NEXUS checks",
+      "head_branch": "codex/nexus-procurement-candidate-20261210",
+      "run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVyuD-c8AAAAjDSFPtw",
+      "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+      "url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/jobs/150544142263",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48946709803/job/150544142263",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T07:23:55Z",
+      "started_at": "2026-12-12T07:24:06Z",
+      "completed_at": "2026-12-12T07:40:36Z",
+      "name": "backend (3.14)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T07:24:07Z",
+          "completed_at": "2026-12-12T07:24:07Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T07:24:07Z",
+          "completed_at": "2026-12-12T07:24:10Z"
+        },
+        {
+          "name": "Record tested source revision and tree",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T07:24:10Z",
+          "completed_at": "2026-12-12T07:24:10Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T07:24:10Z",
+          "completed_at": "2026-12-12T07:24:10Z"
+        },
+        {
+          "name": "Run pip install -r backend/requirements-dev.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T07:24:10Z",
+          "completed_at": "2026-12-12T07:24:22Z"
+        },
+        {
+          "name": "Run python scripts/export_production_roadmap.py --check",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T07:24:22Z",
+          "completed_at": "2026-12-12T07:24:23Z"
+        },
+        {
+          "name": "Run python -m pytest --junitxml=test-results.xml",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-12T07:24:23Z",
+          "completed_at": "2026-12-12T07:40:33Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T07:40:33Z",
+          "completed_at": "2026-12-12T07:40:34Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T07:40:34Z",
+          "completed_at": "2026-12-12T07:40:34Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T07:40:34Z",
+          "completed_at": "2026-12-12T07:40:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T07:40:34Z",
+          "completed_at": "2026-12-12T07:40:34Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/check-runs/150544142263",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000019493,
+      "runner_name": "GitHub Actions 1000019493",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "verified_source": {
+        "checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+        "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16605550773,
+      "name": "candidate-image-evidence",
+      "size_in_bytes": 1033537,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16605550773/zip",
+      "expired": false,
+      "created_at": "2026-12-12T07:27:13Z",
+      "expires_at": "2027-03-12T07:23:55Z",
+      "updated_at": "2026-12-12T07:27:13Z",
+      "digest": "sha256:b52d29f112b91ce7e26662c526e0c32b3efe2533b76b677810f773a21c219ab8",
+      "workflow_run": {
+        "id": 48946709803,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16605520487,
+      "name": "windows-local-tests",
+      "size_in_bytes": 1414,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16605520487/zip",
+      "expired": false,
+      "created_at": "2026-12-12T07:24:57Z",
+      "expires_at": "2027-03-12T07:23:55Z",
+      "updated_at": "2026-12-12T07:24:57Z",
+      "digest": "sha256:3c10f4258bdc65f4be532213eacfb86d1ceb9ae1c114e62188b309ae44a49e4b",
+      "workflow_run": {
+        "id": 48946709803,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16605352489,
+      "name": "backend-tests-3.12",
+      "size_in_bytes": 53967,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16605352489/zip",
+      "expired": false,
+      "created_at": "2026-12-12T07:37:52Z",
+      "expires_at": "2027-03-12T07:23:55Z",
+      "updated_at": "2026-12-12T07:37:52Z",
+      "digest": "sha256:2922ba18f8efb1b19e3db603183baa8bbc21a9c51f04c25fa1739d481ed15533",
+      "workflow_run": {
+        "id": 48946709803,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16604943174,
+      "name": "browser-tests",
+      "size_in_bytes": 4870,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16604943174/zip",
+      "expired": false,
+      "created_at": "2026-12-12T07:31:35Z",
+      "expires_at": "2027-03-12T07:23:55Z",
+      "updated_at": "2026-12-12T07:31:35Z",
+      "digest": "sha256:c7a8c0c5dd26c2f500a328b7a354f6eca38312d8250e730cf2f40c41854b8a54",
+      "workflow_run": {
+        "id": 48946709803,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16604899813,
+      "name": "backend-tests-3.14",
+      "size_in_bytes": 54635,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16604899813/zip",
+      "expired": false,
+      "created_at": "2026-12-12T07:40:34Z",
+      "expires_at": "2027-03-12T07:23:55Z",
+      "updated_at": "2026-12-12T07:40:34Z",
+      "digest": "sha256:0f641cbce28328ea95ee3067c38f2a7a2611704b106b90c76d24a08515b89cbf",
+      "workflow_run": {
+        "id": 48946709803,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "name": "postgresql-tests",
+      "id": 16604819647,
+      "digest": "sha256:eb6244c080f38cc4ba1f59c34bbb824b57dcba08fe7647f9a0768af30eb31c05",
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16604648409,
+      "name": "pilot-image-evidence",
+      "size_in_bytes": 1057088,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16604648409/zip",
+      "expired": false,
+      "created_at": "2026-12-12T07:26:02Z",
+      "expires_at": "2027-03-12T07:23:55Z",
+      "updated_at": "2026-12-12T07:26:02Z",
+      "digest": "sha256:9000bad1ccf7c0b334a8ad504ce873276c6361bcbb250c3d91a497b44d87cc8a",
+      "workflow_run": {
+        "id": 48946709803,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "7d9b010ccf1f366c03af475cf9291d08a00dfe60"
+      },
+      "archive_hash_verified": true
+    }
+  ],
+  "archive_hashes_recomputed": true,
+  "reports": {
+    "windows-local-tests/windows-local-results.xml": {
+      "counts": {
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "passed": 22
+      },
+      "skips": [
+        {
+          "class": "tests.test_local_runtime",
+          "name": "test_local_launcher_runs_api_worker_and_verified_action",
+          "message": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing",
+          "text": "D:\\a\\nexus-ai-control\\nexus-ai-control\\backend\\tests\\test_local_runtime.py:64: POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ],
+      "retained_receipt_cases": [],
+      "retained_tool_registration_cases": []
+    },
+    "backend-tests-3.12/test-results.xml": {
+      "counts": {
+        "tests": 2787,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 22,
+        "passed": 2765
+      },
+      "skips": [
+        {
+          "class": "tests.test_ci_postgresql_recovery",
+          "name": "test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "message": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ci_postgresql_recovery.py:249: Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "message": "Tesseract binary required for real OCR acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "message": "Real Windows CPython virtual environment required",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_workers_have_one_external_effect",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:19: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_registration_has_one_winner",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:27: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:43: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_policy_changes_have_one_winner",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:66: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_same_key_resolves_same_action",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:82: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_revocation_lock_prevents_later_dispatch",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:100: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_cross_tenant_foreign_key_rejected",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:112: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_schema_upgrade_preserves_data",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:119: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ],
+      "retained_receipt_cases": [
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-lookup]",
+        "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[invoke]",
+        "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[lookup]",
+        "test_committed_purchase_with_ambiguous_json_waits_for_unambiguous_receipt"
+      ],
+      "retained_tool_registration_cases": [
+        "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_status]",
+        "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_version]"
+      ]
+    },
+    "browser-tests/browser-results.xml": {
+      "counts": {
+        "tests": 76,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 76
+      },
+      "skips": [],
+      "retained_receipt_cases": [],
+      "retained_tool_registration_cases": [],
+      "retained_default_rejection_cases": [
+        "test_default_supervised_rejection[reject_workflow-320-light]",
+        "test_default_supervised_rejection[reject_workflow-320-dark]",
+        "test_default_supervised_rejection[reject_workflow-390-light]",
+        "test_default_supervised_rejection[reject_workflow-390-dark]",
+        "test_default_supervised_rejection[reject_workflow-1440-light]",
+        "test_default_supervised_rejection[reject_workflow-1440-dark]",
+        "test_default_supervised_rejection[reject_purchase-320-light]",
+        "test_default_supervised_rejection[reject_purchase-320-dark]",
+        "test_default_supervised_rejection[reject_purchase-390-light]",
+        "test_default_supervised_rejection[reject_purchase-390-dark]",
+        "test_default_supervised_rejection[reject_purchase-1440-light]",
+        "test_default_supervised_rejection[reject_purchase-1440-dark]"
+      ],
+      "retained_durable_cancellation_cases": [
+        "test_durable_purchase_cancellation[queued-390-light]",
+        "test_durable_purchase_cancellation[queued-390-dark]",
+        "test_durable_purchase_cancellation[queued-1440-light]",
+        "test_durable_purchase_cancellation[queued-1440-dark]",
+        "test_durable_purchase_cancellation[pending_approval-390-light]",
+        "test_durable_purchase_cancellation[pending_approval-390-dark]",
+        "test_durable_purchase_cancellation[pending_approval-1440-light]",
+        "test_durable_purchase_cancellation[pending_approval-1440-dark]",
+        "test_durable_purchase_cancellation[uncertain-390-light]",
+        "test_durable_purchase_cancellation[uncertain-390-dark]",
+        "test_durable_purchase_cancellation[uncertain-1440-light]",
+        "test_durable_purchase_cancellation[uncertain-1440-dark]"
+      ],
+      "new_condition_checkbox_cases": [
+        "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[320-light]",
+        "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[320-dark]",
+        "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[390-light]",
+        "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[390-dark]"
+      ]
+    },
+    "backend-tests-3.14/test-results.xml": {
+      "counts": {
+        "tests": 2787,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 22,
+        "passed": 2765
+      },
+      "skips": [
+        {
+          "class": "tests.test_ci_postgresql_recovery",
+          "name": "test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "message": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ci_postgresql_recovery.py:249: Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "message": "Tesseract binary required for real OCR acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "message": "Real Windows CPython virtual environment required",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_workers_have_one_external_effect",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:19: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_registration_has_one_winner",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:27: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:43: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_policy_changes_have_one_winner",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:66: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_same_key_resolves_same_action",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:82: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_revocation_lock_prevents_later_dispatch",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:100: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_cross_tenant_foreign_key_rejected",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:112: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_schema_upgrade_preserves_data",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:119: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ],
+      "retained_receipt_cases": [
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-lookup]",
+        "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[invoke]",
+        "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[lookup]",
+        "test_committed_purchase_with_ambiguous_json_waits_for_unambiguous_receipt"
+      ],
+      "retained_tool_registration_cases": [
+        "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_status]",
+        "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_version]"
+      ]
+    },
+    "postgresql-tests/postgresql-ci-results.xml": {
+      "counts": {
+        "tests": 2763,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 17,
+        "passed": 2746
+      },
+      "skips": [
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "message": "Tesseract binary required for real OCR acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_runtime",
+          "name": "test_local_launcher_runs_api_worker_and_verified_action",
+          "message": "Local launcher smoke uses the disposable SQLite fixture",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_runtime.py:67: Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "message": "Real Windows CPython virtual environment required",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+          "message": "SQLite table rebuild contract.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:136: SQLite table rebuild contract."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+          "message": "SQLite custom layout preflight.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:156: SQLite custom layout preflight."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+          "message": "SQLite explicit custom index verification.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:165: SQLite explicit custom index verification."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ],
+      "retained_receipt_cases": [
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-lookup]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-invoke]",
+        "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-lookup]",
+        "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[invoke]",
+        "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[lookup]",
+        "test_committed_purchase_with_ambiguous_json_waits_for_unambiguous_receipt"
+      ],
+      "retained_tool_registration_cases": [
+        "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_status]",
+        "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_version]"
+      ]
+    },
+    "postgresql-tests/postgresql-recovery-ci-results.xml": {
+      "counts": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 24
+      },
+      "skips": [],
+      "retained_receipt_cases": [],
+      "retained_tool_registration_cases": []
+    }
+  },
+  "files_sha256": {
+    "candidate-image-evidence/candidate-build-evidence.json": "9b3e59c4cc72835e4edf39b846bfaf8b0723e762a8d8576852b3f14f9e222c2c",
+    "candidate-image-evidence/governed-image-acceptance.json": "7d1731bb171d470d297ec39140181af2592fc85e2ead7e496d44c37876437909",
+    "candidate-image-evidence/runtime-native-recovery.json": "b866a6c24f6b8ea8149f6147e3b8cf42700c05df3af3f54bc82cba53187896c2",
+    "candidate-image-evidence/sbom.syft.json": "21f4e75dd675eef4b64000f72061be8d0330fb755b87a9aab33874d3160e71c4",
+    "candidate-image-evidence/scan-config.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "candidate-image-evidence/vulnerabilities.json": "afd9fd91b06108b3078e0cbd1e9121f0e0e92f3a86f705d163eabbc731fb0da4",
+    "windows-local-tests/windows-local-results.xml": "5f9984fb31856630054503e178d36e651f48bccb63bdc41c469cad03cf38b51a",
+    "backend-tests-3.12/test-results.xml": "80f554609bc3baebe77f8493f58d3ad3a3e080d12b8e07895a20c5e2067619fc",
+    "browser-tests/browser-results.xml": "f6d48f9a1ddae37f15e4815fcc3171abf3a4baadd59a75026f9604612ee12c6d",
+    "backend-tests-3.14/test-results.xml": "47bf17f8467542c3fe5281e18e66ea2815f53bcd79f5164887ac82a852836e98",
+    "postgresql-tests/postgresql-ci-results.xml": "c26d709834254d6365a263f49d72f73ec65f2cec7d0f4cfd868a1a702c93f565",
+    "postgresql-tests/postgresql-recovery-ci-results.xml": "b9c2d7f87575091fda53f9ceee111a5a280ad8bc0a955ba80e0be685d0a492f2",
+    "pilot-image-evidence/build-evidence.json": "512e8f374d74bcc46acb2cdaa6931c40c48cb95161eeed3449c734a801a9c998",
+    "pilot-image-evidence/governed-image-acceptance.json": "34fb0c522250c007ac6d0479ed9e1f5cfa27a0466a79f60b10d2d0eb72b56ab9",
+    "pilot-image-evidence/runtime-applicability.json": "6a14f153cd957b52a5e484e7ce7c4953c089d8ad0b09819ad884ae48ad229b41",
+    "pilot-image-evidence/sbom.spdx.json": "0c2138a3d523f4429015d8364cc135d3c371dbb0abc98b243f6355a28f6703e8",
+    "pilot-image-evidence/sbom.syft.json": "81507f384375a0e249fe1d3b8c28464095d99ad4bc58b1a1db89a3d38b2dad5a",
+    "pilot-image-evidence/vulnerabilities.json": "986d08c0b3dab5788d9115578460a7bca1c92547eedcc7f4ab43c7db842951f7"
+  },
+  "image_identities": {
+    "default": {
+      "build_receipt_image": "sha256:5eeddc63f2a15b694a0a40e1728de9e2075bb07dcf92859190b766ddb7840a67",
+      "inventory_identity": {
+        "imageID": "sha256:f10fda5b61d4f5a8a37352861dc08c348ceb20e685b440406b3c0af04a9eb9c2",
+        "manifestDigest": "sha256:9b1d5e0b15a208d79adc2e6b102c73f301aa1cfe5a6ea3be6a84344d78ed5959",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:5eeddc63f2a15b694a0a40e1728de9e2075bb07dcf92859190b766ddb7840a67"
+        ]
+      },
+      "source_revision": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-12T06:22:59Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-12T00:24:11Z_1797056579.tar.zst?checksum=sha256%3A2d4bbda8d937495a62940a73ccc7a7f960424fa2067ca081289f533424c5fddf",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-12T07:25:59.010889068Z",
+      "scan_sha256": "986d08c0b3dab5788d9115578460a7bca1c92547eedcc7f4ab43c7db842951f7",
+      "sbom_sha256": "81507f384375a0e249fe1d3b8c28464095d99ad4bc58b1a1db89a3d38b2dad5a",
+      "findings": {
+        "High": 58,
+        "Low": 12,
+        "Medium": 68,
+        "Negligible": 55
+      },
+      "governed_image_checks": 21
+    },
+    "experimental": {
+      "build_receipt_image": "sha256:2021ffd02f05d949ba24c706b5ed35a599d61a82658b42cbd50ee1f7354aa2c9",
+      "inventory_identity": {
+        "imageID": "sha256:41674bb02984d9c51c031dcdd8045d5a39454c9ddbeefc0c47ba6bb31edb198b",
+        "manifestDigest": "sha256:f002cf44317ffc5915d0887d3d5f66867fb3855296eb587809eff3a39e1da583",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:2021ffd02f05d949ba24c706b5ed35a599d61a82658b42cbd50ee1f7354aa2c9"
+        ]
+      },
+      "source_revision": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-12T00:24:11Z_1797056579.tar.zst?checksum=sha256%3A2d4bbda8d937495a62940a73ccc7a7f960424fa2067ca081289f533424c5fddf",
+        "built": "2026-12-12T06:22:59Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-12T07:27:10.716760992Z",
+      "scan_sha256": "afd9fd91b06108b3078e0cbd1e9121f0e0e92f3a86f705d163eabbc731fb0da4",
+      "sbom_sha256": "21f4e75dd675eef4b64000f72061be8d0330fb755b87a9aab33874d3160e71c4",
+      "findings": {
+        "Low": 6,
+        "Medium": 187
+      },
+      "governed_image_checks": 21
+    }
+  },
+  "schema": 12,
+  "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+  "requirements": [
+    "fastapi==0.141.1",
+    "uvicorn==0.52.1",
+    "pydantic==2.13.4",
+    "SQLAlchemy==2.0.57",
+    "httpx[socks]==0.28.1",
+    "PyJWT[crypto]==2.15.0",
+    "psycopg[binary]==3.3.9",
+    "pypdfium2==5.13.0",
+    "Pillow==13.0.0",
+    "numpy==2.3.5"
+  ],
+  "native_scope": {
+    "fresh_experimental_selected_files": 66,
+    "fresh_recovery_steps": 39,
+    "qualification": "Fresh selected file/RECORD checks and explicit identity/path/size/hash matches bind 66 files to prior wheel bytes, 50 to earlier expected-publisher verification and eight catalog payloads to four earlier signed archives. Prior verification dates/trust limits remain; no new online cryptographic verification. Exact compiler/header/native build provenance, independent review and deployed recovery acceptance remain pending."
+  },
+  "scope": "All 11 hosted jobs passed at the exact assessed tree. 76 browser cases include four new checkbox cases and four additional320px default rejection combinations (12 total rejection cases). Backend runtime, Dockerfile, requirements and source build definitions are unchanged from1d45433; three frontend files and two browser-test files changed. Fresh images/scans use the12December database; no older scan transferred. Exact skips retained and suites overlap. Both images HOLD.",
+  "backend_runtime_unchanged_from": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "default_exact_image_facts": {
+    "artifact": "pilot-image-evidence/runtime-applicability.json",
+    "sha256": "6a14f153cd957b52a5e484e7ce7c4953c089d8ad0b09819ad884ae48ad229b41",
+    "collected": true,
+    "qualification": "Bounded installed metadata, selected hashes/startup maps/SQLite features and imposed probe context, not reachability, effective native build provenance, VEX, deployment posture or accepted risk."
+  }
+}

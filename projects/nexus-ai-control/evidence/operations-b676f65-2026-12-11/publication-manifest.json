@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "assessed_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "audit_reports.py": "a2ecca4ea081c4fc6b64bd7952531f399f82e1df5e28b686abbbbaa2327af3ac",
+    "README.md": "985daa422c409e4563dec04c6ea36bc4082dd168164f516eb5035653b1421167",
+    "report-audit.json": "27fe10557b763cc5edbc84dd6b2eff5665aac6dfd2ca8dcbdf69bc981ab116c4",
+    "source-scope.json": "6e160b3dcd7bb89cd12afc168f5699c4b3903a60c95909c0ad0596e8d5c5f4ac"
+  },
+  "scope": "Excludes this manifest; pin immutable publication commit. Retained-report audit, not new runtime acceptance."
+}

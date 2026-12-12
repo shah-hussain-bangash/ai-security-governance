@@ -1,0 +1,52 @@
+{
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "image": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "proposals": [
+    {
+      "cve": "CVE-2025-5278",
+      "proposal": "source_mapping_correction_review",
+      "status": "proposed_for_independent_security_review",
+      "accepted_by": null,
+      "accepted_at": null,
+      "scanner_suppression_applied": false,
+      "risk_acceptance": false,
+      "basis": "Compatibility record is not GNU source; actual selected GNU payload is vendor-fixed version and matches retained image hashes."
+    },
+    {
+      "cve": "CVE-2026-56391",
+      "proposal": "source_mapping_correction_review",
+      "status": "proposed_for_independent_security_review",
+      "accepted_by": null,
+      "accepted_at": null,
+      "scanner_suppression_applied": false,
+      "risk_acceptance": false,
+      "basis": "Compatibility record is not GNU source; actual selected GNU payload is vendor-fixed version and matches retained image hashes."
+    },
+    {
+      "cve": "CVE-2026-35371",
+      "proposal": "vendor_not_affected_source_review",
+      "status": "proposed_for_independent_security_review",
+      "accepted_by": null,
+      "accepted_at": null,
+      "scanner_suppression_applied": false,
+      "risk_acceptance": false,
+      "basis": "Vendor automated not-affected note plus selected pretty-print source uses effective UID correctly; independent source/binary applicability verification remains."
+    },
+    {
+      "cve": "CVE-2026-35370",
+      "proposal": "retain_open",
+      "status": "proposed_for_independent_security_review",
+      "accepted_by": null,
+      "accepted_at": null,
+      "scanner_suppression_applied": false,
+      "risk_acceptance": false,
+      "basis": "Vendor needed status and pre-fix group-list source pattern remain; no verified supported update or disposition."
+    }
+  ],
+  "findings_closed": 0,
+  "retained_scan_counts": {
+    "Medium": 180,
+    "Low": 6
+  },
+  "scope": "Unsigned review proposals only, not accepted VEX, scanner policy, severity reclassification, organizational waiver or deployment approval. No upstream report was submitted by this work."
+}

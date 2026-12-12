@@ -1,0 +1,84 @@
+{
+  "fingerprint": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "trust_anchor": "Official Ubuntu Security/FAQ fingerprint fetched via HTTPS; no operator keyring used. This is an explicit vendor trust anchor, not independent organizational approval.",
+  "key_sha256": "85309b698b7bdac6f21de64aa1eaa998470bbd9c8c853ea274d0c27a95013210",
+  "keyring_sha256": "aff7b0bd431039349cfd2b8e97e722f360f61dd02f1c2087f911d80c5bd57614",
+  "gpg_version": [
+    "gpg (GnuPG) 2.4.9",
+    "libgcrypt 1.12.4-unknown"
+  ],
+  "gpgv_version": [
+    "gpgv (GnuPG) 2.4.9",
+    "libgcrypt 1.12.4-unknown"
+  ],
+  "gpg_executable_sha256": "14953ed8b4549020e185c0f7ab600bb9d0384457ea74da9d574e8d31139aff4f",
+  "gpgv_executable_sha256": "e5b9f232083ac4c7427ad4923e21d26bae0c8b8554db3344ef388088f92919fe",
+  "releases": [
+    {
+      "suite": "resolute",
+      "inrelease_sha256": "45f95ce276cdba3e41870516a130e03c58b8b7a79e9546b0efe9e526d255740c",
+      "release_sha256": "f16e7e689f5c811a2646226c3e160dd7275d451dc87bc21b3483827a119672a3",
+      "gpgv_returncode": 0,
+      "status": [
+        "[GNUPG:] PLAINTEXT 74 0 ",
+        "[GNUPG:] NEWSIG",
+        "[GNUPG:] KEY_CONSIDERED F6ECB3762474EDA9D21B7022871920D1991BC93C 0",
+        "[GNUPG:] SIG_ID u7N3KdZlUUFKlEUkoinMi3cQWWU 2026-04-23 1776964050",
+        "[GNUPG:] GOODSIG 871920D1991BC93C Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>",
+        "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2026-04-23 1776964050 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C"
+      ],
+      "release_fields": {
+        "Origin": "Ubuntu",
+        "Label": "Ubuntu",
+        "Suite": "resolute",
+        "Codename": "resolute",
+        "Date": "Thu, 23 Apr 2026 17:07:15 UTC",
+        "Acquire-By-Hash": "yes"
+      }
+    },
+    {
+      "suite": "resolute-updates",
+      "inrelease_sha256": "9b00bae96bec59244c0252eb85f274ba9b94a1c8ff32e85ca89ad66f71f6fb7c",
+      "release_sha256": "799e25dd3b01b1419b8acb657127dc56ec16853aae6f0a9c66aac7ef3a946454",
+      "gpgv_returncode": 0,
+      "status": [
+        "[GNUPG:] PLAINTEXT 74 0 ",
+        "[GNUPG:] NEWSIG",
+        "[GNUPG:] KEY_CONSIDERED F6ECB3762474EDA9D21B7022871920D1991BC93C 0",
+        "[GNUPG:] SIG_ID Y7WWDFYB56JtaGZbqUKPKNhzVbo 2026-12-11 1796971459",
+        "[GNUPG:] GOODSIG 871920D1991BC93C Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>",
+        "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2026-12-11 1796971459 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C"
+      ],
+      "release_fields": {
+        "Origin": "Ubuntu",
+        "Label": "Ubuntu",
+        "Suite": "resolute-updates",
+        "Codename": "resolute",
+        "Date": "Fri, 11 Dec 2026  6:43:55 UTC",
+        "Acquire-By-Hash": "yes"
+      }
+    },
+    {
+      "suite": "resolute-security",
+      "inrelease_sha256": "974ff04c41a7f5d48615a4b5c9b6c4655cc508f994cf110e747be16f7a4dfd15",
+      "release_sha256": "ca2e989ec6c84228a305c39ba2cebaf87ea886916ae137fdc7d2f1d56bd24754",
+      "gpgv_returncode": 0,
+      "status": [
+        "[GNUPG:] PLAINTEXT 74 0 ",
+        "[GNUPG:] NEWSIG",
+        "[GNUPG:] KEY_CONSIDERED F6ECB3762474EDA9D21B7022871920D1991BC93C 0",
+        "[GNUPG:] SIG_ID 8QgjL9+p7EXAWajzwpmzeahob+Q 2026-12-11 1796957565",
+        "[GNUPG:] GOODSIG 871920D1991BC93C Ubuntu Archive Automatic Signing Key (2018) <ftpmaster@ubuntu.com>",
+        "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2026-12-11 1796957565 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C"
+      ],
+      "release_fields": {
+        "Origin": "Ubuntu",
+        "Label": "Ubuntu",
+        "Suite": "resolute-security",
+        "Codename": "resolute",
+        "Date": "Fri, 11 Dec 2026  2:52:27 UTC",
+        "Acquire-By-Hash": "yes"
+      }
+    }
+  ]
+}

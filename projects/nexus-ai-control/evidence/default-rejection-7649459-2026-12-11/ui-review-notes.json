@@ -1,0 +1,21 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "selected_images": [
+    {
+      "file": "reject_workflow-1440-light-final.png",
+      "sha256": "3e9c81bbcc97e1e87ebab91aba0dc4e7769c4b4235bc2a808132a718578b38f9",
+      "observation": "Desktop run visibly rejected,2/5 completed; lower rejected checkpoint is outside viewport."
+    },
+    {
+      "file": "reject_purchase-1440-dark-final.png",
+      "sha256": "166555ac434ced41fc1d4c4d17c1fe2ccfac3ca92b6c6ffc0a54f291a68d438c",
+      "observation": "Desktop run visibly failed,3/5 completed, but stale AMOUNT_REQUIRES_APPROVAL/inspect-before-retrying message is shown. This is the observed copy defect, not final corrected UI."
+    },
+    {
+      "file": "reject_purchase-390-light-business-review.png",
+      "sha256": "01ab6557485d71fba428bd7e8daab26736113488c6c42ca22f1701e8cd96a5fc",
+      "observation": "Narrow independent review shows fingerprint, note and Reject/Approve buttons; top request details are above scrolled viewport."
+    }
+  ],
+  "scope": "Three selected baseline views; explicitly records misleading rejection explanation before fix. Not full accessibility/production acceptance."
+}

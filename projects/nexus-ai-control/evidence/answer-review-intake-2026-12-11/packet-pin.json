@@ -1,0 +1,9 @@
+{
+  "packet_commit": "133598f22d282058e478d4f81e0a9be163bf5816",
+  "files_sha256": {
+    "reference-review-template.json": "9d478af1334fd392bfbcc0819c4335a7727dbeddfb5da92ab0f16c072da59994",
+    "answer-review-template.json": "b977638596395917823f950b1c906974c90387724cfdb0615ca47c571f32d821",
+    "actual/report.json": "c1bf8f43fbc9b38fd0d9fce2b033e142594db5518ac2b5b380b16ddb3f3a71a5",
+    "frozen-protocol/cases.json": "3f0edce828e05cd6fed798fb4292e89a42eb4cd2ce43d198e269caa72639521c"
+  }
+}

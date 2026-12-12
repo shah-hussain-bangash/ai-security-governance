@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-11",
+  "application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "before": {
+    "purchase_supplier_value.light.390": {
+      "controlWidth": 147,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 89,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.dark.390": {
+      "controlWidth": 147,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 89,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    }
+  },
+  "after": {
+    "purchase_supplier_value.light.320": {
+      "controlWidth": 238,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 180,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.dark.320": {
+      "controlWidth": 238,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 180,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.light.390": {
+      "controlWidth": 308,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 250,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.dark.390": {
+      "controlWidth": 308,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 250,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.light.650": {
+      "controlWidth": 526,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 468,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.dark.650": {
+      "controlWidth": 526,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 468,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.light.1440": {
+      "controlWidth": 245,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 187,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    },
+    "purchase_supplier_value.dark.1440": {
+      "controlWidth": 245,
+      "padding": 26,
+      "arrowAllowance": 32,
+      "availableTextWidth": 187,
+      "options": [
+        {
+          "text": "SUP-DEMO-104",
+          "textWidth": 112.8671875
+        },
+        {
+          "text": "SUP-DEMO-205",
+          "textWidth": 112.8671875
+        }
+      ]
+    }
+  },
+  "scope": "Actual computed font/canvas width and control geometry with CSS padding plus a conservative two-em native-arrow allowance. Not a platform-independent native-control rendering proof; selected screenshots were separately visually inspected. Two synthetic reference options only."
+}
