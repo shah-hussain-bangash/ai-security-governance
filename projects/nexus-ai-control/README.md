@@ -1,5 +1,9 @@
 # nexus-ai-control: Security and Governance
 
+**Keyboard rejection/cancellation:** [six current-source native type-ahead stop routes](evidence/keyboard-stop-7d9b010-2026-12-12/README.md) preserve supplier lookup and verify zero purchase attempts/effects. Initial 3-pass/1-failure preparation and two unexecuted cases are retained; recurring Home/Arrow selection finding remains OPEN. No product fix, new CI/image assessment or full accessibility acceptance. Both images HOLD.
+
+---
+
 **Outcome visibility diagnosis:** [two current-source scroll/capture reproductions and corrected settled views](evidence/outcome-view-7d9b010-2026-12-12/README.md). The rapid-key probe accepted transient geometry; settled keyboard framing shows succeeded/checkpoint 5 of 5 in both themes. Prior captures remain unchanged; no product defect/remediation, new CI/image assessment or full accessibility acceptance is claimed. Both images HOLD.
 
 ---

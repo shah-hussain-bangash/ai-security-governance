@@ -1,0 +1,19 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "date": "2026-12-12",
+  "reviewer": "Codex visual inspection, not qualified independent acceptance",
+  "selected_views_reviewed": 9,
+  "published_images": 12,
+  "final_views_both_themes": {
+    "reject_workflow": "Rejected state and explicit later checkpoints will not run/earlier completed steps retained copy visible; initial completed steps below. Run-list filter is clipped at upper edge.",
+    "reject_purchase": "Failed state with explicit business rejection/action not sent/new request needs new review copy visible. Later checkpoints below viewport.",
+    "cancel_pending": "Governed purchase and output are cancelled; cancellation warning says dispatched/uncertain effects must finish or be reconciled and cannot be undone. Run header above viewport; screenshot alone does not prove cancelled approval/zero stored effects."
+  },
+  "dark_decision_views": {
+    "workflow_reject": "Independent decision note, Keep current state and Confirm reject fit narrow dialog.",
+    "purchase_reject": "Decision note, exact-request approval boundary and wrapped Reject/Approve controls visible; supplier/amount upper details outside current scroll.",
+    "pending_cancel": "Waiting-action state, pre-dispatch/uncertain cancellation boundary, note and both Keep current state/Confirm cancel controls visible."
+  },
+  "unreviewed_images": "Three light-theme decision views are published/hash-bound but not manually inspected. Other16 captured images stay private and are not counted as visual review.",
+  "scope": "Nine selected views only. No full contrast/focus/human keyboard, actual zoom/device, screen-reader/reading-order/dynamic-announcement or independent acceptance."
+}
