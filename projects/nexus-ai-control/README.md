@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current assessed candidate 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Exact-image applicability facts, all eleven CI jobs, fresh images and six local default UI cases](evidence/image-applicability-1d45433-2026-12-12/README.md). Bounded default-image metadata/hashes corroborate the 58 High vendor comparison rows. Experimental GCC version drift yields three proposed scan/vendor discrepancies, not accepted closure. Both images HOLD. Earlier dated records below retain their original sources, dates and meaning of current; they are historical evidence, not proof for this revision.
+
 **Vendor refresh, 12 December 2026 (unchanged ce64528):** [17 fresh official pages bind the frozen 58 default High matches](evidence/vendor-refresh-ce64528-2026-12-12/README.md). Matching versions remain listed vulnerable; no target Trixie fixed row reported. Relevant rows/policy unchanged, 3 raw pages changed. No new build/scan or acceptance; both images HOLD.
 
 **Current assessed runtime ce645280d3252b027fe0e067264292825175ac88:** [Understandable procurement rejection, full default-UI completion, all eleven jobs and fresh image evidence](evidence/rejection-explanation-ce64528-2026-12-11/README.md). Both image paths HOLD. Earlier records below retain their own original sources/dates and meaning of current; they are not proof for this new revision. [Historical source 7649459 rejection baseline and observed copy defect](evidence/default-rejection-7649459-2026-12-11/README.md).
