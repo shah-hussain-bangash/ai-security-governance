@@ -1,5 +1,9 @@
 # nexus-ai-control: Security and Governance
 
+**Outcome visibility diagnosis:** [two current-source scroll/capture reproductions and corrected settled views](evidence/outcome-view-7d9b010-2026-12-12/README.md). The rapid-key probe accepted transient geometry; settled keyboard framing shows succeeded/checkpoint 5 of 5 in both themes. Prior captures remain unchanged; no product defect/remediation, new CI/image assessment or full accessibility acceptance is claimed. Both images HOLD.
+
+---
+
 **Additional keyboard route evidence:** [two current-source automated sign-in/navigation/approval completions](evidence/complete-keyboard-route-7d9b010-2026-12-12/README.md), with initial failed probe,16 captures and explicit visual/manual limits. Product source7d9b010 and existing CI/images remain unchanged; both images HOLD.
 
 ---
