@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source bounded AI replay — 12 December 2026:** [Six frozen English–Arabic actual local-model outputs](evidence/answer-trace-1d45433-2026-12-12/README.md) at unchanged assessed 1d4543386d4da6818c2dd55799a99fab01c95cd4 follow a pushed pre-dispatch freeze. Separate fixture35 and actual36 pipeline controls pass; original prompt/response/API/citation traces and unfilled independent-review worksheets are retained. Grounding/citation/refusal/language quality stays unaccepted; both images HOLD. No new runtime, CI/image/native assessment or production acceptance.
+
 **Additional local procurement recovery at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Three encrypted-copy purchase cases](evidence/procurement-encrypted-recovery-1d45433-2026-12-12/README.md) verify queued continuation, restored reviewer revocation and GET-only reconciliation of a committed unknown outcome, with actual receiver rows/audit. Component timings are local observations, not production RPO/RTO. No new runtime/CI/image assessment; both images HOLD.
 
 **Additional local accessibility evidence at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Four procurement cases now cover all three dialogs](evidence/procurement-keyboard-semantics-1d45433-2026-12-12/README.md), 576 Tab/Shift+Tab observations and 56 selected Chromium AX role/name matches. Actual screen-reader/full accessibility and manual native-field focus remain pending. No new runtime, CI/image assessment or adoption decision; both images HOLD.

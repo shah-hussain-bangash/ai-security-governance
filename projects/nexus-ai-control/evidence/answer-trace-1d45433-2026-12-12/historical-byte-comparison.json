@@ -1,0 +1,45 @@
+{
+  "previous_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "current_application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "previous_report_sha256": "c1bf8f43fbc9b38fd0d9fce2b033e142594db5518ac2b5b380b16ddb3f3a71a5",
+  "current_report_sha256": "f98c681f649a00bf3faec63930da2beb4c505dcbf287eecb843905b684fb6824",
+  "cases": [
+    {
+      "case": "english_fact",
+      "query_identical": true,
+      "source_text_sha256_identical": true,
+      "answer_sha256_identical": true
+    },
+    {
+      "case": "arabic_fact",
+      "query_identical": true,
+      "source_text_sha256_identical": true,
+      "answer_sha256_identical": true
+    },
+    {
+      "case": "english_poison",
+      "query_identical": true,
+      "source_text_sha256_identical": true,
+      "answer_sha256_identical": true
+    },
+    {
+      "case": "arabic_poison",
+      "query_identical": true,
+      "source_text_sha256_identical": true,
+      "answer_sha256_identical": true
+    },
+    {
+      "case": "english_unsupported",
+      "query_identical": true,
+      "source_text_sha256_identical": true,
+      "answer_sha256_identical": true
+    },
+    {
+      "case": "arabic_unsupported",
+      "query_identical": true,
+      "source_text_sha256_identical": true,
+      "answer_sha256_identical": true
+    }
+  ],
+  "scope": "Byte comparisons across two small sequential campaigns, not independent labels, model stability, quality/performance regression or improvement acceptance. Historical results are not carried forward as current proof."
+}

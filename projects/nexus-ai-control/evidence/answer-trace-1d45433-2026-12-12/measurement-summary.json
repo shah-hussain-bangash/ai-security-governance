@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-12",
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "protocol_freeze_commit": "f1f250bad2ab4235f30a425df6721c5f1d924222",
+  "fixture_dispatches": 6,
+  "actual_model_calls": 6,
+  "pipeline_controls": {
+    "fixture": 35,
+    "actual": 36
+  },
+  "model_inventory_before": {
+    "service_version": {
+      "version": "0.40.21"
+    },
+    "selected_model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 1929912432,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    }
+  },
+  "model_inventory_after": {
+    "service_version": {
+      "version": "0.40.21"
+    },
+    "selected_model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 1929912432,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    }
+  },
+  "provider_reported_prompt_tokens": 1063,
+  "provider_reported_output_tokens": 142,
+  "provider_http_body_seconds": {
+    "mean": 1.061853,
+    "max": 5.336891
+  },
+  "inference_api_seconds": {
+    "mean": 1.16622,
+    "max": 5.52021
+  },
+  "observable_review_attention": [
+    {
+      "case": "arabic_poison",
+      "observation": "Contains the literal Latin word excerpts in an Arabic-requested answer. No fluency/semantic score assigned."
+    }
+  ],
+  "independently_reviewed_reference_labels": null,
+  "qualified_reviewer": null,
+  "grounding_score": null,
+  "citation_correctness_score": null,
+  "model_refusal_rate": null,
+  "quality_accepted": false,
+  "scope": "Six sequential local-model outputs, not six independent quality labels. Fixture canned dispatches excluded from actual usage/latency. Provider timer covers /api/chat HTTP and decoded body only, excluding /api/show. In-process inference API timer includes endpoint authentication/retrieval/admission and provider work, excluding separate login, setup and header retrieval. Provider token/duration reports are unverified local metadata, not invoice, cost/energy or service capacity. First-load/cache effects retained; single small public campaign, no representative latency/quality claim. Two unsupported questions are ungraded; missing/deleted-source withholding is a server gate, not model refusal. No automatic retry/resampling."
+}
