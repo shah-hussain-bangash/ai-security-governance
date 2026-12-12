@@ -1,0 +1,18 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "application_capture_folder": "docs/evidence/procurement-keyboard-semantics-1d45433-2026-12-12",
+  "capture_receipt_sha256": "8819ea900c1ce1b299fbdec1fc80b3ce67f3708acfb683b6e7a31426b0295baa",
+  "selected_visual_reviews": [
+    {
+      "capture": "keyboard-390-light-business-review.png",
+      "observed": "Named Review requested action dialog, immutable fingerprint, independent-review explanation, Decision note and Reject/Approve action controls visible. Upper supplier/amount details lie above the current scrolled viewport; no all-details-in-one-viewport claim.",
+      "capture_sha256": "14d82bef2acb95c603663c609de08e9dfc085091dd8b6cd47ea2e4b57d56aa27"
+    },
+    {
+      "capture": "keyboard-1440-dark-workflow-review.png",
+      "observed": "Named workflow approval dialog, current waiting-review/version text, decision note with visible focus outline, keep-current-state and confirm-approve controls visible. No numerical contrast or spoken-output acceptance inferred.",
+      "capture_sha256": "b0bd75e75ab04f28f70e1cf8071a6913bb3fb43c2cdf170fd216b6cef119771c"
+    }
+  ],
+  "scope": "Two selected screenshots actually viewed; not manual review of all20 or actual screen-reader/full visual/accessibility acceptance."
+}
