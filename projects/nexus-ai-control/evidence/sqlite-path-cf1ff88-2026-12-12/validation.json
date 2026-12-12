@@ -1,0 +1,344 @@
+{
+  "application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "executed_documentation_checkout": "9396adf8deb5f008322eefa2080a814020d3dbc4",
+  "reports": {
+    "initial": {
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "unexecuted_combinations_not_skipped": 1,
+      "probe_sha256": "b28e7ba374819c66999339c4bc1501d6b1d457bf167c94ef380c88210db95186",
+      "raw_private_report_sha256": "b53b3178234b0ae6c5370d0d562b751d4a7e3a43a1bfbf85376ed574c8774ed6",
+      "sanitized_report_sha256": "4e8f971d7144eecb3e6322ce340aca405f550bab39be48d2d4ed3ac1ed1445b2",
+      "runner_elapsed_seconds": 4.839,
+      "junit_suite_seconds": 3.212,
+      "observations": [
+        {
+          "buckets": {
+            "application": {
+              "actions": {
+                "FUNCTION": 14,
+                "INSERT": 273,
+                "OTHER": 292,
+                "PRAGMA": 169,
+                "READ": 1252,
+                "TRANSACTION": 48,
+                "UPDATE": 205
+              },
+              "connections": 11,
+              "features": {},
+              "functions": {
+                "count": 10,
+                "like": 1,
+                "max": 3
+              },
+              "tables": {
+                "actions": 467,
+                "agents": 57,
+                "approvals": 83,
+                "asset_revisions": 7,
+                "audit_events": 19,
+                "audit_exports": 4,
+                "document_chunks": 24,
+                "document_updates": 9,
+                "durable_runs": 13,
+                "durable_steps": 7,
+                "environment_assignments": 30,
+                "evaluation_runs": 4,
+                "grants": 35,
+                "incidents": 4,
+                "inference_budgets": 6,
+                "inference_calls": 7,
+                "ingestion_jobs": 9,
+                "knowledge_documents": 91,
+                "neural_indexes": 9,
+                "neural_vectors": 7,
+                "oidc_transactions": 2,
+                "operations": 21,
+                "organizations": 10,
+                "policies": 34,
+                "readiness_evidence": 7,
+                "results": 1,
+                "retrieval_checks": 8,
+                "schema_versions": 17,
+                "session_runtime_contexts": 32,
+                "sessions": 27,
+                "sqlite_master": 472,
+                "sqlite_temp_master": 5,
+                "synthetic_purchases": 8,
+                "tools": 53,
+                "users": 106,
+                "workbench_runs": 4,
+                "workspace_assets": 5,
+                "workspace_environments": 26
+              }
+            },
+            "positive_control": {
+              "actions": {
+                "CREATE_VTABLE": 1,
+                "INSERT": 12,
+                "OTHER": 8,
+                "READ": 11,
+                "UPDATE": 30
+              },
+              "connections": 1,
+              "features": {
+                "fts_virtual_table_creation": 1
+              },
+              "functions": {},
+              "tables": {
+                "observation_only_config": 4,
+                "observation_only_data": 1,
+                "observation_only_idx": 2,
+                "sqlite_master": 46
+              }
+            }
+          },
+          "python": "3.14.8",
+          "scope": "Host Python DB-API authorizer callbacks installed before disposable fixture creation and returning SQLITE_OK for every operation. Counts describe SQL preparation authorization events, not executions or C-function coverage; statement caching applies. Table/function identifiers only: no SQL text, parameters, document content, paths or credentials retained. Fixture initialization/test body/teardown included. Not the assessed image, exploitability, native changeset-C-API coverage or risk acceptance.",
+          "sqlite_version": "3.50.4"
+        }
+      ],
+      "business_properties": [
+        {
+          "name": "flagship.reference_effect_count",
+          "value": "1"
+        },
+        {
+          "name": "flagship.dispatch_attempts",
+          "value": "1"
+        },
+        {
+          "name": "flagship.reference_transport_methods",
+          "value": "POST,GET"
+        },
+        {
+          "name": "flagship.audit_events",
+          "value": "policy.require_approval,approval.required,approval.approved,execution.started,execution.outcome_unknown,execution.reconciled"
+        },
+        {
+          "name": "flagship.scope",
+          "value": "synthetic reference; component reopen; no external network"
+        }
+      ]
+    },
+    "verified": {
+      "counts": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "unexecuted_combinations_not_skipped": 0,
+      "probe_sha256": "cf2102cce9f6bd814437a845967d74d540d2a5478c93ca79e2264e1953f0b3da",
+      "raw_private_report_sha256": "8ea4923ec30d36b054576f4647fd52601ff7ebbd687df9b8640e3740bfebcd64",
+      "sanitized_report_sha256": "18280e6ec6a4af15cec057b5069af0c2fea8d3372b0d13612207e689c17425f6",
+      "runner_elapsed_seconds": 3.881,
+      "junit_suite_seconds": 2.478,
+      "observations": [
+        {
+          "buckets": {
+            "application": {
+              "actions": {
+                "FUNCTION": 14,
+                "INSERT": 273,
+                "OTHER": 292,
+                "PRAGMA": 169,
+                "READ": 1252,
+                "TRANSACTION": 48,
+                "UPDATE": 205
+              },
+              "connections": 11,
+              "features": {},
+              "functions": {
+                "count": 10,
+                "like": 1,
+                "max": 3
+              },
+              "tables": {
+                "actions": 467,
+                "agents": 57,
+                "approvals": 83,
+                "asset_revisions": 7,
+                "audit_events": 19,
+                "audit_exports": 4,
+                "document_chunks": 24,
+                "document_updates": 9,
+                "durable_runs": 13,
+                "durable_steps": 7,
+                "environment_assignments": 30,
+                "evaluation_runs": 4,
+                "grants": 35,
+                "incidents": 4,
+                "inference_budgets": 6,
+                "inference_calls": 7,
+                "ingestion_jobs": 9,
+                "knowledge_documents": 91,
+                "neural_indexes": 9,
+                "neural_vectors": 7,
+                "oidc_transactions": 2,
+                "operations": 21,
+                "organizations": 10,
+                "policies": 34,
+                "readiness_evidence": 7,
+                "results": 1,
+                "retrieval_checks": 8,
+                "schema_versions": 17,
+                "session_runtime_contexts": 32,
+                "sessions": 27,
+                "sqlite_master": 472,
+                "sqlite_temp_master": 5,
+                "synthetic_purchases": 8,
+                "tools": 53,
+                "users": 106,
+                "workbench_runs": 4,
+                "workspace_assets": 5,
+                "workspace_environments": 26
+              }
+            },
+            "positive_control": {
+              "actions": {
+                "CREATE_VTABLE": 1,
+                "INSERT": 12,
+                "OTHER": 8,
+                "READ": 11,
+                "UPDATE": 30
+              },
+              "connections": 1,
+              "features": {
+                "fts_virtual_table_creation": 1
+              },
+              "functions": {},
+              "tables": {
+                "observation_only_config": 4,
+                "observation_only_data": 1,
+                "observation_only_idx": 2,
+                "sqlite_master": 46
+              }
+            }
+          },
+          "python": "3.14.8",
+          "scope": "Host Python DB-API authorizer callbacks installed before disposable fixture creation and returning SQLITE_OK for every operation. Counts describe SQL preparation authorization events, not executions or C-function coverage; statement caching applies. Table/function identifiers only: no SQL text, parameters, document content, paths or credentials retained. Fixture initialization/test body/teardown included. Not the assessed image, exploitability, native changeset-C-API coverage or risk acceptance.",
+          "sqlite_version": "3.50.4"
+        },
+        {
+          "buckets": {
+            "application": {
+              "actions": {
+                "FUNCTION": 5,
+                "INSERT": 254,
+                "OTHER": 223,
+                "PRAGMA": 163,
+                "READ": 318,
+                "TRANSACTION": 6,
+                "UPDATE": 175
+              },
+              "connections": 9,
+              "features": {},
+              "functions": {
+                "like": 1,
+                "max": 4
+              },
+              "tables": {
+                "actions": 10,
+                "agents": 11,
+                "approvals": 5,
+                "asset_revisions": 7,
+                "audit_events": 6,
+                "audit_exports": 4,
+                "document_chunks": 7,
+                "document_updates": 9,
+                "durable_runs": 13,
+                "durable_steps": 7,
+                "environment_assignments": 14,
+                "evaluation_runs": 4,
+                "grants": 9,
+                "incidents": 4,
+                "inference_budgets": 6,
+                "inference_calls": 7,
+                "ingestion_jobs": 9,
+                "knowledge_documents": 11,
+                "neural_indexes": 9,
+                "neural_vectors": 7,
+                "oidc_transactions": 2,
+                "organizations": 4,
+                "policies": 8,
+                "readiness_evidence": 7,
+                "results": 1,
+                "retrieval_checks": 8,
+                "schema_versions": 19,
+                "session_runtime_contexts": 2,
+                "sessions": 3,
+                "sqlite_master": 454,
+                "sqlite_temp_master": 5,
+                "tools": 11,
+                "users": 39,
+                "workbench_runs": 4,
+                "workspace_assets": 5,
+                "workspace_environments": 16
+              }
+            },
+            "positive_control": {
+              "actions": {},
+              "connections": 0,
+              "features": {},
+              "functions": {},
+              "tables": {}
+            }
+          },
+          "python": "3.14.8",
+          "scope": "Host Python DB-API authorizer callbacks installed before disposable fixture creation and returning SQLITE_OK for every operation. Counts describe SQL preparation authorization events, not executions or C-function coverage; statement caching applies. Table/function identifiers only: no SQL text, parameters, document content, paths or credentials retained. Fixture initialization/test body/teardown included. Not the assessed image, exploitability, native changeset-C-API coverage or risk acceptance.",
+          "sqlite_version": "3.50.4"
+        }
+      ],
+      "business_properties": [
+        {
+          "name": "flagship.reference_effect_count",
+          "value": "1"
+        },
+        {
+          "name": "flagship.dispatch_attempts",
+          "value": "1"
+        },
+        {
+          "name": "flagship.reference_transport_methods",
+          "value": "POST,GET"
+        },
+        {
+          "name": "flagship.audit_events",
+          "value": "policy.require_approval,approval.required,approval.approved,execution.started,execution.outcome_unknown,execution.reconciled"
+        },
+        {
+          "name": "flagship.scope",
+          "value": "synthetic reference; component reopen; no external network"
+        },
+        {
+          "name": "sqlite_path.business_scope",
+          "value": "Existing API/MockTransport reference workflow; authorized lexical retrieval, independent approval, committed synthetic purchase/lost response and component reopen/GET reconciliation. Original stored-effect/audit assertions execute. Synchronous in-process worker, no browser/OS-worker/network/production or vulnerability trigger."
+        },
+        {
+          "name": "sqlite_path.operator_scope",
+          "value": "Owned synthetic SQLite snapshot and ordinary inspection only. Not a malformed file, active-state restore, encrypted-key custody, deployment recovery, RPO/RTO or assessed-image execution. SQLite integrity/backup C internals are outside authorizer coverage."
+        }
+      ]
+    }
+  },
+  "host_python": "3.14.8",
+  "host_sqlite": "3.50.4",
+  "assessed_image_sqlite": "3.46.1",
+  "initial_preflight_tests_launched": 0,
+  "runtime_image_checks_blocked": 1,
+  "final_passed": 2,
+  "final_failed_errors_skipped": 0,
+  "retained_initial_failed": 1,
+  "retained_unexecuted_not_skipped": 1,
+  "fixture_cleanup_passed": true,
+  "removed_owned_fixture_trees": 2,
+  "product_changes": 0,
+  "scope": "Two host diagnostic cases, not new unique procurement operations or assessed-image exploitability coverage. Callback counts are SQL preparation authorization events, not query executions/native C-function coverage or latency/SLO. Named-function flags cover their stated prefixes; actual function identifiers are retained for review. No malformed database/changeset, vulnerability trigger or production acceptance. Existing TestClient deprecation warning retained, no dependency upgrade."
+}

@@ -1,0 +1,2230 @@
+{
+  "application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "executed_documentation_checkout": "9396adf8deb5f008322eefa2080a814020d3dbc4",
+  "runtime_python_files_reviewed": 111,
+  "probe_dependency_python_files": {
+    "backend/tests/conftest.py": {
+      "git_blob": "a1f1c9a11e590b0440060fd93b816af2a9b10fca",
+      "sha256_lf": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510"
+    },
+    "backend/tests/test_business_reference.py": {
+      "git_blob": "f40c0add8f95c4d4693ec5aeaa7d22345f8cab4d",
+      "sha256_lf": "7430765329e665ff5097397de2eb0e67669d8ed5127bd6c65e576951a0c956d5"
+    },
+    "backend/tests/test_flagship_purchase_workflow.py": {
+      "git_blob": "3b08dc5721f242b9a4d6beee64848431865f1a28",
+      "sha256_lf": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146"
+    }
+  },
+  "runtime_source_files": {
+    "backend/nexus/__init__.py": {
+      "git_blob": "e935064827ad9fd3d67e84f3077811f67938f37b",
+      "sha256_lf": "cc0dc8b3deb7ca2712fed24a0b64a323c02baf5f878846b7202623d6e8fc409d"
+    },
+    "backend/nexus/action_history.py": {
+      "git_blob": "5c2dc46198f82aa10c8ba4f6e8c08d8100632dea",
+      "sha256_lf": "e683dfd84ffd4c48a58290ece24270fda9317fb9e83c01d0980f54f267472dcb"
+    },
+    "backend/nexus/agent_drill.py": {
+      "git_blob": "0f8d51dd8ed315e8724782d0326811643a6636d1",
+      "sha256_lf": "ab9b47f4e8b5a058460e3d3166074e0248edb4d03678dc3fb716f09dc0223531"
+    },
+    "backend/nexus/alert_delivery_worker.py": {
+      "git_blob": "0180d2e2b0bad52867325079c5ef08b0e1b54d0b",
+      "sha256_lf": "d8dc5d58aaf35f2ab53c2f296c6d581f1bbb60e214a1563a8823f42a2e0f528a"
+    },
+    "backend/nexus/alert_notifications.py": {
+      "git_blob": "b6053300dc83073d8651302c6a26b366737d5803",
+      "sha256_lf": "709a56fe9631f0d2b32fd53407df717f055ae3f07c27b263f5dc095c2f4482ac"
+    },
+    "backend/nexus/alert_routing.py": {
+      "git_blob": "5851ceb039f2b7c25b9397110f1add2ec9aca36e",
+      "sha256_lf": "a9c73b246458a723d93f05917f7c10b29d2881e7e6621becfef5bc415465d5d5"
+    },
+    "backend/nexus/alert_webhook.py": {
+      "git_blob": "0da04691c43ec26557ff92e3a9b56d3ff2301d89",
+      "sha256_lf": "b2befdacba5ffef834117dc94f5beba7584a14ab118b12e8159b18bb5c4c59e5"
+    },
+    "backend/nexus/answer_drill.py": {
+      "git_blob": "726eca232bbb3073f8d2c86ab2b7b40a03547c14",
+      "sha256_lf": "33f478217fbe3c7f04f4ae601130bb8246af77581fd9e68b17fcb2d58cdae0ea"
+    },
+    "backend/nexus/answer_reviews.py": {
+      "git_blob": "08eb97468c09a10b7817319ddef41b73de92a059",
+      "sha256_lf": "affba21d76b88a211eda9e7bd625459eafa8e0a56b404a5df31152a2ca0abc8a"
+    },
+    "backend/nexus/app.py": {
+      "git_blob": "1ee15f7ce7e4dcd7c86ff6b4805565102a8f2d44",
+      "sha256_lf": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32"
+    },
+    "backend/nexus/approval_history.py": {
+      "git_blob": "6ce6e1898d76a39826b41e1360aea4b79b28b3b5",
+      "sha256_lf": "428aa1b5139488cc152d38f107ff5d4395e688a38d0f6a1891af6e64500a918b"
+    },
+    "backend/nexus/audit_retention.py": {
+      "git_blob": "9aff0058b4e5ebddaf12022a099cdb5c334d5abb",
+      "sha256_lf": "94d0651748ad8c093c11d2d324f0fb729695e36e64cc3e5792cd8da5ab5816b1"
+    },
+    "backend/nexus/audit_signature.py": {
+      "git_blob": "ae48340bd932749e50762498e5059a5468c3b693",
+      "sha256_lf": "9070d1e48a66d734d2dc488c3b8bfa7d656efcc229cc8c04b39847b1874658db"
+    },
+    "backend/nexus/backup.py": {
+      "git_blob": "8251a5a6d34e6082436561665dd390e0d7f760d0",
+      "sha256_lf": "d205e13d18b2be8a2dad2c4922068bb8f11c64cc621f5304ef8a5d1663fc1b34"
+    },
+    "backend/nexus/backup_drill.py": {
+      "git_blob": "66d9d475f78bb23fdcabac7284a8ad27a6e8f9c3",
+      "sha256_lf": "1df3cf34536cbb6003281d43868d188caea8f4bbfada33c8e161678052aaff8a"
+    },
+    "backend/nexus/billing_reviews.py": {
+      "git_blob": "0728f59515aef4fad92f20f134e4c4d39bb342c2",
+      "sha256_lf": "caf722710690e46c172f6d724c51c9165ea66fb5eedaea1fa5df3fe78ef538ec"
+    },
+    "backend/nexus/business_connector.py": {
+      "git_blob": "e3ef8122a7e98570d6eee08addcbd90d9d5319bf",
+      "sha256_lf": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d"
+    },
+    "backend/nexus/business_reference.py": {
+      "git_blob": "8b89d67ab97eaa839fc39a3077dd1dfa437a7940",
+      "sha256_lf": "307963e9fc303268082aa5ecf68e7fdffe764631f2ee2b42d25c1f0a1180953f"
+    },
+    "backend/nexus/check_evidence.py": {
+      "git_blob": "0afd83578a2d1cee566ff091e66a56db300d3427",
+      "sha256_lf": "03fc6f29c847ca628165268f56f221cd1028aeabdd2f6d600c505daf52ff01e1"
+    },
+    "backend/nexus/cli.py": {
+      "git_blob": "900d8e42724b3525a9866a2e8a8bf00642e583c9",
+      "sha256_lf": "147ca10033f65e4ff27d1bc487c1bec43d644cfc547f72f9a1f9032036e8de5d"
+    },
+    "backend/nexus/collector_metrics.py": {
+      "git_blob": "889a295a169b62efa7302c3a721343f08441106b",
+      "sha256_lf": "09df61862ebac42a89830e8c0fcadcdf8290fa327bb36b2a911576928c44bf6e"
+    },
+    "backend/nexus/completion_contract.py": {
+      "git_blob": "770987f05f7fadefcf7b161aba9598e74b41aa58",
+      "sha256_lf": "3945fe382b66b23bc45399f9013bb2d78803bcf40451225eaa58c45c5da02ea4"
+    },
+    "backend/nexus/config.py": {
+      "git_blob": "8211e5abdf26662f8611b5e976984943a02cdf79",
+      "sha256_lf": "676ef58c481877d6e2bbb015044a37757a585af07fe215d510a11de2faa292b7"
+    },
+    "backend/nexus/connector_checks.py": {
+      "git_blob": "57af33f2c396133185fd2d696bc26e6c4a452775",
+      "sha256_lf": "bdcaa583f333ebc6a21d94b6b709f3d63b39ea4002a6ad209bb1c003049e33fd"
+    },
+    "backend/nexus/cost_groups.py": {
+      "git_blob": "5546e9d895183cf37a9190f56b51d298ee81f7fe",
+      "sha256_lf": "40e83af66483cd70d4e6e3208d1b73831514d7096a0dac05a27c91282b8021c8"
+    },
+    "backend/nexus/csv_extraction.py": {
+      "git_blob": "339f7303da85d80fbfb76286b7bf4421f8bc357e",
+      "sha256_lf": "d95e8df552b67de07f19522cfdee966e0663dfe02b2b00afa8a658bb8a65aeff"
+    },
+    "backend/nexus/db.py": {
+      "git_blob": "05ebdd067cd5c344b926293a04283e0a1d4a44b5",
+      "sha256_lf": "2e83213a927489f48af23ba4e0971574a5c3875e9c692ea290b24dbe895c1b77"
+    },
+    "backend/nexus/documents.py": {
+      "git_blob": "1ce652d9cca257153616c8314f23e0dce121030c",
+      "sha256_lf": "897088ed70b0a4b167f7cd8d2a3d02287ec287fa41fa1f9275db9fb501a72a79"
+    },
+    "backend/nexus/durable.py": {
+      "git_blob": "2038af5f6c82c48ccb1a263aaac6122903673b9c",
+      "sha256_lf": "05b5817e848584291aaee8d950ad82d845f1e96d837b86e2fb902b070cf471b8"
+    },
+    "backend/nexus/durable_conditions.py": {
+      "git_blob": "3f62fbc78ef76fa914038c0d56f64d49afa50151",
+      "sha256_lf": "a17aebd29cb61ab85afbb41d534a22dc48f3a17d7a5cb2e1bc06cec2937e7057"
+    },
+    "backend/nexus/durable_evidence.py": {
+      "git_blob": "3b9a46c06c6c9bb7e9ca68c2be762d7c9a65d7f0",
+      "sha256_lf": "41bd26ba0e7c2390a1510eb353f40fc959a465918de1964567fa720104c5a1d5"
+    },
+    "backend/nexus/encrypted_backup.py": {
+      "git_blob": "ddc11e2460bb61372cf0743700cf212ca85e9b2c",
+      "sha256_lf": "9d5f3d2e634938f7104d4eab72af651a2a4a771962a9faa3426ab1deb3c6a07c"
+    },
+    "backend/nexus/environment_asset_copy.py": {
+      "git_blob": "9f58ead1c7eb6b9df35cf1f211d3c1a07aab3551",
+      "sha256_lf": "e1ba8335d1f15f3f169b9131ceddb132c820a2a7b60ef6e62c130900e586c3a6"
+    },
+    "backend/nexus/environment_runtime.py": {
+      "git_blob": "ed2af91f1c4e6013d92bdf0db506c1e7be5c9ae4",
+      "sha256_lf": "594eca670683b0b35b402ac57385da0b59342a5363a763d1abf9ab50b97a470b"
+    },
+    "backend/nexus/environments.py": {
+      "git_blob": "02aca4693707be0fd9f4dc2575396b5478f019d3",
+      "sha256_lf": "d2e01f54084fee038a25f3f1a5bf55a726dd7592574a71a70f62e68e06f4e22d"
+    },
+    "backend/nexus/evidence_verifier.py": {
+      "git_blob": "6f9d7bd6b4a3a34f38d2b89f1e5baa22f13bf265",
+      "sha256_lf": "0293ccabd07b53098753e1272a4d79bcf968af7cb1a3626621cc8c8e02ed8cbb"
+    },
+    "backend/nexus/extract_worker.py": {
+      "git_blob": "9b6beeb485d3610d80444e5f4a82635bfcfc3d99",
+      "sha256_lf": "0577a73cdd47ea7e32217e8853fff2697cacea62cffb8b70cbe5f4dd6aa48dc6"
+    },
+    "backend/nexus/extraction_result.py": {
+      "git_blob": "7ae5a195479d23f176c319d13d87b8a584b5607c",
+      "sha256_lf": "8cff7549c68b5c9d957d9ae85fea191485b36fadaee56e3b1110e4c35f4bb5b6"
+    },
+    "backend/nexus/history_reference.py": {
+      "git_blob": "abd5c045907263ebeeb28eefeacbb60e4cd31bdd",
+      "sha256_lf": "e1e66f823671eb6116c72b65115ded0c93045ddd488607e77416fae786258ba5"
+    },
+    "backend/nexus/http_controls.py": {
+      "git_blob": "d96780991f393ad635bbbfbb7cb9dbaad3395af9",
+      "sha256_lf": "0f682f8842e6b4f4d31a30ca07c22700715a3b087e923befeb6fef280d7227cb"
+    },
+    "backend/nexus/hybrid.py": {
+      "git_blob": "07a7d07fb27a1a92fd4bedbc7c9d1232345e95c2",
+      "sha256_lf": "3217788b4492eb2e2e73af405c26a4b933745b0aba7cb97b468c392d923908c3"
+    },
+    "backend/nexus/hybrid_drill.py": {
+      "git_blob": "ff4dc5cedc381f78025f3cb3eaf65470ad206a66",
+      "sha256_lf": "9eeea9a5e875b928ef645fb3c9c7c2a5f3b72e837d42d0dadcd0c33e54230440"
+    },
+    "backend/nexus/hybrid_worker.py": {
+      "git_blob": "bee551aed23e9a0a3c525d666a865d6f7e3aabb0",
+      "sha256_lf": "d30ad5faca648836f771d83ba942f46fbdcce8b956d4876c9e81760c8904a7dc"
+    },
+    "backend/nexus/identity_bindings.py": {
+      "git_blob": "05e820ee34ca37c7c89fda5d88e67580e62875b1",
+      "sha256_lf": "19a45ecb95841f716d72f97ababbab1e88ba7c643431c108990b9cea3b9e4ee6"
+    },
+    "backend/nexus/index_collections.py": {
+      "git_blob": "707780dc8d31be7bfaa46f1733f9ec472bb87ad8",
+      "sha256_lf": "92bd2f337afe5edc14bd616f45f0597d5ce3d2338871ba36986198b83a460c3d"
+    },
+    "backend/nexus/indexed_review_comparison.py": {
+      "git_blob": "c8cd75cc478975cc4286e4a5ea81ff742776a3d7",
+      "sha256_lf": "39fb1c977cabd3bcef5a609f80158f6c5ea9f8c2336ba9000cd7c0e6d36a5116"
+    },
+    "backend/nexus/indexed_search_reviews.py": {
+      "git_blob": "7aa7bbcb31e856c5400c224d6172a66d2eb2c284",
+      "sha256_lf": "312462dcdddc0173ff2351c92343d2183b447e01914c3e7e57d0c8f3c691f954"
+    },
+    "backend/nexus/inference.py": {
+      "git_blob": "89723b6add1ff3db7d2b1d13b04d13c7d184f9bd",
+      "sha256_lf": "654e4d8ce7b9580159ec0f0b7a64becc33dd5a9a3c19d58b3e868d79a0f3af1e"
+    },
+    "backend/nexus/inference_accounting.py": {
+      "git_blob": "7960b213ccc94e1febeec79b70ee668378792808",
+      "sha256_lf": "b2c2481a11302020b0eecd7c92526ebaa391f806fc51ca9783f1e8d56db76c61"
+    },
+    "backend/nexus/inference_drill.py": {
+      "git_blob": "9d816555b4bd1252e220e037b7e7857bb840bfff",
+      "sha256_lf": "faf16bf7c58fb3e1d434c5eca00fcb8e2ee79e899d6b35580b5b923cea7661a1"
+    },
+    "backend/nexus/inference_evidence.py": {
+      "git_blob": "0dcebfa6b0bb231f065aedf77e033c74bbbdaf1d",
+      "sha256_lf": "4c2f2510d918abb42f0f79043be2ef51a46de8a7181a06c8333d0808c8f40b32"
+    },
+    "backend/nexus/inference_history.py": {
+      "git_blob": "27024e2ef3e35d599f513c58ca45b7f2934d95d2",
+      "sha256_lf": "6e4594bd400e8a1f7200b86c02d742c0033c0fc1fcde6cb700948e406e3931ca"
+    },
+    "backend/nexus/inference_retention.py": {
+      "git_blob": "689b5a51c90f0070dda4fa22106dd757eacd2282",
+      "sha256_lf": "9db66b820c9f1ec0f8acfc27ee2fe424abab029e0b3749436061047baf6e7dea"
+    },
+    "backend/nexus/ingestion.py": {
+      "git_blob": "d2f0f750d41f7e53be1d384c75d51ec23641e9a6",
+      "sha256_lf": "e24dd07277ec68fd37d6e0d54b512a0682cad5402cd9a0b49789bcbac511f8ee"
+    },
+    "backend/nexus/ingestion_drill.py": {
+      "git_blob": "b2ee62df9040320d8bfb82cbc70085b619259215",
+      "sha256_lf": "f2c30b39e86a7e2c561b862fe4b4ed74c5d786ec795718e53bd0c60244295b7f"
+    },
+    "backend/nexus/ingestion_worker.py": {
+      "git_blob": "25dfc6aa14b664cc886edde072dd9699bfcf9834",
+      "sha256_lf": "d528a08ba02c109088dfcfde2392be109e14dd6cf89944d30c7f3311e85c5984"
+    },
+    "backend/nexus/interfaces.py": {
+      "git_blob": "d8b632b505b9206d275e0b61acbc3a3f4cf9a3e9",
+      "sha256_lf": "d13e8ad363b1e5ff7bba403da6d77807c5ee445238b78c3b426d3de114a047ad"
+    },
+    "backend/nexus/local.py": {
+      "git_blob": "365e18fe0f9482d409b4b4a62c6e7a6eac0e1468",
+      "sha256_lf": "852cf017870c8623fe31ce700a9beeca6fc042e1d581e8e127319d6c31ac14f6"
+    },
+    "backend/nexus/local_embeddings.py": {
+      "git_blob": "3877b8826a4ed9ce6a606c618bd578cd6be895c5",
+      "sha256_lf": "95fb28b0052c42ca456b5eb7d9bde1e748d5edfef551bd2fae6059463931bee3"
+    },
+    "backend/nexus/local_reranking.py": {
+      "git_blob": "6a6a9c029ac814232c7a8f039e3da87704aab732",
+      "sha256_lf": "b62f0e48c730d4c610985504f0bc9ad8403dcff0cf316c2d7e3250f913ee91f8"
+    },
+    "backend/nexus/main.py": {
+      "git_blob": "ff42138ce2346ddac4a449165263469bfa0c6c3d",
+      "sha256_lf": "3333897c4f1624ebfaba88865376ad498855e037033bbc6baa08d5f71a2c9f49"
+    },
+    "backend/nexus/membership.py": {
+      "git_blob": "8c454ff746309ce8c109775ec721157ff75595af",
+      "sha256_lf": "ee4319849d0464e197cda46b34227ea7caf247d2eb21ae67e295ff7c4aed1ead"
+    },
+    "backend/nexus/mock_connector.py": {
+      "git_blob": "88c0c1b2c8ffe842014faff897bdc1ae84043ea3",
+      "sha256_lf": "4b37c00be39818445fe624e7fb885cac9e12adfb01acb849bd781fd855d5282d"
+    },
+    "backend/nexus/model_spending.py": {
+      "git_blob": "cc9a333a309a53d0ff3ab01a8cebebaa0a0ee197",
+      "sha256_lf": "d2b4ab220063ad92cb933d991d3fa6a18a28ab1f2b94d340c688572f375c1568"
+    },
+    "backend/nexus/model_uncertainty.py": {
+      "git_blob": "cc32b7fe2356ef5b29fae097201b4333c8df3032",
+      "sha256_lf": "03ceb81365a1780529af21e218ae1aff13681d916fd940d24f69f8eb6102981a"
+    },
+    "backend/nexus/neural_index_jobs.py": {
+      "git_blob": "11c9a7d223ddbf0c0521e7519fa24f829ead1bfd",
+      "sha256_lf": "6c10d551c58d944e80db29b4891c817f283f047493975cfc55f880b153559cae"
+    },
+    "backend/nexus/neural_index_runtime.py": {
+      "git_blob": "6db6b3bb1288d183a5a050f388e902a313d85ea8",
+      "sha256_lf": "b4f84a93cae8a93efd1b296aa86893ec55f5e407641bfa6c16ac006f01355bd3"
+    },
+    "backend/nexus/neural_index_store.py": {
+      "git_blob": "47c6d79fe55a4cf35a751c315fb7affb361d90a9",
+      "sha256_lf": "01212ed18b3ad4b575354136ae1c25a52abf21ce75bcb999cf30e0e2460ccdc7"
+    },
+    "backend/nexus/neural_search.py": {
+      "git_blob": "2a2d6b604d1e6ebfc50817479aa08084ca058dcd",
+      "sha256_lf": "29f7f3468aef607e8e8693a2f9c2252642cf55938602eaa16211efb1c7de1815"
+    },
+    "backend/nexus/neural_worker.py": {
+      "git_blob": "5ffc70636cfeccf98cd9f5dee47ed868be1b3608",
+      "sha256_lf": "ec517564ca790405ab30b12400b26e4e7ef96e78ecab27e6f14f674db5b1812a"
+    },
+    "backend/nexus/notification_reviews.py": {
+      "git_blob": "49b95fc90c167c23bf845b8f3a22ca1cdaae43b1",
+      "sha256_lf": "71a201ebb81cd26cae25ffd22cf9524235690737dc9931530dc367b6b8208888"
+    },
+    "backend/nexus/oidc.py": {
+      "git_blob": "78be4c97ab12e4efe43f71740fe552beff6eb991",
+      "sha256_lf": "8e79b5a8b5e411674505906391249b50b3573519bc6a6ebafb1d319dbfeaeeca"
+    },
+    "backend/nexus/ollama.py": {
+      "git_blob": "d2154d417b9b576775c9f7851012040fede7669e",
+      "sha256_lf": "1d89c21bf619b66fa9da29c436c7471e170b50d73704799574878e94526e3296"
+    },
+    "backend/nexus/operational_alerts.py": {
+      "git_blob": "3accd8dfa806c00b261633635fcc570ec853069d",
+      "sha256_lf": "edea25ea5a6157699cdff450e43c31187590614725442bb3a9f050abafd3a73e"
+    },
+    "backend/nexus/operational_metrics.py": {
+      "git_blob": "2e3f0e66ebef8b95ba71ac7833139c088698dfff",
+      "sha256_lf": "a7a862e399f5c2f4a4188af6f8543920262e22ca6b12bb08e97a675c2f5a3407"
+    },
+    "backend/nexus/operational_monitor.py": {
+      "git_blob": "ffec7dc4153fd56b62d3ed2aa0f4c7b26017daf5",
+      "sha256_lf": "72536afdd13d7e0ff21a939daa52b669d6c3cc601ffb9a7333f067409731e1f7"
+    },
+    "backend/nexus/operational_monitor_worker.py": {
+      "git_blob": "0e550d22c07738188a763a16d147f41419072295",
+      "sha256_lf": "fe02cdee78f8a82ddb616818859a35eed86c3d8ad3f6f753d7f7fdd02a490894"
+    },
+    "backend/nexus/operations.py": {
+      "git_blob": "41a462e16963d58b31b7ae6322da42584f892b9d",
+      "sha256_lf": "95e18621050bcdbb76098e76c547285c062c564e7b337265099a760e00254f35"
+    },
+    "backend/nexus/overview.py": {
+      "git_blob": "084a5491a9b2d593cd3a0a51a2c80ac8e5958322",
+      "sha256_lf": "0f0da000582956d73660f0f2cf7c15098e4506073772174d54b1798f81041181"
+    },
+    "backend/nexus/plan_proposals.py": {
+      "git_blob": "bd4a106f201925756988bdd4e55659c31af67a7e",
+      "sha256_lf": "4609a19ea1b8c9c5afc9c6d466e7a178eab86c966595ac62ab854425201e0fc6"
+    },
+    "backend/nexus/policy.py": {
+      "git_blob": "d17e389f2385a1c85789ac549170770842bf9137",
+      "sha256_lf": "c7bed743774ce20651b645d9fde039e899402aa1a8b90b2bcf83232d6148eb6a"
+    },
+    "backend/nexus/policy_promotion.py": {
+      "git_blob": "9f6287b2f5c195d10e155d77df4b10edeef57a88",
+      "sha256_lf": "67b84e019222f05c9c536c6a07a1b47ae5b4ae11c9cbb5529f1661f247e62013"
+    },
+    "backend/nexus/provider_failure.py": {
+      "git_blob": "2815fd2492a365619d985d08658858d212b6d85d",
+      "sha256_lf": "cfeaace2163f0ee5b6843c516e29c51d01abbc12110609d5274d1cc865084a19"
+    },
+    "backend/nexus/provider_json.py": {
+      "git_blob": "0ac22717384733dd14f3ec81acf3558b889c1b22",
+      "sha256_lf": "cd3b77564fb02dfe194207d25829ac65ee69029091ecc610690d2a4d8ae8aade"
+    },
+    "backend/nexus/ranking_result.py": {
+      "git_blob": "054adc0b0608d8d35c214887bea11375cfa01357",
+      "sha256_lf": "51cf7146831b9086bc30a78e3c38f816cefd16695610fc0f54cb62c51941f34e"
+    },
+    "backend/nexus/readiness.py": {
+      "git_blob": "c774bf4dbecd0cb4fbcde89c6ce9cdedeedcb952",
+      "sha256_lf": "07a6a079d2926ccb9cb758b77d7a876518b51c25dd870269d34d8d10ac012a21"
+    },
+    "backend/nexus/recovery_drill.py": {
+      "git_blob": "21d494e199eaee8868248d6f8e26268725926cc2",
+      "sha256_lf": "8ca1de0dca6e53f20ffeb7af70cd138dc08c001059a110006eb31aaf921fd412"
+    },
+    "backend/nexus/request_key_migration.py": {
+      "git_blob": "fd262e25485dc270096378101569665c05ed5423",
+      "sha256_lf": "73ab7ff95b0e8272fca899273e33607686ec8d0cf70432e27930a4313a4d7216"
+    },
+    "backend/nexus/rerank_runtime.py": {
+      "git_blob": "9b10a6ef5db121779675b38b749d6f4b5ab773ce",
+      "sha256_lf": "803143c6282ef5c7dfcdaf6c2abcd3f2bb741d0e5f38bdcaa80f98921a1e8306"
+    },
+    "backend/nexus/retrieval_admission.py": {
+      "git_blob": "262521bb9486f543ff9d7a53d502f55f1b6f3df8",
+      "sha256_lf": "4fcfcd8ffa112dd2fba1bf6f0728bd97a18d8f2ab81afd108d6a13837294c9eb"
+    },
+    "backend/nexus/retrieval_checks.py": {
+      "git_blob": "ef049fb03aa36a903638d5a9437496734da531b1",
+      "sha256_lf": "4f6aa0c7876d8e72f82717aa8f04d7561ad67371f3c9a66612e468186fe59129"
+    },
+    "backend/nexus/retrieval_comparison.py": {
+      "git_blob": "d3635f39ce9a417190633a7cf78036254dbc43d3",
+      "sha256_lf": "050873596f5355aaf71c6b137f821f2a95103bff85c9dba25a7c7653b0e6c8bb"
+    },
+    "backend/nexus/retrieval_drill.py": {
+      "git_blob": "47298ed0b5761b1ff8c8424fe2dad48ad1ff056a",
+      "sha256_lf": "59742ab70c2f741844f01192fbb2d78ac6d315f8fc6a9c464c4c8f9f8d057d39"
+    },
+    "backend/nexus/retrieval_metrics.py": {
+      "git_blob": "a42d7391a77be5ea1b4f375c4d19dc83a78d965c",
+      "sha256_lf": "d6d1092216c857fa15f10bbab1b9568c2213d79a8d7aee588a1f60898df21ef9"
+    },
+    "backend/nexus/runtime_context.py": {
+      "git_blob": "33a0ce57365f10bdd05954acf5d4db6ab60093cb",
+      "sha256_lf": "cd20f49f685e8dfc74774eabfe50126b536f192f0e012ae1d642ff7d31abe823"
+    },
+    "backend/nexus/runtime_operations.py": {
+      "git_blob": "c8fb81e6543afe539b9472993cbcf5abef2caff6",
+      "sha256_lf": "6efc3f5cd37a19987cf50c7e6fa5cfbd18338d939881715d9ff276fd8e9efc2b"
+    },
+    "backend/nexus/schemas.py": {
+      "git_blob": "a4794ecf218060a443398276444f71f07e2dc6c4",
+      "sha256_lf": "8b4767448f03077596267ed1f734e75bd9ccfd9b7eb36ab8aadbf8bf5e0e5d47"
+    },
+    "backend/nexus/search_text.py": {
+      "git_blob": "9226fb9fff9af1e7208aae338cdfd9ec155f2f90",
+      "sha256_lf": "c25410bced44379355e164d729f01f211fb064125f558932fae7f8770121f01d"
+    },
+    "backend/nexus/secret_inputs.py": {
+      "git_blob": "2bfd61350b1651074588bc0227c8ace6f46188a8",
+      "sha256_lf": "7d4d081b0ac2f08c0dcd079ef4c2c65cb816eb2ef1f9b2755ba4aa1aea7c056d"
+    },
+    "backend/nexus/security.py": {
+      "git_blob": "7cb9c33a0c8c206f0dfb5b458f0ea7fb0aea0ee2",
+      "sha256_lf": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360"
+    },
+    "backend/nexus/service.py": {
+      "git_blob": "1b45f145572f8c0d19534804c883b67e324b09f8",
+      "sha256_lf": "72c948fc84701445b720378409b1d95840c6bc163f750977263517a62bfe9bb8"
+    },
+    "backend/nexus/service_objectives.py": {
+      "git_blob": "202bceaeedb243c5668d50071c14e45031724734",
+      "sha256_lf": "70435e2821dcdc5c89244a63b49a8521ab23262efd60558d1c3d4ae1ee1431a1"
+    },
+    "backend/nexus/session_context.py": {
+      "git_blob": "c41c2d08ecc0b4dd1f4866ba2c4a8eaf144380dd",
+      "sha256_lf": "a5754da3309dd455c2156f08b9cd3de11ea3ea62dd77218f31fad9f2ca1fa21d"
+    },
+    "backend/nexus/signed_audit.py": {
+      "git_blob": "46b820cd9d78ea539bef37a33c837fa765243452",
+      "sha256_lf": "0b1b5572e62df9f985b257185c7586fba7bb46c7e19ae8502e3d676f70db4b23"
+    },
+    "backend/nexus/synthetic_drill.py": {
+      "git_blob": "ca63692e754edd4d7a3af0409dcd04d22f8a147a",
+      "sha256_lf": "3a830860e9f8b706b367a4c2c84bb55a620ee27f6e08065c815100275863051c"
+    },
+    "backend/nexus/synthetic_suite.py": {
+      "git_blob": "5522f59208b69452529bc7114ae91f971b7b7c66",
+      "sha256_lf": "bd33fd0d950d453a298b7f3d411e325c9b9a37eeabb18b80f31666ad07f5c8e0"
+    },
+    "backend/nexus/text_extraction.py": {
+      "git_blob": "3bfbc5a674ce3f14fbfce58ccbb6a353398ce9d4",
+      "sha256_lf": "5568e2f87ba52f5ad75897dbaa520905cda6781591b4045424b8d4d29ff384d0"
+    },
+    "backend/nexus/workbench.py": {
+      "git_blob": "c31f3d1dab1520468dc9f3d06645c9edb144d508",
+      "sha256_lf": "988b27e05da2eec843e280789de9447b4083ae99bc292715bea6889eb0e53fd6"
+    },
+    "backend/nexus/workbench_templates.py": {
+      "git_blob": "e028f8f1caf51ac58f1525b268a102f1af7499b6",
+      "sha256_lf": "0e13cec8ae4920798b28c57b431075f385bebafda61d9946cabf850637468112"
+    },
+    "backend/nexus/worker.py": {
+      "git_blob": "798b017d2dd99c370501a0dff432e8abb202f925",
+      "sha256_lf": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce"
+    },
+    "backend/nexus/xlsx_extraction.py": {
+      "git_blob": "a9f6e2c61d48ca6e4dfdd0720191cabb3d444370",
+      "sha256_lf": "f105439df44208adb6af031262df9b4071517aac53c98b7e23f48ebd25764823"
+    }
+  },
+  "static_feature_signature_hits": [],
+  "connection_sql_and_backup_call_sites": [
+    {
+      "path": "backend/nexus/action_history.py",
+      "line": 71,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/agent_drill.py",
+      "line": 68,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/alert_routing.py",
+      "line": 127,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/answer_reviews.py",
+      "line": 118,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/answer_reviews.py",
+      "line": 136,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/app.py",
+      "line": 328,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/app.py",
+      "line": 419,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/approval_history.py",
+      "line": 26,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/approval_history.py",
+      "line": 32,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/approval_history.py",
+      "line": 80,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/approval_history.py",
+      "line": 87,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/audit_retention.py",
+      "line": 52,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 59,
+      "callee": "src.backup",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 58,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 58,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 73,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 46,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "75d969201666ceebff397862f6a8b8d2eec57903f8ffbfbe0095a39cb3576f19"
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 86,
+      "callee": "engine.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 73,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "91b5933f93d447b2a3e48c5231d254d5d55e1fe6607988465b40ace84a7038b1"
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 133,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 60,
+      "callee": "dst.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "5703922d81e137ae18f060aebc15210f118dc0ab28d445b2375cf789987525ab"
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 134,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "5703922d81e137ae18f060aebc15210f118dc0ab28d445b2375cf789987525ab"
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "line": 136,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "91b5933f93d447b2a3e48c5231d254d5d55e1fe6607988465b40ace84a7038b1"
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 43,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "14e2b350e17345180f80dcf3d36652211576944a2e45562e53effcf857c202cc"
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 40,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 84,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "CREATE",
+      "literal_sha256": "a90a11ad2efdccf541fe6012a1cbb35da6d998d93ac67c2ce57e472a693b5e1e"
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 83,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 144,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "0fade0b1a1ced7a32af2af967c0a44925bc4d4dfe52d708d549fc57a223a80ac"
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 145,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "CREATE",
+      "literal_sha256": "8a1049548ee46f9e849403a482cd51ddf19392e1a5d914a8eeea0ec1c408b9b2"
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 146,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "CREATE",
+      "literal_sha256": "42442682ffb53a7d88d3ba6e33fc22c6839e27f35852ba8bc6ee2e7546dc99b8"
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 147,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "INSERT",
+      "literal_sha256": "8dfa5531a6998c1f8de1aea86f87bc9f4fd89cf18c95a3ab81ecf49d593bd4bb"
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 45,
+      "callee": "db.execute",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 143,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/backup_drill.py",
+      "line": 41,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "5703922d81e137ae18f060aebc15210f118dc0ab28d445b2375cf789987525ab"
+    },
+    {
+      "path": "backend/nexus/billing_reviews.py",
+      "line": 133,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 115,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 76,
+      "callee": "db.executescript",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "cc95e763b1ab59862d61a985af088bfa0fd5e206c8fea16adac4a3eed7b88b5a"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 93,
+      "callee": "db.execute",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 94,
+      "callee": "db.execute",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 117,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "daf8fd5a565a41345077c9736fe3faee7c42744a31fc509b694bacb9d0ff4b02"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 127,
+      "callee": "self.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 134,
+      "callee": "self.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 136,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "BEGIN",
+      "literal_sha256": "930a7770399087898ae6ac96ce5375048117486e06b21da4523d2c3c75113c32"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 151,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "INSERT",
+      "literal_sha256": "f3277eb1d5e5faa43eeb879455656ce342a992af025b73406a5ec99f9de81ba4"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 75,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "Attribute",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 154,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "INSERT",
+      "literal_sha256": "499d06fb46ab40c71e88d5d2ee95dd0f9bbb52159be80d29d0a2052cf82f3522"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 104,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "BinOp",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 128,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "14f755dcc78b294a59a82d109c1692f2ab376d342be514049edec8e22e519488"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 137,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "46baeeaf2651735ce01e396e13eb1066ad9a3c0b099c5b6a9f002b2d591a617f"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 145,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "06e27fe9f776d5e4726b039f752b1a58078d474cf5b9ff1697a301752d2e5394"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 105,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "cbba8d9fe34042f9edf86b7b999e750d2fee9c7c5dbb4ce72f528cc028f2f646"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "line": 106,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "80b42ff05db7c2ccd104f2c3e8b50803117eea987d16e403a2c6873e31200ac3"
+    },
+    {
+      "path": "backend/nexus/connector_checks.py",
+      "line": 73,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/connector_checks.py",
+      "line": 94,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/cost_groups.py",
+      "line": 73,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/cost_groups.py",
+      "line": 116,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 449,
+      "callee": "conn.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "daf8fd5a565a41345077c9736fe3faee7c42744a31fc509b694bacb9d0ff4b02"
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 449,
+      "callee": "conn.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "a570e0449132cc268c215c6b2b2b62bbf4ba45f62515438172c8173c6d911796"
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 459,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 466,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 469,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 473,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 479,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 484,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 489,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 494,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 498,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 516,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 519,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 526,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 529,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 533,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 537,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 514,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 518,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 528,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 506,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 515,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/db.py",
+      "line": 512,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 164,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 229,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 235,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 241,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 245,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 264,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 274,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "line": 205,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable.py",
+      "line": 129,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable.py",
+      "line": 160,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable.py",
+      "line": 169,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable.py",
+      "line": 263,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable.py",
+      "line": 171,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable.py",
+      "line": 219,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable.py",
+      "line": 240,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/durable_evidence.py",
+      "line": 146,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environment_asset_copy.py",
+      "line": 168,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environment_asset_copy.py",
+      "line": 172,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environment_asset_copy.py",
+      "line": 88,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environment_asset_copy.py",
+      "line": 112,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environment_runtime.py",
+      "line": 80,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environments.py",
+      "line": 109,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environments.py",
+      "line": 118,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environments.py",
+      "line": 131,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environments.py",
+      "line": 174,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environments.py",
+      "line": 191,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/environments.py",
+      "line": 159,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/hybrid.py",
+      "line": 123,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/identity_bindings.py",
+      "line": 50,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/identity_bindings.py",
+      "line": 72,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/identity_bindings.py",
+      "line": 89,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/identity_bindings.py",
+      "line": 87,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/indexed_search_reviews.py",
+      "line": 127,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/inference.py",
+      "line": 132,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/inference_accounting.py",
+      "line": 28,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/inference_accounting.py",
+      "line": 43,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/inference_accounting.py",
+      "line": 50,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/inference_accounting.py",
+      "line": 19,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/inference_accounting.py",
+      "line": 29,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/ingestion.py",
+      "line": 190,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/ingestion.py",
+      "line": 104,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/ingestion.py",
+      "line": 131,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/ingestion.py",
+      "line": 146,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/membership.py",
+      "line": 70,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/membership.py",
+      "line": 110,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/membership.py",
+      "line": 119,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/membership.py",
+      "line": 130,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/membership.py",
+      "line": 93,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/membership.py",
+      "line": 83,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/membership.py",
+      "line": 94,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 21,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "Attribute",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 18,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "CREATE",
+      "literal_sha256": "d4c4ca9671c822a2d2a5f1f5047a726dfc4f1dbbb785bb0db1b961d1af1bef86"
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 19,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "CREATE",
+      "literal_sha256": "904d43a0c1b0d3eddc7749f49c1406bf8e93b6937564a03172caa5d98e4b52ad"
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 33,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "INSERT",
+      "literal_sha256": "9ba41891b7a1ca19c932caec33f8568a92c9e11ad87fbb276cd6876f059104f8"
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 34,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "INSERT",
+      "literal_sha256": "c0af82ed25ef0badc1ee1bcacde39abf31602b3a4e96262b8c95cb4cec77bdb6"
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 17,
+      "callee": "self.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 25,
+      "callee": "self.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 39,
+      "callee": "self.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 44,
+      "callee": "self.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 26,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "be7063082d67c341a53bb5f70c6815fcfb74e0e7f4aad033f0c83d28882ca796"
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 40,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "be7063082d67c341a53bb5f70c6815fcfb74e0e7f4aad033f0c83d28882ca796"
+    },
+    {
+      "path": "backend/nexus/mock_connector.py",
+      "line": 44,
+      "callee": "db.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "1dfdd655af0746f181a2dad888634ff0d7e2c36e8d5fc192e8bafd69355dfbdf"
+    },
+    {
+      "path": "backend/nexus/model_spending.py",
+      "line": 55,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/model_spending.py",
+      "line": 124,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/model_uncertainty.py",
+      "line": 109,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/model_uncertainty.py",
+      "line": 50,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/model_uncertainty.py",
+      "line": 53,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_jobs.py",
+      "line": 30,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_jobs.py",
+      "line": 65,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_runtime.py",
+      "line": 171,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_runtime.py",
+      "line": 198,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_runtime.py",
+      "line": 222,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_runtime.py",
+      "line": 248,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_store.py",
+      "line": 56,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_store.py",
+      "line": 181,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_store.py",
+      "line": 182,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/neural_index_store.py",
+      "line": 191,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/oidc.py",
+      "line": 78,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/operational_alerts.py",
+      "line": 72,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/operational_alerts.py",
+      "line": 124,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/operational_monitor.py",
+      "line": 89,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/operational_monitor.py",
+      "line": 167,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/operations.py",
+      "line": 30,
+      "callee": "connection.execute",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "daf8fd5a565a41345077c9736fe3faee7c42744a31fc509b694bacb9d0ff4b02"
+    },
+    {
+      "path": "backend/nexus/operations.py",
+      "line": 38,
+      "callee": "engine.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/operations.py",
+      "line": 28,
+      "callee": "sqlite3.connect",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/operations.py",
+      "line": 35,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SET",
+      "literal_sha256": "6c20e5345ee8028f61cc0541aeb60699e5cffa99c8f79ff7f8c62b0a8dad1837"
+    },
+    {
+      "path": "backend/nexus/operations.py",
+      "line": 56,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/overview.py",
+      "line": 19,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/overview.py",
+      "line": 30,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/plan_proposals.py",
+      "line": 47,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/policy_promotion.py",
+      "line": 42,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/policy_promotion.py",
+      "line": 167,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/policy_promotion.py",
+      "line": 172,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/policy_promotion.py",
+      "line": 67,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/readiness.py",
+      "line": 86,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 86,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 89,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "JoinedStr",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 91,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "JoinedStr",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 92,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "JoinedStr",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 25,
+      "callee": "engine.connect",
+      "first_argument_ast": null,
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 27,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "0fade0b1a1ced7a32af2af967c0a44925bc4d4dfe52d708d549fc57a223a80ac"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 31,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "BEGIN",
+      "literal_sha256": "930a7770399087898ae6ac96ce5375048117486e06b21da4523d2c3c75113c32"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 39,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "daf8fd5a565a41345077c9736fe3faee7c42744a31fc509b694bacb9d0ff4b02"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 114,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 54,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "eba52bfdd3e2b00654f026be28725405595adac04bff394ed602ed802ae46d0e"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 33,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "75d969201666ceebff397862f6a8b8d2eec57903f8ffbfbe0095a39cb3576f19"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 127,
+      "callee": "connection.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 28,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "54529665aa785479c85356fb8bcefa1e76e5c71102aa842c342f7d9d7ad0977e"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 40,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "PRAGMA",
+      "literal_sha256": "54529665aa785479c85356fb8bcefa1e76e5c71102aa842c342f7d9d7ad0977e"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 112,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "Constant",
+      "literal_first_word": "SELECT",
+      "literal_sha256": "eab8eb808691506834188b009394bfc80701df856f5b12f11bba571040c05285"
+    },
+    {
+      "path": "backend/nexus/request_key_migration.py",
+      "line": 122,
+      "callee": "connection.exec_driver_sql",
+      "first_argument_ast": "JoinedStr",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/rerank_runtime.py",
+      "line": 56,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/rerank_runtime.py",
+      "line": 80,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/retrieval_checks.py",
+      "line": 210,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/retrieval_checks.py",
+      "line": 239,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/runtime_operations.py",
+      "line": 17,
+      "callee": "db.execute",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/security.py",
+      "line": 97,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/security.py",
+      "line": 149,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/service.py",
+      "line": 98,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/service_objectives.py",
+      "line": 99,
+      "callee": "db.execute",
+      "first_argument_ast": "Name",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/signed_audit.py",
+      "line": 92,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/workbench.py",
+      "line": 345,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/workbench.py",
+      "line": 358,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/workbench.py",
+      "line": 368,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/worker.py",
+      "line": 31,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/worker.py",
+      "line": 84,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    },
+    {
+      "path": "backend/nexus/worker.py",
+      "line": 22,
+      "callee": "db.execute",
+      "first_argument_ast": "Call",
+      "literal_first_word": null,
+      "literal_sha256": null
+    }
+  ],
+  "selected_function_blocks": [
+    {
+      "path": "backend/nexus/db.py",
+      "function": "database",
+      "start_line": 444,
+      "end_line": 450,
+      "block_sha256_lf": "8c726eadda0d20e701f79f2a1733fc49c69c91f3bd11bbb0dc72cd0faec2fefa",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/db.py#L444"
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "function": "decode",
+      "start_line": 95,
+      "end_line": 111,
+      "block_sha256_lf": "aeb1ed2b6a36b240dfe2be36e59037d12e628ee145e538c950b5b8adeec42c4f",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/documents.py#L95"
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "function": "allowed_docs",
+      "start_line": 119,
+      "end_line": 123,
+      "block_sha256_lf": "0de2b02758fadaeae7757bd0586cfc575cd9709c20fad9fcab54c35f90aae5ac",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/documents.py#L119"
+    },
+    {
+      "path": "backend/nexus/documents.py",
+      "function": "search_documents",
+      "start_line": 125,
+      "end_line": 149,
+      "block_sha256_lf": "2b5dea7d79e0803de1b5b682151ee6ccf87da6964bda1244e41085dbe6a330ac",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/documents.py#L125"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "function": "connect",
+      "start_line": 114,
+      "end_line": 124,
+      "block_sha256_lf": "d1c349151987af9804d2118e7f6ab015e951007401e7a65984b6ac96702d4461",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/business_reference.py#L114"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "function": "lookup",
+      "start_line": 126,
+      "end_line": 130,
+      "block_sha256_lf": "49a2fd6526e89175de7b4fcfff7cf8878d8afe8479fd4bf12ff83abf8aafb53d",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/business_reference.py#L126"
+    },
+    {
+      "path": "backend/nexus/business_reference.py",
+      "function": "admit",
+      "start_line": 132,
+      "end_line": 156,
+      "block_sha256_lf": "c359ea10a432b128c1b5285942b479496308688a8c6d1e0cc539279361729049",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/business_reference.py#L132"
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "function": "sqlite_snapshot",
+      "start_line": 52,
+      "end_line": 64,
+      "block_sha256_lf": "450a9b4d0dd41d23d33809ad56e72a0f312dc21ffe201bd4aa824fb9da59b50f",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/backup.py#L52"
+    },
+    {
+      "path": "backend/nexus/backup.py",
+      "function": "inspect_backup",
+      "start_line": 122,
+      "end_line": 139,
+      "block_sha256_lf": "b7fe92359e804989c8367c9028758eb901edc772193978a513ec8634100d5cd6",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/backup.py#L122"
+    },
+    {
+      "path": "backend/nexus/encrypted_backup.py",
+      "function": "authenticated_snapshot",
+      "start_line": 77,
+      "end_line": 111,
+      "block_sha256_lf": "9089f98870e63c2abee8697e88ad1ac48c2d5144bd5b170599a347dc109799df",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/encrypted_backup.py#L77"
+    },
+    {
+      "path": "backend/nexus/encrypted_backup.py",
+      "function": "recover_encrypted_sqlite",
+      "start_line": 119,
+      "end_line": 153,
+      "block_sha256_lf": "cdb92bd91e44ae7931c8ed71f9ac0323d3f7f9cbfdd20e4da0f764576a3417f0",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/encrypted_backup.py#L119"
+    },
+    {
+      "path": "backend/nexus/operations.py",
+      "function": "maintenance",
+      "start_line": 11,
+      "end_line": 43,
+      "block_sha256_lf": "2e35c4450f554cd505a16de4fa8d24952337a609a9cf4e8a55b2e1e91c99e408",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/operations.py#L11"
+    },
+    {
+      "path": "backend/nexus/ingestion.py",
+      "function": "decode",
+      "start_line": 71,
+      "end_line": 80,
+      "block_sha256_lf": "3dbc3f324b9164cb105a106c957788ed9bb17701bef83b5272248d7cbf716ce5",
+      "source_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/blob/cf1ff882b316232a6066233a75f8246ba6114fcc/backend/nexus/ingestion.py#L71"
+    }
+  ],
+  "method": "All tracked backend/nexus Python bytes compared with assessed Git blobs and parsed with Python AST. Inspect literal strings/callees for selected FTS/session/extension signatures, inventory SQL/connection/backup calls and selected function blocks. This is static syntax inventory/source review, not taint analysis, an exhaustive call graph or a finding of unreachability.",
+  "review_observations": {
+    "retrieval": "Owned search_documents filters authorized document/chunk rows using ORM queries and scores token counts in Python, rather than declaring a SQLite FTS5 virtual table/query.",
+    "procurement": "Owned control plane uses configured SQLAlchemy database; reference receiver uses scoped parameterized SQLite statements and a durable purchase/operation table.",
+    "operator_surface": "Backup/inspection and encrypted recovery open SQLite database files and run integrity/relationship checks. Authentication/checksums do not establish native parser safety for every file; native file/C internals remain a review surface.",
+    "ingestion": "Current intake allowlist names PDF/DOCX/images/CSV/XLSX/TXT/MD, not a SQLite database format; this is only the reviewed route behavior, not proof against all indirect file/code paths."
+  },
+  "limits": "No negative literal search or observed benign trace proves native FTS/session C code unreachable. Dependencies, generated SQL, configured/restore databases, native file parsing, future plugins and other runtime paths remain outside this bounded proof. No vulnerability trigger, suppression, accepted VEX/risk, finding closure or image switch."
+}

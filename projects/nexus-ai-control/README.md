@@ -1,5 +1,9 @@
 # nexus-ai-control: Security and Governance
 
+**SQLite applicability follow-up:** [source-bound vendor rows and two benign host path observations](evidence/sqlite-path-cf1ff88-2026-12-12/README.md) retain three High findings OPEN. The host uses SQLite 3.50.4 versus image 3.46.1; Docker config/engine access denial blocks exact-image tracing. No product change, native unreachability/VEX/risk verdict, new scan or image adoption. Both holds remain.
+
+---
+
 **Current assessed candidate cf1ff88:** [native agent default fix, all 11 successful CI jobs, 80 browser passes, 16 local cases, 20 current captures and fresh image bindings](evidence/native-agent-fix-cf1ff88-2026-12-12/README.md). One-time initialization preserves deliberate Home/empty choices; independent manual/native accessibility remains pending. Earlier open finding/type-ahead records keep original source/scope. Both fresh images HOLD; no security finding waiver or production acceptance.
 
 ---

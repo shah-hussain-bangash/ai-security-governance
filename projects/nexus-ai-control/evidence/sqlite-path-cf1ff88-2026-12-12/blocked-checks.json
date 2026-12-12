@@ -1,0 +1,30 @@
+{
+  "exact_image_runtime_sql_path": {
+    "status": "BLOCKED",
+    "attempt": "docker image inspect sha256:35a92ff83c4bff0907aae2bd2861cbf21abbc2ddb9944e3c25756ebfc63c46b9 --format image-ID",
+    "exit_code": 1,
+    "observed_errors": [
+      "Docker configuration access denied",
+      "Docker engine named-pipe permission denied"
+    ],
+    "image_presence": "UNDETERMINED; denied before a successful image lookup",
+    "scope": "No daemon/config/credential/service changes or container start. Host trace is separate and cannot substitute for this check."
+  },
+  "initial_host_preflight": {
+    "phase": "source-comparison preflight before pytest launch",
+    "windows_error": 1455,
+    "reason": "Paging file too small; a Git child process could not be created.",
+    "tests_launched": 0,
+    "test_failures": null,
+    "scope": "Environment launch failure, not an executed/failed test. No system paging/credential/service changes."
+  },
+  "host_preflight_after_bounded_retry": {
+    "status": "RECOVERED_WITHOUT_SYSTEM_CHANGES",
+    "tests_then_executed": true
+  },
+  "apt_candidate_query": {
+    "status": "NOT_RUN",
+    "scope": "Configured assessed-image repository candidates were not queried; vendor-table facts do not prove latest configured APT versions."
+  },
+  "scope": "Docker denial is an observed client/OS permission failure, not an automatic approval-review rejection. The paging-file error preceded pytest; it is not an executed/failed test. No access bypass or primary system changes."
+}
