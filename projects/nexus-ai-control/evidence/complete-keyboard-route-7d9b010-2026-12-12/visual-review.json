@@ -1,0 +1,24 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "review_date": "2026-12-12",
+  "reviewer": "Codex automated-assistant visual inspection; not qualified independent acceptance",
+  "selected_final_views": [
+    {
+      "file": "keyboard-route-320-light-create.png",
+      "observed": "Workflow/agent/supplier, compact checkbox, amount and focused purpose fit the narrow form; dialog title/submit are outside this scrolled viewport."
+    },
+    {
+      "file": "keyboard-route-320-dark-business-review.png",
+      "observed": "Decision textarea and both wrapped Reject/Approve controls fit; upper exact request details are outside current scroll."
+    },
+    {
+      "file": "keyboard-route-320-light-final.png",
+      "observed": "Succeeded, checkpoint5of5 and first completed checkpoint are visible in lower viewport; large empty upper viewport remains, no cause assigned."
+    },
+    {
+      "file": "keyboard-route-320-dark-final.png",
+      "observed": "Completed first checkpoint and supplier lookup are visible; succeeded/header are outside this capture after keyboard scroll. Large empty upper viewport remains. The screenshot does not prove final status."
+    }
+  ],
+  "capture_limit": "Keyboard scroll/geometry assertions do not establish stable visual framing. Selected capture limits remain for manual review; no screenshot-based full accessibility acceptance."
+}

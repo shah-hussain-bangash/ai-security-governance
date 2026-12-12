@@ -1,5 +1,9 @@
 # nexus-ai-control: Security and Governance
 
+**Additional keyboard route evidence:** [two current-source automated sign-in/navigation/approval completions](evidence/complete-keyboard-route-7d9b010-2026-12-12/README.md), with initial failed probe,16 captures and explicit visual/manual limits. Product source7d9b010 and existing CI/images remain unchanged; both images HOLD.
+
+---
+
 **Current assessed candidate 7d9b010ccf1f366c03af475cf9291d08a00dfe60:** [Narrow checkbox/reviewer reflow fixes, all eleven CI jobs,76 browser cases,14 final local cases and fresh images](evidence/procurement-reflow-7d9b010-2026-12-12/README.md). Both images HOLD: default58 High, experimental187 Medium/6 Low. Database changes (two removed tar/one added Perl match) and three still-open GCC proposals retain explicit vendor/applicability limits. Earlier dated records below keep original sources/dates and meaning of current; they are not relabelled as this candidate.
 
 **Bounded approved-purchase observations at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Two final bursts:8 actions/2 threads and16/4](evidence/approved-purchase-burst-1d45433-2026-12-12/README.md) pass with actual receiver arguments/rows/audit and GET-only reconciliation after one lost response per batch. Initial approval-list probe failure is retained. Local timings are not production capacity/SLOs; zero failure signals can coexist with uncertainty. No new runtime/CI/image/native/model assessment; both images HOLD.
