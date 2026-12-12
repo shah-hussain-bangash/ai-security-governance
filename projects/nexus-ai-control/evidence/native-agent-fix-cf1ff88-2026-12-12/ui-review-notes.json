@@ -1,0 +1,28 @@
+{
+  "application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "date": "2026-12-12",
+  "reviewer": "Codex visual inspection, not independent/qualified acceptance",
+  "published_current_images": 20,
+  "selected_views_reviewed": 15,
+  "native_controls_selected": [
+    {
+      "file": "agent-selection-320-light.png",
+      "observed": "Empty Select agent choice remains focused/visible in narrow form; footer/disabled button below current scroll, so screenshot alone does not show disabled-submit proof."
+    },
+    {
+      "file": "agent-selection-1440-dark.png",
+      "observed": "Empty focused Select agent and disabled Create and queue run button visible in desktop form."
+    }
+  ],
+  "completion_views_both_widths_and_themes": "Four final320/1440 views show succeeded on the main run and 5of5 on list summary; lower checkpoint content is outside these views. Narrow title/review button visible; desktop topbar partly clipped and run card at lower edge. Persisted queued notice describes earlier admission, not current succeeded status. Stored effect/cursor proof uses assertions, not all checkpoints visible in screenshot.",
+  "stop_final_views_both_themes": "Six final views show workflow-rejection/action-not-sent/new-review text or cancelled purchase/output with dispatched/uncertain cannot-undo warning. Cancellation run header/approval state not visible in those views; read-only SQL/audit assertions supply that proof. Earlier completed steps retained.",
+  "three_dark_decision_views": "Workflow rejection and pending cancellation dialogs show notes, keep-current-state and confirm controls. Business review shows exact-request approval boundary and wrapped Reject/Approve buttons; upper supplier/amount details are outside current scroll.",
+  "five_other_published_views_not_reviewed": [
+    "agent-selection-320-dark.png",
+    "agent-selection-1440-light.png",
+    "keyboard-stop-reject_workflow-320-light-workflow-review.png",
+    "keyboard-stop-reject_purchase-320-light-business-review.png",
+    "keyboard-stop-cancel_pending-320-light-cancel-review.png"
+  ],
+  "scope": "Fifteen selected images only, not all captured images or full visual/focus/contrast, actual zoom/device, native date-time picker, screen-reader/reading order/announcements or independent accessibility acceptance. Prior images retain their own source/asset receipts."
+}

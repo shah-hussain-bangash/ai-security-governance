@@ -1,5 +1,9 @@
 # nexus-ai-control: Security and Governance
 
+**Current assessed candidate cf1ff88:** [native agent default fix, all 11 successful CI jobs, 80 browser passes, 16 local cases, 20 current captures and fresh image bindings](evidence/native-agent-fix-cf1ff88-2026-12-12/README.md). One-time initialization preserves deliberate Home/empty choices; independent manual/native accessibility remains pending. Earlier open finding/type-ahead records keep original source/scope. Both fresh images HOLD; no security finding waiver or production acceptance.
+
+---
+
 **Keyboard rejection/cancellation:** [six current-source native type-ahead stop routes](evidence/keyboard-stop-7d9b010-2026-12-12/README.md) preserve supplier lookup and verify zero purchase attempts/effects. Initial 3-pass/1-failure preparation and two unexecuted cases are retained; recurring Home/Arrow selection finding remains OPEN. No product fix, new CI/image assessment or full accessibility acceptance. Both images HOLD.
 
 ---

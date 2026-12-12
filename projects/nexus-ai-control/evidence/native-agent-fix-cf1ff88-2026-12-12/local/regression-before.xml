@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="9.176" timestamp="2026-12-12T12:34:11.982635+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="browser_tests.test_agent_native_selection" name="test_agent_default_does_not_replace_keyboard_placeholder[320-light]" time="8.480"><failure message="AssertionError: Locator expected to have Value ''&#10;Actual value: 74369eb0-4349-47d5-8f08-54bd93976568 &#10;Call log:&#10;  - Expect &quot;to_have_value&quot; with timeout 5000ms&#10;  - waiting for get_by_role(&quot;dialog&quot;, name=&quot;Start a persisted agent run&quot;, exact=True).get_by_role(&quot;combobox&quot;, name=&quot;Active requesting agent&quot;, exact=True)&#10;    14 × locator resolved to &lt;select required=&quot;&quot;&gt;…&lt;/select&gt;&#10;       - unexpected value &quot;74369eb0-4349-47d5-8f08-54bd93976568&quot;&#10;&#10;Aria snapshot:&#10;- combobox &quot;Active requesting agent&quot;:&#10;[+3 more lines; full report in element text]">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 320
+theme = 'light'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[320,1440])
+    def test_agent_default_does_not_replace_keyboard_placeholder(workspace,width,theme,record_testsuite_property):
+        origin,password,ledger,stop_worker,_=workspace;stop_worker()
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            page=browser.new_page(viewport={'width':width,'height':1000});page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+            admissions=[];errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+            page.on('request',lambda q:admissions.append(q.url) if q.method=='POST' and q.url==origin+'/v1/agent-runs' else None)
+            sign_in(page,origin,'owner@nexus.local',password)
+            menu=page.get_by_role('button',name='Open navigation',exact=True)
+            if menu.is_visible():menu.click()
+            page.get_by_role('link',name='Agent execution',exact=True).click();page.get_by_role('button',name='Start durable run',exact=True).click()
+            dialog=page.get_by_role('dialog',name='Start a persisted agent run',exact=True);agent=dialog.get_by_role('combobox',name='Active requesting agent',exact=True)
+            expect(agent.get_by_role('option',name='Procurement Atlas',exact=True)).to_have_count(1);expect(agent).not_to_have_value('')
+            options=agent.locator('option').evaluate_all('xs=&gt;xs.map(x=&gt;({label:x.textContent,value:x.value}))');assert len(options)&gt;=3 and options[0]['value']==''
+            def frames():agent.evaluate('el=&gt;new Promise(resolve=&gt;requestAnimationFrame(()=&gt;requestAnimationFrame(()=&gt;resolve(true))))')
+&gt;           agent.focus();page.keyboard.press('Home');frames();expect(agent).to_have_value('');assert agent.evaluate('el=&gt;el.validity.valueMissing')
+                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Locator expected to have Value ''
+E           Actual value: 74369eb0-4349-47d5-8f08-54bd93976568 
+E           Call log:
+E             - Expect "to_have_value" with timeout 5000ms
+E             - waiting for get_by_role("dialog", name="Start a persisted agent run", exact=True).get_by_role("combobox", name="Active requesting agent", exact=True)
+E               14 × locator resolved to &lt;select required=""&gt;…&lt;/select&gt;
+E                  - unexpected value "74369eb0-4349-47d5-8f08-54bd93976568"
+E           
+E           Aria snapshot:
+E           - combobox "Active requesting agent":
+E             - option "Select agent"
+E             - option "Procurement Atlas" [selected]
+E             - option "Supplier Scout"
+
+browser_tests\test_agent_native_selection.py:27: AssertionError</failure></testcase></testsuite></testsuites>

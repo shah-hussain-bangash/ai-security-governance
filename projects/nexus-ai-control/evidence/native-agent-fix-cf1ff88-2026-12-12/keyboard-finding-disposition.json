@@ -1,0 +1,54 @@
+{
+  "id": "UI-KEYBOARD-AGENT-HOME-001",
+  "current_candidate": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "prior_finding_commit": "628da4e175819dd52033acd52f1f8f297fe12be5",
+  "prior_finding_path": "projects/nexus-ai-control/evidence/keyboard-stop-7d9b010-2026-12-12/open-keyboard-finding.json",
+  "status": "IMPLEMENTED_AND_AUTOMATED_REGRESSION_VERIFIED_IN_CANDIDATE; qualified independent manual/native-control acceptance pending",
+  "cause": "The prior effect depended on agent and defaulted whenever it was empty. Home generated trusted input/change events selecting the placeholder; the app replaced that deliberate empty selection with the first active agent without a new native change. Identical standalone select/options/order retained empty. This could skip the first option in a Home/ArrowDown-only traversal.",
+  "fix": "Apply initial default once per mounted execution workspace after active agents are available; preserve current nonempty choice and never re-default a deliberate later empty choice. Browser disabled-submit/required validation remains.",
+  "observed_comparisons": [
+    {
+      "measurement": "diagnostic-before",
+      "theme": "light",
+      "home_after_two_frames_empty": 0,
+      "observed_home_cycles": 4,
+      "standalone_native_empty": 4,
+      "focus_preserved": true,
+      "new_run_admissions": 0,
+      "business_calls": 0
+    },
+    {
+      "measurement": "diagnostic-before",
+      "theme": "dark",
+      "home_after_two_frames_empty": 0,
+      "observed_home_cycles": 4,
+      "standalone_native_empty": 4,
+      "focus_preserved": true,
+      "new_run_admissions": 0,
+      "business_calls": 0
+    },
+    {
+      "measurement": "diagnostic-verified",
+      "theme": "light",
+      "home_after_two_frames_empty": 4,
+      "observed_home_cycles": 4,
+      "standalone_native_empty": 4,
+      "focus_preserved": true,
+      "new_run_admissions": 0,
+      "business_calls": 0
+    },
+    {
+      "measurement": "diagnostic-verified",
+      "theme": "dark",
+      "home_after_two_frames_empty": 4,
+      "observed_home_cycles": 4,
+      "standalone_native_empty": 4,
+      "focus_preserved": true,
+      "new_run_admissions": 0,
+      "business_calls": 0
+    }
+  ],
+  "scope": "Two local Chrome themes, instrumented capture-only event listeners and separate native HTML control, not a universal browser/native-picker or independent acceptance. Earlier type-ahead passes and open finding records remain unchanged. No security/image finding closure.",
+  "fresh_ci_run": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48953173575",
+  "fresh_hosted_native_regression_cases": 4
+}
