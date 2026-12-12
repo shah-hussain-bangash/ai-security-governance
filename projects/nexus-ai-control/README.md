@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Additional local procurement recovery at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Three encrypted-copy purchase cases](evidence/procurement-encrypted-recovery-1d45433-2026-12-12/README.md) verify queued continuation, restored reviewer revocation and GET-only reconciliation of a committed unknown outcome, with actual receiver rows/audit. Component timings are local observations, not production RPO/RTO. No new runtime/CI/image assessment; both images HOLD.
+
 **Additional local accessibility evidence at unchanged 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Four procurement cases now cover all three dialogs](evidence/procurement-keyboard-semantics-1d45433-2026-12-12/README.md), 576 Tab/Shift+Tab observations and 56 selected Chromium AX role/name matches. Actual screen-reader/full accessibility and manual native-field focus remain pending. No new runtime, CI/image assessment or adoption decision; both images HOLD.
 
 **Current assessed candidate 1d4543386d4da6818c2dd55799a99fab01c95cd4:** [Exact-image applicability facts, all eleven CI jobs, fresh images and six local default UI cases](evidence/image-applicability-1d45433-2026-12-12/README.md). Bounded default-image metadata/hashes corroborate the 58 High vendor comparison rows. Experimental GCC version drift yields three proposed scan/vendor discrepancies, not accepted closure. Both images HOLD. Earlier dated records below retain their original sources, dates and meaning of current; they are historical evidence, not proof for this revision.
