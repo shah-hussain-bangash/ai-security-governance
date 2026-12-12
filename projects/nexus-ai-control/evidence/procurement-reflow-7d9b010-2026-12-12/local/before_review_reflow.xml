@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="18.597" timestamp="2026-12-12T11:19:40.425110+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="work.test_narrow_procurement_focus_final" name="test_default_procurement_dialog_keyboard[complete-320-light]" time="17.716"><failure message="AssertionError: ('dialog horizontal overflow', 'business_review', {'viewport': 320, 'documentWidth': 320, 'dialog': {'left': 19, 'righ...ls', 'clientWidth': 288, 'scrollWidth': 288}, {'tag': 'FORM', 'classes': '', 'clientWidth': 246, 'scrollWidth': 246}]})&#10;assert 310 &lt;= (280 + 1)">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 320
+theme = 'light', outcome = 'complete'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[320])
+    @pytest.mark.parametrize('outcome',['complete'])
+    def test_default_procurement_dialog_keyboard(workspace,width,theme,outcome,record_testsuite_property):
+        origin,password,ledger,_,_=workspace
+        prefix=f'narrow-{width}-{theme}';keyboard_checks=[];keyboard_choices=[];semantic_checks=[];layout_checks=[];native_samples=[]
+        purpose='Synthetic current-candidate keyboard and browser semantics acceptance'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':800})
+            reviewer=browser.new_page(viewport={'width':width,'height':800})
+            errors=[]
+            for page in [owner,reviewer]:
+                page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+                page.on('pageerror',lambda e:errors.append(str(e)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            navigate(owner,'Agent execution')
+            owner.get_by_role('button',name='Start durable run',exact=True).focus()
+            expect(owner.get_by_role('button',name='Start durable run',exact=True)).to_be_focused()
+            owner.get_by_role('button',name='Start durable run',exact=True).press('Enter')
+            form=owner.get_by_role('dialog',name='Start a persisted agent run',exact=True)
+            check_dialog(owner,form,owner.get_by_role('button',name='Start durable run',exact=True),'creation',keyboard_checks)
+            native_focus_samples(owner,form,prefix,native_samples)
+            keyboard_choices.append(native_choice(owner,form.get_by_role('combobox',name='Workflow',exact=True),'Supervised procurement'))
+            keyboard_choices.append(native_choice(owner,form.get_by_role('combobox',name='Active requesting agent',exact=True),'Procurement Atlas'))
+            keyboard_choices.append(native_choice(owner,form.get_by_role('combobox',name='Supplier reference',exact=True),'SUP-DEMO-104'))
+            type_keyboard(owner,form.get_by_label('Amount USD',exact=True),'12500.00')
+            type_keyboard(owner,form.get_by_role('textbox',name='Purchase purpose',exact=True),purpose)
+            expect(form).to_contain_text('Supplier lookup → independent workflow review')
+            semantic_controls(owner,'creation',[('dialog','Start a persisted agent run',False),('combobox','Workflow',False),('combobox','Active requesting agent',False),('combobox','Supplier reference',False),('textbox','Amount USD',True),('textbox','Purchase purpose',True),('button','Create and queue run',False)],semantic_checks)
+            narrow_layout(owner,form,'creation',layout_checks)
+            capture_evidence(owner,prefix+'-create.png')
+            with owner.expect_response(lambda r:r.url==origin+'/v1/agent-runs' and r.request.method=='POST') as created:
+                tab_to(owner,form.get_by_role('button',name='Create and queue run',exact=True));owner.keyboard.press('Enter')
+            assert created.value.status==201
+            run=created.value.json();rid=run['id']
+            assert len(run['steps'])==5
+            assert [s['kind'] for s in run['steps']]==['checkpoint','governed_action','approval','governed_action','output']
+            detail=owner.locator('.live-detail')
+            expect(detail.locator('header .live-state')).to_have_text('waiting review',timeout=35000)
+            expect(detail.get_by_role('button',name='Approve checkpoint',exact=True)).to_have_count(0)
+            with workspace.factory() as db:
+                saved=db.get(DurableRun,rid);workflow_hash=saved.payload_hash;author=saved.author_id
+                actions=list(db.scalars(select(Action)))
+                assert len(actions)==1 and actions[0].envelope['action']=='supplier:read' and actions[0].status=='verified'
+            assert ledger.count()==1
+            capture_evidence(owner,prefix+'-workflow-wait.png')
+            sign_in(reviewer,origin,'reviewer@nexus.local',password)
+            navigate(reviewer,'Agent execution')
+            rdetail=reviewer.locator('.live-detail')
+            expect(rdetail.get_by_role('button',name='Approve checkpoint',exact=True)).to_be_enabled()
+            review_trigger=rdetail.get_by_role('button',name='Approve checkpoint',exact=True)
+            review_trigger.focus();reviewer.keyboard.press('Enter')
+            review=reviewer.get_by_role('dialog')
+            check_dialog(reviewer,review,review_trigger,'workflow_review',keyboard_checks)
+            type_keyboard(reviewer,review.get_by_label('Operator / decision note',exact=True),'Independent keyboard review of default supervised workflow.')
+            semantic_controls(reviewer,'workflow_review',[('textbox','Operator / decision note',True),('button','Confirm approve',False),('button','Close runtime dialog',False)],semantic_checks)
+            narrow_layout(reviewer,review,'workflow_review',layout_checks)
+            capture_evidence(reviewer,prefix+'-workflow-review.png')
+            with reviewer.expect_response(lambda r:r.url==origin+'/v1/agent-runs/'+rid+'/decision') as decided:
+                tab_to(reviewer,review.get_by_role('button',name='Confirm approve',exact=True));reviewer.keyboard.press('Enter')
+            assert decided.value.status==200
+            def pending_purchase(db):
+                step=db.scalar(select(DurableStep).where(DurableStep.run_id==rid,DurableStep.position==3))
+                action=db.get(Action,step.action_id) if step and step.action_id else None
+                return action.id if action and action.status=='awaiting_approval' and step.result.get('status')=='awaiting_approval' else None
+            aid=wait_read(workspace.factory,pending_purchase)
+            with workspace.factory() as db:
+                approval=db.scalar(select(Approval).where(Approval.action_id==aid));approval_id=approval.id
+                checkpoint=db.scalar(select(DurableStep).where(DurableStep.run_id==rid,DurableStep.position==2))
+                reviewer_id=checkpoint.result['reviewer_id'];assert reviewer_id!=author
+            assert ledger.count()==1
+            if outcome=='cancel_pending':
+                owner.get_by_role('button',name='Refresh runs',exact=True).click()
+                expect(detail.locator('header .live-state')).to_have_text('waiting action')
+                detail.get_by_role('button',name='Cancel',exact=True).click()
+                modal=owner.get_by_role('dialog');modal.get_by_label('Operator / decision note',exact=True).fill('Cancel the pending synthetic purchase before approval.')
+                with owner.expect_response(lambda r:r.url==origin+'/v1/agent-runs/'+rid+'/control') as cancelled:
+                    modal.get_by_role('button',name='Confirm cancel',exact=True).click()
+                assert cancelled.value.status==200 and cancelled.value.json()['status']=='cancelled'
+                expected='cancelled'
+            else:
+                navigate(reviewer,re.compile(r'^Human approvals'))
+                reviewer.get_by_role('button',name='Review request',exact=True).focus();reviewer.keyboard.press('Enter')
+                business=reviewer.get_by_role('dialog',name='Review requested action',exact=True)
+                check_dialog(reviewer,business,reviewer.get_by_role('button',name='Review request',exact=True),'business_review',keyboard_checks)
+                semantic_controls(reviewer,'business_review',[('dialog','Review requested action',False),('textbox','Decision note',True),('button','Approve action',False),('button','Reject',False)],semantic_checks)
+                expect(reviewer.get_by_text('Immutable SHA-256 fingerprint',exact=True)).to_be_visible()
+                type_keyboard(reviewer,reviewer.locator('textarea[name="comment"]'),'Independent keyboard review of the exact synthetic USD purchase.')
+&gt;               narrow_layout(reviewer,business,'business_review',layout_checks)
+
+..\..\..\work\test_narrow_procurement_focus_final.py:208: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+page = &lt;Page url='http://127.0.0.1:62480/#approvals'&gt;
+dialog = &lt;Locator frame=&lt;Frame name= url='http://127.0.0.1:62480/#approvals'&gt; selector='internal:role=dialog[name="Review requested action"s]'&gt;
+label = 'business_review'
+checks = [{'stage': 'creation', 'viewport': 320, 'documentWidth': 320, 'dialog': {'left': 19, 'right': 301, 'width': 282, 'clie...iewport': 320, 'documentWidth': 320, 'dialog': {'left': 19, 'right': 301, 'width': 282, 'clientWidth': 280, ...}, ...}]
+
+    def narrow_layout(page,dialog,label,checks):
+        state=dialog.evaluate("""el=&gt;{const r=el.getBoundingClientRect();return {viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,dialog:{left:r.left,right:r.right,width:r.width,clientWidth:el.clientWidth,scrollWidth:el.scrollWidth},surfaces:[...el.querySelectorAll('.ops-dialog-body,.dialog-body,form,footer,.review-controls,.hash')].filter(x=&gt;x.clientWidth&gt;0).map(x=&gt;({tag:x.tagName,classes:x.className,clientWidth:x.clientWidth,scrollWidth:x.scrollWidth}))}}""")
+        checks.append({'stage':label,**state})
+        assert state['documentWidth']&lt;=state['viewport']+1,('document horizontal overflow',label,state)
+        assert state['dialog']['left']&gt;=-1 and state['dialog']['right']&lt;=state['viewport']+1,('dialog outside narrow viewport',label,state)
+&gt;       assert state['dialog']['scrollWidth']&lt;=state['dialog']['clientWidth']+1,('dialog horizontal overflow',label,state)
+E       AssertionError: ('dialog horizontal overflow', 'business_review', {'viewport': 320, 'documentWidth': 320, 'dialog': {'left': 19, 'righ...ls', 'clientWidth': 288, 'scrollWidth': 288}, {'tag': 'FORM', 'classes': '', 'clientWidth': 246, 'scrollWidth': 246}]})
+E       assert 310 &lt;= (280 + 1)
+
+..\..\..\work\test_narrow_procurement_focus_final.py:71: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,117 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "actual_ci_checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+  "experimental_image": "sha256:2021ffd02f05d949ba24c706b5ed35a599d61a82658b42cbd50ee1f7354aa2c9",
+  "scan_sha256": "afd9fd91b06108b3078e0cbd1e9121f0e0e92f3a86f705d163eabbc731fb0da4",
+  "sbom_sha256": "21f4e75dd675eef4b64000f72061be8d0330fb755b87a9aab33874d3160e71c4",
+  "scanner_database": {
+    "schemaVersion": "v6.1.10",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-12T00:24:11Z_1797056579.tar.zst?checksum=sha256%3A2d4bbda8d937495a62940a73ccc7a7f960424fa2067ca081289f533424c5fddf",
+    "built": "2026-12-12T06:22:59Z",
+    "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+    "valid": true
+  },
+  "vendor_pages": [
+    {
+      "advisory": "CVE-2026-18477",
+      "url": "https://ubuntu.com/security/CVE-2026-18477",
+      "selected_source_package": "tar",
+      "retrieved_at_utc": "2026-12-12T07:32:36.330421+00:00",
+      "http_status": 200,
+      "response_sha256": "710ec63e520be42f02171318668030e6a04a4afaec910ee9cf028d27d51f62d8",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "tar",
+          "release": "26.04 LTS resolute",
+          "status_text": "Fixed in 1.35+dfsg-4ubuntu0.5"
+        }
+      ],
+      "vendor_cvss3_base_score": 4.4,
+      "status": "parsed",
+      "current_binary": {
+        "package": "tar",
+        "version": "1.35+dfsg-4ubuntu0.5",
+        "sbom_artifact_id": "56718c8614b6bb4b",
+        "source_package": "tar",
+        "source_version": "1.35+dfsg-4ubuntu0.5"
+      },
+      "current_raw_matches": [],
+      "raw_change": "removed",
+      "project_disposition": "OPEN / independent applicability and remediation review pending; raw match absence is not a project waiver or accepted VEX.",
+      "source_version_equals_vendor_fixed_string": true
+    },
+    {
+      "advisory": "CVE-2026-18508",
+      "url": "https://ubuntu.com/security/CVE-2026-18508",
+      "selected_source_package": "tar",
+      "retrieved_at_utc": "2026-12-12T07:32:36.331325+00:00",
+      "http_status": 200,
+      "response_sha256": "dba39b5cc37af670fb6db9d821ba7cc70b8be675cc5347bb4210e61e2f741a0a",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "tar",
+          "release": "26.04 LTS resolute",
+          "status_text": "Fixed in 1.35+dfsg-4ubuntu0.5"
+        }
+      ],
+      "vendor_cvss3_base_score": 4.4,
+      "status": "parsed",
+      "current_binary": {
+        "package": "tar",
+        "version": "1.35+dfsg-4ubuntu0.5",
+        "sbom_artifact_id": "56718c8614b6bb4b",
+        "source_package": "tar",
+        "source_version": "1.35+dfsg-4ubuntu0.5"
+      },
+      "current_raw_matches": [],
+      "raw_change": "removed",
+      "project_disposition": "OPEN / independent applicability and remediation review pending; raw match absence is not a project waiver or accepted VEX.",
+      "source_version_equals_vendor_fixed_string": true
+    },
+    {
+      "advisory": "CVE-2026-148636",
+      "url": "https://ubuntu.com/security/CVE-2026-148636",
+      "selected_source_package": "perl",
+      "retrieved_at_utc": "2026-12-12T07:32:36.331756+00:00",
+      "http_status": 200,
+      "response_sha256": "42a08dd22005e55fc012a24b1258c969dce3b8c16bd207b9a7b7dd25c22b2ff2",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "perl",
+          "release": "26.04 LTS resolute",
+          "status_text": "Vulnerable"
+        }
+      ],
+      "vendor_cvss3_base_score": 7.5,
+      "status": "parsed",
+      "current_binary": {
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.5",
+        "sbom_artifact_id": "f862cf5a2a0ecd48",
+        "source_package": "perl",
+        "source_version": "5.40.1-7ubuntu0.5"
+      },
+      "current_raw_matches": [
+        {
+          "package": "perl-base",
+          "version": "5.40.1-7ubuntu0.5",
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          }
+        }
+      ],
+      "raw_change": "added",
+      "project_disposition": "OPEN / independent applicability and remediation review pending; raw match absence is not a project waiver or accepted VEX.",
+      "source_version_equals_vendor_fixed_string": null
+    }
+  ],
+  "scope": "Fresh selected official Ubuntu26.04 status rows for2 removed tar matches and1 added perl-base match. Package identities unchanged versus1d45433; changed scanner database and raw matches, not a binary remediation performed by the UI patch. Version strings/statuses are not signed-package/native build authentication, code-path reachability, accepted applicability/VEX or project finding closure. Public factual extracts only; full page bytes private."
+}
