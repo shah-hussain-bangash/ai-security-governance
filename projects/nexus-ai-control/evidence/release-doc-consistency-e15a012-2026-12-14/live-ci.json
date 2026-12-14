@@ -1,0 +1,105 @@
+{
+  "checked_at_utc": "2026-12-14T08:24:39.617679+00:00",
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "run": {
+    "id": 49219699893,
+    "head_sha": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49219699893",
+    "created_at": "2026-12-14T05:28:50Z",
+    "updated_at": "2026-12-14T06:02:48Z"
+  },
+  "jobs": [
+    {
+      "id": 151418259784,
+      "name": "browser",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:28:52Z",
+      "completed_at": "2026-12-14T05:37:04Z"
+    },
+    {
+      "id": 151418259895,
+      "name": "postgresql",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:28:53Z",
+      "completed_at": "2026-12-14T06:02:47Z"
+    },
+    {
+      "id": 151418259965,
+      "name": "pilot-image",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:28:53Z",
+      "completed_at": "2026-12-14T05:31:09Z"
+    },
+    {
+      "id": 151418260000,
+      "name": "frontend (24)",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:29:08Z",
+      "completed_at": "2026-12-14T05:29:33Z"
+    },
+    {
+      "id": 151418260002,
+      "name": "opa",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:28:53Z",
+      "completed_at": "2026-12-14T05:29:06Z"
+    },
+    {
+      "id": 151418260012,
+      "name": "candidate-image",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:29:19Z",
+      "completed_at": "2026-12-14T05:31:54Z"
+    },
+    {
+      "id": 151418260032,
+      "name": "backend (3.14)",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:29:11Z",
+      "completed_at": "2026-12-14T05:42:50Z"
+    },
+    {
+      "id": 151418260048,
+      "name": "backend (3.12)",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:29:01Z",
+      "completed_at": "2026-12-14T05:46:06Z"
+    },
+    {
+      "id": 151418260096,
+      "name": "pilot-compose",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:29:35Z",
+      "completed_at": "2026-12-14T05:29:49Z"
+    },
+    {
+      "id": 151418260102,
+      "name": "frontend (22)",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:29:20Z",
+      "completed_at": "2026-12-14T05:29:41Z"
+    },
+    {
+      "id": 151418260149,
+      "name": "windows-local",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T05:28:53Z",
+      "completed_at": "2026-12-14T05:29:53Z"
+    }
+  ],
+  "scope": "Fresh read-only GitHub metadata verification of existing source-bound run; no CI rerun,new artifact download,image rebuild or new test result. Original source guards/artifact hashes retained in immutable source packet."
+}

@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current procurement documentation consistency:** [Nine-document audit](evidence/release-doc-consistency-e15a012-2026-12-14/README.md) corrects stale burst/current-guide claims, preserves the prior guide and links an explicit current/historical evidence and gate ledger. 136 local links and 89 retained packet file hashes verify; existing CI has all 11 jobs successful. No new product/CI/image/model run or gate closure; both images HOLD.
+
 **Current-source approved-purchase bursts:** [Two frozen 8/2 and 16/4 cases pass at e15a012](evidence/approved-purchase-burst-e15a012-2026-12-14/README.md): 24 independently approved synthetic purchases match stored receiver arguments/receipts/audit; one committed lost response per batch reconciles with GET only. Timings are bounded component observations, not safe capacity or production acceptance. Zero failure signals coexist with uncertainty. Both image holds remain.
 
 **Current-source same-state service restart:** [Two owned local stop/start cases pass at e15a012](evidence/service-restart-e15a012-2026-12-14/README.md): completed purchase remains verified without redispatch; pending approval survives and still requires an independent reviewer. Four launcher lifetimes exit 130 with no held survivors and closed ports. Stub frontend, stored MockBusiness effects; no production acceptance or image adoption.

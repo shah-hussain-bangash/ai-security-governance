@@ -1,0 +1,51 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "application_base": "72139223ad55a7f2928b141349778ec4b77948de",
+  "security_base": "3dcdac8dd3c6a8a8489e12d137ae8b25d88275c3",
+  "application_files": [
+    "docs/RELEASE_REVIEW_STATUS_2026_12_14.md",
+    "README.md",
+    "docs/README.md",
+    "docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md",
+    "docs/FLAGSHIP_PURCHASE_WORKFLOW_HISTORY_2026_12_14.md",
+    "docs/FLAGSHIP_PURCHASE_WORKFLOW.md",
+    "docs/RELEASE_EVIDENCE_MAP_2026_12_14_RUNTIME_CLOSE.md",
+    "docs/operations/governed-execution-incident-runbook.md",
+    "docs/companion-updates/testing-procurement-409cf90-draft.md"
+  ],
+  "canonical_markdown_sha256": {
+    "docs/RELEASE_REVIEW_STATUS_2026_12_14.md": "3fb404facb016251069416e38c0ae298a5ea24469d04714a0d75ef5cb37162fa",
+    "README.md": "31154b787be61b351e5039c83af71dc81630a5d89ac18b25ed3edccfb94f5ec6",
+    "docs/README.md": "5ee56fea667d58d6e876385aa435781c53460f20b1ee78982323a1ededac183c",
+    "docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md": "72185a264d9e5cb98d3ca230394592ea41388f3e0fcc3f4e96c2e5838789ff14",
+    "docs/FLAGSHIP_PURCHASE_WORKFLOW_HISTORY_2026_12_14.md": "d9bbfb8c61bf77aea1b58a444483450ccd7d096d23f12e70837b0c5610bf2a46",
+    "docs/FLAGSHIP_PURCHASE_WORKFLOW.md": "3d9a7680e56191b328a36f987fd1b85cab8e51548a17b42a84312a564b6e138c",
+    "docs/RELEASE_EVIDENCE_MAP_2026_12_14_RUNTIME_CLOSE.md": "bae3b5b53caa8c3177fcfdb11c51348fbbdcc888c3191d1ee2939a576dafbcc2",
+    "docs/operations/governed-execution-incident-runbook.md": "071f6c1081318c6873854e7e85a7fb4f027d00078fc68ae1f7aed34907686867",
+    "docs/companion-updates/testing-procurement-409cf90-draft.md": "9438c8a438aa77ce3ee33afbafdeab9ac221ddde637ec68a952a2c9c67ee5bbe"
+  },
+  "historical_workflow_copy_byte_identical": true,
+  "local_links_checked": 136,
+  "scope": "Read-only document/link/hash/source/CI metadata audit,not product-test or independent acceptance. Scan and model records retain their own source/date/scope; no finding disposition or gate closure.",
+  "audit": "PASSED",
+  "canonical_documents_verified": 9,
+  "local_links_verified": 136,
+  "immutable_packets_verified": {
+    "runtime-close-e15a012-2026-12-14": 38,
+    "fresh-local-setup-e15a012-2026-12-14": 9,
+    "procurement-recovery-e15a012-2026-12-14": 6,
+    "worker-restart-e15a012-2026-12-14": 10,
+    "native-shutdown-e15a012-2026-12-14": 7,
+    "worker-exit-e15a012-2026-12-14": 6,
+    "service-restart-e15a012-2026-12-14": 6,
+    "approved-purchase-burst-e15a012-2026-12-14": 7
+  },
+  "immutable_packet_file_hashes_verified": 89,
+  "source_guard_jobs_verified": 11,
+  "live_ci_metadata_sha256": "30cf643ba38fd345c24870d0ee8337634f742aa27b84de978db1314cba743bbb",
+  "product_inputs_unchanged": true,
+  "historical_ai_and_burst_records_unchanged": true,
+  "historical_workflow_copy_byte_identical_canonical": true,
+  "new_product_tests": 0,
+  "new_ci_image_model_runs": 0
+}
