@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source keyboard campaign:** [14 workflow cases and 4 separate helper-guard controls pass](evidence/keyboard-campaign-6a9e50b-2026-12-14/README.md), zero final failures/errors/skips/warnings. Frozen completion/rejection/cancellation replay and new keyboard reconciliation at unchanged 6a9e50b;initial 1 pass/1failure from an automatic-history-refresh assumption retained. Human/AT/full accessibility remains pending;both images HOLD.
+
 **Correction: prior blank-panel interpretation withdrawn.** [Raw panel pixels and 12 fresh local cases](evidence/review-panel-paint-6a9e50b-2026-12-14/README.md) prove both earlier panel pairs pixel-identical to accepted counterparts. Product rendering defect not demonstrated;no wait/code fix claimed. Old packet bytes/filenames retained. Both image holds and full independent/accessibility/external gates remain.
 
 **Current product 6a9e50b14fcffe078f38d75bd3813ed90d6a4b44**: [expiry guidance,11 successful CI jobs and freshly rebuilt images](evidence/expiry-guidance-6a9e50b-2026-12-14/README.md). Four final-source local cases plus one overlapping capture repeat pass; both images HOLD, all findings OPEN. Full accessibility, independent bilingual/security/native and external/production gates remain.

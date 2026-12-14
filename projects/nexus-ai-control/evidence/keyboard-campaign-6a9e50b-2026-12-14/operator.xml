@@ -1,0 +1,53 @@
+<testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="53.690" timestamp="2026-12-14T16:48:01.937941+04:00"><properties><property name="keyboard_operator.keyboard-operator-320-light" value="{&quot;approver_auditor_reconcile_disabled_and_skipped_by_tab&quot;: true, &quot;attempts&quot;: 1, &quot;audit_events&quot;: [&quot;execution.started&quot;, &quot;policy.require_approval&quot;, &quot;approval.approved&quot;, &quot;approval.required&quot;, &quot;execution.outcome_unknown&quot;, &quot;execution.reconciled&quot;], &quot;automatic_reconcile_close_returns_focus&quot;: true, &quot;browser&quot;: &quot;158.0.8127.108&quot;, &quot;business_rows_byte_identical&quot;: true, &quot;escape_returns_focus&quot;: true, &quot;final_status&quot;: &quot;verified&quot;, &quot;independent_exact_request_approval&quot;: true, &quot;initial_status&quot;: &quot;outcome_unknown&quot;, &quot;native_choices&quot;: [{&quot;confirmed_after_tab&quot;: true, &quot;observed_choices&quot;: [&quot;Procurement Atlas&quot;], &quot;target&quot;: &quot;Procurement Atlas&quot;}, {&quot;confirmed_after_tab&quot;: true, &quot;observed_choices&quot;: [&quot;Supplier directory&quot;, &quot;Purchase requests&quot;], &quot;target&quot;: &quot;Purchase requests&quot;}, {&quot;confirmed_after_tab&quot;: true, &quot;observed_choices&quot;: [&quot;Normal result&quot;, &quot;Timeout after commit (unknown outcome)&quot;], &quot;target&quot;: &quot;Timeout after commit (unknown outcome)&quot;}], &quot;original_fingerprint_and_audit_ids_preserved&quot;: true, &quot;owner_ui_reconcile_status&quot;: 200, &quot;page_errors&quot;: [], &quot;requester_self_decision_disabled&quot;: true, &quot;scope&quot;: &quot;Page.keyboard input after navigation,app-managed focus/read-only DOM/SQL and response observations. Synthetic local MockBusiness,not independent receiver/remote GET count,five-checkpoint recovery,API403/repeat409,natural expiry,screen reader/human/full accessibility or production acceptance.&quot;, &quot;stored_call_rows&quot;: 1, &quot;stored_result_rows&quot;: 1, &quot;theme&quot;: &quot;light&quot;, &quot;width&quot;: 320}" /></properties><testcase classname="work.keyboard-campaign-6a9e50b-20261214.probes.test_current_keyboard_operator" name="test_keyboard_operator_reconciles[light-320]" time="12.728" /><testcase classname="work.keyboard-campaign-6a9e50b-20261214.probes.test_current_keyboard_operator" name="test_keyboard_operator_reconciles[light-1440]" time="40.090"><failure message="AssertionError: Locator expected to contain text 'Outcome Unknown'&#10;Actual value: Purchase requestACT-555BCE2AProcurement AtlasRequire ApprovalExecutingDec 14, 04:48 PM &#10;Call log:&#10;  - Expect &quot;to_contain_text&quot; with timeout 35000ms&#10;  - waiting for get_by_role(&quot;row&quot;).filter(has_text=&quot;ACT-555BCE2A&quot;)&#10;    73 × locator resolved to &lt;tr tabindex=&quot;0&quot;&gt;…&lt;/tr&gt;&#10;       - unexpected value &quot;Purchase requestACT-555BCE2AProcurement AtlasRequire ApprovalExecutingDec 14, 04:48 PM&quot;&#10;&#10;Aria snapshot:&#10;[+11 more lines; full report in element text]">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 1440
+theme = 'light'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x000002538590B770&gt;&gt;
+
+    @pytest.mark.parametrize('width',[320,1440])
+    @pytest.mark.parametrize('theme',['light','dark'])
+    def test_keyboard_operator_reconciles(workspace,width,theme,record_testsuite_property):
+        origin,password,ledger,_,_=workspace;purpose='Synthetic keyboard operator recovery';errors=[];choices=[];prefix=f'keyboard-operator-{width}-{theme}'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            try:
+                owner,reviewer,auditor=[browser.new_page(viewport=dict(width=width,height=1000)) for _ in range(3)]
+                for page in [owner,reviewer,auditor]:
+                    page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+                    page.on('pageerror',lambda e:errors.append(str(e)))
+                sign_in(owner,origin,'owner@nexus.local',password)
+                enter(owner,owner.get_by_role('button',name='Run governed action',exact=True));form=owner.get_by_role('dialog',name='Run a governed action',exact=True)
+                choices.append(native_choice(owner,form.locator('select[name="agent"]'),'Procurement Atlas'))
+                choices.append(native_choice(owner,form.locator('select[name="tool"]'),'Purchase requests'))
+                type_keyboard(owner,form.locator('input[name="amount"]'),'12500.00');type_keyboard(owner,form.locator('input[name="purpose"]'),purpose)
+                tab_to(owner,form.locator('details.simulation summary'));owner.keyboard.press('Space')
+                choices.append(native_choice(owner,form.locator('select[name="simulation"]'),'Timeout after commit (unknown outcome)'))
+                with owner.expect_response(lambda r:r.url==origin+'/v1/console/actions' and r.request.method=='POST') as admitted:enter(owner,form.get_by_role('button',name='Submit for policy evaluation',exact=True))
+                assert admitted.value.status==202;action=admitted.value.json();assert action['status']=='awaiting_approval';aid=action['id'];ref='ACT-'+aid[:8].upper();assert ledger.count()==0
+                enter(owner,owner.get_by_role('button',name='Review request',exact=True));expect(owner.get_by_role('button',name='Approve action',exact=True)).to_be_disabled();owner.keyboard.press('Escape')
+                expect(owner.get_by_role('dialog')).to_have_count(0);expect(owner.get_by_role('button',name='Review request',exact=True)).to_be_focused()
+                sign_in(reviewer,origin,'reviewer@nexus.local',password);navigate(reviewer,re.compile(r'^Human approvals'));enter(reviewer,reviewer.get_by_role('button',name='Review request',exact=True));type_keyboard(reviewer,reviewer.locator('textarea[name="comment"]'),'Independent keyboard review of exact uncertain purchase')
+                with reviewer.expect_response(lambda r:r.url.endswith('/decision') and r.request.method=='POST') as approved:enter(reviewer,reviewer.get_by_role('button',name='Approve action',exact=True))
+                assert approved.value.status==200
+&gt;               navigate(owner,'Execution ledger');row=owner.get_by_role('row').filter(has_text=ref);expect(row).to_contain_text('Outcome Unknown',timeout=35000)
+                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               AssertionError: Locator expected to contain text 'Outcome Unknown'
+E               Actual value: Purchase requestACT-555BCE2AProcurement AtlasRequire ApprovalExecutingDec 14, 04:48 PM 
+E               Call log:
+E                 - Expect "to_contain_text" with timeout 35000ms
+E                 - waiting for get_by_role("row").filter(has_text="ACT-555BCE2A")
+E                   73 × locator resolved to &lt;tr tabindex="0"&gt;…&lt;/tr&gt;
+E                      - unexpected value "Purchase requestACT-555BCE2AProcurement AtlasRequire ApprovalExecutingDec 14, 04:48 PM"
+E               
+E               Aria snapshot:
+E               - row "Purchase request ACT-555BCE2A Procurement Atlas Require Approval Executing Dec 14, 04:48 PM":
+E                 - cell "Purchase request ACT-555BCE2A":
+E                   - img
+E                   - strong: Purchase request
+E                   - text: ACT-555BCE2A
+E                 - cell "Procurement Atlas"
+E                 - cell "Require Approval"
+E                 - cell "Executing"
+E                 - cell "Dec 14, 04:48 PM"
+E                 - cell:
+E                   - img
+
+..\..\..\work\keyboard-campaign-6a9e50b-20261214\probes\test_current_keyboard_operator.py:42: AssertionError</failure></testcase></testsuite></testsuites>
