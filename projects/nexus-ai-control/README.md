@@ -1374,3 +1374,5 @@ All paths here are relative to the original project at the **local development c
 - `backend/nexus/secret_inputs.py`
 
 This review publishes security/governance findings and sanitized evidence metadata only. Application source, deployed configuration, personal records, credentials and unrelated images remain outside this repository.
+
+[Current expired-approval UI verification](evidence/expiry-ui-e2835ac-2026-12-14/README.md): four cases passed plus one overlapping capture confirmation. No dispatch; expiry usability guidance remains OPEN.

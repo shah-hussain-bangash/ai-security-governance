@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "runner_seconds": 5.21,
+  "plugin_sha256": "7a07e4f92f2109770c35de7ac2e45e06996540410ff64fe61274aac3f637eed2",
+  "scope": "Repeated dark1440 case only; test-only font/double-animation-frame screenshot readiness. Functional overlap with original four,not a fifth scenario; no product modifications."
+}

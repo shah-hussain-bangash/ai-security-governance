@@ -1,0 +1,127 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "initial": {
+    "passed": 4,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "warnings": 0
+  },
+  "capture_confirmation": {
+    "passed": 1,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "warnings": 0,
+    "overlaps_initial_case": true
+  },
+  "facts": [
+    {
+      "report": "verified.xml",
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "report": "verified.xml",
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "report": "verified.xml",
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "report": "verified.xml",
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "report": "confirmation.xml",
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    }
+  ],
+  "original_report_sha256": {
+    "verified.xml": "b56215566e31702db4cf9b8bd06b0942ba0f9df8df21750283822a33831ccc2a",
+    "confirmation.xml": "d4482388dcb98d11d726a19231e8f41f18011669f7f0aeabc2a6272a1d140ca9"
+  },
+  "all_capture_sha256": {
+    "initial-captures/expired-1440-dark-evidence.png": "322de468cc4dd9188e285b16ce16453a58a73f52a034efc7c218d34d6b9c5251",
+    "initial-captures/expired-1440-dark-review.png": "29a9a5c4669368e4f9108368de0809749e201eff097ba214fcafd5268250a08b",
+    "initial-captures/expired-1440-light-evidence.png": "ebd1cd85ff366737671259a76552b56366601fa4097dfdf2081e955a049b6772",
+    "initial-captures/expired-1440-light-review.png": "0f5f583749f6876b61eb7d1c84003207ddbef61f8dec1aa27d789f3d127734f0",
+    "initial-captures/expired-390-dark-evidence.png": "dec7643dfeaa942cb50edb82f1e4f283e609182b4d8cd20fa29ebb02ff21150c",
+    "initial-captures/expired-390-dark-review.png": "3ab229cf5d4d8cf6f59c8a608e33d3a2ac789e44841d2fe336156d4cc1f221df",
+    "initial-captures/expired-390-light-evidence.png": "e5aca6ffac5e08eed49f2b1fdb2a21ba82c235a26c220fa81258f3d379955314",
+    "initial-captures/expired-390-light-review.png": "9e89e9835cfb360fc238fa15d9b3cd79170143d395808c5c2bc36132958f5a5b",
+    "confirmation-captures/expired-1440-dark-evidence.png": "6ff0567ab6392b1b015fe20cba22adf3a858ad6fb40ac3f0aad9a892f634a2a5",
+    "confirmation-captures/expired-1440-dark-review.png": "6005dad1068ba4142c0cad363de688ac3499d1013f00cbfda595f58d8edcd623"
+  },
+  "selected_capture_count": 8,
+  "all_images_individually_inspected": 10,
+  "initial_dark1440_review_accepted_as_complete": false,
+  "expired_outcome_usability": "OPEN: generic controls,no explicit requester next-step guidance",
+  "new_product_changes": 0,
+  "both_images": "HOLD"
+}
