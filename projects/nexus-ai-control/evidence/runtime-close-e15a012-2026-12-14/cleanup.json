@@ -1,0 +1,14 @@
+{
+  "removed_owned_fixture_trees": [
+    "runtime-close-before-20261214",
+    "runtime-close-diagnostic-20261214",
+    "runtime-close-verified-20261214",
+    "runtime-close-final-20261214",
+    "runtime-close-native-20261214",
+    "close-fixed-completion-e15a012-20261214",
+    "close-fixed-wide-e15a012-20261214",
+    "close-fixed-stop-e15a012-20261214"
+  ],
+  "count": 8,
+  "primary_state_unchanged": true
+}
