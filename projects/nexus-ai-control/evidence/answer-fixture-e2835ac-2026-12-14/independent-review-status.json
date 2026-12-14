@@ -1,0 +1,30 @@
+{
+  "templates": {
+    "reference-review-template.json": {
+      "historical_application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+      "security_publication": "ebb47d47df0894c33c04312de003ee5b5282a086",
+      "path": "projects/nexus-ai-control/evidence/answer-trace-1d45433-2026-12-12/reference-review-template.json",
+      "sha256": "9d478af1334fd392bfbcc0819c4335a7727dbeddfb5da92ab0f16c072da59994",
+      "status": "PENDING",
+      "rows": 6,
+      "completed_labels": 0,
+      "reviewer": null,
+      "scope": "Original actual-model review worksheet unchanged; not rebound to canned fixture answers."
+    },
+    "answer-review-template.json": {
+      "historical_application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+      "security_publication": "ebb47d47df0894c33c04312de003ee5b5282a086",
+      "path": "projects/nexus-ai-control/evidence/answer-trace-1d45433-2026-12-12/answer-review-template.json",
+      "sha256": "fb025777521968169f15c23dfb4777bf67ba32c35aaacc397a2f5a76dd2364ed",
+      "status": "PENDING",
+      "rows": 6,
+      "completed_labels": 0,
+      "reviewer": null,
+      "scope": "Original actual-model review worksheet unchanged; not rebound to canned fixture answers."
+    }
+  },
+  "qualified_reviewers_supplied": 0,
+  "human_judgments_supplied": 0,
+  "status": "PENDING",
+  "scope": "User elected to keep independent English-Arabic review pending; no new reviewer/labels/quality acceptance."
+}
