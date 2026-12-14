@@ -1,0 +1,139 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "source_tree": "cb643b5871c9ed2a53bc13d821db45776c39bace",
+  "schema": 12,
+  "console": "0.16.2",
+  "documentation_review_snapshot": "425e98e9aa98b50e7da739e7b00ebe6f4bbb5b43",
+  "security_evidence_snapshot": "61ab5a8be262bb96290cf7e308deb9ec05e601bf",
+  "main_at_review": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+  "runtime_subtrees": {
+    "backend": "3a4a0d8e922aee05bca68a5aeb5f8cc3b9ad26f4",
+    "frontend": "2f88368033f52e70a1d47ae89cee7819f6a4922e",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "dependency_inputs_sha256": {
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
+    "backend/requirements-browser.txt": "8943868bb4ace00a2e0deaa3cd77b16ead85524ed0c5207326b70881a9411a67",
+    "frontend/package.json": "a6cc920b9bdebe7763c0e68470ad73f8c9013a00fa94c78e21300204647a5086",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708"
+  },
+  "ci_run": {
+    "id": 49247258094,
+    "head_sha": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49247258094",
+    "created_at": "2026-12-14T08:45:48Z",
+    "updated_at": "2026-12-14T09:24:51Z"
+  },
+  "ci_actual_checkout": "7fba6638e82ddb794257f024bade684b63bbb1bb",
+  "ci_guard_jobs": 11,
+  "artifact_archives_previously_verified": 7,
+  "source_ci_record_sha256": "d8e27456706b83e4e6bec74f5fe162db17d45b3664906a8f838a075299704aa8",
+  "images": {
+    "default": {
+      "image": "sha256:907c8e2fd9bce1e8526217b9e8400ac7243ba594dfccab3a72e8a8d804c5b95d",
+      "inventory_identity": {
+        "imageID": "sha256:f0acae439a79b458e17c0ed54750a33a4a81b6b7019af55408a9850a43436b3c",
+        "manifestDigest": "sha256:ca5efb4885bf94a52ac412c28eb6ba0c064273ba9c65fec8ce4dc62a269967e6",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:907c8e2fd9bce1e8526217b9e8400ac7243ba594dfccab3a72e8a8d804c5b95d"
+        ]
+      },
+      "source_revision": "7fba6638e82ddb794257f024bade684b63bbb1bb",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-14T06:33:18Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-14T00:26:31Z_1797229998.tar.zst?checksum=sha256%3A934b2a8d3c38fa469767447e401aecb5860e99f94863c8513a009cea21f63bb1",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-14T08:48:10.350199823Z",
+      "scan_sha256": "74e1e0fbc9dae3bf48846e9729ecd11bcb2b3259808d447ae97692dc2d8c7dd9",
+      "sbom_sha256": "962ac8c8e4ddbac6d683372bb5af487b670715b19ce252b9415773ade6225945",
+      "findings": {
+        "High": 58,
+        "Low": 14,
+        "Medium": 68,
+        "Negligible": 55
+      },
+      "governed_image_checks": 21
+    },
+    "experimental": {
+      "image": "sha256:97c3444c1feea1fdfe32a9f09f73f77456b27232e42bf5e47996c3cadfaccdf5",
+      "inventory_identity": {
+        "imageID": "sha256:d48725e3cbdf0bb635468b8297d66fa7915c2e9c98edc5d1616f68f268136577",
+        "manifestDigest": "sha256:4c742bf84ec33be2a60e2035e0713c49ba885f0d2b3b08c0d6643bde48ed0e04",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:97c3444c1feea1fdfe32a9f09f73f77456b27232e42bf5e47996c3cadfaccdf5"
+        ]
+      },
+      "source_revision": "7fba6638e82ddb794257f024bade684b63bbb1bb",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-14T00:26:31Z_1797229998.tar.zst?checksum=sha256%3A934b2a8d3c38fa469767447e401aecb5860e99f94863c8513a009cea21f63bb1",
+        "built": "2026-12-14T06:33:18Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-14T08:47:45.165039443Z",
+      "scan_sha256": "8fd1dbdb8a14beb04f62f223d62f0d4399186bf10590cca8bafd66d48271b82d",
+      "sbom_sha256": "039ec2449d0d00e68d3f0c442362fd67584ef3137d5b60a77d20b1f6527805b6",
+      "findings": {
+        "Low": 6,
+        "Medium": 187
+      },
+      "governed_image_checks": 21
+    }
+  },
+  "retained_evidence": [
+    {
+      "publication": "5714f9403df9ab403cd1fb74cd4a5f7b018e77cd",
+      "folder": "projects/nexus-ai-control/evidence/operator-warning-e2835ac-2026-12-14",
+      "scope": "Source-bound local UI,CI,new images/scans,failures and capture receipt"
+    },
+    {
+      "publication": "3dc376f0a657adc605043c617a5218c0008cc8a8",
+      "folder": "projects/nexus-ai-control/evidence/answer-fixture-e2835ac-2026-12-14",
+      "scope": "Fixture-only document-answer controls,zero actual model/network calls"
+    },
+    {
+      "publication": "61ab5a8be262bb96290cf7e308deb9ec05e601bf",
+      "folder": "projects/nexus-ai-control/evidence/tls-procurement-e2835ac-2026-12-14",
+      "scope": "Two loopback TLS protocols and six separate deterministic stale-claim cases"
+    }
+  ],
+  "release_status": "REVIEW_CANDIDATE",
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "independent_bilingual_review": "PENDING",
+  "qualified_security_native_review": "PENDING",
+  "full_accessibility_acceptance": "PENDING",
+  "external_production_acceptance": "PENDING",
+  "risk_acceptance": null,
+  "authorized_merge": false,
+  "authorized_primary_upgrade": false,
+  "authorized_deployment": false,
+  "scope": "Pinned review bill of materials and pending decisions,not a signed release,SBOM substitute,native provenance verdict or production acceptance. Source snapshots and statuses remain time-bound."
+}

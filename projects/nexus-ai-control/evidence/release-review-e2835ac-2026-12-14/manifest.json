@@ -1,0 +1,20 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "analysis.json": "d2a1d728145648eb1b9e03518179dc7f1b5bd8dcee93618e14b5c2af3f0bf910",
+    "base-worker.txt": "82b955706b300c942dd2181b3271a73f06f2a1b6f471d2dd6172ce94b3fcd6f6",
+    "live-ci.json": "2f4bdb079abf2c670cbbc21f3e016a49fbd99c12f093cd7db2e100fed1515625",
+    "pr-snapshot.json": "4798e697c1af2809522834daf38be39cac342da5bb733f3f63b60df61cdf58f1",
+    "pr119-original-files.json": "cd4560d81569d3a123231b3decd05941f16ddba22916529cd6f433b670cea90f",
+    "pr119-worker.txt": "edd3e94f9a6f19e08df4f11271fdf785331339a409d6797fbea238c8538391ec",
+    "README.md": "98303bb771614447cae2917169bedbbd0f8433c00ae4f8b44eb451b23b261442",
+    "release-manifest.json": "c1f11888fc076f9371af35979c3c97bb99729534b3f445a71105c589d8c94a6d",
+    "source-ci.json": "d8e27456706b83e4e6bec74f5fe162db17d45b3664906a8f838a075299704aa8",
+    "stack118-worker.txt": "03e0ec5fb625ec9616a48deaec5b41d6058d89897111623d12b5a89c7764ed19",
+    "text-merge-result.txt": "5320173a69d53168387b8c74a77cc43755c98a6ef5e808ac62c49ce34ea53d31",
+    "verify.py": "3c07d0f93c1eba8480ae4e627b7280e3f3902b0732ba8e09f24660a9664a17ff"
+  },
+  "scope": "Pinned PR graph/source/CI metadata and text compatibility audit only; no product tests,merge,adoption or independent/production acceptance."
+}
