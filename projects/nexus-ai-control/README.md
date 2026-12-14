@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Fresh local setup at e15a012:** [Eight passing setup stages, independent-approval smoke, pip check and zero reported npm audit findings](evidence/fresh-local-setup-e15a012-2026-12-14/README.md). Fourteen assets match the earlier build; three task-owned state/cache roots removed. No product/image/model change or broader acceptance; both image holds remain.
+
 **Current assessed e15a012:** [light runtime-close contrast fix and fresh CI/images](evidence/runtime-close-e15a012-2026-12-14/README.md). Both images HOLD; qualified native/security, bilingual, accessibility and external acceptance remain pending. Older candidate headings below are historical.
 
 **14 December capture review:** [Five additional static image observations](evidence/capture-review-cf1ff88-2026-12-14/README.md) complete notes for the selected 20-image set without changing screenshots or original receipts. No new tests, measured contrast or qualified accessibility acceptance; both image holds remain.

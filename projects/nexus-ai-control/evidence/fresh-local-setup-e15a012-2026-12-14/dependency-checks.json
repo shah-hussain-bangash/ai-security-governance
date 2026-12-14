@@ -1,0 +1,40 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "checked_at_utc": "2026-12-14T06:15:30.646352+00:00",
+  "pip_check": {
+    "exit_code": 0,
+    "passed": true
+  },
+  "npm_version": "11.19.0",
+  "npm_audit_exit_code": 0,
+  "npm_audit_elapsed_seconds": 1.149,
+  "frontend_lock_sha256_lf": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+  "registry": "https://registry.npmjs.org",
+  "advisory_database_version": "Not exposed by the npm audit response",
+  "scope": "Read-only audit of the fresh locked dependency installation, including development/build dependencies. Not shipped-bundle exploitability, final-image scan, supported upgrade validation or accepted risk. No npm audit fix/upgrade/suppression. Image holds and independent review remain.",
+  "audit_status": "COMPLETED_NO_REPORTED_FINDINGS",
+  "raw_report_sha256": "2207183731d18b137e5b63d3d7d31ec2893887170f7a5f835d455c1a33353776",
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 5,
+      "dev": 117,
+      "optional": 53,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 121
+    }
+  },
+  "finding_records": [],
+  "fresh_production_assets_match_previous_local_build": true,
+  "fresh_asset_count": 14,
+  "previous_asset_count": 14,
+  "fresh_tracked_source_unchanged": true
+}
