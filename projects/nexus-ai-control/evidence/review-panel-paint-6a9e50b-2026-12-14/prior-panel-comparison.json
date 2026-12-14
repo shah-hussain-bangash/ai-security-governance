@@ -1,0 +1,66 @@
+{
+  "pinned_security_publication": "2174a7d205e8a1e2a6d36fabd35467a2657d7eb4",
+  "pairs": [
+    {
+      "source": "6a9e50b",
+      "images": [
+        {
+          "path": "projects/nexus-ai-control/evidence/expiry-guidance-6a9e50b-2026-12-14/retained-incomplete-capture.png",
+          "png_sha256": "2d29289efe0bd3e4a22ed4fb1a74f40f1aadae9dd3c1a495ebd4c7dac9a00831",
+          "size": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "path": "projects/nexus-ai-control/evidence/expiry-guidance-6a9e50b-2026-12-14/selected-captures/expired-1440-dark-review.png",
+          "png_sha256": "19cc87b1cff6ebe116f1f6d3bca3646d52a3325f2492367b6bd8e7c016df1df0",
+          "size": [
+            1440,
+            1000
+          ]
+        }
+      ],
+      "panel_box": [
+        752,
+        250,
+        1142,
+        863
+      ],
+      "panel_rgb_equal": true,
+      "panel_rgb_sha256": "8811f9c669f4a2152e17d868eaca07be45ccedf7c067f4d232d386a423ada16d",
+      "different_rgb_bytes": 0
+    },
+    {
+      "source": "e2835ac",
+      "images": [
+        {
+          "path": "projects/nexus-ai-control/evidence/expiry-ui-e2835ac-2026-12-14/initial-captures/expired-1440-dark-review.png",
+          "png_sha256": "29a9a5c4669368e4f9108368de0809749e201eff097ba214fcafd5268250a08b",
+          "size": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "path": "projects/nexus-ai-control/evidence/expiry-ui-e2835ac-2026-12-14/confirmation-captures/expired-1440-dark-review.png",
+          "png_sha256": "6005dad1068ba4142c0cad363de688ac3499d1013f00cbfda595f58d8edcd623",
+          "size": [
+            1440,
+            1000
+          ]
+        }
+      ],
+      "panel_box": [
+        752,
+        250,
+        1142,
+        863
+      ],
+      "panel_rgb_equal": true,
+      "panel_rgb_sha256": "296e73155969616e27d355f4804c446eb1c426d7c70d89b59211b9c8c2d4f1c1",
+      "different_rgb_bytes": 0
+    }
+  ],
+  "scope": "Full rectangular review panel pixels only,not full images;different action IDs/times outside panel. No image editing. Both prior blank-panel interpretations withdrawn;no proof a750ms wait repaired anything or of a browser/preview root cause."
+}

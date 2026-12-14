@@ -1,0 +1,8 @@
+............                                                             [100%]
+============================== warnings summary ===============================
+work/test_review_panel_paint_probe.py: 60 warnings
+  LOCAL_WORKSPACE\work\test_review_panel_paint_probe.py:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+    return sum(min(p[:3])>160 and sum(p[:3])>570 for p in image.convert('RGB').crop((left,top,right,bottom)).getdata())
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 60 warnings in 63.10s (0:01:03)
