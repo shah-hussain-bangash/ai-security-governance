@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current e2835ac default-image vendor review:** [17 fresh official Debian tables bind all58 High matches](evidence/vendor-review-e2835ac-2026-12-14/README.md). Matching versions remain listed vulnerable; no selected Trixie fixed row,48 binary-version fallbacks and APT/native checks unperformed/pending. Target rows/policy unchanged versus12December;12 raw pages changed. No new build/scan,risk waiver or adoption; both images HOLD.
+
 **Current procurement release review handoff:** [PR dependency/disposition and pinned release manifest](evidence/release-review-e2835ac-2026-12-14/README.md) confirms preserved115/116/118 ancestry, canonical119 guard/test, clean original worker-file text combination and correctly scoped historical/current CI. Recommends supersession only after coherent candidate review. No new product/CI/image/model run,merge,closure,risk acceptance or gate change; both images HOLD.
 
 **Current e2835ac local HTTPS recovery:** [Eight cases pass](evidence/tls-procurement-e2835ac-2026-12-14/README.md): governed commit/lost-response recovers with POST1/GET1 and exact stored effect/audit; separate receiver duplicate/conflict contract POST3/GET1; six separate deterministic stale-worker cases. Certificate verification enabled; disposable CA/state removed. Not customer sandbox,OS restart or production acceptance; all image/review gates remain.

@@ -1,0 +1,15 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "high-match-review.csv": "82bc38c225e764ca34a8575a2574caa48c076c1d9f7630a814a7be70f48e35e4",
+    "README.md": "46eeadb91a583def7d68a3e2c26a7d8990fdab01a251a918c1f1d950dbcd05e9",
+    "source-image-binding.json": "20bf8dbaaf7bc5cdc4605588af030e0eea48b03c4bcc641cb3eda952bd47bd26",
+    "table_parser.py": "5235d4173b94adb618e8886df53d5199fdbcca5d7cb5bb2281f32c302e7625d2",
+    "vendor-delta.json": "21e8187b8f9ace1bbd8f820932b67acb463554df1094aa306f7476ffb397213a",
+    "vendor-review.json": "11701d729987e98d4e3449f8f25dcf52f87417f3e0d535e4bca39d98ade753af",
+    "verify.py": "d88131507747a584f8d31214ac92abd2c2d9b12af5ace9c2ba9e97cba19d478d"
+  },
+  "scope": "Fresh factual vendor status table review bound to existing scan/SBOM; no new build/scan/runtime,remediation,applicability,risk or adoption verdict."
+}
