@@ -1,0 +1,181 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "source_tree": "58af09b5228540b5180465598ab1415ca08c9097",
+  "documentation_checkout": "81f0da3a84f2dce8afe1294bc89b244efb0d31f1",
+  "date": "2026-12-14",
+  "schema": 12,
+  "console": "0.16.2",
+  "counts": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 3
+  },
+  "existing_warning": "Starlette/httpx TestClient deprecation; retained, no dependency change",
+  "junit_suite_seconds": 13.862,
+  "runner_elapsed_seconds": 14.83,
+  "probe_sha256": "41cde572526334d0af5deb2467f3767f530d1184ad2959ad63e4fd86aa39c8b5",
+  "raw_private_report_sha256": "a5f400dc5ea3045140d406a9b746def853b222d1c5dbe9576b1d4d3316461fcc",
+  "sanitized_report_sha256": "69b18e5d785154a3c96b01147e6f01798b45916176520ba25905398a01a935b5",
+  "dependencies_sha256": {
+    "backend/nexus/encrypted_backup.py": "9d5f3d2e634938f7104d4eab72af651a2a4a771962a9faa3426ab1deb3c6a07c",
+    "backend/nexus/backup.py": "d205e13d18b2be8a2dad2c4922068bb8f11c64cc621f5304ef8a5d1663fc1b34",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/backup_drill.py": "1df3cf34536cbb6003281d43868d188caea8f4bbfada33c8e161678052aaff8a",
+    "backend/tests/test_business_reference.py": "7430765329e665ff5097397de2eb0e67669d8ed5127bd6c65e576951a0c956d5",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "environment": {
+    "python": "3.14.8",
+    "packages": {
+      "fastapi": "0.141.1",
+      "sqlalchemy": "2.0.57",
+      "pytest": "9.2.0",
+      "cryptography": "51.0.1",
+      "httpx": "0.28.1"
+    },
+    "sqlite_version": "3.50.4"
+  },
+  "environment_scope": "Existing local test environment, not the fresh setup installation, a new dependency install or image/native build provenance.",
+  "cases": [
+    {
+      "all_snapshot_rows_equal_before_activation": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "checkpoint": "approved_queue",
+      "encrypted_archive_bytes": 593957,
+      "existing_destination_rejected": true,
+      "final_status": "verified",
+      "independent_reviewer": true,
+      "original_action_audit_ids_preserved": true,
+      "preexisting_committed_receiver_rows_unchanged": null,
+      "receiver_counts_before_copy_activation": [
+        0,
+        0
+      ],
+      "receiver_exact_arguments_and_receipt_verified": true,
+      "receiver_operation_count": 1,
+      "receiver_outside_snapshot": true,
+      "receiver_purchase_rows": 1,
+      "restored_transport_methods": [
+        "POST",
+        "GET"
+      ],
+      "schema": 12,
+      "scope": "Synthetic API/MockTransport reference receiver and synchronous worker components; quiesced encrypted SQLite copy, no restored migration/seed, no real network/TLS/UI/OS-process restart or production cutover/RPO/RTO. Revocation case uses explicit restored-fixture DB change; worker claim counter is not external dispatch count.",
+      "source_rows_unchanged": true,
+      "source_transport_methods": [],
+      "timings_ms": {
+        "authenticated_copy_ms": 260.867,
+        "authoritative_lookup_reconciliation_ms": 59.611,
+        "encrypted_backup_ms": 636.336,
+        "restored_component_ready_login_ms": 264.218
+      },
+      "total_case_ms": 2324.089,
+      "transport_methods": [
+        "POST",
+        "GET"
+      ],
+      "worker_claim_attempts": 1,
+      "wrong_key_no_destination": true
+    },
+    {
+      "all_snapshot_rows_equal_before_activation": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.blocked"
+      ],
+      "checkpoint": "revoked_reviewer",
+      "encrypted_archive_bytes": 593957,
+      "existing_destination_rejected": true,
+      "final_status": "blocked",
+      "independent_reviewer": true,
+      "original_action_audit_ids_preserved": true,
+      "preexisting_committed_receiver_rows_unchanged": null,
+      "receiver_counts_before_copy_activation": [
+        0,
+        0
+      ],
+      "receiver_exact_arguments_and_receipt_verified": false,
+      "receiver_operation_count": 0,
+      "receiver_outside_snapshot": true,
+      "receiver_purchase_rows": 0,
+      "restored_transport_methods": [],
+      "schema": 12,
+      "scope": "Synthetic API/MockTransport reference receiver and synchronous worker components; quiesced encrypted SQLite copy, no restored migration/seed, no real network/TLS/UI/OS-process restart or production cutover/RPO/RTO. Revocation case uses explicit restored-fixture DB change; worker claim counter is not external dispatch count.",
+      "source_rows_unchanged": true,
+      "source_transport_methods": [],
+      "timings_ms": {
+        "authenticated_copy_ms": 275.868,
+        "encrypted_backup_ms": 663.915,
+        "restored_component_ready_login_ms": 308.781
+      },
+      "total_case_ms": 2319.545,
+      "transport_methods": [],
+      "worker_claim_attempts": 1,
+      "wrong_key_no_destination": true
+    },
+    {
+      "all_snapshot_rows_equal_before_activation": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "checkpoint": "committed_unknown",
+      "encrypted_archive_bytes": 593957,
+      "existing_destination_rejected": true,
+      "final_status": "verified",
+      "independent_reviewer": true,
+      "original_action_audit_ids_preserved": true,
+      "preexisting_committed_receiver_rows_unchanged": true,
+      "receiver_counts_before_copy_activation": [
+        1,
+        1
+      ],
+      "receiver_exact_arguments_and_receipt_verified": true,
+      "receiver_operation_count": 1,
+      "receiver_outside_snapshot": true,
+      "receiver_purchase_rows": 1,
+      "restored_transport_methods": [
+        "GET"
+      ],
+      "schema": 12,
+      "scope": "Synthetic API/MockTransport reference receiver and synchronous worker components; quiesced encrypted SQLite copy, no restored migration/seed, no real network/TLS/UI/OS-process restart or production cutover/RPO/RTO. Revocation case uses explicit restored-fixture DB change; worker claim counter is not external dispatch count.",
+      "source_rows_unchanged": true,
+      "source_transport_methods": [
+        "POST"
+      ],
+      "timings_ms": {
+        "authenticated_copy_ms": 2325.29,
+        "authoritative_lookup_reconciliation_ms": 95.945,
+        "encrypted_backup_ms": 608.506,
+        "restored_component_ready_login_ms": 267.834
+      },
+      "total_case_ms": 4596.589,
+      "transport_methods": [
+        "POST",
+        "GET"
+      ],
+      "worker_claim_attempts": 1,
+      "wrong_key_no_destination": true
+    }
+  ],
+  "measurement_scope": "Per-phase monotonic observations on this host, not service downtime, external-network latency, representative throughput, RPO/RTO or cutover acceptance.",
+  "scope": "Three synthetic API/MockTransport/synchronous worker cases; quiesced encrypted SQLite copies with receiver outside snapshot. No browser, OS-process restart, malformed input, real IdP/network/customer, arbitrary older-snapshot safety or universal exactly-once guarantee. Existing current-source CI/image and earlier model/load/native/accessibility evidence retain separate environments/scopes. Both image paths HOLD; independent reviews pending."
+}

@@ -1,0 +1,29 @@
+# Current-source encrypted-copy procurement recovery — 14 December 2026
+
+Assessed product source **e15a012bf47a52e615ccb10ca7828acea7be7f2e**, schema 12 / console 0.16.2. **3 passed / 0 failures / 0 errors / 0 skips**; existing Starlette/httpx TestClient deprecation warning retained. [Probe](probe.py) · [sanitized JUnit](verified.xml) · [source/dependency/environment/result binding](validation.json). No product or dependency change was required.
+
+| Snapshot case | Final state | Actual receiver purchase rows | Source methods | Restored methods |
+| --- | --- | ---: | --- | --- |
+| approved_queue | verified | 1 | none | POST, GET |
+| revoked_reviewer | blocked | 0 | none | none |
+| committed_unknown | verified | 1 | POST | GET |
+
+The authenticated requester cannot self-approve. Independent exact-request approval precedes queued execution. Every source API client is closed and no OS worker is running before the quiesced encrypted backup. A wrong key creates no destination; an existing target is rejected. All recovered control/business rows equal the source before activation; original action/audit IDs remain. Recovered components use the matching schema without migration or seeding. The independent synthetic receiver stays outside the snapshot. Exact receiver purchase arguments and authoritative receipt match the action verification.
+
+Approved queue: after recovery a single POST commits but loses its response; repeated worker polls make no additional write, and GET reconciliation verifies it. Revoked reviewer: explicit local fixture deactivation after recovery causes DISPATCH_AUTHORIZATION_CHANGED, zero receiver operations/purchases and no adapter calls. The claim counter is still one, demonstrating that worker claims are not remote effects. Committed unknown: source POST already stored one purchase before backup; the recovered client uses GET only and the receiver operation/purchase rows remain byte-for-row unchanged. Source database rows and encrypted archive bytes remain unchanged throughout recovered work.
+
+## Measured component observations
+
+| Case | Encrypted backup ms | Authenticated copy ms | Recovered component ready/login ms | Authoritative lookup ms |
+| --- | ---: | ---: | ---: | ---: |
+| approved_queue | 636.336 | 260.867 | 264.218 | 59.611 |
+| revoked_reviewer | 663.915 | 275.868 | 308.781 | not exercised |
+| committed_unknown | 608.506 | 2325.29 | 267.834 | 95.945 |
+
+These are three sequential one-host monotonic observations, not service downtime, representative throughput, network latency, a guarantee or RPO/RTO. This run used the existing Python 3.14.8 test environment and host SQLite 3.50.4, not the separate fresh dependency installation or image SQLite 3.46.1. Exact package versions are recorded in validation.json. There is no new image/native build provenance or applicability verdict.
+
+## Bounds and remaining gates
+
+This is a synthetic API/MockTransport/synchronous-worker component drill. It does not exercise browser or OS-process restart, real network/TLS, real IdP offboarding, key custody/rotation, active-state overwrite, deployment/PostgreSQL cutover, arbitrary older snapshots against newer receiver state, customer acceptance or universal exactly-once execution. Three distinct current local cases overlap hosted/prior cases and must not be summed into unique business operations. Earlier 1d45433 reports retain their original dates/source; they are not these new measurements.
+
+[Cleanup](cleanup.json) removed the owned fixture tree, including plaintext recovered copies, original synthetic databases, ephemeral key state and encrypted archives. No key or credential value is published. Both images HOLD; independent security/native, bilingual/full accessibility and authorized external/production acceptance remain pending. No merge, primary schema upgrade, paid resource or deployment. Synthetic recovery is not production acceptance.
