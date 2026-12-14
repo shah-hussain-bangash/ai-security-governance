@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source controlled worker replacement:** [Four production-UI cases pass at e15a012](evidence/worker-restart-e15a012-2026-12-14/README.md): approved purchase remains queued with zero attempts while its owned worker is stopped, then a distinct replacement completes five checkpoints with one purchase attempt and matching stored effects/audit. Four selected captures reviewed. No in-flight crash/whole-service/production acceptance; image and independent gates unchanged.
+
 **Current-source recovery:** [Three encrypted-copy procurement cases pass at e15a012](evidence/procurement-recovery-e15a012-2026-12-14/README.md): approved queue resumes, revoked reviewer blocks without receiver calls, committed unknown reconciles GET-only with unchanged receiver rows. Actual stored arguments/receipt/audit and key/no-overwrite guards are asserted. Host component scope only; both image holds and independent/external gates remain.
 
 **Fresh local setup at e15a012:** [Eight passing setup stages, independent-approval smoke, pip check and zero reported npm audit findings](evidence/fresh-local-setup-e15a012-2026-12-14/README.md). Fourteen assets match the earlier build; three task-owned state/cache roots removed. No product/image/model change or broader acceptance; both image holds remain.
