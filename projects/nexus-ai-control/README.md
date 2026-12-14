@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current e2835ac local HTTPS recovery:** [Eight cases pass](evidence/tls-procurement-e2835ac-2026-12-14/README.md): governed commit/lost-response recovers with POST1/GET1 and exact stored effect/audit; separate receiver duplicate/conflict contract POST3/GET1; six separate deterministic stale-worker cases. Certificate verification enabled; disposable CA/state removed. Not customer sandbox,OS restart or production acceptance; all image/review gates remain.
+
 **Current e2835ac document-answer fixture controls:** [36 pipeline controls and six trace bindings pass](evidence/answer-fixture-e2835ac-2026-12-14/README.md), three offline tamper controls reject, six canned dispatches with zero actual model/network calls. Historical actual-model outputs and unfilled independent-review worksheets keep their original scope; no quality score or gate closure. Both images HOLD.
 
 **Current assessed e2835ac:** [Uncertain-purchase warning fix, operator role/recovery checks and fresh CI/images](evidence/operator-warning-e2835ac-2026-12-14/README.md). Light text contrast 1.05/1.75 → 7.78:1; 10 final local passes, 86 hosted browser passes and all 11 jobs succeed. Both rebuilt images HOLD; findings remain OPEN. Earlier headings/results retain their original source/date/scope.

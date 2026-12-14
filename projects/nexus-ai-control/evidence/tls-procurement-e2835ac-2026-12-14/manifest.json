@@ -1,0 +1,14 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "d283a9230cafd9bf5fef448df6bc7d29da473fd1ed23f3a52cb3e4d2fa860761",
+    "probe.py": "fccad9a27e63373ce25a25ede0001aac87da222ff06b786b73e7be6c4a34c3f9",
+    "README.md": "8070126aec05daea3ed567a37db6ad6b8e13d8bfaf5cdbb89a0e764f13eb3f11",
+    "stale-claim-test.py": "52877d5300decffcf465146b47eb97fd590e2daac5d4027d84afc6b28ae8ce00",
+    "validation.json": "c8fd0c6f25fa861f2ca1fb25848b5fbf018acc40c17aa90f8a78863f47e01684",
+    "verified.xml": "4f7aabaf3a8e02d93702adf636796c17ac639452d1fdc691126a8874d0e597f0"
+  },
+  "scope": "Two local real-TLS synthetic receiver protocols and six separate deterministic in-process stale-claim cases,not external/customer/production acceptance."
+}
