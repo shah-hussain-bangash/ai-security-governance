@@ -1,0 +1,596 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "source_tree": "cb643b5871c9ed2a53bc13d821db45776c39bace",
+  "prior_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "functional": {
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "raw_private_junit_sha256": "93a1761df49f735217cc64781e799901307c079de5d70cbfc5ead05b59687314",
+      "sanitized_junit_sha256": "8ffa53ca5f7572478c507b3fde30f9708147cbc1beb8b63db41974a42e36276e",
+      "run": {
+        "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+        "source_tree": "58af09b5228540b5180465598ab1415ca08c9097",
+        "documentation_checkout": "288d753e34a4f39f7126010d12660656427b34ae",
+        "probe_sha256": "e82c7b97afb3fa6066de8d6251d370d13beaef8f6082bef3a1ce37fae1f82330",
+        "production_assets_sha256": {
+          "index.html": "2cc1b40908556eea3198bb4f10899d3403913d92f764d462b8a60836ef4adb7c",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-DvCQGduE.js": "d4606af356c91c1e03ec58315850b389f2f6e06e753b5a5334815d03affa5e73",
+          "assets/EnvironmentSetupPanel-Bb6X2GYl.js": "fc7678f2f6f2eaf1c87603a87bf355407af746de3dbcc45b45e137f29edbdbc6",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/index-BLyffr1Z.js": "c48d633ef8ab1ef4de44f144fd0110be7e69549865267284889b10c42a32f6ee",
+          "assets/index-C0IRZp-g.css": "c8b1e7944805d347a519202857363ea2a9ceaa2b12b40e98ea4aab99d4bd5879",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/IntakeQueue-u0znI1Rm.js": "0a2f9bbd53026d884d23a1948a246ef38321d88040e849e44d913a8231a524dd",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-CJz1is2u.js": "af60dd51dc78b99fb09c25e431f19ebc4af4256ad09ab242c2435d93eef3b95e",
+          "assets/RetrievalQuality-Bn8gTEvc.js": "b757a32b068074158069a8ceb58a58e75ea333b42e551fbc4fc7a3afe443e40c",
+          "assets/RuntimeOperations-BBnQbIKP.js": "d8d1f28ce423076d6368e0bf95ee8b736d46f7a565171084faf94ba6f2c876d8"
+        },
+        "elapsed_seconds": 29.58,
+        "exit_code": 0,
+        "scope": "Four direct-action production-UI local operator recovery cases,MockBusiness stored effects and actual local role checks. No independent external HTTP receiver,full durable workflow,model,image or production acceptance."
+      },
+      "junit_suite_seconds": 28.494
+    },
+    "baseline": {
+      "counts": {
+        "tests": 4,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "raw_private_junit_sha256": "aff978630e2f38f7994afd0d5c1b32351a50c73176392dd9ba298968e10eda10",
+      "sanitized_junit_sha256": "23302294cebc1f795f68aa9d2b4a0e28646b6e4a8924421c76d62f3d6dcc2ba4",
+      "run": {
+        "stage": "baseline",
+        "base_product_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+        "documentation_checkout": "288d753e34a4f39f7126010d12660656427b34ae",
+        "probe_sha256": "d3ef491eee1a9828fdfefbb0dcdb6817f047bd0edd39d7d8acd04b5cc254dde4",
+        "css_sha256": "9b44a824a04d7e37ce4265cdc51cbaa720041b7d3405d118adb9c83e38333b67",
+        "production_assets_sha256": {
+          "index.html": "2cc1b40908556eea3198bb4f10899d3403913d92f764d462b8a60836ef4adb7c",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-DvCQGduE.js": "d4606af356c91c1e03ec58315850b389f2f6e06e753b5a5334815d03affa5e73",
+          "assets/EnvironmentSetupPanel-Bb6X2GYl.js": "fc7678f2f6f2eaf1c87603a87bf355407af746de3dbcc45b45e137f29edbdbc6",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/index-BLyffr1Z.js": "c48d633ef8ab1ef4de44f144fd0110be7e69549865267284889b10c42a32f6ee",
+          "assets/index-C0IRZp-g.css": "c8b1e7944805d347a519202857363ea2a9ceaa2b12b40e98ea4aab99d4bd5879",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/IntakeQueue-u0znI1Rm.js": "0a2f9bbd53026d884d23a1948a246ef38321d88040e849e44d913a8231a524dd",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-CJz1is2u.js": "af60dd51dc78b99fb09c25e431f19ebc4af4256ad09ab242c2435d93eef3b95e",
+          "assets/RetrievalQuality-Bn8gTEvc.js": "b757a32b068074158069a8ceb58a58e75ea333b42e551fbc4fc7a3afe443e40c",
+          "assets/RuntimeOperations-BBnQbIKP.js": "d8d1f28ce423076d6368e0bf95ee8b736d46f7a565171084faf94ba6f2c876d8"
+        },
+        "exit_code": 1,
+        "elapsed_seconds": 29.274,
+        "scope": "Four local production UI operator/contrast cases with natural owned worker and synthetic MockBusiness. Baseline uses e15a012 assets; fixed uses new CSS build,prior to source commit. Existing dependencies,not independent accessibility or external receiver acceptance."
+      },
+      "junit_suite_seconds": 28.115
+    },
+    "intermediate": {
+      "counts": {
+        "tests": 4,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "raw_private_junit_sha256": "9c79267ca686b80210fe9cdbedd028b5fe970552733d7eccb873746271083e11",
+      "sanitized_junit_sha256": "55390ee4156a0e09041aa7a4817f525bae98380410904fc0e69d2505aac6568a",
+      "run": {
+        "stage": "fixed",
+        "base_product_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+        "documentation_checkout": "288d753e34a4f39f7126010d12660656427b34ae",
+        "probe_sha256": "9b26bde06e7be15c9c87161d5213fb81def86a852ab538e573708fc528fb4257",
+        "css_sha256": "2b1bc4a8af04ef58bff9184bda42dded8c1f4abd7d6f2a18d3610b92a56e6dc3",
+        "production_assets_sha256": {
+          "index.html": "c7d24e90bee9a35b626bc4e4f60cbd8f8af0e9b21e33d69b9af97870768604db",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-CE9JiVrx.js": "67628864adf9f06ee4bd91d6c22ff3ade89ff54985cae422d7c06c9e7d1cfa31",
+          "assets/EnvironmentSetupPanel-B-MYjECR.js": "cea41c2e7c598f3f9a87ed0c133ba3150ca76523dfd00dfc98868a7f16a99b0e",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/index-DGabVhnc.js": "8742c6f49adf37553297b267f1cb40a792d27d198428b5c68e5f049606e13b26",
+          "assets/index-dujyaniM.css": "d21704800980198337a82be7bf7fe6455c6cedf12859969b5d7d252edf30b100",
+          "assets/IntakeQueue-Blo_f99r.js": "1773081c0fa1b8a87735e33cb112467ddca7c9c7c3d7dc312c1dec37993b3970",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-Cs5G4mfK.js": "e0bcb926eed4609f7db464c323f088a3ba43912fba56b601d375b66652afc138",
+          "assets/RetrievalQuality-CMvJJ2RG.js": "c4aa537325d70349e3ee57af741cc71ff095bceabdd0f03d7118fcfc2f990734",
+          "assets/RuntimeOperations-DhaCLQXc.js": "4518454a8b417246dad2ae31726b65db4fcdce90915ea0f6d6c27b7522721f74"
+        },
+        "exit_code": 1,
+        "elapsed_seconds": 25.077,
+        "scope": "Four local production UI operator/contrast cases with natural owned worker and synthetic MockBusiness. Baseline uses e15a012 assets; fixed uses new CSS build,prior to source commit. Existing dependencies,not independent accessibility or external receiver acceptance."
+      },
+      "junit_suite_seconds": 24.052
+    },
+    "verified": {
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "raw_private_junit_sha256": "b410887e6057b97c82ee6fcd17eca8f934908cb595f94d4d3ad77d5fccfb794a",
+      "sanitized_junit_sha256": "971b808dbc97a8ff61e9f7e6dd2649377e6c4f9b65511516c9bdbb700a2802c0",
+      "run": {
+        "stage": "verified",
+        "base_product_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+        "documentation_checkout": "288d753e34a4f39f7126010d12660656427b34ae",
+        "probe_sha256": "9b26bde06e7be15c9c87161d5213fb81def86a852ab538e573708fc528fb4257",
+        "css_sha256": "6defbb4fc4b7dd1210b063991fe646d2f00c315cf4f22e192a075cc5e65df2ca",
+        "production_assets_sha256": {
+          "index.html": "6d945176a9926fd10c71a0614cd4edee10d088ca12382d9ee16eff5d8b5c7f33",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-BxCM93RK.js": "a577ac6d3c4825195f30d39bff029114ab9f97deec6870b570f683580e1b70ff",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/EnvironmentSetupPanel-DUC7PjFD.js": "d9c8b72a012ce2be92f09718a3778918af892afd262194b0a432d4f7584f3054",
+          "assets/index-BfsKZEjm.css": "a2daf3756b2497d0cae948d08ff25edb18b2bd3c10e46cb177a7f780e114c39c",
+          "assets/index-CqBPg9fR.js": "2d5a34e2d0fa43526b2b83570afe327f8dc50c6d899dd8ede18c017604fdc8a2",
+          "assets/IntakeQueue-Bvq4DuDU.js": "8267c89776ef934d421eca7880eac84781184443355fe10685b258c118d8c7c5",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-Nyov_R3H.js": "6c23abf2568401e05fc9f77db6c610a81531737caa917a29d0d38774ae6e44f3",
+          "assets/RetrievalQuality-BgJErdls.js": "78762c4fb0f4d88f293ac2a8ad745c1453b3b11aaec6e94e94444bc3d468acb8",
+          "assets/RuntimeOperations-a3E--You.js": "c39d29459125483d220ada53fe7ff448bf9b6d2517967e4fd17bd3cf20aa6776"
+        },
+        "exit_code": 0,
+        "elapsed_seconds": 30.459,
+        "scope": "Four local production UI operator/contrast cases with natural owned worker and synthetic MockBusiness. Baseline uses e15a012 assets; fixed uses new CSS build,prior to source commit. Existing dependencies,not independent accessibility or external receiver acceptance."
+      },
+      "junit_suite_seconds": 29.448
+    },
+    "retained_controls": {
+      "counts": {
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 6
+      },
+      "raw_private_junit_sha256": "94f6a440a42fa42b6b27880314b8527034696f785993cc8ce983e71c9f02764e",
+      "sanitized_junit_sha256": "51194c4bf8c64b8f57281dcfc5a415c2a759343f7fba14449c9df8a952044fbf",
+      "run": {
+        "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+        "exit_code": 0,
+        "elapsed_seconds": 18.487,
+        "scope": "Six retained close-icon/native agent controls on the new source/build; existing dependencies,no primary changes."
+      },
+      "junit_suite_seconds": 17.568
+    }
+  },
+  "contrast_observations": {
+    "functional": {},
+    "baseline": {
+      "operator_warning_contrast.320.light": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(23, 56, 83)",
+          "ratio": 1.045733956509998,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(69, 95, 119)",
+          "ratio": 1.7476875554634377,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.320.dark": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.1440.light": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(23, 56, 83)",
+          "ratio": 1.045733956509998,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(69, 95, 119)",
+          "ratio": 1.7476875554634377,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.1440.dark": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ]
+    },
+    "intermediate": {
+      "operator_warning_contrast.320.light": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(23, 56, 83)",
+          "ratio": 1.045733956509998,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(69, 95, 119)",
+          "ratio": 1.7476875554634377,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.320.dark": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.1440.light": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(23, 56, 83)",
+          "ratio": 1.045733956509998,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(69, 95, 119)",
+          "ratio": 1.7476875554634377,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.1440.dark": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ]
+    },
+    "verified": {
+      "operator_warning_contrast.320.light": [
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.320.dark": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.1440.light": [
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "p"
+        }
+      ],
+      "operator_warning_contrast.1440.dark": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ]
+    },
+    "retained_controls": {}
+  },
+  "final_operator_cases": [
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "approver_auditor_api_statuses": [
+        403,
+        403
+      ],
+      "approver_auditor_reconcile_button_disabled": true,
+      "browser": "158.0.8127.108",
+      "elapsed_case_seconds": 7.018,
+      "execution_attempts": 1,
+      "final_status": "verified",
+      "independent_approval": true,
+      "initial_status": "outcome_unknown",
+      "keyboard_enter_opens_rows_and_reconciles": true,
+      "original_audit_ids_preserved": true,
+      "owner_reconcile_status": 200,
+      "page_errors": [],
+      "repeated_verified_reconcile_status": 409,
+      "request_fingerprint_unchanged": true,
+      "scope": "Production-built direct-action UI and natural owned OS worker; mouse/form/focus helpers plus keyboard Enter,not full keyboard or screen-reader acceptance. Local MockBusiness stored results/calls,not independent HTTP receiver or GET transport count. No five-checkpoint durable workflow,cancellation,restart,realIdP/TLS/managedsecret or production acceptance.",
+      "stored_business_rows_byte_identical_before_after": true,
+      "stored_mock_call_rows": 1,
+      "stored_mock_result_rows": 1,
+      "theme": "light",
+      "warning_text_contrast": [
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "p"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "approver_auditor_api_statuses": [
+        403,
+        403
+      ],
+      "approver_auditor_reconcile_button_disabled": true,
+      "browser": "158.0.8127.108",
+      "elapsed_case_seconds": 6.82,
+      "execution_attempts": 1,
+      "final_status": "verified",
+      "independent_approval": true,
+      "initial_status": "outcome_unknown",
+      "keyboard_enter_opens_rows_and_reconciles": true,
+      "original_audit_ids_preserved": true,
+      "owner_reconcile_status": 200,
+      "page_errors": [],
+      "repeated_verified_reconcile_status": 409,
+      "request_fingerprint_unchanged": true,
+      "scope": "Production-built direct-action UI and natural owned OS worker; mouse/form/focus helpers plus keyboard Enter,not full keyboard or screen-reader acceptance. Local MockBusiness stored results/calls,not independent HTTP receiver or GET transport count. No five-checkpoint durable workflow,cancellation,restart,realIdP/TLS/managedsecret or production acceptance.",
+      "stored_business_rows_byte_identical_before_after": true,
+      "stored_mock_call_rows": 1,
+      "stored_mock_result_rows": 1,
+      "theme": "dark",
+      "warning_text_contrast": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "approver_auditor_api_statuses": [
+        403,
+        403
+      ],
+      "approver_auditor_reconcile_button_disabled": true,
+      "browser": "158.0.8127.108",
+      "elapsed_case_seconds": 6.369,
+      "execution_attempts": 1,
+      "final_status": "verified",
+      "independent_approval": true,
+      "initial_status": "outcome_unknown",
+      "keyboard_enter_opens_rows_and_reconciles": true,
+      "original_audit_ids_preserved": true,
+      "owner_reconcile_status": 200,
+      "page_errors": [],
+      "repeated_verified_reconcile_status": 409,
+      "request_fingerprint_unchanged": true,
+      "scope": "Production-built direct-action UI and natural owned OS worker; mouse/form/focus helpers plus keyboard Enter,not full keyboard or screen-reader acceptance. Local MockBusiness stored results/calls,not independent HTTP receiver or GET transport count. No five-checkpoint durable workflow,cancellation,restart,realIdP/TLS/managedsecret or production acceptance.",
+      "stored_business_rows_byte_identical_before_after": true,
+      "stored_mock_call_rows": 1,
+      "stored_mock_result_rows": 1,
+      "theme": "light",
+      "warning_text_contrast": [
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(255, 244, 214)",
+          "foreground": "rgb(104, 70, 0)",
+          "ratio": 7.775176449000275,
+          "tag": "p"
+        }
+      ],
+      "width": 1440
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "approver_auditor_api_statuses": [
+        403,
+        403
+      ],
+      "approver_auditor_reconcile_button_disabled": true,
+      "browser": "158.0.8127.108",
+      "elapsed_case_seconds": 5.353,
+      "execution_attempts": 1,
+      "final_status": "verified",
+      "independent_approval": true,
+      "initial_status": "outcome_unknown",
+      "keyboard_enter_opens_rows_and_reconciles": true,
+      "original_audit_ids_preserved": true,
+      "owner_reconcile_status": 200,
+      "page_errors": [],
+      "repeated_verified_reconcile_status": 409,
+      "request_fingerprint_unchanged": true,
+      "scope": "Production-built direct-action UI and natural owned OS worker; mouse/form/focus helpers plus keyboard Enter,not full keyboard or screen-reader acceptance. Local MockBusiness stored results/calls,not independent HTTP receiver or GET transport count. No five-checkpoint durable workflow,cancellation,restart,realIdP/TLS/managedsecret or production acceptance.",
+      "stored_business_rows_byte_identical_before_after": true,
+      "stored_mock_call_rows": 1,
+      "stored_mock_result_rows": 1,
+      "theme": "dark",
+      "warning_text_contrast": [
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(255, 228, 172)",
+          "ratio": 9.382702612963863,
+          "tag": "strong"
+        },
+        {
+          "background": "rgb(67, 55, 32)",
+          "foreground": "rgb(183, 209, 235)",
+          "ratio": 7.382803348205943,
+          "tag": "p"
+        }
+      ],
+      "width": 1440
+    }
+  ],
+  "source_dependencies_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/mock_connector.py": "4b37c00be39818445fe624e7fb885cac9e12adfb01acb849bd781fd855d5282d",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/browser_tests/test_governed_purchase.py": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88",
+    "backend/browser_tests/test_runtime_close_contrast.py": "305d66bb693a854630c1a4213650057754536f21b4d627af8ca31f83ea6e06ef",
+    "backend/browser_tests/test_agent_native_selection.py": "53af589a3aa7e3681c26fe4c6cfb2b58c9854dcb044a49f0459c7876847ed14c",
+    "backend/browser_tests/test_operator_reconciliation.py": "9b26bde06e7be15c9c87161d5213fb81def86a852ab538e573708fc528fb4257",
+    "frontend/src/clarity.css": "6defbb4fc4b7dd1210b063991fe646d2f00c315cf4f22e192a075cc5e65df2ca"
+  },
+  "production_assets_sha256": {
+    "index.html": "6d945176a9926fd10c71a0614cd4edee10d088ca12382d9ee16eff5d8b5c7f33",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-BxCM93RK.js": "a577ac6d3c4825195f30d39bff029114ab9f97deec6870b570f683580e1b70ff",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-DUC7PjFD.js": "d9c8b72a012ce2be92f09718a3778918af892afd262194b0a432d4f7584f3054",
+    "assets/index-BfsKZEjm.css": "a2daf3756b2497d0cae948d08ff25edb18b2bd3c10e46cb177a7f780e114c39c",
+    "assets/index-CqBPg9fR.js": "2d5a34e2d0fa43526b2b83570afe327f8dc50c6d899dd8ede18c017604fdc8a2",
+    "assets/IntakeQueue-Bvq4DuDU.js": "8267c89776ef934d421eca7880eac84781184443355fe10685b258c118d8c7c5",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-Nyov_R3H.js": "6c23abf2568401e05fc9f77db6c610a81531737caa917a29d0d38774ae6e44f3",
+    "assets/RetrievalQuality-BgJErdls.js": "78762c4fb0f4d88f293ac2a8ad745c1453b3b11aaec6e94e94444bc3d468acb8",
+    "assets/RuntimeOperations-a3E--You.js": "c39d29459125483d220ada53fe7ff448bf9b6d2517967e4fd17bd3cf20aa6776"
+  },
+  "capture_files_sha256": {
+    "operator-1440-dark-recovered.png": "dc7bde9ca75e2b0af87ee8850a24254a2788b89e4284f0576ad8e5c25bdd5cb3",
+    "operator-1440-dark-unknown.png": "e07fc0ecba7c94d33778f3b04bd003d3ba5bb0ede9f857889e9482db98d62101",
+    "operator-1440-light-recovered.png": "707ff1a43ecc6a08098273c41691a5a0e5612dba693d975ed89905f26b064eac",
+    "operator-1440-light-unknown.png": "7397e3e98a4f06d268f9725836be7bab900215bc7670bcecd51ca57b55e2574b",
+    "operator-320-dark-recovered.png": "a9cbff067dea4b30554e3c6a65927befa9777bed4b421a87a070e28a51f1a5a3",
+    "operator-320-dark-unknown.png": "28996b2980fc2e97de1fd97973c983a4a1dd0fca4ed98229edabad88c8e17ff8",
+    "operator-320-light-recovered.png": "c05e9b094ee37d71371f4d852069d0e7c2697480ca07aac27219fd778951f464",
+    "operator-320-light-unknown.png": "d104a4f63964c2f0d37b8f3c9b76e7efca736e3a08115e995d17885005b13a8a"
+  },
+  "selected_visual_reviews": 8,
+  "environment": {
+    "system": "Windows",
+    "version": "10.0.26300",
+    "python": "3.14.8",
+    "sqlite": "3.50.4"
+  },
+  "final_local_passes": 10,
+  "final_failures_errors_skipped": 0,
+  "final_warnings": 0,
+  "source_binding": "Four final operator cases/build ran before source commit with exact final CSS/probe bytes; six retained controls ran from clean source. Existing dependencies reused. Functional4 on e15a012 lack contrast assertions,not accepted visual passes. Baseline2pass2fail; wrong-selector intermediate2pass2fail retained. Baseline invalid-escape SyntaxWarning in new probe corrected with raw JS string; final reports have no warnings.",
+  "visual_scope": "All eight final local views individually inspected. Unknown views scroll to warning,so request/summary and early narrow audit rows may be above frame. Recovered views show Verified/reference/one attempt; lower uncertainty/reconciliation events are outside frame and asserted in DOM/SQL,not visually proved. No credentials or real business payloads.",
+  "limits": "Direct governed-action production UI,three demo roles and natural owned worker,local MockBusiness results/calls. No independent external receiver or remote GET count,five-step durable workflow,restart/load/backup/model/customer/production acceptance. Mixed mouse/form/programmatic focus plus Enter,not full keyboard/screen-reader/contrast or independent accessibility acceptance. Both images HOLD; new source requires its own fresh CI/image evidence,not older scans."
+}
