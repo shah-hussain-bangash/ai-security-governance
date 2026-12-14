@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source approved-purchase bursts:** [Two frozen 8/2 and 16/4 cases pass at e15a012](evidence/approved-purchase-burst-e15a012-2026-12-14/README.md): 24 independently approved synthetic purchases match stored receiver arguments/receipts/audit; one committed lost response per batch reconciles with GET only. Timings are bounded component observations, not safe capacity or production acceptance. Zero failure signals coexist with uncertainty. Both image holds remain.
+
 **Current-source same-state service restart:** [Two owned local stop/start cases pass at e15a012](evidence/service-restart-e15a012-2026-12-14/README.md): completed purchase remains verified without redispatch; pending approval survives and still requires an independent reviewer. Four launcher lifetimes exit 130 with no held survivors and closed ports. Stub frontend, stored MockBusiness effects; no production acceptance or image adoption.
 
 **Current-source worker-exit supervision:** [Two injected owned-worker exit cases pass at e15a012](evidence/worker-exit-e15a012-2026-12-14/README.md): worker exit0/23 produces launcher exit1, diagnostic, API/port closure and no held survivors, preserving verified supplier state/audit. Clarifies coupled launcher versus independently started UI fixture. Observation-only PID instrumentation, stub frontend; no in-flight/production acceptance or image adoption.

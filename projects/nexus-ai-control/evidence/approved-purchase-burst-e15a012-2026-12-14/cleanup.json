@@ -1,0 +1,7 @@
+{
+  "owned_fixture_tree_removed": true,
+  "verified_synthetic_purchases": 24,
+  "scope": "Only task-owned fixtures removed after pytest completed and API, worker-thread pool and receiver context teardown; no existing service, primary state or credential changed.",
+  "verified_cases": 2,
+  "target": "work/approved-purchase-burst-e15a012-20261214/fixtures"
+}

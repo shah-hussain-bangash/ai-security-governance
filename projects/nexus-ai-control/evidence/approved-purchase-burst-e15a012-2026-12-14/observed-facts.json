@@ -1,0 +1,330 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "cases": [
+    {
+      "actions": 8,
+      "amount_per_action_usd": "12500.00",
+      "before_reconciliation": {
+        "actual_receiver_purchase_rows": 8,
+        "outcome_unknown": 1,
+        "verified": 7
+      },
+      "final": {
+        "actual_receiver_operations": 8,
+        "actual_receiver_purchase_rows": 8,
+        "claim_attempts_per_action": 1,
+        "exact_stored_arguments_receipts_and_audit_verified": true,
+        "unexpected_action_failures": 0,
+        "verified": 8
+      },
+      "gateway_requests": [
+        {
+          "case_index": 0,
+          "gateway_request_ms": 20.897,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 1,
+          "gateway_request_ms": 15.232,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 2,
+          "gateway_request_ms": 19.787,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 3,
+          "gateway_request_ms": 20.986,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 4,
+          "gateway_request_ms": 21.459,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 5,
+          "gateway_request_ms": 21.517,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 6,
+          "gateway_request_ms": 23.241,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 7,
+          "gateway_request_ms": 17.987,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 0,
+          "gateway_request_ms": 2.567,
+          "method": "GET",
+          "status": 200
+        }
+      ],
+      "independent_approvals": 8,
+      "initial_queue": 8,
+      "initial_receiver_rows": 0,
+      "measurement": {
+        "actions_consumed_per_worker_phase_second": 42.678,
+        "approved_queue_worker_phase_seconds": 0.187449,
+        "decision_api_ms": {
+          "max": 13.736,
+          "mean": 11.402,
+          "min": 9.354,
+          "p95_nearest_rank": 13.736,
+          "samples": 8
+        },
+        "serial_admission_and_review_phase_seconds": 0.261779,
+        "submit_api_ms": {
+          "max": 20.617,
+          "mean": 12.688,
+          "min": 9.418,
+          "p95_nearest_rank": 20.617,
+          "samples": 8
+        },
+        "unknown_reconciliation_api_ms": 20.191
+      },
+      "operator_signals": {
+        "after": {
+          "actions": {
+            "verified": 8
+          },
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 0
+        },
+        "before": {
+          "actions": {
+            "queued": 8
+          },
+          "pending_unexpired_approvals": 0
+        },
+        "uncertain": {
+          "actions": {
+            "outcome_unknown": 1,
+            "verified": 7
+          },
+          "recent_execution_failures": 0
+        }
+      },
+      "per_worker_claim_counts": [
+        {
+          "claims_completed": 4,
+          "worker": 0
+        },
+        {
+          "claims_completed": 4,
+          "worker": 1
+        }
+      ],
+      "scope": "Two bounded synthetic approved-action batches at8/2 and16/4, authenticated in-process API, serial submit/review then concurrent synchronous worker threads and MockTransport receiver. No real network/TLS/UI/OS worker/multi-host/arrival-rate/soak/CPU-RSS/load acceptance. Human think time/login/setup excluded; all24 actions are distinct synthetic purchases, not real money. One injected lost response per batch is expected, not an unexpected failure. Nearest-rank p95 over8/16 samples is descriptive, not tail-SLO evidence.",
+      "transport_counts": {
+        "GET": 1,
+        "POST": 8
+      },
+      "worker_threads": 2
+    },
+    {
+      "actions": 16,
+      "amount_per_action_usd": "12500.00",
+      "before_reconciliation": {
+        "actual_receiver_purchase_rows": 16,
+        "outcome_unknown": 1,
+        "verified": 15
+      },
+      "final": {
+        "actual_receiver_operations": 16,
+        "actual_receiver_purchase_rows": 16,
+        "claim_attempts_per_action": 1,
+        "exact_stored_arguments_receipts_and_audit_verified": true,
+        "unexpected_action_failures": 0,
+        "verified": 16
+      },
+      "gateway_requests": [
+        {
+          "case_index": 0,
+          "gateway_request_ms": 24.457,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 1,
+          "gateway_request_ms": 33.312,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 2,
+          "gateway_request_ms": 23.917,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 3,
+          "gateway_request_ms": 39.306,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 4,
+          "gateway_request_ms": 40.977,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 5,
+          "gateway_request_ms": 47.434,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 6,
+          "gateway_request_ms": 25.884,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 7,
+          "gateway_request_ms": 19.455,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 8,
+          "gateway_request_ms": 17.149,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 9,
+          "gateway_request_ms": 38.381,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 10,
+          "gateway_request_ms": 40.309,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 11,
+          "gateway_request_ms": 21.865,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 12,
+          "gateway_request_ms": 36.369,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 13,
+          "gateway_request_ms": 25.132,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 14,
+          "gateway_request_ms": 35.292,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 15,
+          "gateway_request_ms": 21.926,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 0,
+          "gateway_request_ms": 4.743,
+          "method": "GET",
+          "status": 200
+        }
+      ],
+      "independent_approvals": 16,
+      "initial_queue": 16,
+      "initial_receiver_rows": 0,
+      "measurement": {
+        "actions_consumed_per_worker_phase_second": 26.187,
+        "approved_queue_worker_phase_seconds": 0.610979,
+        "decision_api_ms": {
+          "max": 16.767,
+          "mean": 10.85,
+          "min": 8.334,
+          "p95_nearest_rank": 16.767,
+          "samples": 16
+        },
+        "serial_admission_and_review_phase_seconds": 0.52324,
+        "submit_api_ms": {
+          "max": 16.27,
+          "mean": 11.805,
+          "min": 8.879,
+          "p95_nearest_rank": 16.27,
+          "samples": 16
+        },
+        "unknown_reconciliation_api_ms": 31.716
+      },
+      "operator_signals": {
+        "after": {
+          "actions": {
+            "verified": 16
+          },
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 0
+        },
+        "before": {
+          "actions": {
+            "queued": 16
+          },
+          "pending_unexpired_approvals": 0
+        },
+        "uncertain": {
+          "actions": {
+            "outcome_unknown": 1,
+            "verified": 15
+          },
+          "recent_execution_failures": 0
+        }
+      },
+      "per_worker_claim_counts": [
+        {
+          "claims_completed": 4,
+          "worker": 0
+        },
+        {
+          "claims_completed": 3,
+          "worker": 1
+        },
+        {
+          "claims_completed": 5,
+          "worker": 2
+        },
+        {
+          "claims_completed": 4,
+          "worker": 3
+        }
+      ],
+      "scope": "Two bounded synthetic approved-action batches at8/2 and16/4, authenticated in-process API, serial submit/review then concurrent synchronous worker threads and MockTransport receiver. No real network/TLS/UI/OS worker/multi-host/arrival-rate/soak/CPU-RSS/load acceptance. Human think time/login/setup excluded; all24 actions are distinct synthetic purchases, not real money. One injected lost response per batch is expected, not an unexpected failure. Nearest-rank p95 over8/16 samples is descriptive, not tail-SLO evidence.",
+      "transport_counts": {
+        "GET": 1,
+        "POST": 16
+      },
+      "worker_threads": 4
+    }
+  ],
+  "scope": "Two final current-source bounded component batches,24 distinct synthetic purchases,not representative load or production acceptance."
+}

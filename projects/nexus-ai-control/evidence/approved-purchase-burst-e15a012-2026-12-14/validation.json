@@ -1,0 +1,60 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "source_tree": "58af09b5228540b5180465598ab1415ca08c9097",
+  "documentation_checkout": "dc9c8ae7a1e64df7b9e997d30f6d867a1953963e",
+  "probe_sha256": "02359c33b95ba5b87b79dc383595116278cc5dff78c6c157b4aaf3c311b1d4f7",
+  "historical_probe_bytes_identical": true,
+  "elapsed_seconds": 4.214,
+  "exit_code": 0,
+  "scope": "Two frozen local approved-purchase burst cases,8/2 and16/4; in-process API, worker threads, MockTransport and separately stored reference receiver effects; not representative capacity or production acceptance.",
+  "date": "2026-12-14",
+  "schema": 12,
+  "console": "0.16.2",
+  "counts": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 2
+  },
+  "raw_private_junit_sha256": "3993fdfb5ad1f5cec33cef0324b67974e6ff3ae8d4db7df01990a8d4387a0af7",
+  "sanitized_junit_sha256": "16ed750ba6ea1b3fcdff55eb3970d852360199a784cc1425797d14ddf9be225c",
+  "source_dependencies_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/business_connector.py": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d",
+    "backend/nexus/business_reference.py": "307963e9fc303268082aa5ecf68e7fdffe764631f2ee2b42d25c1f0a1180953f",
+    "backend/nexus/runtime_operations.py": "6efc3f5cd37a19987cf50c7e6fa5cfbd18338d939881715d9ff276fd8e9efc2b",
+    "backend/tests/test_business_reference.py": "7430765329e665ff5097397de2eb0e67669d8ed5127bd6c65e576951a0c956d5",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "environment": {
+    "python": "3.14.8",
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "sqlite": "3.50.4",
+    "packages": {
+      "fastapi": "0.141.1",
+      "starlette": "1.10.0",
+      "httpx": "0.28.1",
+      "sqlalchemy": "2.0.57",
+      "pydantic": "2.13.4",
+      "cryptography": "51.0.1",
+      "uvicorn": "0.52.1",
+      "pytest": "9.2.0"
+    }
+  },
+  "junit_suite_seconds": 3.345,
+  "existing_warning": "One installed Starlette/httpx TestClient deprecation warning retained.",
+  "historical_probe": {
+    "security_publication": "5aebba556df2b8dc936f41a5112f18aeae4c4ac0",
+    "path": "projects/nexus-ai-control/evidence/approved-purchase-burst-1d45433-2026-12-12/verified-probe.py",
+    "bytes_identical": true,
+    "scope": "Corrected frozen final probe reused without parameter tuning; earlier failed history-selection preparation remains historical,not rerun or a current failure."
+  },
+  "metric_scope": "One observation per size on a shared existing Windows host. Serial submit/review includes list fetches and rejected self-review; per-endpoint timers retained separately. Worker phase begins after all approvals and ends with one unknown outcome,not final verified throughput. Reconciliation separately timed. Login/setup/human think excluded. p95 nearest rank over8/16 samples equals max,not tail-SLO evidence.",
+  "limits": "Authenticated in-process API and synchronous worker threads via MockTransport into separately persisted synthetic ASGI receiver. No real HTTP network/TLS/UI/five-step workflow/OS worker/multi-host/concurrent arrival/sustained load/soak/overload/CPU-RSS or capacity/RTO/RPO/SLO acceptance. No new product/CI/image/model/build/install; both images HOLD and independent gates pending."
+}
