@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source native Windows shutdown:** [Two owned-console Ctrl+C cases pass at e15a012](evidence/native-shutdown-e15a012-2026-12-14/README.md), normal/inherited-ignore handling, after a verified synthetic supplier read. Four held identities per case exit and loopback port closes. Hidden new consoles only; no existing-service signal, browser/purchase/recovery cutover or production acceptance. Both image holds and independent gates remain.
+
 **Current-source controlled worker replacement:** [Four production-UI cases pass at e15a012](evidence/worker-restart-e15a012-2026-12-14/README.md): approved purchase remains queued with zero attempts while its owned worker is stopped, then a distinct replacement completes five checkpoints with one purchase attempt and matching stored effects/audit. Four selected captures reviewed. No in-flight crash/whole-service/production acceptance; image and independent gates unchanged.
 
 **Current-source recovery:** [Three encrypted-copy procurement cases pass at e15a012](evidence/procurement-recovery-e15a012-2026-12-14/README.md): approved queue resumes, revoked reviewer blocks without receiver calls, committed unknown reconciles GET-only with unchanged receiver rows. Actual stored arguments/receipt/audit and key/no-overwrite guards are asserted. Host component scope only; both image holds and independent/external gates remain.

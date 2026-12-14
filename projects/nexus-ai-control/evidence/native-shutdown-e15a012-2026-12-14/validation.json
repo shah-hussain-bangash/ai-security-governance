@@ -1,0 +1,90 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "source_tree": "58af09b5228540b5180465598ab1415ca08c9097",
+  "documentation_checkout": "62e7c21cacc4bd5e03787a0c8229ca9fc04717c6",
+  "test_path": "backend/tests/test_windows_local_shutdown.py",
+  "test_sha256_lf": "cb6de3f18f38d6f5dc714f33ff4481d67b152959172b684f1ee4f458302d5c5b",
+  "exit_code": 0,
+  "elapsed_seconds": 10.139,
+  "scope": "Two native Windows hidden owned-console Ctrl+C cases after a verified synthetic supplier action. Stub frontend; excludes purchase/browser UI, same-state full service restart, in-flight crash and customer/production acceptance. Source-bound identity and console membership checks limit signal/cleanup to the new owned family.",
+  "date": "2026-12-14",
+  "schema": 12,
+  "console": "0.16.2",
+  "counts": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 2
+  },
+  "raw_private_junit_sha256": "d81662867123f0659776240c8009ddd4960dbec99819884e343b0db0691cd69a",
+  "sanitized_junit_sha256": "2f226d7f9638b3f4f87e58080116451f96fe06f4fa0e46ae2491481ab5f72d05",
+  "repository_test_sha256": "cb6de3f18f38d6f5dc714f33ff4481d67b152959172b684f1ee4f458302d5c5b",
+  "scope_helper_sha256": "53e2e25a16fd346d87fc900adc771851156aa2c8c053c1eaa046304e0a289cbd",
+  "source_dependencies_sha256": {
+    "backend/tests/test_local_runtime.py": "a8e452a9f104b154a1f7d2ad476dfed1ee84274c6020c39c97aa355d9f7ffb8e",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/nexus/local.py": "852cf017870c8623fe31ce700a9beeca6fc042e1d581e8e127319d6c31ac14f6",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce"
+  },
+  "process_observations": {
+    "windows_console.owned.False": [
+      {
+        "pid": 55256,
+        "image": "python.exe",
+        "created": 134417059939093176
+      },
+      {
+        "pid": 47848,
+        "image": "conhost.exe",
+        "created": 134417059939146228
+      },
+      {
+        "pid": 37684,
+        "image": "python.exe",
+        "created": 134417059939365092
+      },
+      {
+        "pid": 42060,
+        "image": "python.exe",
+        "created": 134417059945393205
+      }
+    ],
+    "windows_console.survivors.False": [],
+    "windows_console.owned.True": [
+      {
+        "pid": 35816,
+        "image": "python.exe",
+        "created": 134417059982409324
+      },
+      {
+        "pid": 23844,
+        "image": "conhost.exe",
+        "created": 134417059982643239
+      },
+      {
+        "pid": 55300,
+        "image": "python.exe",
+        "created": 134417059982890431
+      },
+      {
+        "pid": 54376,
+        "image": "python.exe",
+        "created": 134417059989730642
+      }
+    ],
+    "windows_console.survivors.True": []
+  },
+  "environment": {
+    "python": "3.14.8",
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "sqlite": "3.50.4"
+  },
+  "junit_suite_seconds": 8.942,
+  "existing_warning": "One Starlette/httpx TestClient deprecation warning retained; no dependency change.",
+  "process_scope": "New hidden CREATE_NEW_CONSOLE only. Ancestry with creation-time ordering, revalidation after held process handles, and console membership check before broadcast. Signal helper attaches/detaches outside pytest; caller console flags/handles are not deliberately changed. Cleanup targets held owned identities, not process names or port owners.",
+  "passed_assertions": "Each test starts the real local API/worker launcher against disposable SQLite and a stub frontend; denies anonymous runtime access, authenticates owner, verifies a synthetic supplier read, sends owned-console Ctrl+C, waits for launcher exit, observes no survivors among held owned handles and finds the selected loopback port closed.",
+  "limits": "Supplier read only; no independent purchase review or external receiver table in this test. Not production-built browser UI, same-state stop/restart, in-flight crash/uncertain write recovery, node loss, external identity/secret/network/cloud, distributed supervision or production acceptance. Current UI worker-replacement/encrypted-copy/hosted tests retain their separate protocols/environments. Existing local dependencies reused; no new CI/image/model/backup/load run. Both image holds and independent gates remain."
+}

@@ -1,0 +1,14 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "9682f1003df7f2bf38f6ea7806d667f112ec0a118a7bc6ca124ed7fec02471d3",
+    "README.md": "36b0650668a95ce0348699aa5cb92683dbb1d57eb5cee62b658878e4ef146e9e",
+    "repository-test.py": "cb6de3f18f38d6f5dc714f33ff4481d67b152959172b684f1ee4f458302d5c5b",
+    "validation.json": "072fe33ef8b0616a3a8af0339dc919e3113dc9509eeafb9c52ea3f691b01525a",
+    "verified.xml": "2f226d7f9638b3f4f87e58080116451f96fe06f4fa0e46ae2491481ab5f72d05",
+    "windows_process_scope.py": "53e2e25a16fd346d87fc900adc771851156aa2c8c053c1eaa046304e0a289cbd"
+  },
+  "scope": "Two controlled hidden-console native Ctrl+C tests; no whole-service restart/failover or production acceptance."
+}
