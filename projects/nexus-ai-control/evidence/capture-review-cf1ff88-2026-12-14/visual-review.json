@@ -1,0 +1,75 @@
+{
+  "application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "source_tree": "42bd4d1a543583d4926ba343cee977da43d184cc",
+  "review_date": "2026-12-14",
+  "reviewer": "Codex static screenshot inspection; not a qualified or independent reviewer",
+  "method": "Five original PNGs opened individually with the image viewer; no recapture, crop, editing, browser action or new runtime test. File identity and PNG dimensions independently checked.",
+  "prior_review": {
+    "security_revision": "bee03a6a16a5ebfa272e71c6bd0bcbf2f83f02c3",
+    "path": "projects/nexus-ai-control/evidence/native-agent-fix-cf1ff88-2026-12-12/ui-review-notes.json",
+    "sha256": "6b825cbdad00480778b5d6d8cca6c83d8d5acac23048c175cb60eba93994d011",
+    "previously_reviewed": 15,
+    "previously_unreviewed": 5
+  },
+  "capture_receipt": {
+    "application_revision": "4e725a3daa09d4bc163a67b57255f78003799c9a",
+    "path": "docs/evidence/native-agent-fix-cf1ff88-captures-2026-12-12/receipt.json",
+    "sha256": "b8de807bc5912121362fa491604bc36f54e6c547c892cc9cb2cce044ee999f65",
+    "images_verified": 20,
+    "production_assets_verified": 14,
+    "selected_visual_reviews_as_originally_recorded": 15
+  },
+  "newly_inspected": [
+    {
+      "file": "agent-selection-320-dark.png",
+      "sha256": "22d21088b13c9e824745420154837450745ade07252258b9e256f78857e03b04",
+      "width": 320,
+      "height": 1000,
+      "observed": "The narrow dark dialog shows the empty Select agent choice with a cyan focus outline. Labels, scheduling guidance, synthetic-connector notice and supplier selector fit within the captured dialog width.",
+      "limits": "The footer and submit controls are below this captured scroll position. This frame cannot prove disabled-submit behavior, native-picker interaction, focus order or measured contrast."
+    },
+    {
+      "file": "agent-selection-1440-light.png",
+      "sha256": "4f6fc91002fc4d141c336bf75dd544b10351bdc9ab3df844560a1145784a79b1",
+      "width": 1440,
+      "height": 1000,
+      "observed": "The desktop light dialog shows empty Select agent with an outline, supplier reference SUP-DEMO-104, Cancel and the greyed Create and queue run control within the frame.",
+      "limits": "Greyed appearance alone does not prove disabled semantics; the existing regression assertions supply that evidence. The pale close icon needs measured contrast review; no contrast pass or failure is assigned from this image."
+    },
+    {
+      "file": "keyboard-stop-reject_workflow-320-light-workflow-review.png",
+      "sha256": "e5771052406aca5f47b9e3b5bcea0282adabd23ca245befc428f5894687ad3b7",
+      "width": 320,
+      "height": 1000,
+      "observed": "The narrow light workflow-rejection dialog shows waiting review/version 5, stale-request rejection guidance, the decision note, Keep current state and Confirm reject. The long title wraps and both decision buttons fit within the frame.",
+      "limits": "This is a pre-confirmation frame, not evidence the rejection persisted. It cannot establish reading order, actual focus movement, announcements or all underlying checkpoint details."
+    },
+    {
+      "file": "keyboard-stop-reject_purchase-320-light-business-review.png",
+      "sha256": "f2910d381c9a6bbafa2eb59f19967d4eaea7f6bd0b5a92598a39f814f4ecce1c",
+      "width": 320,
+      "height": 1000,
+      "observed": "The scrolled light business-review dialog shows a wrapped request fingerprint, request-reference and canonical-action disclosures, exact-payload/policy-version/expiry approval boundary, a synthetic rejection note, and vertically arranged Reject/Approve action controls.",
+      "limits": "Upper supplier/amount details are outside this captured scroll position. The disclosures are not expanded here. The frame does not establish their contents, final decision, authorization, contrast or screen-reader behavior."
+    },
+    {
+      "file": "keyboard-stop-cancel_pending-320-light-cancel-review.png",
+      "sha256": "3cc7957b8c9168c70db75a56370591e80e23becd8a6087274095af9bc36f873e",
+      "width": 320,
+      "height": 1000,
+      "observed": "The narrow light cancellation dialog shows waiting action/version 8, stale-request guidance and explicit wording that future checkpoints are cancelled where possible while dispatched or uncertain effects remain for reconciliation. The note, Keep current state and Confirm cancel controls fit within the frame.",
+      "limits": "This is a pre-confirmation frame. It does not prove actual cancellation, remote-effect state, focus return or announcement behavior; existing stored-effect/audit assertions have their separate scope."
+    }
+  ],
+  "newly_inspected_count": 5,
+  "published_images_with_visual_review_notes_total": 20,
+  "remaining_unreviewed_images_in_this_20_image_set": 0,
+  "counts_are_test_passes": false,
+  "qualified_accessibility_acceptance": "PENDING",
+  "product_changes": 0,
+  "new_runtime_tests": 0,
+  "new_ci_runs": 0,
+  "new_image_builds_or_scans": 0,
+  "new_model_runs": 0,
+  "scope": "Review coverage of this selected 20-image set only. No full-page/all-state review, measured contrast, actual zoom/device/native picker, focus order, screen reader, announcements, independent security/AI/accessibility or production acceptance. Original 12 December review and capture receipts remain unchanged; no finding closure or image adoption."
+}

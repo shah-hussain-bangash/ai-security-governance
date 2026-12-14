@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**14 December capture review:** [Five additional static image observations](evidence/capture-review-cf1ff88-2026-12-14/README.md) complete notes for the selected 20-image set without changing screenshots or original receipts. No new tests, measured contrast or qualified accessibility acceptance; both image holds remain.
+
 **SQLite applicability follow-up:** [source-bound vendor rows and two benign host path observations](evidence/sqlite-path-cf1ff88-2026-12-12/README.md) retain three High findings OPEN. The host uses SQLite 3.50.4 versus image 3.46.1; Docker config/engine access denial blocks exact-image tracing. No product change, native unreachability/VEX/risk verdict, new scan or image adoption. Both holds remain.
 
 ---
