@@ -1,0 +1,13 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "e45226b25d4efc35b451e0db1738bec932092e6078a9491d661fa26104d5c894",
+    "probe.py": "61c73970b4e8147543802260cd948103eec9bc67d26a01c045bc4f12162360f1",
+    "README.md": "210a3003ab2b13c3950099c7432431a0825e4c9e86fbbe65a50ecaead08e5f80",
+    "validation.json": "8b21d913fa486cf2d8e5f7178069c8ec9d27f432534d72ed5666e2ce70b986f6",
+    "verified.xml": "615b5d4c5d1e77591d1c467b78262898b1bf2836fdcb68dee5f8526b0324e1cb"
+  },
+  "scope": "Two owned-handle worker-exit supervisor observations after verified supplier read; no production acceptance."
+}
