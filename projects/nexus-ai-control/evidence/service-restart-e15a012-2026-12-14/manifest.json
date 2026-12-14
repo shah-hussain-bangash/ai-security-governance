@@ -1,0 +1,13 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "d61f9ea8b338c10c476d8a741123985513bc56a54937b2b9f2a5e16caca0cf0e",
+    "probe.py": "6a443043e9d041b1a121d8bc0f12b38f6c0ee383ba7f51fcd322e4ad81af937b",
+    "README.md": "2995c8695f88a86a9642e1e6bfc262c8b98a5e9f07c9ffab3fd117fc0d5b4f2e",
+    "validation.json": "fcc623def2cc683e7e51ff73a9cccb779e79afa5d0802b5269d8c292c93ae8af",
+    "verified.xml": "8456cce7dfb97b7444aae88685f38ca9ed60d4f0065e9c0db3271f8b6b673157"
+  },
+  "scope": "Two same-state owned local launcher stop/start cases; synthetic MockBusiness effects, not production acceptance."
+}

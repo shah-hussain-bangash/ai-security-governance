@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source same-state service restart:** [Two owned local stop/start cases pass at e15a012](evidence/service-restart-e15a012-2026-12-14/README.md): completed purchase remains verified without redispatch; pending approval survives and still requires an independent reviewer. Four launcher lifetimes exit 130 with no held survivors and closed ports. Stub frontend, stored MockBusiness effects; no production acceptance or image adoption.
+
 **Current-source worker-exit supervision:** [Two injected owned-worker exit cases pass at e15a012](evidence/worker-exit-e15a012-2026-12-14/README.md): worker exit0/23 produces launcher exit1, diagnostic, API/port closure and no held survivors, preserving verified supplier state/audit. Clarifies coupled launcher versus independently started UI fixture. Observation-only PID instrumentation, stub frontend; no in-flight/production acceptance or image adoption.
 
 **Current-source native Windows shutdown:** [Two owned-console Ctrl+C cases pass at e15a012](evidence/native-shutdown-e15a012-2026-12-14/README.md), normal/inherited-ignore handling, after a verified synthetic supplier read. Four held identities per case exit and loopback port closes. Hidden new consoles only; no existing-service signal, browser/purchase/recovery cutover or production acceptance. Both image holds and independent gates remain.
