@@ -1,0 +1,20 @@
+{
+  "previous_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "current_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "images": {
+    "default": {
+      "previous_image": "sha256:907c8e2fd9bce1e8526217b9e8400ac7243ba594dfccab3a72e8a8d804c5b95d",
+      "current_image": "sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b",
+      "added_match_rows": [],
+      "removed_match_rows": [],
+      "scope": "Identity comparison only;not remediation,applicability,version ordering or risk acceptance."
+    },
+    "experimental": {
+      "previous_image": "sha256:97c3444c1feea1fdfe32a9f09f73f77456b27232e42bf5e47996c3cadfaccdf5",
+      "current_image": "sha256:e28d85bcdb587bc15147fdd7f472dde6a07acf2a9f32de857f60db72c079ab94",
+      "added_match_rows": [],
+      "removed_match_rows": [],
+      "scope": "Identity comparison only;not remediation,applicability,version ordering or risk acceptance."
+    }
+  }
+}

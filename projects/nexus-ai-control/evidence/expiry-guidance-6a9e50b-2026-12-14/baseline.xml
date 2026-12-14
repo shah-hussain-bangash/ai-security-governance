@@ -1,0 +1,68 @@
+<testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="8.779" timestamp="2026-12-14T15:34:34.539490+04:00"><testcase classname="browser_tests.test_purchase_controls" name="test_negative_purchase_outcome[dark-expired-1440]" time="8.186"><failure message="AssertionError: Locator expected to contain text 'This approval has expired and can no longer be decided.'&#10;Actual value: Independent reviewApproval applies only to this exact payload, policy version and expiry. Execution is a separate step.Decision noteRejectApprove action &#10;Call log:&#10;  - Expect &quot;to_contain_text&quot; with timeout 5000ms&#10;  - waiting for locator(&quot;.review-controls&quot;)&#10;    14 × locator resolved to &lt;section class=&quot;review-controls&quot;&gt;…&lt;/section&gt;&#10;[+13 more lines; full report in element text]">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 1440
+scenario = 'expired', theme = 'dark'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x00000220F3037A10&gt;&gt;
+
+    @pytest.mark.parametrize('width',[390,1440])
+    @pytest.mark.parametrize('scenario',['rejected','expired','reviewer_revoked'])
+    @pytest.mark.parametrize('theme',['light','dark'])
+    def test_negative_purchase_outcome(workspace,width,scenario,theme,record_testsuite_property):
+        origin,password,ledger,stop_worker,restart_worker=workspace
+        stop_worker()
+        expected='blocked' if scenario=='reviewer_revoked' else scenario
+        prefix=f'{scenario}-{width}-{theme}'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':1000})
+            reviewer=browser.new_page(viewport={'width':width,'height':1000})
+            errors=[]
+            for page in [owner,reviewer]:
+                page.add_init_script("localStorage.setItem('nexus.appearance', '"+theme+"');")
+                page.on('pageerror',lambda error:errors.append(str(error)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            owner.get_by_role('button',name='Run governed action',exact=True).click()
+            owner.locator('select[name="agent"]').select_option(label='Procurement Atlas')
+            owner.locator('select[name="tool"]').select_option(label='Purchase requests')
+            owner.locator('input[name="amount"]').fill('12500.00')
+            owner.locator('input[name="purpose"]').fill(f'Synthetic {scenario} acceptance')
+            with owner.expect_response(lambda r:r.url==origin+'/v1/console/actions' and r.request.method=='POST') as submitted:
+                owner.get_by_role('button',name='Submit for policy evaluation',exact=True).click()
+            assert submitted.value.status==202
+            action=submitted.value.json();assert action['status']=='awaiting_approval'
+            sign_in(reviewer,origin,'reviewer@nexus.local',password)
+            navigate(reviewer,re.compile(r'^Human approvals'))
+            if scenario=='expired':
+                with workspace.factory.begin() as db:
+                    approval=db.scalar(select(Approval).where(Approval.action_id==action['id']))
+                    approval.expires=time.time()-1
+                reviewer.reload()
+                reviewer.get_by_label('Review status',exact=True).select_option('expired')
+            card=reviewer.locator('.approval-card')
+            expect(card).to_have_count(1)
+            if scenario=='expired':
+                expect(card).to_contain_text('Review window closed')
+            card.get_by_role('button',name='Review request',exact=True).click()
+            if scenario=='expired':
+                expect(reviewer.get_by_role('button',name='Approve action',exact=True)).to_be_disabled()
+                expect(reviewer.get_by_role('button',name='Reject',exact=True)).to_be_disabled()
+&gt;               expect(reviewer.locator('.review-controls')).to_contain_text('This approval has expired and can no longer be decided.')
+E               AssertionError: Locator expected to contain text 'This approval has expired and can no longer be decided.'
+E               Actual value: Independent reviewApproval applies only to this exact payload, policy version and expiry. Execution is a separate step.Decision noteRejectApprove action 
+E               Call log:
+E                 - Expect "to_contain_text" with timeout 5000ms
+E                 - waiting for locator(".review-controls")
+E                   14 × locator resolved to &lt;section class="review-controls"&gt;…&lt;/section&gt;
+E                      - unexpected value "Independent reviewApproval applies only to this exact payload, policy version and expiry. Execution is a separate step.Decision noteRejectApprove action"
+E               
+E               Aria snapshot:
+E               - img
+E               - heading "Independent review" [level=3]
+E               - paragraph: Approval applies only to this exact payload, policy version and expiry. Execution is a separate step.
+E               - text: Decision note
+E               - textbox "Decision note":
+E                 - /placeholder: Record the reason for your decision
+E               - button "Reject" [disabled]
+E               - button "Approve action" [disabled]:
+E                 - text: Approve action
+E                 - img
+
+browser_tests\test_purchase_controls.py:69: AssertionError</failure></testcase></testsuite></testsuites>
