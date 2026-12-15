@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source fresh setup — 15 December:** [Eight command stages at 6a9e50b](evidence/fresh-setup-6a9e50b-2026-12-15/README.md) pass in a new local clone/venv/dependency tree: production build, schema-12 init and independent-approval in-process smoke. Pip consistency passes; dated frontend npm audit reports zero findings. Fourteen assets match current source receipt; three disposable checkout/cache roots removed. Not GitHub network clone,full UI/native/production acceptance; both image holds remain.
+
 **Current-source bounded bursts — 15 December:** [Two fresh cases at 6a9e50b](evidence/approved-burst-6a9e50b-2026-12-15/README.md) pass: 8 approved requests/2 worker threads and 16/4, actual stored purchase/receipt/audit checks, one committed lost response and one recovery GET per batch without another write. Worker-phase and reconciliation times are separate. In-process MockTransport scope, not representative capacity/SLO or production acceptance; both image holds remain.
 
 **Current-source local restart — 15 December:** [Two fresh cases at 6a9e50b](evidence/service-restart-6a9e50b-2026-12-15/README.md) pass: completed purchase is not redispatched and pending approval survives with independent review still required. Four hidden owned console lifetimes, no held survivors, ports closed, exit 130. Stub frontend/local HTTP/MockBusiness scope, not abrupt or in-flight crash/production acceptance; both image holds remain.
