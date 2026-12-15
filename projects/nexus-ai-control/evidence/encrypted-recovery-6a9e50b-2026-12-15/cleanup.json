@@ -1,0 +1,7 @@
+{
+  "owned_fixture_tree_removed": true,
+  "encrypted_archives_plaintext_copies_databases_removed": true,
+  "target": "work/encrypted-recovery-6a9e50b-20261215/fixtures",
+  "cases": 3,
+  "scope": "Removed only named task-owned fixture tree after teardown: source and copied synthetic SQLite databases,encrypted archives and ephemeral key state. No primary state,configuration,credentials or existing service changed. No key,cookie,header or database contents exported."
+}
