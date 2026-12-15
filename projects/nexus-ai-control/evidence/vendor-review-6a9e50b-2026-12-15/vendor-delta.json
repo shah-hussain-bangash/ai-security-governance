@@ -1,0 +1,187 @@
+{
+  "previous_application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "current_application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "previous_vendor_date": "2026-12-14",
+  "current_vendor_date": "2026-12-15",
+  "previous_review_path": "projects/nexus-ai-control/evidence/vendor-review-e2835ac-2026-12-14/vendor-review.json",
+  "previous_review_sha256": "11701d729987e98d4e3449f8f25dcf52f87417f3e0d535e4bca39d98ade753af",
+  "previous_default_image": "sha256:907c8e2fd9bce1e8526217b9e8400ac7243ba594dfccab3a72e8a8d804c5b95d",
+  "current_default_image": "sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b",
+  "previous_scan_sha256": "74e1e0fbc9dae3bf48846e9729ecd11bcb2b3259808d447ae97692dc2d8c7dd9",
+  "current_scan_sha256": "9635b45c9bfde618cfe8fd27d16a87e4230cc5137fbfe55ed0b0881770e69873",
+  "target_row_changes": [],
+  "target_policy_changes": [],
+  "raw_page_hashes_changed": [
+    {
+      "cve": "CVE-2025-69720",
+      "previous": "4d8d0b959ceb074ad8e39563e559101adc9dac4b985d1a51b2a407fa926922b9",
+      "current": "3542be519daaef8f60a0fd662f4a6129a238f59ef9b86155869d49cfd2b3af78"
+    },
+    {
+      "cve": "CVE-2026-102010",
+      "previous": "392ee0270e9b608e712bbde64707017396b29b724a9345b16933d234c827de8c",
+      "current": "5c24e4b8611e23b386962dee2fd06dc4d979bc3bac1eb23ff12343438c109d73"
+    },
+    {
+      "cve": "CVE-2026-148636",
+      "previous": "2912bf2d7deaf52852fdd5be4c8550d1a41d070aca14357bde54b253ae34cbd6",
+      "current": "82ec81062db1a92c9c2767762c2399c9593e024db7ecf582ce8589139bfec120"
+    },
+    {
+      "cve": "CVE-2026-54369",
+      "previous": "44da6035026795a93039605ee487e88ac6a97e87ae7f28cf989bec47c9ac8989",
+      "current": "4677cdb2b848eca7bc76f57dd54e5d01e309f438bba58d892550db432fbde5ca"
+    },
+    {
+      "cve": "CVE-2026-54370",
+      "previous": "93d6ccb0a9431007e3b9be6a48c7f25d0f5f5513b5e6c63261d7894725a123f1",
+      "current": "36c932e9051decbe74a402bbe4df1e60f52a17c39cab2785b83901467b36758e"
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "previous": "e2f46182d36c4116350e97109b281c9feef82f167ea30903af5e53240e37d0ec",
+      "current": "9eb4764db8095f6ac4d325dc29532add2b281f9684a6d216f5dd3c1d775f6659"
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "previous": "314f4c22208968af3a67453c70da77b7f872d9a6159d0a073216c317a1f4e797",
+      "current": "a8d211d7bbf6b15e837ab9b49e18064bb2b8c8a41a788f9959c17e902ec33f1b"
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "previous": "7e373c5d5cf7a14b20133f16f04a118cc9e32234f9ce3b40fa41fa69862d2590",
+      "current": "db7e7dab2222600f32f4427644476f3c68e34aa39a7916c765787f417e93bfa9"
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "previous": "0ba67bc32e4517b9678143e3babe038167cd8be9cc56ced68a89cc62c8b718a6",
+      "current": "b78c07b86daf71d73fba81ef59215f35fbb8b0965cddd7445658549db83400e5"
+    },
+    {
+      "cve": "CVE-2026-82560",
+      "previous": "2f6cc07156af9eb0fb13bd5c001fcc54255602f4400ef4129eadcebe6d30528c",
+      "current": "5abda8037cb1bf00e3745da98d1c52def8f535cbd9bb494948c3763aec7a8bbb"
+    },
+    {
+      "cve": "CVE-2026-9538",
+      "previous": "20c34969990d868f3145df1afaa3da5b91b29b8b2d6826b8486cd6232a4125a9",
+      "current": "f9466371b6a5bd0094c5a53028d43144ca3115918fb37ca7ae0d48eb9dc350b1"
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "previous": "9c4a7b0a212947558a92e61760a132f9e3a0462b444ef1330eb7a5fd16476315",
+      "current": "addfd5c5c8f25755193ec5b15000d5d48e9a01c0d4c0113ad2ef930a9e0802df"
+    }
+  ],
+  "source_families": [
+    {
+      "source_package_mapping": "acl",
+      "high_match_rows": 2,
+      "binary_packages": [
+        "libacl1"
+      ],
+      "advisory_ids": [
+        "CVE-2026-54369",
+        "CVE-2026-54370"
+      ],
+      "explicit_source_version_rows": 2,
+      "binary_version_fallback_rows": 0
+    },
+    {
+      "source_package_mapping": "gcc-14",
+      "high_match_rows": 6,
+      "binary_packages": [
+        "gcc-14-base",
+        "libgcc-s1",
+        "libstdc++6"
+      ],
+      "advisory_ids": [
+        "CVE-2026-102010",
+        "CVE-2026-95619"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 6
+    },
+    {
+      "source_package_mapping": "glibc",
+      "high_match_rows": 4,
+      "binary_packages": [
+        "libc-bin",
+        "libc6"
+      ],
+      "advisory_ids": [
+        "CVE-2026-146837",
+        "CVE-2026-146838"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 4
+    },
+    {
+      "source_package_mapping": "ncurses",
+      "high_match_rows": 4,
+      "binary_packages": [
+        "libncursesw6",
+        "libtinfo6",
+        "ncurses-base",
+        "ncurses-bin"
+      ],
+      "advisory_ids": [
+        "CVE-2025-69720"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 4
+    },
+    {
+      "source_package_mapping": "perl",
+      "high_match_rows": 3,
+      "binary_packages": [
+        "perl-base"
+      ],
+      "advisory_ids": [
+        "CVE-2026-148636",
+        "CVE-2026-82560",
+        "CVE-2026-9538"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 3
+    },
+    {
+      "source_package_mapping": "sqlite3",
+      "high_match_rows": 3,
+      "binary_packages": [
+        "libsqlite3-0"
+      ],
+      "advisory_ids": [
+        "CVE-2026-119373",
+        "CVE-2026-119374",
+        "CVE-2026-119379"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 3
+    },
+    {
+      "source_package_mapping": "util-linux",
+      "high_match_rows": 36,
+      "binary_packages": [
+        "bsdutils",
+        "libblkid1",
+        "liblastlog2-2",
+        "libmount1",
+        "libsmartcols1",
+        "libuuid1",
+        "login",
+        "mount",
+        "util-linux"
+      ],
+      "advisory_ids": [
+        "CVE-2026-76642",
+        "CVE-2026-78408",
+        "CVE-2026-78409",
+        "CVE-2026-78410"
+      ],
+      "explicit_source_version_rows": 8,
+      "binary_version_fallback_rows": 28
+    }
+  ],
+  "scope": "Fresh vendor observations/different source-image-scan identities. Older scan not reassigned;raw HTML changes not fixes,version ordering,applicability or acceptance."
+}
