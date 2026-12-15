@@ -1,0 +1,12 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "binding.json": "d77f419948ef100a71ac948609d070124edaea5f2026d6b7d4ba642c1d294b58",
+    "evidence-catalog.json": "31ec97e8a6a2330a0716cbe2ccb2e31929f15afc46ae4ef8ddd732268e3a992c",
+    "README.md": "1872af8609bab08f027a3d695c4556a7313faebdc4f52d7cbe9bc241b43d18eb",
+    "verify.py": "3a85311b1e19f27896e2fc8326a41b277cfcfc37c6189c397c21baafe0be8007"
+  },
+  "scope": "Offline documentation/source/hash audit;no new runtime test,build/scan,model or production acceptance."
+}

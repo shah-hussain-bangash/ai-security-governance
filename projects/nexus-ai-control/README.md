@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Consolidated candidate review:** [One offline inventory](evidence/review-entrypoints-6a9e50b-2026-12-15/README.md) binds 213 selected retained file hashes across ten immutable packets: 200 current-source and 13 historical handoff hashes. Source remains 6a9e50b; this is a documentation/hash audit, not 213 tests or a new runtime/model/build/scan run. Both image holds and independent gates remain.
+
 **Current-source fresh setup — 15 December:** [Eight command stages at 6a9e50b](evidence/fresh-setup-6a9e50b-2026-12-15/README.md) pass in a new local clone/venv/dependency tree: production build, schema-12 init and independent-approval in-process smoke. Pip consistency passes; dated frontend npm audit reports zero findings. Fourteen assets match current source receipt; three disposable checkout/cache roots removed. Not GitHub network clone,full UI/native/production acceptance; both image holds remain.
 
 **Current-source bounded bursts — 15 December:** [Two fresh cases at 6a9e50b](evidence/approved-burst-6a9e50b-2026-12-15/README.md) pass: 8 approved requests/2 worker threads and 16/4, actual stored purchase/receipt/audit checks, one committed lost response and one recovery GET per batch without another write. Worker-phase and reconciliation times are separate. In-process MockTransport scope, not representative capacity/SLO or production acceptance; both image holds remain.

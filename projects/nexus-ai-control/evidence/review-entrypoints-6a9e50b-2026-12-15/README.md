@@ -1,0 +1,7 @@
+# Consolidated NEXUS candidate review entry points
+
+Assessed product `6a9e50b14fcffe078f38d75bd3813ed90d6a4b44`, schema12/console0.16.2. This documentation-only audit binds [source/image/CI identities](binding.json) and [213 retained file hashes across ten packets](evidence-catalog.json):200 current-source file hashes and13 historical e2835ac handoff hashes. These are file counts,not test/operation totals. Five later local supplements are catalogued alongside the original immutable inventory,without rewriting original packets or scans.
+
+[Offline verifier](verify.py) needs existing application/security Git checkouts: pass --packet, --application and --security with their paths. It verifies each pinned manifest/file and source/build/dependency identity without network or runtime execution. Individual protocol verifiers and JUnit remain in their own packets. No test/model/CI/build/scan ran in this consolidation. Unsigned hashes are not independent attestation.
+
+Both images HOLD; all findings OPEN;risk acceptance null. Independent English–Arabic review remains pending by user decision; qualified security/native,full human accessibility,representative operations/key custody and authorized external/production acceptance remain pending. No merge,primary upgrade,paid resource or deployment. Testing stays archived with NEXUS-only proposal in app docs; Cloud/MLOps/System Design drafts stay local.
