@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current-source local restart — 15 December:** [Two fresh cases at 6a9e50b](evidence/service-restart-6a9e50b-2026-12-15/README.md) pass: completed purchase is not redispatched and pending approval survives with independent review still required. Four hidden owned console lifetimes, no held survivors, ports closed, exit 130. Stub frontend/local HTTP/MockBusiness scope, not abrupt or in-flight crash/production acceptance; both image holds remain.
+
 **Current-source encrypted recovery — 15 December:** [Three fresh cases at 6a9e50b](evidence/encrypted-recovery-6a9e50b-2026-12-15/README.md) pass: approved queue resumes once, restored reviewer revocation blocks with zero receiver effects, committed unknown recovers GET-only with original stored receiver rows. Wrong-key/no-overwrite and audit/source preservation asserted. Local component timings, not production RPO/RTO; both image holds and independent gates remain.
 
 **Current-source HTTPS recovery — 15 December:** [Eight fresh cases at 6a9e50b](evidence/tls-procurement-6a9e50b-2026-12-15/README.md), zero failures/errors/skips and one existing library warning. Governed POST1/GET1 retains one stored purchase and original audit; receiver-contract POST3/GET1 is separate from six deterministic stale-worker cases. No primary changes or production acceptance; both images HOLD.

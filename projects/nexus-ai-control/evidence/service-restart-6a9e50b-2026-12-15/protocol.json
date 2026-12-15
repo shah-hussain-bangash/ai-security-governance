@@ -1,0 +1,39 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "documentation_checkout": "7ced09020997302a08a9c4b63ff48c4e01c5fdd5",
+  "security_base": "5026dcf78ea286ac7f0cf60712bbfc35052d94f3",
+  "schema": 12,
+  "console": "0.16.2",
+  "runtime_subtrees": {
+    "backend": "abb045be05b60dffe04ed41651463c43f1e09117",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "dependencies_sha256": {
+    "backend/nexus/local.py": "852cf017870c8623fe31ce700a9beeca6fc042e1d581e8e127319d6c31ac14f6",
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/nexus/db.py": "2e83213a927489f48af23ba4e0971574a5c3875e9c692ea290b24dbe895c1b77",
+    "backend/nexus/config.py": "676ef58c481877d6e2bbb015044a37757a585af07fe215d510a11de2faa292b7",
+    "backend/nexus/mock_connector.py": "4b37c00be39818445fe624e7fb885cac9e12adfb01acb849bd781fd855d5282d",
+    "backend/tests/test_local_runtime.py": "a8e452a9f104b154a1f7d2ad476dfed1ee84274c6020c39c97aa355d9f7ffb8e",
+    "backend/tests/test_windows_local_shutdown.py": "cb6de3f18f38d6f5dc714f33ff4481d67b152959172b684f1ee4f458302d5c5b",
+    "backend/tests/windows_process_scope.py": "53e2e25a16fd346d87fc900adc771851156aa2c8c053c1eaa046304e0a289cbd",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "probe_sha256": "6a443043e9d041b1a121d8bc0f12b38f6c0ee383ba7f51fcd322e4ad81af937b",
+  "prior_probe_security_revision": "feede975771a16d3d0ae199fb42db3dcbc297a39",
+  "prior_probe_folder": "projects/nexus-ai-control/evidence/service-restart-e15a012-2026-12-14/",
+  "expected_cases": [
+    "verified_purchase",
+    "pending_approval"
+  ],
+  "protocol_written_before_execution": true,
+  "scope": "Two same-state owned Windows launcher/API/worker stop-start cases,each two hidden console lifetimes. Stub frontend,real loopback HTTP,synthetic SQLite/MockBusiness. Only new owned process handles/ancestry/creation times and console membership used for signaling/cleanup. Not real TLS,independent receiver,uncertain/in-flight write,abrupt crash,backup/restore or production acceptance."
+}
