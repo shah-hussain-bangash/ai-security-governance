@@ -1,0 +1,6 @@
+{
+  "owned_fixture_tree_removed": true,
+  "target": "work/tls-procurement-6a9e50b-20261215/fixtures",
+  "cases": 8,
+  "scope": "Only the named task-owned fixture tree removed after successful teardown: synthetic control/receiver SQLite and ephemeral TLS certificates/private keys. No primary settings,trust store,hosts,credentials or existing service changed; no keys,tokens or headers exported."
+}
