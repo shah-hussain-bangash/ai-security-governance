@@ -1,0 +1,82 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "documentation_snapshot": "180ee9a240a9d8ebe417d93f916437351da5a5de",
+  "security_snapshot": "c26e36c39bea1a2261492db83cdd22b5a55fef12",
+  "source_files_sha256": {
+    "frontend/src/ActionHistory.tsx": "895ee0c341b78620ea62345e9233f46f2d44b0b232bf331d9b1966e90853dbcb",
+    "frontend/src/main.tsx": "43ecd01d1cf4f9ba1cab143c145fb51734efb9dfbbd3bf59ac8b7a5d139a99a0",
+    "frontend/src/api.ts": "dd0ec6fef562bd787f8b1aee715730d4d1902f6a369d6a2cdef1ca84db925313",
+    "backend/browser_tests/test_action_history.py": "13261abcc4316cc7c97604341072d0914690fc523214806a05e1accc542ab041",
+    "backend/browser_tests/test_operator_reconciliation.py": "9b26bde06e7be15c9c87161d5213fb81def86a852ab538e573708fc528fb4257"
+  },
+  "product_subtrees": {
+    "backend": "abb045be05b60dffe04ed41651463c43f1e09117",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "inspection": {
+    "inspection": "PASSED",
+    "typescript_version": "5.9.3",
+    "approval_history_timer_ms": 10000,
+    "action_history_uses_that_timer": false,
+    "latest_resets_cursor_and_previous": true,
+    "latest_retains_applied_criteria": true,
+    "history_fetch_default_method": "GET",
+    "row_open_fresh_detail_method": "GET",
+    "detail_saved_to_modal_state": true,
+    "existing_refresh_hint": true,
+    "scope": "Static AST inspection only;no HTTP/UI execution,polling/focus/latency measurement or qualified accessibility/security acceptance."
+  },
+  "helper_sha256": "397fd4b3e161be21ced1461eeb90187765767c9fe7ab88f72d35682e0963ebee",
+  "existing_report_binding": {
+    "security_revision": "2174a7d205e8a1e2a6d36fabd35467a2657d7eb4",
+    "path": "projects/nexus-ai-control/evidence/expiry-guidance-6a9e50b-2026-12-14/browser-tests/browser-results.xml",
+    "sha256": "e094d6d5f0d6114c20322e7d8c1b6e4609036f2861b58773f035d38dcede3e9f",
+    "passed_cases": [
+      {
+        "name": "test_full_request_history_search_paging_and_recovery",
+        "classname": "browser_tests.test_action_history",
+        "passed": true
+      },
+      {
+        "name": "test_operator_recovers_original_uncertain_purchase[320-light]",
+        "classname": "browser_tests.test_operator_reconciliation",
+        "passed": true
+      },
+      {
+        "name": "test_operator_recovers_original_uncertain_purchase[320-dark]",
+        "classname": "browser_tests.test_operator_reconciliation",
+        "passed": true
+      },
+      {
+        "name": "test_operator_recovers_original_uncertain_purchase[1440-light]",
+        "classname": "browser_tests.test_operator_reconciliation",
+        "passed": true
+      },
+      {
+        "name": "test_operator_recovers_original_uncertain_purchase[1440-dark]",
+        "classname": "browser_tests.test_operator_reconciliation",
+        "passed": true
+      }
+    ],
+    "scope": "Five existing current-source report cases rebound offline,not five new executions or a new timing/polling probe."
+  },
+  "existing_ci_binding": {
+    "security_revision": "2174a7d205e8a1e2a6d36fabd35467a2657d7eb4",
+    "path": "projects/nexus-ai-control/evidence/expiry-guidance-6a9e50b-2026-12-14/ci-completion.json",
+    "sha256": "52358adcc076b066afd62721631155f960f2918536fd759f4ab6a0d5ad4b3742",
+    "actual_checkout": "16869acc6e3b329f461dc1aab02c24a7fb3d3795"
+  },
+  "new_runtime_tests": 0,
+  "production_acceptance": false,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "risk_acceptance": null,
+  "independent_bilingual_review": "PENDING_BY_USER_DECISION",
+  "limits": "Source AST + retained report audit only. No dynamic stale-view/no-poll interval test,re-render/focus/screen-reader test,request authority/purchase proof or new latency measurement. An open detail view is a fetched snapshot; no live-update guarantee established."
+}
