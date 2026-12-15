@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Current release handoff — 15 December:** [One pinned 6a9e50b review inventory](evidence/release-review-6a9e50b-2026-12-15/README.md) records fresh PR/CI metadata, three preserved stack heads, PR119 canonical guard/test,169 retained file hashes, roadmap consistency and both image holds. No new runtime/CI/image/model run or gate approval; maintainer review remains next.
+
 **Current-image vendor refresh — 15 December 2026:** [17 official tables joined to 6a9e50b default image](evidence/vendor-review-6a9e50b-2026-12-15/README.md): 58 High matches remain OPEN, no selected Trixie fixed row. Target rows/policy unchanged versus 14 December e2835ac,12 raw HTML hashes changed. APT/new exact-image execution NOT_RUN, native review PENDING; no new scan/build or risk acceptance. Both images HOLD.
 
 **Current-source keyboard campaign:** [14 workflow cases and 4 separate helper-guard controls pass](evidence/keyboard-campaign-6a9e50b-2026-12-14/README.md), zero final failures/errors/skips/warnings. Frozen completion/rejection/cancellation replay and new keyboard reconciliation at unchanged 6a9e50b; initial 1 pass/1failure from an automatic-history-refresh assumption retained. Human/AT/full accessibility remains pending; both images HOLD.

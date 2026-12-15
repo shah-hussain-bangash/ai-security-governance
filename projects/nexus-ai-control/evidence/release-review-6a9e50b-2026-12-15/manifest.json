@@ -1,0 +1,23 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "analysis.json": "9083e1de21489872439d349061d7ddb0e501c0d156a6c552c9afea2033924423",
+    "audit-environment.json": "1d774e48adbb263b9e8d108c631d0f67f8c033426a9a2c6fac78d2768d266743",
+    "base-worker.txt": "82b955706b300c942dd2181b3271a73f06f2a1b6f471d2dd6172ce94b3fcd6f6",
+    "evidence-catalog.json": "33fc1a2ce6471bf3b39e01c17846ee745ab4e042eb403af0aecba48ac5285def",
+    "live-ci.json": "d87503f0b48c9e88518f87f27fad51271a74766204014f96489ab3b630e1d926",
+    "pr-snapshot.json": "9e479e03c3220cb9c2bec221d6a42323b1d4d3aabbeaed73b412a9cc58e74185",
+    "pr119-original-files.json": "cd4560d81569d3a123231b3decd05941f16ddba22916529cd6f433b670cea90f",
+    "pr119-worker.txt": "edd3e94f9a6f19e08df4f11271fdf785331339a409d6797fbea238c8538391ec",
+    "README.md": "c0d672eaf13cef3319499f610cbeb78218bfa4c25264b4cbd9b2acaa68d170bd",
+    "release-manifest.json": "eaf8c7638fd3ca946200c90e71300731bac446a69c4044b53f03423d66ee2d40",
+    "remote-review.json": "c68464d1b16e3d83d50da35131905c74785000ec3c01b15f208cf4bf67224ab4",
+    "roadmap-check.json": "5ec530e916f7121677a7a0c34cb58190ccbe977a8cb4c24bc4ca6987c02d9ab6",
+    "stack118-worker.txt": "03e0ec5fb625ec9616a48deaec5b41d6058d89897111623d12b5a89c7764ed19",
+    "text-merge-result.txt": "5320173a69d53168387b8c74a77cc43755c98a6ef5e808ac62c49ce34ea53d31",
+    "verify.py": "f41bb20ea745a68a9e722d60a61261d44fb81dbeca7cf9c9a89ce537baac066e"
+  },
+  "scope": "Current-source reviewer inventory and read-only preservation/retained-evidence audit;not runtime tests,merge/adoption/production acceptance."
+}

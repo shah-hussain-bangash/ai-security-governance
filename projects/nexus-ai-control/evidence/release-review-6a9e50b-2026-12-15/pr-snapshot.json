@@ -1,0 +1,57 @@
+{
+  "review_date": "2026-12-15",
+  "timezone": "Asia/Dubai",
+  "pulls": [
+    {
+      "number": 115,
+      "title": "Fence recovered execution and harden image/operational evidence",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/115",
+      "head": "c0dd93040204119af3904840230f1e43068b8dd3",
+      "base": "main",
+      "base_sha": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "changed_files_reported": 24
+    },
+    {
+      "number": 116,
+      "title": "Harden authentication and XML boundaries; verify the minimal runtime",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116",
+      "head": "4e42cadb8219655db92ef929a462491f11832a0f",
+      "base": "codex/security-execution-evidence-20261204",
+      "base_sha": "c0dd93040204119af3904840230f1e43068b8dd3",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files_reported": 24
+    },
+    {
+      "number": 118,
+      "title": "Demonstrate governed procurement with effect, recovery and browser evidence",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/118",
+      "head": "624c4108751a5996d9b862e213bf625ebe1294a1",
+      "base": "codex/runtime-assessment-20261204",
+      "base_sha": "4e42cadb8219655db92ef929a462491f11832a0f",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files_reported": 14,
+      "ci_success_recorded_in_description": true,
+      "historical_checkout_recorded": true
+    },
+    {
+      "number": 119,
+      "title": "Block procurement dispatch when the reviewer loses eligibility",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/119",
+      "head": "d721c21f68a4d148bdca31da25226b69a7311c3b",
+      "base": "main",
+      "base_sha": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files_reported": 2
+    }
+  ],
+  "scope": "Fresh connector metadata; original PR119 files reused from pinned immutable packet after matching unchanged head. No PR-state changes."
+}
