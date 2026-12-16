@@ -1,0 +1,11 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "application_documentation_revision": "1c6fe8b32f3cae8cf354ed34ec9aa8f6cf3238a6",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "README.md": "f3323da578aa8bbc80ec9f1dda58da8a097ecda5a95908854c690a1895642657",
+    "review.json": "c9681acdadad4e52c34538112d660a36fd52d5d18923b96755864941aaccfaa6",
+    "verify.py": "eb34e80a8589fbd04cb2d7b6d19ba8ae9760f7f590a5d1024fc16f2d5d75a77c"
+  },
+  "scope": "Unsigned documentation-only review;no new runtime or production acceptance."
+}

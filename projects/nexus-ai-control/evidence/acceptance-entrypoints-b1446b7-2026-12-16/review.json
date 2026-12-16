@@ -1,0 +1,50 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "application_base": "6928fcc5d39cdca33afd52ad02c240b2ee53f17e",
+  "application_files": [
+    "docs/release/PROCUREMENT_RELEASE_GATES_2026_12_16.json",
+    "docs/PRODUCTION_ACCEPTANCE.md",
+    "docs/LOCAL_PILOT_ACCEPTANCE.md",
+    "docs/UI_ACCEPTANCE_CHECKLIST.md",
+    "README.md",
+    "docs/RELEASE_CANDIDATE_2026_12_16.md",
+    "docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md",
+    "docs/operations/governed-execution-incident-runbook.md",
+    "docs/companion-updates/testing-procurement-409cf90-draft.md"
+  ],
+  "canonical_pages": 3,
+  "unaccepted_gates": 14,
+  "original_pages_preserved_at": "6928fcc5d39cdca33afd52ad02c240b2ee53f17e",
+  "gate_signoffs": 0,
+  "generated_roadmap_check": {
+    "exit_code": 0,
+    "stdout": "Current roadmap matches source definitions."
+  },
+  "unchanged_runtime_subtrees": 8,
+  "unchanged_root_input_hashes": 10,
+  "documentation_and_ledger_links_resolved_in_retained_git": 142,
+  "application_new_files_sha256_lf": {
+    "docs/release/PROCUREMENT_RELEASE_GATES_2026_12_16.json": "3fbcca4fa335fb2cbb22b533af694b1074ae4bde33cc6c8cfb27425d1d0773bd",
+    "docs/PRODUCTION_ACCEPTANCE.md": "4de686c3dc7d7e8b1301c9504f05bfe97603adcd9ae955f9462e0b29809cde09",
+    "docs/LOCAL_PILOT_ACCEPTANCE.md": "2c75dcf75725ca9bb92d9d9608d0151104cbab0d1be8f0e41723c0c137b54d64",
+    "docs/UI_ACCEPTANCE_CHECKLIST.md": "01a236221656b20c508fe1329f4a5f0e883914cf805771dd054759bd5433b64a",
+    "README.md": "87774e135d4793368325dc41d954909701dfaaee64546b2d6f00b90c059a18ea",
+    "docs/RELEASE_CANDIDATE_2026_12_16.md": "2250940fc6dd531a94075a005bf5db30f6ba221cd0f323e5cf94f462defc1e0b",
+    "docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md": "17416a096027d7e14c7dfae1d5a04aecae7bff9a4101ef4dbc2021b2b783a42f",
+    "docs/operations/governed-execution-incident-runbook.md": "a479c0fb99d26709aa830f3cb77c030c933906c2dd300e27a6a74dcb178ae687",
+    "docs/companion-updates/testing-procurement-409cf90-draft.md": "afb03d82bcfdc497c050e917dbeeb6df4ae32265890ed5a90340c61d95c01122"
+  },
+  "new_model_calls": 0,
+  "new_runtime_tests": 0,
+  "new_browser_runs": 0,
+  "new_builds": 0,
+  "new_image_scans": 0,
+  "primary_state_changed": false,
+  "scope": "Unsigned static documentation/source/link/gate-shape and read-only generated-roadmap consistency checks. No runtime readiness evidence changed and no acceptance or human review granted.",
+  "application_revision": "1c6fe8b32f3cae8cf354ed34ec9aa8f6cf3238a6",
+  "gate_ledger": "docs/release/PROCUREMENT_RELEASE_GATES_2026_12_16.json",
+  "reviewed_at_utc": "2026-12-16T10:54:33.864377+00:00",
+  "status": "DOCUMENTATION_RECONCILED_NO_ACCEPTANCE",
+  "generated_roadmap_note": "Read-only existing-environment export_production_roadmap.py --check returned success;no regeneration or runtime readiness record change. No files installed.",
+  "retained_experiment_inventory_note": "Separate documentation review record,not additional model/browser/runtime evidence or an addition to474 experimental entries/seven original manifests. Existing review bundle and pending AI aid remain unchanged."
+}
