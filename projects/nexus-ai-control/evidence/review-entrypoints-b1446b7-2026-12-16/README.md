@@ -20,6 +20,12 @@ Four separately frozen negative TLS lookup cases pass:404 missing,200 mismatched
 
 Four separately frozen production-built keyboard UI cases pass with zero failures/errors/skips/warnings at320/1440 light/dark. An explicit API-side first-lookup None fixture retains unknown, warning, uncertain audit tone and enabled reconciliation; a later original lookup verifies one stored purchase. All12 raw synthetic captures inspected. Distinct from real TLS fault tests; not human/AT/full accessibility or production acceptance.
 
+## Pending human-review aid, separate from runtime evidence
+
+[Current-source English–Arabic handoff](https://github.com/shah-hussain-bangash/ai-security-governance/blob/479a958f52a59911df7d18e082f1ad0253fbad3a/projects/nexus-ai-control/evidence/ai-review-handoff-b1446b7-2026-12-16/README.md) projects all six existing actual answers with exact query/source strings,18 original API/provider trace bindings, reference-only and recorded-answer worksheets, and blank judgment/attestation forms. Independent review remains PENDING BY USER DECISION; no reviewer is appointed/contacted or quality labels/scores supplied. Four negative projection controls are integrity checks, not model evaluation. No new model/fixture/runtime/CI/build/scan/browser calls. The reference-only view omits answers/developer expectations but public files do not enforce blinding.
+
+This derivative aid has its own manifest/10 payload hashes, checked separately from the474 file entries/seven original experiment manifests. The aggregate checks hashes only; the aid's own verifier recomputes the exact saved-answer/source projection. Earlier campaign failures and original bytes remain unchanged.
+
 ## What the retained measurements support
 
 Hosted CI 49746730370:11 successful jobs, 11 original source guards, 7 ZIP-hash receipts. Product tree matches hosted checkout 9240d9787e22f91c4eb0df3aedffbb1fd0c3df34. Backend Python 3.12/3.14 each 2768 passed/22 skipped; PostgreSQL 2749/17 plus recovery 24/0; browser 88/0; Windows 22/1; frontend Node 22/24 each 219 passes. Three dispatch-cutoff cases pass in each selected backend/PostgreSQL report. These overlapping suites remain their original run, not new tests or archive downloads.

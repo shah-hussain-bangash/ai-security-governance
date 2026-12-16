@@ -16,6 +16,15 @@ def main():
    assert not Path(n).is_absolute() and '..' not in Path(n).parts;assert sha(git(sec,'show',spec['commit']+':'+spec['folder']+'/'+n))==h==sha(git(sec,'show','HEAD:'+spec['folder']+'/'+n))
   total+=len(packet['files_sha256'])
  assert len(inventory['packets'])==7 and total==inventory['packet_payload_entries']
+ assert len(inventory['review_aids'])==1
+ aid_total=0
+ for spec in inventory['review_aids']:
+  raw=git(sec,'show',spec['commit']+':'+spec['folder']+'/manifest.json');assert sha(raw)==spec['manifest_sha256'];aid=json.loads(raw);assert aid['application_source']==source and len(aid['files_sha256'])==spec['payload_file_count']
+  for n,h in aid['files_sha256'].items():
+   assert not Path(n).is_absolute() and '..' not in Path(n).parts;assert sha(git(sec,'show',spec['commit']+':'+spec['folder']+'/'+n))==h==sha(git(sec,'show','HEAD:'+spec['folder']+'/'+n))
+  aid_total+=len(aid['files_sha256'])
+ assert aid_total==10
+
  for n,h in inventory['runtime_subtrees'].items():assert git(app,'rev-parse','HEAD:'+n).decode().strip()==h==git(app,'rev-parse',source+':'+n).decode().strip()
  for n,h in inventory['root_input_sha256_lf'].items():assert sha(git(app,'show','HEAD:'+n).replace(b'\r\n',b'\n'))==h
  for ancestor in inventory['required_stack_ancestors']:assert subprocess.run(['git','-c','safe.directory='+app.as_posix(),'merge-base','--is-ancestor',ancestor,source],cwd=app,capture_output=True).returncode==0
@@ -41,6 +50,6 @@ def main():
   assert case['first_reconcile_status']==200 and case['first_matched'] is False and case['intermediate_status']=='outcome_unknown' and case['final_status']=='verified'
   assert case['intermediate_uncertain_events']==2 and case['intermediate_verified_events']==0 and case['stored_result_rows']==case['stored_call_rows']==case['attempts']==1
  assert inventory['image_adoption']==dict(default='HOLD',experimental='HOLD') and inventory['production_acceptance'] is False
- print(json.dumps(dict(application_source=source,pinned_payload_hashes=total,pinned_original_manifests=len(inventory['packets']),bundle_payload_hashes=len(m['files_sha256']),runtime_subtrees=8,operator_source_claims_match=True,preserved_dispatch_cutoff_cases_per_selected_suite=3,existing_ci_source_guards=11,retained_archive_receipts=7,independent_bilingual_review='PENDING_BY_USER_DECISION',image_adoption=inventory['image_adoption'],production_acceptance=False,scope='Unsigned offline retained-Git/hash/AST/report consistency. No new app/browser/receiver/model/CI/build/scan,archive redownload,PNG recomputation,semantic/human review or production acceptance. Packet-specific verifiers retain their separate dependency/scope requirements.')))
+ print(json.dumps(dict(application_source=source,pinned_payload_hashes=total,derivative_review_aid_hashes=aid_total,pinned_original_manifests=len(inventory['packets']),bundle_payload_hashes=len(m['files_sha256']),runtime_subtrees=8,operator_source_claims_match=True,preserved_dispatch_cutoff_cases_per_selected_suite=3,existing_ci_source_guards=11,retained_archive_receipts=7,independent_bilingual_review='PENDING_BY_USER_DECISION',image_adoption=inventory['image_adoption'],production_acceptance=False,scope='Unsigned offline retained-Git/hash/AST/report consistency. No new app/browser/receiver/model/CI/build/scan,archive redownload,PNG recomputation,semantic/human review or production acceptance. Packet-specific verifiers retain their separate dependency/scope requirements.')))
 
 if __name__=='__main__':main()

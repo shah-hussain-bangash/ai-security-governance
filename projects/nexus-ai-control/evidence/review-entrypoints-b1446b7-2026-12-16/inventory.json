@@ -103,5 +103,16 @@
   },
   "independent_bilingual_review": "PENDING_BY_USER_DECISION",
   "production_acceptance": false,
-  "scope": "Seven pinned current-product packet scopes;overlapping file entries are not tests. Unmatched UI and real TLS protocols are separate synthetic scopes. Index assembly itself executes no browser/API/worker/SQL/receiver/model/CI/build/scan."
+  "scope": "Seven pinned current-product packet scopes;overlapping file entries are not tests. Unmatched UI and real TLS protocols are separate synthetic scopes. Index assembly itself executes no browser/API/worker/SQL/receiver/model/CI/build/scan.",
+  "review_aids": [
+    {
+      "label": "pending-ai-human-review-handoff",
+      "commit": "479a958f52a59911df7d18e082f1ad0253fbad3a",
+      "folder": "projects/nexus-ai-control/evidence/ai-review-handoff-b1446b7-2026-12-16",
+      "manifest_sha256": "c66f4de7e6717d8c1540bc1e1a731c010c8c2968081200c0740af9976dbdf877",
+      "payload_file_count": 10,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/479a958f52a59911df7d18e082f1ad0253fbad3a/projects/nexus-ai-control/evidence/ai-review-handoff-b1446b7-2026-12-16",
+      "scope": "Derivative worksheet from six existing actual traces,zero new model/runtime calls;not included in474 experimental packet file entries."
+    }
+  ]
 }

@@ -2,6 +2,8 @@
 
 Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. [Current bounded actual-model evidence](evidence/durable-model-trace-b1446b7-2026-12-16/README.md) · [its offline verifier](evidence/durable-model-trace-b1446b7-2026-12-16/verify.py) · [procurement/CI/images and original interruption](evidence/runtime-focus-b1446b7-2026-12-16/README.md) · [prior fixture-only writer campaign](evidence/durable-fixture-capture-b1446b7-2026-12-16/README.md).
 
+[Pending English–Arabic human-review handoff](evidence/ai-review-handoff-b1446b7-2026-12-16/README.md) now supplies exact source/answer worksheets and blank reference/candidate forms for all six existing actual traces.18 original file bindings;no new inference or quality judgments. Independent review stays pending by user decision. This derivative aid is separate from the474 original evidence file entries.
+
 [Unmatched-lookup operator UI](evidence/unmatched-lookup-ui-b1446b7-2026-12-16/README.md): four keyboard cases pass at320/1440 light/dark, zero failures/errors/skips/warnings. HTTP200/matchedfalse keeps unknown and uncertain audit tone before later lookup verifies the original receipt. Explicit API-side synthetic fixture, separate from real TLS;12 inspected raw captures, no human/AT/production acceptance.
 
 [Negative authoritative TLS lookups](evidence/tls-negative-lookup-b1446b7-2026-12-16/README.md):four frozen schedules pass;missing/mismatched/unavailable/wrong-tenant results retain unknown until a later valid GET. One POST/two GETs/one actual stored purchase per case;selected final receiver/audit records retained,no product patch or production acceptance.
