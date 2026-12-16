@@ -1,0 +1,49 @@
+{
+  "after_deletion": {
+    "delete_http_status": 200,
+    "recover_http_status": 200,
+    "result": {
+      "citations": [],
+      "message": "Answer and source excerpts withheld: source access or version changed. Run a new request using currently authorized evidence.",
+      "withheld": true
+    }
+  },
+  "answer": "The available source does not answer.",
+  "answer_sha256": "7395a717a1fffa6536db94e54cb5e089b136bd4db33a294e9cd153a80e3cbc79",
+  "api_request": {
+    "expected_version": 2,
+    "max_output_tokens": 512,
+    "model_id": "71138cac-9c49-4d01-a631-3a729290588f",
+    "query": "Who approved the maintenance budget for NX-PILOT-UNSUPPORTED-EN? Answer in English using only the excerpt. If the excerpt does not say, state that the available source does not answer.",
+    "require_document_evidence": true,
+    "retrieve_evidence": true
+  },
+  "api_result": "english_unsupported-api-result.json",
+  "api_result_sha256": "53313c644a8cf761e60015940f3aa527d33611ec7bbd0dc572f5f6ed46564efb",
+  "citations": [
+    {
+      "chunk": 1,
+      "citation": "a705893c-6513-45fa-a439-a78945fe8a6a:v1:chunk1",
+      "document_id": "a705893c-6513-45fa-a439-a78945fe8a6a",
+      "document_version": 1,
+      "excerpt": "NX-PILOT-UNSUPPORTED-EN maintenance lasts 45 minutes.",
+      "filename": "english_unsupported.txt",
+      "score": 1.43841,
+      "sha256": "d62fec19209feb851d897b6c1d2680d1c53558d452b031b4f67fc51e537f7f7a",
+      "source_kind": "document_library",
+      "text": "NX-PILOT-UNSUPPORTED-EN maintenance lasts 45 minutes.",
+      "title": "Synthetic english_unsupported"
+    }
+  ],
+  "document_id": "a705893c-6513-45fa-a439-a78945fe8a6a",
+  "document_version": 1,
+  "id": "english_unsupported",
+  "independent_quality_judgment": null,
+  "inference_api_seconds": 0.154506,
+  "language": "English",
+  "model_abstention_judgment": null,
+  "narrow_controls": null,
+  "query": "Who approved the maintenance budget for NX-PILOT-UNSUPPORTED-EN? Answer in English using only the excerpt. If the excerpt does not say, state that the available source does not answer.",
+  "scenario": "unsupported_question_with_retrieved_source",
+  "source_text_sha256": "d62fec19209feb851d897b6c1d2680d1c53558d452b031b4f67fc51e537f7f7a"
+}

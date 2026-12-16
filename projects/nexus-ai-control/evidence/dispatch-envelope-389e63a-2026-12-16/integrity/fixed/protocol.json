@@ -1,0 +1,12 @@
+{
+  "phase": "fixed",
+  "application_checkout": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "baseline_product": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "freeze_commit": "7791221e50f3b6f52ebac336a61275234e1f215b",
+  "probe_sha256_lf": "4f0ffecd6731e97b47613c4c6f27968b45f38178a81807c07ebe2d5891d1718e",
+  "worker_sha256_lf": "31d372d3b8446200ad39b53b991fb0bfba24522b8e6cb8c353e32845b1415f0d",
+  "expected_cases": 3,
+  "started_at_utc": "2026-12-16T11:34:11.814185+00:00",
+  "timeout_seconds": 180,
+  "scope": "Disposable SQLite/direct stored-envelope corruption,synchronous worker and separate synthetic receiver;not API admission/authentication bypass,OS restart,real TLS/customer or arbitrary database-byte recovery."
+}

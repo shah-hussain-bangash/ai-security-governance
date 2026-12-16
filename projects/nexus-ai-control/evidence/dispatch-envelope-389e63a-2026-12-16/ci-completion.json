@@ -1,0 +1,643 @@
+{
+  "source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+  "baseline_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "7791221e50f3b6f52ebac336a61275234e1f215b",
+  "changed_product_paths": [
+    "backend/nexus/worker.py",
+    "backend/tests/test_dispatch_envelope_integrity.py"
+  ],
+  "schema": 12,
+  "console": "0.16.2",
+  "actual_checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+  "run": {
+    "id": 49787108199,
+    "head_sha": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49787108199",
+    "created_at": "2026-12-16T11:34:41Z",
+    "updated_at": "2026-12-16T12:05:58Z"
+  },
+  "job_source_guards": [
+    {
+      "job_id": 153384898815,
+      "name": "pilot-compose",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "d1a70036f573d44508f2567653c5bfb59691da4375337a2fc08aa5431b95fd6c"
+    },
+    {
+      "job_id": 153384899168,
+      "name": "frontend (22)",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "e061e3a9ba54e6bffef79b1c9c64c0d7a16cd223a7f9a6c843f2405b01365c9e"
+    },
+    {
+      "job_id": 153384899255,
+      "name": "browser",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "7e428578e83b7185ebab05841563a4bb3f948b0637031897e652f70af8dfe852"
+    },
+    {
+      "job_id": 153384899280,
+      "name": "frontend (24)",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "be137ee17f5f38dd2b1afc32db867ee11b6218d105ad4c501509fe144f7acb3c"
+    },
+    {
+      "job_id": 153384899384,
+      "name": "backend (3.14)",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "dbcbaf54f4b887f62d768188a4790763913840b5b292f6534aafe11b8100d010"
+    },
+    {
+      "job_id": 153384899388,
+      "name": "backend (3.12)",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "32193242ebb381745a6863330955611f0274dd189da0570d7eac7266a641c097"
+    },
+    {
+      "job_id": 153384899408,
+      "name": "postgresql",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "169514d6443227d0a00b57a3ac509433b14bae2fed37fe075cfd661b697164b7"
+    },
+    {
+      "job_id": 153384899424,
+      "name": "opa",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "f23e867f163f13e3607ebdddb612a1be0fa4b8159718a1844e00a8e333668fda"
+    },
+    {
+      "job_id": 153384899435,
+      "name": "pilot-image",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "0aff3109eb5d75c7b246d67f060ce09231eb4ec62c6ec353128839add341d115"
+    },
+    {
+      "job_id": 153384899510,
+      "name": "candidate-image",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "45febf66124e2f8ee2711a51bb00fa43f7df2f0901471a6e689dda51e5bd893f"
+    },
+    {
+      "job_id": 153384899516,
+      "name": "windows-local",
+      "conclusion": "success",
+      "checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "tree": "92046d8ebc0c2a4ab247454fb777a88875e1864f",
+      "raw_private_log_sha256": "af239296064752ac1190f032bd8372c4961a7832d7d5b74ae15012cb52974527"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16997025648,
+      "name": "postgresql-tests",
+      "digest": "sha256:fc388bb8107c78300c3bdcc5dc60ec0e1f8ad83922416b577ece0db4de8c8872",
+      "created_at": "2026-12-16T12:05:55Z",
+      "size_in_bytes": 56726
+    },
+    {
+      "id": 16995075482,
+      "name": "windows-local-tests",
+      "digest": "sha256:b76e9db607509b3df244ffc9ff9f0e8db9786314c73d6ce372cd34eac9738ad5",
+      "created_at": "2026-12-16T11:35:47Z",
+      "size_in_bytes": 1417
+    },
+    {
+      "id": 16994822979,
+      "name": "backend-tests-3.14",
+      "digest": "sha256:d682f013e950c9eb1e7d79a4de4e8477d6211e2cef91d492548599980abdc1d2",
+      "created_at": "2026-12-16T11:52:18Z",
+      "size_in_bytes": 55664
+    },
+    {
+      "id": 16994493619,
+      "name": "browser-tests",
+      "digest": "sha256:53d13e5379fb9202c995afebf65ea3712a549c27687a7536a4409f84620d5961",
+      "created_at": "2026-12-16T11:42:48Z",
+      "size_in_bytes": 7131
+    },
+    {
+      "id": 16994412596,
+      "name": "candidate-image-evidence",
+      "digest": "sha256:0a1bbfc0e5387987166a8e8b7e3c273c49d3d9f960c6856ee10de339ae97cdf2",
+      "created_at": "2026-12-16T11:37:43Z",
+      "size_in_bytes": 1032111
+    },
+    {
+      "id": 16994192645,
+      "name": "pilot-image-evidence",
+      "digest": "sha256:78b89d8d1ef0ff6d477bee743d9440ce178b6a067e444a371b597f10a9efebd0",
+      "created_at": "2026-12-16T11:36:58Z",
+      "size_in_bytes": 1061674
+    },
+    {
+      "id": 16993873471,
+      "name": "backend-tests-3.12",
+      "digest": "sha256:3138ca0d9758f8178232474653f9bb8b75cfd2c4252574d2095a24bea43d3c33",
+      "created_at": "2026-12-16T11:49:20Z",
+      "size_in_bytes": 55111
+    }
+  ],
+  "archive_hashes_verified": 7,
+  "reports": {
+    "postgresql-tests/postgresql-ci-results.xml": {
+      "counts": {
+        "tests": 2769,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 17,
+        "passed": 2752
+      },
+      "skips": [
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_runtime",
+          "name": "test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "reason": "Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+          "reason": "SQLite table rebuild contract."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+          "reason": "SQLite custom layout preflight."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+          "reason": "SQLite explicit custom index verification."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "runtime_focus_cases": []
+    },
+    "postgresql-tests/postgresql-recovery-ci-results.xml": {
+      "counts": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 24
+      },
+      "skips": [],
+      "runtime_focus_cases": []
+    },
+    "windows-local-tests/windows-local-results.xml": {
+      "counts": {
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "passed": 22
+      },
+      "skips": [
+        {
+          "class": "tests.test_local_runtime",
+          "name": "test_local_launcher_runs_api_worker_and_verified_action",
+          "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ],
+      "runtime_focus_cases": []
+    },
+    "backend-tests-3.14/test-results.xml": {
+      "counts": {
+        "tests": 2793,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 22,
+        "passed": 2771
+      },
+      "skips": [
+        {
+          "class": "tests.test_ci_postgresql_recovery",
+          "name": "test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "reason": "Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "runtime_focus_cases": []
+    },
+    "browser-tests/browser-results.xml": {
+      "counts": {
+        "tests": 88,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 88
+      },
+      "skips": [],
+      "runtime_focus_cases": [
+        "test_runtime_dialog_keyboard_focus_outline_contrast[320-light]",
+        "test_runtime_dialog_keyboard_focus_outline_contrast[1440-light]"
+      ]
+    },
+    "backend-tests-3.12/test-results.xml": {
+      "counts": {
+        "tests": 2793,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 22,
+        "passed": 2771
+      },
+      "skips": [
+        {
+          "class": "tests.test_ci_postgresql_recovery",
+          "name": "test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "reason": "Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "reason": "Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_workers_have_one_external_effect",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_registration_has_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_policy_changes_have_one_winner",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_same_key_resolves_same_action",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_revocation_lock_prevents_later_dispatch",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_cross_tenant_foreign_key_rejected",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_schema_upgrade_preserves_data",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "reason": "Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "reason": "Native Windows console acceptance"
+        }
+      ],
+      "runtime_focus_cases": []
+    }
+  },
+  "images": {
+    "default": {
+      "image": "sha256:7ca8abcd79c6d7b9cba810f29f420a8ffcebcec3acdc002823bccca1d684c9b7",
+      "inventory_identity": {
+        "imageID": "sha256:27a9d572a88407919af7d2e3cb4f47001cba3ce53e1d43a24ef320bd555dcbb8",
+        "manifestDigest": "sha256:c184cce4c8cf5d39ee744ac83095aef3a592fd012836b44c853fecb1fd477438",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:7ca8abcd79c6d7b9cba810f29f420a8ffcebcec3acdc002823bccca1d684c9b7"
+        ]
+      },
+      "source_revision": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-16T06:19:50Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-16T11:36:51.425197658Z",
+      "scan_sha256": "903be45a92bd4c74ba1c0c4b9a1c817306e8d6c3a55d43c1d82c78d2f85093bb",
+      "sbom_sha256": "735740ae16df601e8a361a55107a5adff09ddfe4fc6b0037c4048b35aab7d19f",
+      "findings": {
+        "High": 59,
+        "Low": 14,
+        "Medium": 68,
+        "Negligible": 55,
+        "Unknown": 6
+      },
+      "governed_image_checks": 21
+    },
+    "experimental": {
+      "image": "sha256:d12aadbcc075a41fa5ecbc6fb97b69aa80467f5eb63506bcb32b46f399c00108",
+      "inventory_identity": {
+        "imageID": "sha256:a51c96e1b7dcc219a79a3504372d22de58779680f018b093661a51d2d76804d4",
+        "manifestDigest": "sha256:be175ab06bfbba7419d37e34be6e05d07cd62f3e402b77a6f2a84afc2ff8eaca",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:d12aadbcc075a41fa5ecbc6fb97b69aa80467f5eb63506bcb32b46f399c00108"
+        ]
+      },
+      "source_revision": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+        "built": "2026-12-16T06:19:50Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-16T11:37:39.947999403Z",
+      "scan_sha256": "906603456f778dfcf1a96234ae19fdedbd10f415a5a2df1a5e9b510673b29784",
+      "sbom_sha256": "ccdc64a2a43ecaea0f0f02891f3cba5b8a53b3e5d1c8a207eefb1e58f9850d30",
+      "findings": {
+        "Low": 6,
+        "Medium": 190
+      },
+      "governed_image_checks": 21
+    }
+  },
+  "files_sha256": {
+    "postgresql-tests/postgresql-ci-results.xml": "9c9585672705ceacc0eb8aa690b7305ddb58da3082bbd43001cf9de6e8fcaf38",
+    "postgresql-tests/postgresql-recovery-ci-results.xml": "9684f2b80d5ea3e5d8325bf638741184117a6200f27413bddf35ecfaf0fa3d38",
+    "windows-local-tests/windows-local-results.xml": "9829c2130cf62fa081825dd77df1c1f8aab017d6a936acfc220d60cf9626c298",
+    "backend-tests-3.14/test-results.xml": "206fde29ba3636d89b547bc24d44991bd7bddff639764f713912fd0675b921dc",
+    "browser-tests/browser-results.xml": "e9a831de8670f7f61895e11cf74d8f848620a75518390dfb4abfff3f28584e77",
+    "candidate-image-evidence/candidate-build-evidence.json": "e297ab7fd90b4a6a6cf579c200fec5afdaddfcf78b4f417634810810a12dac38",
+    "candidate-image-evidence/governed-image-acceptance.json": "635ac16ef7e14fd97f1b10cc06b807c30848b86725a48f5f2661f20955217058",
+    "candidate-image-evidence/runtime-native-recovery.json": "9e1cda411a49e9782644acce893a66f652edba467398e3a340a647c67fa7e1f7",
+    "candidate-image-evidence/sbom.syft.json": "ccdc64a2a43ecaea0f0f02891f3cba5b8a53b3e5d1c8a207eefb1e58f9850d30",
+    "candidate-image-evidence/scan-config.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "candidate-image-evidence/vulnerabilities.json": "906603456f778dfcf1a96234ae19fdedbd10f415a5a2df1a5e9b510673b29784",
+    "pilot-image-evidence/build-evidence.json": "362c60884799032251f50125dd60b92c5207da2d8ac8ea826c302073074e5304",
+    "pilot-image-evidence/governed-image-acceptance.json": "87747b83b56c58b551741ac8048f279cc1c6580fb64aaf8b21eca24a37f838ea",
+    "pilot-image-evidence/runtime-applicability.json": "910c620b61c28d2a9225231fb2d6eecb1fb421b2abd2a08e21c2b5de88cb0a01",
+    "pilot-image-evidence/sbom.spdx.json": "350f7468e88423a4d99feb985e7c978d7f1474476334b05f6c7ca90bf0285966",
+    "pilot-image-evidence/sbom.syft.json": "735740ae16df601e8a361a55107a5adff09ddfe4fc6b0037c4048b35aab7d19f",
+    "pilot-image-evidence/vulnerabilities.json": "903be45a92bd4c74ba1c0c4b9a1c817306e8d6c3a55d43c1d82c78d2f85093bb",
+    "backend-tests-3.12/test-results.xml": "84e3655536ca875eb3aaa90503bb3d7f0063427376d00d735f48cd9b8f99d9c3"
+  },
+  "scope": "Fresh source-bound hosted CI/rebuilt image and scan evidence. Raw reports preserve exact skips. No transferred older scan, accepted VEX/risk, native provenance verdict, universal exactly-once or independent/production acceptance. Both images HOLD. Duplicate push49787098852 cancelled/excluded."
+}

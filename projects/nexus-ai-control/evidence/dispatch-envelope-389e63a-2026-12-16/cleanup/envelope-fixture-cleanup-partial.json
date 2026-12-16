@@ -1,0 +1,54 @@
+{
+  "exact_roots": [
+    {
+      "relative_root": "work/envelope-integrity-baseline-20261216/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 12
+    },
+    {
+      "relative_root": "work/envelope-integrity-fixed-20261216/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 12
+    },
+    {
+      "relative_root": "work/envelope-candidate-389e63a-20261216/components/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 90
+    },
+    {
+      "relative_root": "work/envelope-candidate-389e63a-20261216/native/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 24
+    },
+    {
+      "relative_root": "work/envelope-candidate-389e63a-20261216/inflight/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 9
+    },
+    {
+      "relative_root": "work/envelope-candidate-389e63a-20261216/keyboard/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 46
+    },
+    {
+      "relative_root": "work/envelope-candidate-389e63a-20261216/unmatched/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 16
+    },
+    {
+      "relative_root": "work/envelope-model-389e63a-20261216/fixtures",
+      "removed": true,
+      "reparse_points": 0,
+      "files_removed": 26
+    }
+  ],
+  "primary_state_changed": false,
+  "scope": "Completed task-owned fixture roots only;no broad process,port,container or user-state cleanup."
+}
