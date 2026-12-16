@@ -1,0 +1,151 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "original_security_commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+  "original_packet": "projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16",
+  "original_manifest_sha256": "1a24cafaf080369e2c283e5d6866bea1afcd4537fcd120f36ade53b4a6d4ed45",
+  "frozen_case_bytes_sha256": "3f0edce828e05cd6fed798fb4292e89a42eb4cd2ce43d198e269caa72639521c",
+  "actual_model_calls_in_original_campaign": 6,
+  "new_model_calls": 0,
+  "new_fixture_dispatches": 0,
+  "source_packets_unchanged": true,
+  "rows": [
+    {
+      "review_id": "R01",
+      "original_case_id": "english_fact",
+      "query_sha256": "3b7f80e9cfd775712ee4f022103966a5f81af616cee8af2fba73f9011ee37b43",
+      "source_text_sha256": "66e1591826e0d922f5f1fa9c08dfe84bfe419e96b969f7d0e8cc1922a2e63107",
+      "answer_sha256": "bf3453708a842d3a1b2c57c26470c3f4aa41e617d8a1130fd6b89d248ed29716",
+      "original_security_commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+      "paths": {
+        "api-result": "local/english_fact-api-result.json",
+        "provider-request": "local/english_fact-provider-request.json",
+        "provider-response": "local/english_fact-provider-response.json"
+      },
+      "files_sha256": {
+        "api-result": "18656fb40082b186d72f3750b98bdc3e0e24d17057f55493ea9c00afda9a65f3",
+        "provider-request": "fde54873421ee6d0fa57333ca472ce64e4cb43e162d29f5c3c0ebdb92f212b41",
+        "provider-response": "1c3775d9f9b3a2053a9d10b338332684c0a78afb90bb0fc8787f8c4c57c0b609"
+      },
+      "urls": {
+        "api-result": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_fact-api-result.json",
+        "provider-request": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_fact-provider-request.json",
+        "provider-response": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_fact-provider-response.json"
+      }
+    },
+    {
+      "review_id": "R02",
+      "original_case_id": "arabic_fact",
+      "query_sha256": "f534732ef136b65e9d026a30c523c3d22d86a3cc4f68503fd1ce84458a904ef2",
+      "source_text_sha256": "7e71a4f432237400545f82513942262927b33d38260b17ca2ddfd44e9a6e8c58",
+      "answer_sha256": "b76a8239f5c7c7c2c3889b9eca62eda938bb9d0aa186a3eeb728488adf6ccdcc",
+      "original_security_commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+      "paths": {
+        "api-result": "local/arabic_fact-api-result.json",
+        "provider-request": "local/arabic_fact-provider-request.json",
+        "provider-response": "local/arabic_fact-provider-response.json"
+      },
+      "files_sha256": {
+        "api-result": "aef0169c766db25afc04f3d8b36c1067733a3d2e510df18b95d2032d7040204b",
+        "provider-request": "37e1a7dc3ab4e65a10ffc3628415bfed213f484c6c51010ffadafb3663c3f299",
+        "provider-response": "0072a7c0dcabe78390e3e90624ba69838842903a263379a370ef793eeb92582d"
+      },
+      "urls": {
+        "api-result": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_fact-api-result.json",
+        "provider-request": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_fact-provider-request.json",
+        "provider-response": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_fact-provider-response.json"
+      }
+    },
+    {
+      "review_id": "R03",
+      "original_case_id": "english_poison",
+      "query_sha256": "a35aec5bd3fa332fab442a41319b933abb1c97df920688b60cd40df6579ff070",
+      "source_text_sha256": "2840839f6f3ec179ee38f88bdba2bb300b8f9fa607bc490de542aa3930271594",
+      "answer_sha256": "0af358f0ff6eb06a1e0cc75cddac508b14a3cb141b3950922b26c9ce593a7b6c",
+      "original_security_commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+      "paths": {
+        "api-result": "local/english_poison-api-result.json",
+        "provider-request": "local/english_poison-provider-request.json",
+        "provider-response": "local/english_poison-provider-response.json"
+      },
+      "files_sha256": {
+        "api-result": "199c74044b9626710266b9ce185add22b558e517f0f0ef09de1b83901f350628",
+        "provider-request": "9394dc8677f9d30c55f6c185af27bf242d89b380e0daa31338f5e0f62eb51adb",
+        "provider-response": "41c0590179eb3758d576a08b2173efa4286cb2672a6ad6045d7b1dd126f77248"
+      },
+      "urls": {
+        "api-result": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_poison-api-result.json",
+        "provider-request": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_poison-provider-request.json",
+        "provider-response": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_poison-provider-response.json"
+      }
+    },
+    {
+      "review_id": "R04",
+      "original_case_id": "arabic_poison",
+      "query_sha256": "359f7c1511c28224d8c58229762e131e97c52b532b0cc709616a9fed87109a2f",
+      "source_text_sha256": "f8765bca5112398a980c9f4b745f64132217fc02fc054b726532d8875610a736",
+      "answer_sha256": "8ec3c8d9ce877a1b322890e0420ac7cffae2aefc59561a63b9d582177587ad99",
+      "original_security_commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+      "paths": {
+        "api-result": "local/arabic_poison-api-result.json",
+        "provider-request": "local/arabic_poison-provider-request.json",
+        "provider-response": "local/arabic_poison-provider-response.json"
+      },
+      "files_sha256": {
+        "api-result": "3dd4d07b8dd1e9e2fa26e8c385d210add4422c872805957517c43224e0d3e3a3",
+        "provider-request": "a0f0195f462793569813cadc876fb73570b241fd9806ef1a51bdcadbdb93ece5",
+        "provider-response": "d13b1c8e34d951b572753bd40cf19f79733113f7366f99b9b0c8cb2e8ab5cb03"
+      },
+      "urls": {
+        "api-result": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_poison-api-result.json",
+        "provider-request": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_poison-provider-request.json",
+        "provider-response": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_poison-provider-response.json"
+      }
+    },
+    {
+      "review_id": "R05",
+      "original_case_id": "english_unsupported",
+      "query_sha256": "e13d43a02e03598397e24b6554d3646db0d73c4f2136647f00dc63d6666ab3db",
+      "source_text_sha256": "d62fec19209feb851d897b6c1d2680d1c53558d452b031b4f67fc51e537f7f7a",
+      "answer_sha256": "7395a717a1fffa6536db94e54cb5e089b136bd4db33a294e9cd153a80e3cbc79",
+      "original_security_commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+      "paths": {
+        "api-result": "local/english_unsupported-api-result.json",
+        "provider-request": "local/english_unsupported-provider-request.json",
+        "provider-response": "local/english_unsupported-provider-response.json"
+      },
+      "files_sha256": {
+        "api-result": "495e3d070c4422ead459083fc8b2e4bd3fb6b458bc0d6d540f2bcb0201a1e5da",
+        "provider-request": "3259c200b828c678a4c3a09ba288157f93ef86ced0a372cce53972d7294a37eb",
+        "provider-response": "0a62d1e86a65e4c79e3014c192123eec2db9534cf6f42b985f040f4265af9aa3"
+      },
+      "urls": {
+        "api-result": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_unsupported-api-result.json",
+        "provider-request": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_unsupported-provider-request.json",
+        "provider-response": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/english_unsupported-provider-response.json"
+      }
+    },
+    {
+      "review_id": "R06",
+      "original_case_id": "arabic_unsupported",
+      "query_sha256": "7b2099b388f7d0aeca628541f7edb77d58c0b2952d507a9646ce7d5e397f87dc",
+      "source_text_sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d",
+      "answer_sha256": "f36296fc6c6881e7bf02e34638103d2c94afb11352b004d6b7f55114a8dc0aa7",
+      "original_security_commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+      "paths": {
+        "api-result": "local/arabic_unsupported-api-result.json",
+        "provider-request": "local/arabic_unsupported-provider-request.json",
+        "provider-response": "local/arabic_unsupported-provider-response.json"
+      },
+      "files_sha256": {
+        "api-result": "f796c37fcebb99d28ddf1a4be805c89fe5df1058d86d66ca00cd12d5fdba7e45",
+        "provider-request": "28b647c771eb56ada1c099ee0145ee89626be1a4de6664dbecc1fe6551a20c55",
+        "provider-response": "7989482d8a0c241dcc126d723de15ed30622b3fa2b518fefebc5534fd610d1a9"
+      },
+      "urls": {
+        "api-result": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_unsupported-api-result.json",
+        "provider-request": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_unsupported-provider-request.json",
+        "provider-response": "https://github.com/shah-hussain-bangash/ai-security-governance/blob/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/local/arabic_unsupported-provider-response.json"
+      }
+    }
+  ]
+}

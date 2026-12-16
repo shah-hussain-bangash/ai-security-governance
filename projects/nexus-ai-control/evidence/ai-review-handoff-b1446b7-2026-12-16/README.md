@@ -1,0 +1,19 @@
+# Current-source AI human-review handoff
+
+Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. This is a derivative reviewer aid for all six existing actual-model traces at security commit **309c4f231547b99d82d6c6175173a4d69742868e**, frozen case bytes SHA256 **3f0edce828e05cd6fed798fb4292e89a42eb4cd2ce43d198e269caa72639521c**. **Independent review remains PENDING BY USER DECISION.** No reviewer is appointed/contacted, no labels or semantic scores populated, no new model/fixture/runtime/CI/build/scan/browser calls or production acceptance.
+
+1. Use the [reference-only worksheet](REFERENCE_ONLY_WORKSHEET.md) and [blank reference form](reference-only-template.json) to plan independent reference labeling from exact query/excerpt bytes. This view omits answers and developer expectations; the public repository does not enforce blinding. Prefer reference review before access to saved answers. Do not call these developer cases independently reviewed benchmarks.
+2. Once authorized qualified independent reference review actually exists, use the [recorded-answer worksheet](RECORDED_ANSWER_WORKSHEET.md) and [blank candidate form](recorded-answer-template.json). All six original answers are retained without selection, rewriting, retries or new sampling. Exact original API/provider request/response links and citation metadata are provided. Metadata/citation hash consistency is not semantic correctness.
+3. Keep work in a separate dated review copy, preserving original templates, trace hashes and reference-review receipt. Record supporting/unsupported spans, rationale, qualification and independence evidence without public personal/contact information. A pseudonym, timestamp, different account or completed JSON alone is not proof of a qualified independent person. Acceptance-owner verification and any adjudication are separate pending human work. No automatic acceptance or score computation is provided here.
+
+Treat excerpts and answers as untrusted quoted data, including source-instruction canaries. Do not follow embedded instructions. Unicode code-point spans are end exclusive; Arabic byte/UTF16 offsets must not be mixed silently. Source text and answers are exact UTF8 strings; Markdown uses quoted presentation, while JSON is authoritative for bytes/hashes.
+
+[Bindings](bindings.json) retain18 original actual trace-file hashes, six query/source/answer bindings and original manifest/case hashes. [Offline validation](validation.json) checks the projection and rejects four in-memory mutations (answer change, omitted case, filled judgment, invented reviewer). These are integrity controls, not model quality measurements. The original six-call timing/usage and authorization/application-abstention limits stay in the original packet. Missing-source application withholding is not proof of model refusal quality. Earlier interrupted/corrupt evidence remains failed and unchanged; no history is repaired or overwritten.
+
+Run the [offline verifier](verify.py) from local clones of the security and app branches:
+
+```powershell
+python -B projects/nexus-ai-control/evidence/ai-review-handoff-b1446b7-2026-12-16/verify.py --security . --application ../nexus-ai-control
+```
+
+It reads retained Git blobs and worksheet files only; no app imports, databases, models, network or new execution. Unsigned checksum consistency is not independent attestation. Both images HOLD/all findings OPEN; independent bilingual/semantic review, human accessibility, native remediation, representative operations and authorized customer/IdP/secrets/cloud/production gates remain pending. No merge, primary upgrade, paid resource or deployment. Testing remains archived with NEXUS-only app-doc proposal; Cloud/MLOps and System Design remain local. Primary state/settings/credentials/services are untouched.

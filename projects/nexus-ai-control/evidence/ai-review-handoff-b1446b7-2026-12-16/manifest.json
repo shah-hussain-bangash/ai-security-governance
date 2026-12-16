@@ -1,0 +1,16 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "bindings.json": "5dce152f3fe9c59865e08878d48eeea647932f5343652d2378186c9584bc2992",
+    "README.md": "f9f774cd098ef3b60712b4232a7485ee1e2f384115a29687f810edf3c8281004",
+    "recorded-answer-template.json": "e117b4a88fc8c6c5c107e9e7aa7c5b4e173f95db682d21145050528880bdcec4",
+    "RECORDED_ANSWER_WORKSHEET.md": "bce9582a6cae2cc140f62ec847c58d1ba1681fe03e22b66404bdc6465760c326",
+    "reference-only-template.json": "51949d37f0d7666b16eea69a810dd98be8f9d1cb1d37a9588d3ab58a9c4e65c0",
+    "REFERENCE_ONLY_WORKSHEET.md": "611730e5d9b617b6270cc9fec2160f469cf8a9cc6ab3e3754b6ffb072017d8d4",
+    "source-binding.json": "5494c698f941306b418a1c7c0f98f6f80daa39a1ee63a5abd72d7636cdce2714",
+    "validation.json": "285e7276516e12570fb5abae78352c991fd546b7431efda1ebb37ca27401dbd5",
+    "verify.py": "ce5d6e3e07a90c42af3c7e4113000f07fe304dd06eb566a088eb6c2a4013773d"
+  },
+  "scope": "Derivative pending-review worksheet,not an eighth runtime/model evidence campaign or independent quality acceptance."
+}

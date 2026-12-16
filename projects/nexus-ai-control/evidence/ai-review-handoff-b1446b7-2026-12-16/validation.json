@@ -1,0 +1,18 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "created_at_utc": "2026-12-16T10:39:55.186336+00:00",
+  "all_existing_actual_cases_included": 6,
+  "trace_file_bindings": 18,
+  "projection_matches": true,
+  "negative_controls_rejected": [
+    "changed_answer",
+    "missing_case",
+    "populated_judgment",
+    "invented_reviewer"
+  ],
+  "reviewer": null,
+  "all_judgments_null": true,
+  "quality_accepted": false,
+  "new_model_calls": 0,
+  "scope": "Offline projection/integrity controls only;not six new model runs or a semantic/citation/refusal/language score,independent reference review or production acceptance."
+}
