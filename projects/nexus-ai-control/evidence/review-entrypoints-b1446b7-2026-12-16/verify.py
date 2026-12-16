@@ -15,7 +15,7 @@ def main():
   for n,h in packet['files_sha256'].items():
    assert not Path(n).is_absolute() and '..' not in Path(n).parts;assert sha(git(sec,'show',spec['commit']+':'+spec['folder']+'/'+n))==h==sha(git(sec,'show','HEAD:'+spec['folder']+'/'+n))
   total+=len(packet['files_sha256'])
- assert len(inventory['packets'])==5 and total==inventory['packet_payload_entries']
+ assert len(inventory['packets'])==6 and total==inventory['packet_payload_entries']
  for n,h in inventory['runtime_subtrees'].items():assert git(app,'rev-parse','HEAD:'+n).decode().strip()==h==git(app,'rev-parse',source+':'+n).decode().strip()
  for n,h in inventory['root_input_sha256_lf'].items():assert sha(git(app,'show','HEAD:'+n).replace(b'\r\n',b'\n'))==h
  for ancestor in inventory['required_stack_ancestors']:assert subprocess.run(['git','-c','safe.directory='+app.as_posix(),'merge-base','--is-ancestor',ancestor,source],cwd=app,capture_output=True).returncode==0
@@ -32,6 +32,10 @@ def main():
  for case in supplemental['cases']:
   assert case['stored_mock_effect_rows']==case['stored_mock_call_rows']==case['execution_claims']==1
   assert case['revocation_committed_while_dispatch_held'] is (case['workspace_relation']=='different')
+ negative=json.loads((sec/inventory['packets'][5]['folder']/'observations.json').read_bytes());assert len(negative['cases'])==4 and not negative['production_acceptance'] and not negative['universal_exactly_once_accepted']
+ for case in negative['cases']:
+  assert case['stored_result_rows']==case['stored_call_rows']==case['execution_claims']==case['receiver_post_count']==1 and case['receiver_get_count']==2
+  assert case['intermediate_status']=='outcome_unknown' and case['final_status']=='verified' and case['stored_receiver_sha256_before']==case['stored_receiver_sha256_after']
  assert inventory['image_adoption']==dict(default='HOLD',experimental='HOLD') and inventory['production_acceptance'] is False
  print(json.dumps(dict(application_source=source,pinned_payload_hashes=total,pinned_original_manifests=len(inventory['packets']),bundle_payload_hashes=len(m['files_sha256']),runtime_subtrees=8,operator_source_claims_match=True,preserved_dispatch_cutoff_cases_per_selected_suite=3,existing_ci_source_guards=11,retained_archive_receipts=7,independent_bilingual_review='PENDING_BY_USER_DECISION',image_adoption=inventory['image_adoption'],production_acceptance=False,scope='Unsigned offline retained-Git/hash/AST/report consistency. No new app/browser/receiver/model/CI/build/scan,archive redownload,PNG recomputation,semantic/human review or production acceptance. Packet-specific verifiers retain their separate dependency/scope requirements.')))
 

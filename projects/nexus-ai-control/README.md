@@ -2,9 +2,11 @@
 
 Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. [Current bounded actual-model evidence](evidence/durable-model-trace-b1446b7-2026-12-16/README.md) · [its offline verifier](evidence/durable-model-trace-b1446b7-2026-12-16/verify.py) · [procurement/CI/images and original interruption](evidence/runtime-focus-b1446b7-2026-12-16/README.md) · [prior fixture-only writer campaign](evidence/durable-fixture-capture-b1446b7-2026-12-16/README.md).
 
+[Negative authoritative TLS lookups](evidence/tls-negative-lookup-b1446b7-2026-12-16/README.md):four frozen schedules pass;missing/mismatched/unavailable/wrong-tenant results retain unknown until a later valid GET. One POST/two GETs/one actual stored purchase per case;selected final receiver/audit records retained,no product patch or production acceptance.
+
 [Bounded workspace-admission schedules](evidence/workspace-admission-b1446b7-2026-12-16/README.md): six PostgreSQL16.15 cases pass,with real same-workspace lock observations and different-workspace progress while dispatch is deliberately held. One exact synthetic effect/receipt per case;owned container removed,no image pull or primary changes. Not capacity/fairness/load/production acceptance.
 
-[Start here: one current-source pinned review inventory and offline check](evidence/review-entrypoints-b1446b7-2026-12-16/README.md). Five packet scopes, 425 payload-file entries/five original manifests, source/stack/PR119 and operator AST facts. File counts are not tests or independent acceptance; no new runtime/model/CI/image/browser run.
+[Start here: one current-source pinned review inventory and offline check](evidence/review-entrypoints-b1446b7-2026-12-16/README.md). Six packet scopes, 442 payload-file entries/six original manifests, source/stack/PR119 and operator AST facts. File counts are not tests or independent acceptance; no new runtime/model/CI/image/browser run.
 
 [Selected dark-focus observations](evidence/dark-focus-pixels-b1446b7-2026-12-16/README.md): initial2 pixel/CSS equality guard failures retained; revised2 browser cases pass,16 nominal points/48 separately labelled rendered/CSS comparisons. Minimum rendered cue/original neighbour10.119801:1. Chrome159.0.8154.59;four original focused and four controlled cue-hidden reference images inspected. No product fix or whole-gradient/WCAG/human/AT acceptance;all release holds/gates remain.
 

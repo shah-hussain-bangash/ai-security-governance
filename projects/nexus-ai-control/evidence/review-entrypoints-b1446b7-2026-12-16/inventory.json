@@ -77,15 +77,23 @@
       "manifest_sha256": "b946ea77c592e981099a15aa9260fcb35a87646482081f9942e103cd8c58ca3d",
       "payload_file_count": 14,
       "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/fb449e69ec648ad11ae9c8b942483b84dd658734/projects/nexus-ai-control/evidence/workspace-admission-b1446b7-2026-12-16"
+    },
+    {
+      "label": "tls-negative-lookup",
+      "commit": "904523bc06c636f7b21d290f19582e962f96fdd9",
+      "folder": "projects/nexus-ai-control/evidence/tls-negative-lookup-b1446b7-2026-12-16",
+      "manifest_sha256": "b1550122e131574daaa83b3f66b24db775125dc0f6926124258c471f74b28b4b",
+      "payload_file_count": 17,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/904523bc06c636f7b21d290f19582e962f96fdd9/projects/nexus-ai-control/evidence/tls-negative-lookup-b1446b7-2026-12-16"
     }
   ],
-  "packet_payload_entries": 425,
-  "original_manifests": 5,
+  "packet_payload_entries": 442,
+  "original_manifests": 6,
   "image_adoption": {
     "default": "HOLD",
     "experimental": "HOLD"
   },
   "independent_bilingual_review": "PENDING_BY_USER_DECISION",
   "production_acceptance": false,
-  "scope": "Five pinned current-product packet scopes;per-packet file entries include overlapping copies,not tests. Workspace schedules are new bounded runtime evidence in their own packet;index assembly itself reruns no runtime/CI/build/scan/model/browser/receiver experiment."
+  "scope": "Six pinned current-product packet scopes;per-packet overlapping file entries are not tests. Added TLS negative lookup schedules have their own frozen runtime scope. Index assembly itself runs no app/receiver/model/browser/CI/build/scan."
 }
