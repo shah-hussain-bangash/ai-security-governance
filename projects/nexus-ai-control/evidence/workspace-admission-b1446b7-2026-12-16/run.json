@@ -1,0 +1,26 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "freeze_commit": "2117d47cad3539696fbd151dd1f1e43361e324e4",
+  "folder": "docs/evidence/workspace-admission-b1446b7-protocol-2026-12-16",
+  "files": [
+    "docs/evidence/workspace-admission-b1446b7-protocol-2026-12-16/.gitattributes",
+    "docs/evidence/workspace-admission-b1446b7-protocol-2026-12-16/protocol.json",
+    "docs/evidence/workspace-admission-b1446b7-protocol-2026-12-16/README.md",
+    "docs/evidence/workspace-admission-b1446b7-protocol-2026-12-16/test_workspace_admission.py",
+    "docs/evidence/workspace-admission-b1446b7-protocol-2026-12-16/freeze-manifest.json"
+  ],
+  "source_tree": "dd1be9dd261075da40a6afb80a95bb00fbb5b287",
+  "postgres_image_config_id": "sha256:0cefaabd882e42bcb2a2f3dc56d3ce4770560ba62fd7f197f1a2e008fd5731ab",
+  "postgres_image_repo_digests": [
+    "postgres@sha256:0cefaabd882e42bcb2a2f3dc56d3ce4770560ba62fd7f197f1a2e008fd5731ab"
+  ],
+  "protocol_written_before_execution": true,
+  "boundary": "Only newly named/task-labelled container,tmpfs,random127.0.0.1 port,512m/1CPU/128PIDs. No pulls/host database mount/primary service or schema change.",
+  "docker_access": "Restricted shell Docker access denied;authorized execution context reaches existing local engine/image. No ACL/settings change.",
+  "probe_sha256": "dbcccb53dc2da8ef44abb3c2c716c31e8f49a33f11503935a55c22d0e8a5480c",
+  "exit_code": 0,
+  "elapsed_seconds": 11.374,
+  "raw_private_report_sha256": "6a2056bdefc5938ac0c05bb1f613ae49b0e98c3b57fc979ceaf75cd257a68b6b",
+  "credential_filtered_report_sha256": "6a2056bdefc5938ac0c05bb1f613ae49b0e98c3b57fc979ceaf75cd257a68b6b",
+  "redaction_scope": "Generated disposable database password only;never retain connection URI/credentials in public evidence."
+}

@@ -1,0 +1,21 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "2117d47cad3539696fbd151dd1f1e43361e324e4",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "container-cleanup.json": "0ae46a2f1f74e0a3711677f31b5253f64452ad3e88eb9dbd40b44056b5ad9e05",
+    "frozen-protocol/.gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "frozen-protocol/freeze-manifest.json": "e818d18dc856432d759fe9017555a45c16edd6ae61eb1e7dddbc5761f387d679",
+    "frozen-protocol/protocol.json": "a59f7b3b9c5bb79e184b53dc93597347cab5008bac1832ffe4f648b4e3838b3c",
+    "frozen-protocol/README.md": "54d5a17b3dc2cf6ebd237b8c521512612e853a8b77b616401c1428054ccfb140",
+    "frozen-protocol/test_workspace_admission.py": "dbcccb53dc2da8ef44abb3c2c716c31e8f49a33f11503935a55c22d0e8a5480c",
+    "observations.json": "8cfd86d264d65e1d1fdf551af542533e347fdee5ca40aecc6a0bb18b9365ce8b",
+    "protocol.json": "bb9168a17b1f1c7452af0d34d76db001126a638733f5a0f4624918bdd0268c09",
+    "README.md": "9ef69100ed642be78c38917376e81d0c7a5ff6e93198e89b2b3c2a6ee5326cfc",
+    "results.xml": "2bcff33ece4afd9ee1ce9e3bdf7ba6ecafcad7ea93e65f7cac6906634016cb06",
+    "run.json": "e98b245cdf366255390965ced5aba69e905f50e2b1bd156d4bbb464894aaf920",
+    "source-binding.json": "bd7927ffbf20644c11723ff4d03748a18f433cb759145daf8d1a890bd96193a6",
+    "verify.py": "958ff48790015bec8817994f836c7feaa2a8df94e40a8ec9c6ba75be660e62c3"
+  },
+  "scope": "Unsigned byte consistency,not independent proof or production acceptance."
+}
