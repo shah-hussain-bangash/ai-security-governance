@@ -1,0 +1,23 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "5032e3177e365a8d1a46473a947237e1d40a37b5",
+  "protocol_folder": "docs/evidence/reconciliation-admission-protocol-2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "cleanup.json": "e2f6909790a73156d54d30212dfc414a4c2b505d24d9a30516e746c908cd65a3",
+    "environment.json": "689082de42b90c683c4ad4eabd384993f43b654a6690acdb5635b6e960d11b1c",
+    "README.md": "f3e1c48e274aadbd1dec07d07e56f3d2ff9e5fd0bbd37de98e8708458fe03fe8",
+    "results.xml": "6135dd796f9d0f35f94e2b82742a37f00936dd0519352db9d09e4bd925c6299a",
+    "run.json": "827f348fced79c0bc213f52df89c55f26fcf3c92b313611db9116a5f188e4d83",
+    "run.log": "a5acf9cc6a3f3d8ed4f4137faf3a9dda6b837de658754fef47e39271bd5a63e2",
+    "selected-synthetic-rows.json": "25814c270f77e77f590c5450c238763ac64a503d1f56d6ece9d8113d0fb5447a",
+    "started.json": "283fb8cd2d8d58fec9e28b60aa257e21b9d3bae3713be7deb92d27d650d4171e",
+    "verify.py": "87996ddfa1eb573643df06a1da54fc221f6b16af05629890c760e5427520a887",
+    "protocol/.gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+    "protocol/freeze-manifest.json": "59e5aa8e89e7d7c37b8e7a9b917356395ecd7b65cb4e68428528eac69c4e3bd5",
+    "protocol/protocol.json": "de363945c91978371b008448951e96c456fdaca204910cd8de049d5a8f68d324",
+    "protocol/README.md": "6365645e716ce5a4f5eb3ecbe9893cf8b515ced8d755a8536d7deb97a0281ea2",
+    "protocol/test_reconciliation_admission_contention.py": "34b8a565cafdbba709abd6ceadc79ad8215e1986168a1bf17be0aa01932e53c7"
+  },
+  "scope": "Unsigned checksum inventory,not trusted provenance or independent acceptance."
+}

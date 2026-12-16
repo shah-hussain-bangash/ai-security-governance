@@ -1,0 +1,87 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 3.455,
+  "ended_at_utc": "2026-12-16T12:40:45.771814+00:00",
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "5032e3177e365a8d1a46473a947237e1d40a37b5",
+  "counts": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "measurements": {
+    "reconciliation_admission.receipt": {
+      "case": "receipt",
+      "final_states": {
+        "follower": "awaiting_approval",
+        "original": "verified"
+      },
+      "first_reconcile_http_status": 200,
+      "follower_claims": 0,
+      "following_http_status": 202,
+      "hold_after_sql_entry_minimum_seconds": 0.25,
+      "measurement_ms": {
+        "admission_sql": 318.843,
+        "lookup_held": 271.874,
+        "read_during_hold": 9.057,
+        "reconcile_api": 294.122,
+        "submit_api": 333.618
+      },
+      "observation": "admission waits for reconciliation write transaction; read-only request completes during held lookup",
+      "original_audit_counts": {
+        "approval.approved": 1,
+        "approval.required": 1,
+        "execution.outcome_unknown": 1,
+        "execution.reconciled": 1,
+        "execution.started": 1,
+        "policy.require_approval": 1
+      },
+      "original_claims": 1,
+      "receiver_operations": 1,
+      "receiver_purchases": 1,
+      "scope": "One controlled same-organization SQLite schedule per outcome; in-process clients and MockTransport. Artificial event gate is not real network latency, HTTP timeout validation, PostgreSQL contention, multi-host capacity, percentile or production acceptance. Unavailable lookup is injected, followed by one explicit read-only reconciliation, never purchase replay.",
+      "stored_arguments_and_receipt_match": true,
+      "transport_counts": {
+        "GET": 1,
+        "POST": 1
+      }
+    },
+    "reconciliation_admission.unavailable": {
+      "case": "unavailable",
+      "final_states": {
+        "follower": "awaiting_approval",
+        "original": "verified"
+      },
+      "first_reconcile_http_status": 503,
+      "follower_claims": 0,
+      "following_http_status": 202,
+      "hold_after_sql_entry_minimum_seconds": 0.25,
+      "measurement_ms": {
+        "admission_sql": 316.765,
+        "lookup_held": 270.156,
+        "read_during_hold": 9.41,
+        "reconcile_api": 282.172,
+        "submit_api": 332.367
+      },
+      "observation": "admission waits for reconciliation write transaction; read-only request completes during held lookup",
+      "original_audit_counts": {
+        "approval.approved": 1,
+        "approval.required": 1,
+        "execution.outcome_unknown": 1,
+        "execution.reconciled": 1,
+        "execution.started": 1,
+        "policy.require_approval": 1
+      },
+      "original_claims": 1,
+      "receiver_operations": 1,
+      "receiver_purchases": 1,
+      "scope": "One controlled same-organization SQLite schedule per outcome; in-process clients and MockTransport. Artificial event gate is not real network latency, HTTP timeout validation, PostgreSQL contention, multi-host capacity, percentile or production acceptance. Unavailable lookup is injected, followed by one explicit read-only reconciliation, never purchase replay.",
+      "stored_arguments_and_receipt_match": true,
+      "transport_counts": {
+        "GET": 2,
+        "POST": 1
+      }
+    }
+  }
+}

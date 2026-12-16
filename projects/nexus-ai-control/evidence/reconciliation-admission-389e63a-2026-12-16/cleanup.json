@@ -1,0 +1,8 @@
+{
+  "target": "fixtures",
+  "files": 10,
+  "bytes": 1277952.0,
+  "reparse_points": 0,
+  "scope": "Only disposable fixture databases and generated state for this two-case protocol;primary state untouched",
+  "removed": true
+}

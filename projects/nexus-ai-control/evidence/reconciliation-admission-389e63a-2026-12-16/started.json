@@ -1,0 +1,13 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "5032e3177e365a8d1a46473a947237e1d40a37b5",
+  "started_at_utc": "2026-12-16T12:40:42.316661+00:00",
+  "bounds": {
+    "test_process_seconds": 120,
+    "lookup_gate_seconds": 10,
+    "observed_pending_seconds": 0.25,
+    "concurrent_requests": 2,
+    "original_purchases_per_case": 1,
+    "automatic_purchase_retries": 0
+  }
+}
