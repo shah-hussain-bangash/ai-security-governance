@@ -8,8 +8,9 @@ Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, full tree **dd1be
 | [fixture-writer](https://github.com/shah-hussain-bangash/ai-security-governance/tree/56e2dfc84c81c5eca0cabea8db1abe99048014f3/projects/nexus-ai-control/evidence/durable-fixture-capture-b1446b7-2026-12-16/README.md) | 69 | `56e2dfc84c81c5eca0cabea8db1abe99048014f3` |
 | [actual-model](https://github.com/shah-hussain-bangash/ai-security-governance/tree/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/README.md) | 130 | `309c4f231547b99d82d6c6175173a4d69742868e` |
 | [dark-focus](https://github.com/shah-hussain-bangash/ai-security-governance/tree/3f58e8f72d568e97f7449595f43369d5d306da76/projects/nexus-ai-control/evidence/dark-focus-pixels-b1446b7-2026-12-16/README.md) | 41 | `3f58e8f72d568e97f7449595f43369d5d306da76` |
+| [workspace-admission](https://github.com/shah-hussain-bangash/ai-security-governance/tree/fb449e69ec648ad11ae9c8b942483b84dd658734/projects/nexus-ai-control/evidence/workspace-admission-b1446b7-2026-12-16/README.md) | 14 | `fb449e69ec648ad11ae9c8b942483b84dd658734` |
 
-These **411 per-packet file entries** include overlapping copies; they are not 411 tests, unique workflows or independent sign-off. Four original manifest hashes and this bundle's own hashes are checked separately. Original packet bytes/source/date/environment/failures/warnings/skips remain unchanged. Core packet includes the earlier interrupted AI campaign; the separately frozen actual-model packet supplies its own six-call observations, not a repaired earlier pass. Dark-focus packet retains two initial measurement-guard failures and 2 revised passes, not a whole-WCAG verdict.
+These **425 per-packet file entries** include overlapping copies; they are not 411 tests, unique workflows or independent sign-off. Five original manifest hashes and this bundle's own hashes are checked separately. Original packet bytes/source/date/environment/failures/warnings/skips remain unchanged. Core packet includes the earlier interrupted AI campaign; the separately frozen actual-model packet supplies its own six-call observations, not a repaired earlier pass. Dark-focus packet retains two initial measurement-guard failures and 2 revised passes, not a whole-WCAG verdict.
 
 ## What the retained measurements support
 
@@ -20,6 +21,12 @@ Current-source local core includes 14 keyboard and 4 stale-command cases, TLS 8,
 New actual-model packet: 18 storage/fault tests, six canned dispatches/35 controls and six actual local-model calls/36 controls. All 56 payloads/56 receipts reopen, 12 trace/checkpoint bindings and 6 negative controls verify. Actual provider usage 1063/142 prompt/output tokens; HTTP/body mean/max 0.826763/4.007929s, in-process API 0.949180/4.271489s, with explicit six-call/local/self-reported measurement limits. Grounding, citation correctness, model refusal, language quality and independent English–Arabic references/answers remain ungraded/PENDING BY USER DECISION.
 
 Dark-focus observations:Chrome 159.0.8154.59, 16 nominal points/48 comparisons, lowest rendered-cue/original-neighbour 10.119800807838:1. Four focused originals/four controlled cue-hidden references inspected. Full perimeter/gradient, AA/corners, text/all-controls, forced-colours, clipping/occlusion and human/spoken-screen-reader acceptance remain pending. The aggregate checker does not recompute PNG pixels; use that packet's separate Pillow verifier for its retained-pixel scope.
+
+## Supplemental workspace-admission evidence
+
+Six separately frozen PostgreSQL16.15 schedules pass,zero failures/errors/skips,one existing TestClient warning. Same-workspace revocations show a PostgreSQL lock on held dispatch and commit afterward;different-workspace revocations commit before dispatch is released. Exact approval/hash,one stored MockBusiness effect/call and audit scope per case. These held-timing schedules are not representative performance,capacity,fairness or customer/production acceptance. The exact owned tmpfs container was removed without pulls or primary service changes. The source/AST-only runbook review remains separate from this new runtime packet.
+
+The earlier review index at072eac4 covered four scopes/411 entries;it remains immutable at that commit. This current index adds the separately pinned supplement without relabelling any earlier run or scan.
 
 ## Operator-source corrections
 
@@ -35,7 +42,7 @@ From full-history security/application checkouts containing these objects:
 python -B projects/nexus-ai-control/evidence/review-entrypoints-b1446b7-2026-12-16/verify.py --security . --application ../nexus-ai-control
 ```
 
-Python standard library/Git only; no install, network, app, model, receiver, database, browser or process-control calls. Checks 411 pinned payload hashes/four original manifests plus bundle hashes; unchanged product/root inputs, schema/version, stack ancestry and canonical PR #119 regression; static operator facts; retained CI/image/AI/accessibility status. It does not redownload CI archives, rebuild/scan images, regenerate answers, recompute PNG pixels, authenticate an independent reviewer or establish publisher trust. Packet-specific verifiers retain their separate requirements and measurement scope. This unsigned read-only consistency command does not grant incident authority.
+Python standard library/Git only; no install, network, app, model, receiver, database, browser or process-control calls. Checks 425 pinned payload hashes/five original manifests plus bundle hashes; unchanged product/root inputs, schema/version, stack ancestry and canonical PR #119 regression; static operator facts; retained CI/image/AI/accessibility status. It does not redownload CI archives, rebuild/scan images, regenerate answers, recompute PNG pixels, authenticate an independent reviewer or establish publisher trust. Packet-specific verifiers retain their separate requirements and measurement scope. This unsigned read-only consistency command does not grant incident authority.
 
 ## Release decisions and holds
 

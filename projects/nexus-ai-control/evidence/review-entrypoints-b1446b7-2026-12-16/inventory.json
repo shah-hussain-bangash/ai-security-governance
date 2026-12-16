@@ -69,15 +69,23 @@
       "manifest_sha256": "ae19bdcf3469bb68b4821dfdfd3c94002af7da54b92564fbbd9bb81eecda1402",
       "payload_file_count": 41,
       "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/3f58e8f72d568e97f7449595f43369d5d306da76/projects/nexus-ai-control/evidence/dark-focus-pixels-b1446b7-2026-12-16"
+    },
+    {
+      "label": "workspace-admission",
+      "commit": "fb449e69ec648ad11ae9c8b942483b84dd658734",
+      "folder": "projects/nexus-ai-control/evidence/workspace-admission-b1446b7-2026-12-16",
+      "manifest_sha256": "b946ea77c592e981099a15aa9260fcb35a87646482081f9942e103cd8c58ca3d",
+      "payload_file_count": 14,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/fb449e69ec648ad11ae9c8b942483b84dd658734/projects/nexus-ai-control/evidence/workspace-admission-b1446b7-2026-12-16"
     }
   ],
-  "packet_payload_entries": 411,
-  "original_manifests": 4,
+  "packet_payload_entries": 425,
+  "original_manifests": 5,
   "image_adoption": {
     "default": "HOLD",
     "experimental": "HOLD"
   },
   "independent_bilingual_review": "PENDING_BY_USER_DECISION",
   "production_acceptance": false,
-  "scope": "Four pinned current-product packet scopes;411 per-packet payload-file entries include overlapping copies,not411 tests or unique workflows. No older803 evidence is relabelled current. This assembly performs no new runtime/CI/build/scan/model/browser/receiver/production experiment."
+  "scope": "Five pinned current-product packet scopes;per-packet file entries include overlapping copies,not tests. Workspace schedules are new bounded runtime evidence in their own packet;index assembly itself reruns no runtime/CI/build/scan/model/browser/receiver experiment."
 }
