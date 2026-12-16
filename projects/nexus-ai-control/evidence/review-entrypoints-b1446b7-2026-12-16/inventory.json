@@ -93,17 +93,25 @@
       "manifest_sha256": "5b85328ba143dfb42014cb82ac6f16de6ecc3490c244fb2910546d70887b44a7",
       "payload_file_count": 32,
       "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/9b1fed5eade52ad93a57a65df72fbb3a182a3ced/projects/nexus-ai-control/evidence/unmatched-lookup-ui-b1446b7-2026-12-16"
+    },
+    {
+      "label": "signed-procurement",
+      "commit": "09e18c12d5ce240730545834ca0d65afd0b46b9e",
+      "folder": "projects/nexus-ai-control/evidence/signed-procurement-b1446b7-2026-12-16",
+      "manifest_sha256": "6a6f5dd1f39709fecaa58e5ec864dcd14f3d295e4463dabd26316c9443978c30",
+      "payload_file_count": 21,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/09e18c12d5ce240730545834ca0d65afd0b46b9e/projects/nexus-ai-control/evidence/signed-procurement-b1446b7-2026-12-16"
     }
   ],
-  "packet_payload_entries": 474,
-  "original_manifests": 7,
+  "packet_payload_entries": 495,
+  "original_manifests": 8,
   "image_adoption": {
     "default": "HOLD",
     "experimental": "HOLD"
   },
   "independent_bilingual_review": "PENDING_BY_USER_DECISION",
   "production_acceptance": false,
-  "scope": "Seven pinned current-product packet scopes;overlapping file entries are not tests. Unmatched UI and real TLS protocols are separate synthetic scopes. Index assembly itself executes no browser/API/worker/SQL/receiver/model/CI/build/scan.",
+  "scope": "Eight pinned current-product measured packet scopes;overlapping file entries are not tests. Signed procurement authenticates only bounded metadata against fixture key,not full receipts or organizational trust. Pending AI aid remains a separate derivative. Index assembly executes no new runtime/CI/build/scan/model/browser/crypto experiment.",
   "review_aids": [
     {
       "label": "pending-ai-human-review-handoff",

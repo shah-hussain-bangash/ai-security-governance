@@ -14,7 +14,9 @@ Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, full tree **dd1be
 
 | [unmatched-lookup-ui](https://github.com/shah-hussain-bangash/ai-security-governance/tree/9b1fed5eade52ad93a57a65df72fbb3a182a3ced/projects/nexus-ai-control/evidence/unmatched-lookup-ui-b1446b7-2026-12-16/README.md) | 32 | `9b1fed5eade52ad93a57a65df72fbb3a182a3ced` |
 
-These **474 per-packet file entries** include overlapping copies; they are not tests, unique workflows or independent sign-off. Seven original manifest hashes and this bundle's own hashes are checked separately. Original packet bytes/source/date/environment/failures/warnings/skips remain unchanged. Core packet includes the earlier interrupted AI campaign; the separately frozen actual-model packet supplies its own six-call observations, not a repaired earlier pass. Dark-focus packet retains two initial measurement-guard failures and 2 revised passes, not a whole-WCAG verdict.
+| [signed-procurement](https://github.com/shah-hussain-bangash/ai-security-governance/tree/09e18c12d5ce240730545834ca0d65afd0b46b9e/projects/nexus-ai-control/evidence/signed-procurement-b1446b7-2026-12-16/README.md) | 21 | `09e18c12d5ce240730545834ca0d65afd0b46b9e` |
+
+These **495 per-packet file entries** include overlapping copies; they are not tests, unique workflows or independent sign-off. Eight original manifest hashes and this bundle's own hashes are checked separately. Original packet bytes/source/date/environment/failures/warnings/skips remain unchanged. Core packet includes the earlier interrupted AI campaign; the separately frozen actual-model packet supplies its own six-call observations, not a repaired earlier pass. Dark-focus packet retains two initial measurement-guard failures and 2 revised passes, not a whole-WCAG verdict.
 
 Four separately frozen negative TLS lookup cases pass:404 missing,200 mismatched receipt,503 unavailable and200 wrong tenant each preserve unknown before a later valid GET verifies the original receipt. One POST/two GETs/one stored effect and claim per case;26 selected final action audit rows retained. Not browser/restart/customer/production or universal exactly-once acceptance.
 
@@ -24,7 +26,9 @@ Four separately frozen production-built keyboard UI cases pass with zero failure
 
 [Current-source English–Arabic handoff](https://github.com/shah-hussain-bangash/ai-security-governance/blob/479a958f52a59911df7d18e082f1ad0253fbad3a/projects/nexus-ai-control/evidence/ai-review-handoff-b1446b7-2026-12-16/README.md) projects all six existing actual answers with exact query/source strings,18 original API/provider trace bindings, reference-only and recorded-answer worksheets, and blank judgment/attestation forms. Independent review remains PENDING BY USER DECISION; no reviewer is appointed/contacted or quality labels/scores supplied. Four negative projection controls are integrity checks, not model evaluation. No new model/fixture/runtime/CI/build/scan/browser calls. The reference-only view omits answers/developer expectations but public files do not enforce blinding.
 
-This derivative aid has its own manifest/10 payload hashes, checked separately from the474 file entries/seven original experiment manifests. The aggregate checks hashes only; the aid's own verifier recomputes the exact saved-answer/source projection. Earlier campaign failures and original bytes remain unchanged.
+This derivative aid has its own manifest/10 payload hashes, checked separately from the495 file entries/eight original experiment manifests. The aggregate checks hashes only; the aid's own verifier recomputes the exact saved-answer/source projection. Earlier campaign failures and original bytes remain unchanged.
+
+One frozen recovered-procurement signing case passes,zero failures/errors/skips,one existing warning:real TLS lost response,authorized receipt lookup,one effect/claim,then bounded signed metadata exported. Explicit fixture-anchor standalone verification succeeds and tampered/wrong-key/wrong-scope controls reject. Snapshot signs metadata only,not request fingerprints/arguments/receiver receipts;fixture anchor does not close key trust/custody or completeness/immutability/off-host/production gates. Aggregate checker does not run cryptographic verification;packet-specific verifier requires existing cryptography runtime.
 
 ## What the retained measurements support
 

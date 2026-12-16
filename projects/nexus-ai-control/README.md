@@ -2,6 +2,8 @@
 
 Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. [Current bounded actual-model evidence](evidence/durable-model-trace-b1446b7-2026-12-16/README.md) · [its offline verifier](evidence/durable-model-trace-b1446b7-2026-12-16/verify.py) · [procurement/CI/images and original interruption](evidence/runtime-focus-b1446b7-2026-12-16/README.md) · [prior fixture-only writer campaign](evidence/durable-fixture-capture-b1446b7-2026-12-16/README.md).
 
+[Recovered procurement through signed metadata](evidence/signed-procurement-b1446b7-2026-12-16/README.md):one case passes with one existing warning. One real TLS receiver purchase/GET and stored effect/claim,then explicit fixture-key verification of bounded metadata;three expected negative trust/tamper controls reject. Receipt contents are not signed and organizational key trust/immutability/production gates stay pending.
+
 [Current procurement acceptance entry points](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/1c6fe8b32f3cae8cf354ed34ec9aa8f6cf3238a6/docs/PRODUCTION_ACCEPTANCE.md) and [documentation review](evidence/acceptance-entrypoints-b1446b7-2026-12-16/README.md) reconcile three stale pages with the assessed product. Fourteen gates remain unaccepted;generated18-workstream/216-function metadata is separate from release signoff. Static source/link/roadmap checks only,no new runtime/model/browser/CI/build/scan or authorization.
 
 [Pending English–Arabic human-review handoff](evidence/ai-review-handoff-b1446b7-2026-12-16/README.md) now supplies exact source/answer worksheets and blank reference/candidate forms for all six existing actual traces.18 original file bindings;no new inference or quality judgments. Independent review stays pending by user decision. This derivative aid is separate from the474 original evidence file entries.
@@ -12,7 +14,7 @@ Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / c
 
 [Bounded workspace-admission schedules](evidence/workspace-admission-b1446b7-2026-12-16/README.md): six PostgreSQL16.15 cases pass,with real same-workspace lock observations and different-workspace progress while dispatch is deliberately held. One exact synthetic effect/receipt per case;owned container removed,no image pull or primary changes. Not capacity/fairness/load/production acceptance.
 
-[Start here: one current-source pinned review inventory and offline check](evidence/review-entrypoints-b1446b7-2026-12-16/README.md). Seven packet scopes, 474 payload-file entries/seven original manifests, source/stack/PR119 and operator AST facts. File counts are not tests or independent acceptance; no new runtime/model/CI/image/browser run.
+[Start here: one current-source pinned review inventory and offline check](evidence/review-entrypoints-b1446b7-2026-12-16/README.md). Eight packet scopes, 495 payload-file entries/eight original manifests, source/stack/PR119 and operator AST facts. File counts are not tests or independent acceptance; no new runtime/model/CI/image/browser run.
 
 [Selected dark-focus observations](evidence/dark-focus-pixels-b1446b7-2026-12-16/README.md): initial2 pixel/CSS equality guard failures retained; revised2 browser cases pass,16 nominal points/48 separately labelled rendered/CSS comparisons. Minimum rendered cue/original neighbour10.119801:1. Chrome159.0.8154.59;four original focused and four controlled cue-hidden reference images inspected. No product fix or whole-gradient/WCAG/human/AT acceptance;all release holds/gates remain.
 
