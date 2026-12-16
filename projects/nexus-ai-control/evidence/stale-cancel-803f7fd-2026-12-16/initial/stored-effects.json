@@ -1,0 +1,157 @@
+{
+  "cases": [
+    {
+      "fixture": "test_keyboard_stale_cancel_req0",
+      "run": {
+        "id": "cf5f238c-2a58-4e8b-9547-a01e14b6bd51",
+        "status": "cancelled",
+        "version": 10,
+        "cursor": 3,
+        "cancel_requested": 1,
+        "payload_hash": "08bde29b16269e6b56bf394245c22b75c418fdbe35c06f981d333ad72602e0c8",
+        "author_id": "7bba69d2-a0e1-4a79-b0b7-58b01aeef821"
+      },
+      "purchase": {
+        "id": "f7333108-839c-4671-8c4f-2f6b4fce7b07",
+        "status": "cancelled",
+        "attempts": 0,
+        "payload_hash": "42a0c6c5828cb1bc0cacc48fe6ce80a410abc65916891c6a8b32f709c6d048a0"
+      },
+      "approval": {
+        "action_id": "f7333108-839c-4671-8c4f-2f6b4fce7b07",
+        "status": "cancelled",
+        "approver_id": null,
+        "payload_hash": "42a0c6c5828cb1bc0cacc48fe6ce80a410abc65916891c6a8b32f709c6d048a0"
+      },
+      "independent_workflow_reviewer": "4633b58f-ff84-4135-b599-e886fd79bb16",
+      "pause_audit_count": 1,
+      "cancel_audit_count": 1,
+      "purchase_execution_audit_count": 0,
+      "supplier_result_count": 1,
+      "purchase_result_count": 0,
+      "receiver_call_count": 1,
+      "relevant_audits": [
+        {
+          "id": "3b187874-b770-46b0-94a3-7d5b821c5e3b",
+          "event": "agent_run.pause",
+          "actor": "7bba69d2-a0e1-4a79-b0b7-58b01aeef821",
+          "action_id": null
+        },
+        {
+          "id": "61e8ef49-1bb5-41e0-822d-a71fb1ca08ac",
+          "event": "agent_run.cancel",
+          "actor": "7bba69d2-a0e1-4a79-b0b7-58b01aeef821",
+          "action_id": null
+        },
+        {
+          "id": "b93997e9-b55b-4eb2-bba1-61a7ccec237d",
+          "event": "agent_run.review_approve",
+          "actor": "4633b58f-ff84-4135-b599-e886fd79bb16",
+          "action_id": null
+        }
+      ]
+    },
+    {
+      "fixture": "test_keyboard_stale_cancel_req1",
+      "run": {
+        "id": "e1b9dbd2-7337-4101-bb6f-d372790ad228",
+        "status": "cancelled",
+        "version": 10,
+        "cursor": 3,
+        "cancel_requested": 1,
+        "payload_hash": "63eab2357d7df4edad431e65f52c389296722f27bcfe6436be852ec898e5c35a",
+        "author_id": "736d99e0-c761-41fb-890c-5f67a4cfd6bb"
+      },
+      "purchase": {
+        "id": "3163a825-d09e-4d80-9c08-981e3bddb82a",
+        "status": "cancelled",
+        "attempts": 0,
+        "payload_hash": "98da6ecfaaf07e8b493a30185a01d95fbc5c9a7cfd0e8ba9b5fe489992212423"
+      },
+      "approval": {
+        "action_id": "3163a825-d09e-4d80-9c08-981e3bddb82a",
+        "status": "cancelled",
+        "approver_id": null,
+        "payload_hash": "98da6ecfaaf07e8b493a30185a01d95fbc5c9a7cfd0e8ba9b5fe489992212423"
+      },
+      "independent_workflow_reviewer": "0103210a-b185-4411-b49c-818469f03797",
+      "pause_audit_count": 1,
+      "cancel_audit_count": 1,
+      "purchase_execution_audit_count": 0,
+      "supplier_result_count": 1,
+      "purchase_result_count": 0,
+      "receiver_call_count": 1,
+      "relevant_audits": [
+        {
+          "id": "c5c4f832-10ac-4398-9675-8f17f35e7e29",
+          "event": "agent_run.pause",
+          "actor": "736d99e0-c761-41fb-890c-5f67a4cfd6bb",
+          "action_id": null
+        },
+        {
+          "id": "0a0afb55-3703-4c0f-8a36-02065a7eb7fa",
+          "event": "agent_run.cancel",
+          "actor": "736d99e0-c761-41fb-890c-5f67a4cfd6bb",
+          "action_id": null
+        },
+        {
+          "id": "82d2625f-b9e5-4cab-900a-fc855fb0c6ba",
+          "event": "agent_run.review_approve",
+          "actor": "0103210a-b185-4411-b49c-818469f03797",
+          "action_id": null
+        }
+      ]
+    },
+    {
+      "fixture": "test_keyboard_stale_cancel_req2",
+      "run": {
+        "id": "ef396970-dcea-4d8a-b9ca-efb62ce308c2",
+        "status": "cancelled",
+        "version": 10,
+        "cursor": 3,
+        "cancel_requested": 1,
+        "payload_hash": "399c2e4485abb33ced151ed6b8bc18acb39c3ed0d9fedfd85b08354d2a32532a",
+        "author_id": "f1f3a05c-c930-41a3-9355-2e7ba2e6e2af"
+      },
+      "purchase": {
+        "id": "e8b737f4-3d46-4683-b3b0-17775515b905",
+        "status": "cancelled",
+        "attempts": 0,
+        "payload_hash": "6da68f68f09b33f2583afcef3552b2371e32d204c08d6d4faf943dc1ce18e8bf"
+      },
+      "approval": {
+        "action_id": "e8b737f4-3d46-4683-b3b0-17775515b905",
+        "status": "cancelled",
+        "approver_id": null,
+        "payload_hash": "6da68f68f09b33f2583afcef3552b2371e32d204c08d6d4faf943dc1ce18e8bf"
+      },
+      "independent_workflow_reviewer": "dddba22e-a6ba-45c5-8640-4e92223bb9c4",
+      "pause_audit_count": 1,
+      "cancel_audit_count": 1,
+      "purchase_execution_audit_count": 0,
+      "supplier_result_count": 1,
+      "purchase_result_count": 0,
+      "receiver_call_count": 1,
+      "relevant_audits": [
+        {
+          "id": "773e0217-3980-4e18-8727-abdcb418fd87",
+          "event": "agent_run.pause",
+          "actor": "f1f3a05c-c930-41a3-9355-2e7ba2e6e2af",
+          "action_id": null
+        },
+        {
+          "id": "cad01c6c-14f7-44d1-86bc-3b1088f869e6",
+          "event": "agent_run.cancel",
+          "actor": "f1f3a05c-c930-41a3-9355-2e7ba2e6e2af",
+          "action_id": null
+        },
+        {
+          "id": "1399713e-7be6-450e-8b5f-af40a0fec9bd",
+          "event": "agent_run.review_approve",
+          "actor": "dddba22e-a6ba-45c5-8640-4e92223bb9c4",
+          "action_id": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "date": "2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "captures/keyboard-stop-cancel_pending-1440-dark-stale-cancel.png": "b93df6e3563a7cd75f17b855fdc7c531a9388f1fe4eab64a8992668f2f8ba318",
+    "captures/keyboard-stop-cancel_pending-1440-light-stale-cancel.png": "fea627708d6d5a3d587251f76ddc3838fbeb7130bca1b57c13cafbfd90aabe1a",
+    "captures/keyboard-stop-cancel_pending-320-dark-stale-cancel.png": "24803f6075ae273182ce977abb221c403e0f52aad5243a9b17cc2be68ecb4feb",
+    "captures/keyboard-stop-cancel_pending-320-light-stale-cancel.png": "c2a1f2aff0f9d73f6102ea1a038263344b428282cb3dd4ceb716efb13365db15",
+    "cleanup.json": "ecb28f5527dfffd2ab91bfca49603049f45bac9e49e9841885f81092087ccd02",
+    "initial/probes/conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330",
+    "initial/probes/test_stale_cancel.py": "5fcd2e309ee032f73ee11e854882d9be4ddf2034f41f3d1a680b9d7f531c4964",
+    "initial/protocol.json": "df408dff716c7e4abbcff7a0e189461c2a4e701ec6498718bd3ed36ba730d402",
+    "initial/results.xml": "c3a76d37d07f525c7e00b5a1311419c156f7365999fd798bee950e26686079f3",
+    "initial/run.json": "166386f59cf20a250aca06e7c3a3954f6529385cd21ae6ed39bc556f83ad4f14",
+    "initial/stored-effects.json": "3f1a5f060a2cd286f6d28b5f4bc1bbfde0e9a63ff25167a3e15748d095e1fb98",
+    "probes/conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330",
+    "probes/test_stale_cancel.py": "f4aaf7a79ac4886836b8f42e35789e4c79c3682c44ac09d4f910b78f9ac57091",
+    "protocol.json": "2abf929c1072c99488ad0d87bcc0b38d335b217bfa0751a077b6c919052cb180",
+    "README.md": "ddd1676c868d0b343cfa336395afce4d1dcdd652bb042be10f21d157429d070a",
+    "results.xml": "3eed0f45b8785a6ec4e9c1f1fd572cb06e27bb9528f7b9031b347dd12073c1e1",
+    "run.json": "2c84062d74a74112384058fad4deddac323aa4fdf78208172bbf8c5d8f435273",
+    "stored-effects.json": "0a43359f658d1c33f8a96769965ce47fd37ea14118dc56e040370ca62ee141c3",
+    "validation.json": "4683dbcdbda8f60f9a8f99406525e8421f45fc47327205b769bb89f144c047db",
+    "verify.py": "677cd8ef32353fc47d2fb32c8f89a50b4fb351401c752616bdab24d76fc0a39f"
+  },
+  "scope": "Unsigned consistency evidence for four controlled stale-command UI cases plus retained initial2pass/1capture-target failure/1unexecuted. No product change,independent or production acceptance."
+}

@@ -1,0 +1,335 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "documentation_checkout": "a9c0091643f3d0e143ce97c29d18a938666b84b2",
+  "counts": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 4
+  },
+  "initial_counts": {
+    "tests": 3,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 2
+  },
+  "initial_unexecuted": 1,
+  "initial_failure": "Inherited private780px capture target rejected a visible message at top727.09375,bottom781.46875 in1000px viewport. Corrected private traversal uses actual viewport height minus20px;business/authority/effect assertions unchanged. No product fix claimed.",
+  "raw_private_report_sha256": "d8e7a431feb6805b81ac720190b32cd74e70a9cc1159cd6f625d34538a3a4a3c",
+  "raw_private_initial_report_sha256": "ef1a42fe8ce427146ad193641020f54f70c32eec919cdd00c6401bb5028202f6",
+  "protocol_sha256": "2abf929c1072c99488ad0d87bcc0b38d335b217bfa0751a077b6c919052cb180",
+  "suite_seconds": 91.785,
+  "runner_seconds": 92.809,
+  "cases": [
+    {
+      "cancel_confirmation_attempts": [
+        {
+          "error_code": "STALE_VERSION",
+          "expected_version": 8,
+          "status": 409
+        },
+        {
+          "error_code": null,
+          "expected_version": 9,
+          "status": 200
+        }
+      ],
+      "checkpoints": 5,
+      "command_payload_interception": false,
+      "database_clock_or_worker_behavior_patched": false,
+      "deliberate_stale_list_delivery": [
+        {
+          "delivered_version": 8,
+          "live_version": 9
+        },
+        {
+          "delivered_version": 8,
+          "live_version": 9
+        }
+      ],
+      "final_version": 10,
+      "independent_reviewer": true,
+      "initial_version": 8,
+      "interaction_scope": "Local sign-in/navigation and all form/review/control input through page.keyboard only; app-managed focus included. Read-only DOM/SQL observations. No human/screen-reader/full accessibility acceptance.",
+      "outcome": "cancel_pending",
+      "outcome_explanation": "Cancellation requested. Dispatched or uncertain effects must finish or be reconciled; cancellation cannot undo them.",
+      "page_errors": [],
+      "peer_operator_session": "Separate authenticated owner session;workflow reviewer remains a different user",
+      "peer_pause_version": 9,
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "cancelled",
+      "run_status": "cancelled",
+      "settled_message_frame": {
+        "bottom": 634.15625,
+        "height": 1000,
+        "scrollY": 2303,
+        "top": 525.40625
+      },
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "cancelled",
+        "cancelled"
+      ],
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 320,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    },
+    {
+      "cancel_confirmation_attempts": [
+        {
+          "error_code": "STALE_VERSION",
+          "expected_version": 8,
+          "status": 409
+        },
+        {
+          "error_code": null,
+          "expected_version": 9,
+          "status": 200
+        }
+      ],
+      "checkpoints": 5,
+      "command_payload_interception": false,
+      "database_clock_or_worker_behavior_patched": false,
+      "deliberate_stale_list_delivery": [
+        {
+          "delivered_version": 8,
+          "live_version": 9
+        }
+      ],
+      "final_version": 10,
+      "independent_reviewer": true,
+      "initial_version": 8,
+      "interaction_scope": "Local sign-in/navigation and all form/review/control input through page.keyboard only; app-managed focus included. Read-only DOM/SQL observations. No human/screen-reader/full accessibility acceptance.",
+      "outcome": "cancel_pending",
+      "outcome_explanation": "Cancellation requested. Dispatched or uncertain effects must finish or be reconciled; cancellation cannot undo them.",
+      "page_errors": [],
+      "peer_operator_session": "Separate authenticated owner session;workflow reviewer remains a different user",
+      "peer_pause_version": 9,
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "cancelled",
+      "run_status": "cancelled",
+      "settled_message_frame": {
+        "bottom": 634.15625,
+        "height": 1000,
+        "scrollY": 2303,
+        "top": 525.40625
+      },
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "cancelled",
+        "cancelled"
+      ],
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 320,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    },
+    {
+      "cancel_confirmation_attempts": [
+        {
+          "error_code": "STALE_VERSION",
+          "expected_version": 8,
+          "status": 409
+        },
+        {
+          "error_code": null,
+          "expected_version": 9,
+          "status": 200
+        }
+      ],
+      "checkpoints": 5,
+      "command_payload_interception": false,
+      "database_clock_or_worker_behavior_patched": false,
+      "deliberate_stale_list_delivery": [
+        {
+          "delivered_version": 8,
+          "live_version": 9
+        }
+      ],
+      "final_version": 10,
+      "independent_reviewer": true,
+      "initial_version": 8,
+      "interaction_scope": "Local sign-in/navigation and all form/review/control input through page.keyboard only; app-managed focus included. Read-only DOM/SQL observations. No human/screen-reader/full accessibility acceptance.",
+      "outcome": "cancel_pending",
+      "outcome_explanation": "Cancellation requested. Dispatched or uncertain effects must finish or be reconciled; cancellation cannot undo them.",
+      "page_errors": [],
+      "peer_operator_session": "Separate authenticated owner session;workflow reviewer remains a different user",
+      "peer_pause_version": 9,
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "cancelled",
+      "run_status": "cancelled",
+      "settled_message_frame": {
+        "bottom": 781.46875,
+        "height": 1000,
+        "scrollY": 1200,
+        "top": 727.09375
+      },
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "cancelled",
+        "cancelled"
+      ],
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    },
+    {
+      "cancel_confirmation_attempts": [
+        {
+          "error_code": "STALE_VERSION",
+          "expected_version": 8,
+          "status": 409
+        },
+        {
+          "error_code": null,
+          "expected_version": 9,
+          "status": 200
+        }
+      ],
+      "checkpoints": 5,
+      "command_payload_interception": false,
+      "database_clock_or_worker_behavior_patched": false,
+      "deliberate_stale_list_delivery": [
+        {
+          "delivered_version": 8,
+          "live_version": 9
+        }
+      ],
+      "final_version": 10,
+      "independent_reviewer": true,
+      "initial_version": 8,
+      "interaction_scope": "Local sign-in/navigation and all form/review/control input through page.keyboard only; app-managed focus included. Read-only DOM/SQL observations. No human/screen-reader/full accessibility acceptance.",
+      "outcome": "cancel_pending",
+      "outcome_explanation": "Cancellation requested. Dispatched or uncertain effects must finish or be reconciled; cancellation cannot undo them.",
+      "page_errors": [],
+      "peer_operator_session": "Separate authenticated owner session;workflow reviewer remains a different user",
+      "peer_pause_version": 9,
+      "purchase_actions": 1,
+      "purchase_approval_records": 1,
+      "purchase_attempts": 0,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "purchase_results": 0,
+      "purchase_status": "cancelled",
+      "run_status": "cancelled",
+      "settled_message_frame": {
+        "bottom": 781.46875,
+        "height": 1000,
+        "scrollY": 1200,
+        "top": 727.09375
+      },
+      "step_statuses": [
+        "completed",
+        "completed",
+        "completed",
+        "cancelled",
+        "cancelled"
+      ],
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 1,
+      "width": 1440,
+      "workflow_decision": "approve",
+      "workflow_review_events": 1
+    }
+  ],
+  "selected_captures_sha256": {
+    "keyboard-stop-cancel_pending-320-light-stale-cancel.png": "c2a1f2aff0f9d73f6102ea1a038263344b428282cb3dd4ceb716efb13365db15",
+    "keyboard-stop-cancel_pending-320-dark-stale-cancel.png": "24803f6075ae273182ce977abb221c403e0f52aad5243a9b17cc2be68ecb4feb",
+    "keyboard-stop-cancel_pending-1440-light-stale-cancel.png": "fea627708d6d5a3d587251f76ddc3838fbeb7130bca1b57c13cafbfd90aabe1a",
+    "keyboard-stop-cancel_pending-1440-dark-stale-cancel.png": "b93df6e3563a7cd75f17b855fdc7c531a9388f1fe4eab64a8992668f2f8ba318"
+  },
+  "all_generated_capture_sha256": {
+    "keyboard-stop-cancel_pending-1440-dark-cancel-review-0.png": "48fdf8b85f4b02a85a93238e295028e577de07f756efeaa04e4e59c52b39fddf",
+    "keyboard-stop-cancel_pending-1440-dark-cancel-review-1.png": "8edb2d80ef9cfecfbdcaa63f15c785a8d7218457cc8e64ae90b6e9f1d2284354",
+    "keyboard-stop-cancel_pending-1440-dark-create.png": "b729ea0f136019a39ca26e2bf968f6aa3fab380823f628fe7ec274ddbab9a15a",
+    "keyboard-stop-cancel_pending-1440-dark-final.png": "50d25b50a958c549a555c23927e5b7b72064ed921c1eec505ebe2f1375aaf3ba",
+    "keyboard-stop-cancel_pending-1440-dark-stale-cancel.png": "b93df6e3563a7cd75f17b855fdc7c531a9388f1fe4eab64a8992668f2f8ba318",
+    "keyboard-stop-cancel_pending-1440-dark-workflow-review.png": "f81d84e042d5a3a8a57cb312b7b7dc01693fd0e573a7e184e9bc0efacdb20c3f",
+    "keyboard-stop-cancel_pending-1440-dark-workflow-wait.png": "cf41f3361e9b906939e094b69cbb916d6e61fa64907c8aad7e71db72d1888bc6",
+    "keyboard-stop-cancel_pending-1440-light-cancel-review-0.png": "27295da0e6104d9a8aa6da07c5b64c1433ac451cc30ca292385c550dd023dab5",
+    "keyboard-stop-cancel_pending-1440-light-cancel-review-1.png": "57d17376ff8483db72e069eeb371abbc58fd3eb6bebb5d5d06b830264c9ef1d9",
+    "keyboard-stop-cancel_pending-1440-light-create.png": "90a4318b752a491202f5493bf452995dfc5b62fc181de270335ed1424bd2654d",
+    "keyboard-stop-cancel_pending-1440-light-final.png": "cae96e94651bb791feee9a7480e32ea25c92ccccfbfa8bc75c462f4b81bbc002",
+    "keyboard-stop-cancel_pending-1440-light-stale-cancel.png": "fea627708d6d5a3d587251f76ddc3838fbeb7130bca1b57c13cafbfd90aabe1a",
+    "keyboard-stop-cancel_pending-1440-light-workflow-review.png": "395215950a32e61fbe065058f5f32b5b84ab2c6ddc806983bc47a359decb47f1",
+    "keyboard-stop-cancel_pending-1440-light-workflow-wait.png": "e6bc353cb6b4b959c54f985e555edf5f2b834571d2ec95306940fb968e204fe8",
+    "keyboard-stop-cancel_pending-320-dark-cancel-review-0.png": "7a0f5bdea9d1e1118439754e75bff4a1166ca2ef041f53e4998d69bffe8fe5cb",
+    "keyboard-stop-cancel_pending-320-dark-cancel-review-1.png": "24b29c7dacf1d7d97bbeca9ce683fe5d3faa60521963d1cb9e3ecff7b0dd973d",
+    "keyboard-stop-cancel_pending-320-dark-create.png": "cb2aad64acd0eb2fe4910e247a19f07fc05f0a4b8bcfc6817a0f775e2acd9779",
+    "keyboard-stop-cancel_pending-320-dark-final.png": "f2e7f1f789d03075ac969c7cfb572ca1ec72d74edcf1fe1255e9a6223a7dd0a2",
+    "keyboard-stop-cancel_pending-320-dark-stale-cancel.png": "24803f6075ae273182ce977abb221c403e0f52aad5243a9b17cc2be68ecb4feb",
+    "keyboard-stop-cancel_pending-320-dark-workflow-review.png": "578c2ffc46040784afa2daa0097c8b1bc619afb36a7c1587eff6e9898324ff3d",
+    "keyboard-stop-cancel_pending-320-dark-workflow-wait.png": "b817a82b4f73730197e08d7be42579d5a07ef9a3e88709a7e641abc8bb97364e",
+    "keyboard-stop-cancel_pending-320-light-cancel-review-0.png": "0fdf5769aae187edc47b917e8d30cedab5e367196ee15c1f4d48544d509a57af",
+    "keyboard-stop-cancel_pending-320-light-cancel-review-1.png": "bea464e3b3293dc7cdbb06c958e72b62137a8eb9b34f60c9101a681815242d45",
+    "keyboard-stop-cancel_pending-320-light-create.png": "8742a63596be26a1ebfae3309d19b5787e2f01995b479cceae8bc38bb1c2e46c",
+    "keyboard-stop-cancel_pending-320-light-final.png": "400b8d1698fad9bf671f91b4b221c6ee8129a84a500d97e7e694d5de5209a69e",
+    "keyboard-stop-cancel_pending-320-light-stale-cancel.png": "c2a1f2aff0f9d73f6102ea1a038263344b428282cb3dd4ceb716efb13365db15",
+    "keyboard-stop-cancel_pending-320-light-workflow-review.png": "4d872a1888e4606745a9bba1967aa92a176fda5d3f562c3af9f25240e0ba9b5d",
+    "keyboard-stop-cancel_pending-320-light-workflow-wait.png": "b115874de10401ce463906d794d2ec3e0c419457e930d745c8097d78b706e510"
+  },
+  "screenshot_scope": "Four raw synthetic stale-error captures selected for individual inspection;all other generated captures hash-inventoried,not all inspected. No image edits or credentials/login/operator data.",
+  "build_log_sha256": "05ec54e728d6994ed45a8c7ef5298683b6bff6bbe6861bc60deec412d6d6385f",
+  "build_warning_present": true,
+  "pytest_warning_count": "NOT_SEPARATELY_MEASURED;no warning summary printed in this keyboard campaign",
+  "environment": {
+    "chrome_file_product_version": "158.0.8127.108",
+    "python": "3.14.8",
+    "sqlite": "3.50.4",
+    "state": "Disposable SQLite/MockBusiness and owned OS worker/API;existing prepared dependencies"
+  },
+  "new_product_changes": 0,
+  "new_ci_image_scan_model_runs": 0,
+  "independent_bilingual_review": "PENDING_BY_USER_DECISION",
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "production_acceptance": false,
+  "visually_inspected_selected_captures": [
+    "keyboard-stop-cancel_pending-320-light-stale-cancel.png",
+    "keyboard-stop-cancel_pending-320-dark-stale-cancel.png",
+    "keyboard-stop-cancel_pending-1440-light-stale-cancel.png",
+    "keyboard-stop-cancel_pending-1440-dark-stale-cancel.png"
+  ]
+}

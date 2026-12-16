@@ -1,0 +1,8 @@
+{
+  "owned_fixture_root_removed": true,
+  "removed_owned_roots": [
+    "stale-cancel-803f7fd-20261216/fixtures",
+    "stale-cancel-803f7fd-v2-20261216/fixtures"
+  ],
+  "scope": "Exact disposable fixture roots removed after both runs completed and owned API/OS-worker/browser teardown. No primary state, ACL, settings, credentials, existing services or broad process targeting changed."
+}
