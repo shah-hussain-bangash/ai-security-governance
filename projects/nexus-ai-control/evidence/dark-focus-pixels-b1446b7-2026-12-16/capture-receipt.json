@@ -1,0 +1,35 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "files_sha256": {
+    "initial/captures/dark-focus-1440-cancel-focused.png": "90800a6354f55429a4d45cbfd27fed170428b0cfec66111c2dc9c29f67564bb9",
+    "initial/captures/dark-focus-1440-cancel-reference-cue-hidden.png": "aa72f2527683bae45f534101533a6e03357311976bf70a78201f1f4290f07cf8",
+    "initial/captures/dark-focus-1440-close-focused.png": "e5a9ef4f4a416a6c2e08cb83cef52ee4a87e307d461758f157ad62664182b91e",
+    "initial/captures/dark-focus-1440-close-reference-cue-hidden.png": "2ebb3dbeaefc315a41ca6352f625ca07d1214290e96249dcae13e15e397cf287",
+    "initial/captures/dark-focus-320-cancel-focused.png": "f43a85faee1d9be8b1100c50f675bc6fbb3f8be3f3e1bb840df75adc0df0f78d",
+    "initial/captures/dark-focus-320-cancel-reference-cue-hidden.png": "3f9e56e4c7e17ccdd3e8c8a449eb89565dd3a114807e0fc7cd4ee3e7fb7e9bf5",
+    "initial/captures/dark-focus-320-close-focused.png": "45f87fac2bfadf06b6f74bc3c6106493c618b67c6f1a7e20de52fa1d3807bf1c",
+    "initial/captures/dark-focus-320-close-reference-cue-hidden.png": "3afc374b98ab187f754e991310d793cdc33243fdfbc9c8e075f37be518ce0942",
+    "revised/captures/dark-focus-1440-cancel-focused.png": "6e81fb3cd301158e4a573b6d9530b0ccd06446581f011f37b8db5e156a4eee72",
+    "revised/captures/dark-focus-1440-cancel-reference-cue-hidden.png": "e3e79d6f0c663979fd78a823b675d417d3162aaf48f7f4437ff89e3d638d0a9b",
+    "revised/captures/dark-focus-1440-close-focused.png": "8f0bdec21114a5f96a9b1272c6526c1915bcc9941e79cd94e2db581fb8ab2e94",
+    "revised/captures/dark-focus-1440-close-reference-cue-hidden.png": "4f1097b7227bf931fc6ba252cdcfc999b5affbe38a32a7b5cfcf1f6054012f2c",
+    "revised/captures/dark-focus-320-cancel-focused.png": "f43a85faee1d9be8b1100c50f675bc6fbb3f8be3f3e1bb840df75adc0df0f78d",
+    "revised/captures/dark-focus-320-cancel-reference-cue-hidden.png": "3f9e56e4c7e17ccdd3e8c8a449eb89565dd3a114807e0fc7cd4ee3e7fb7e9bf5",
+    "revised/captures/dark-focus-320-close-focused.png": "45f87fac2bfadf06b6f74bc3c6106493c618b67c6f1a7e20de52fa1d3807bf1c",
+    "revised/captures/dark-focus-320-close-reference-cue-hidden.png": "3afc374b98ab187f754e991310d793cdc33243fdfbc9c8e075f37be518ce0942"
+  },
+  "visually_inspected_original_focused": [
+    "revised/captures/dark-focus-1440-cancel-focused.png",
+    "revised/captures/dark-focus-1440-close-focused.png",
+    "revised/captures/dark-focus-320-cancel-focused.png",
+    "revised/captures/dark-focus-320-close-focused.png"
+  ],
+  "visually_inspected_controlled_references": [
+    "revised/captures/dark-focus-1440-cancel-reference-cue-hidden.png",
+    "revised/captures/dark-focus-1440-close-reference-cue-hidden.png",
+    "revised/captures/dark-focus-320-cancel-reference-cue-hidden.png",
+    "revised/captures/dark-focus-320-close-reference-cue-hidden.png"
+  ],
+  "initial_images_hash_inventoried_not_claimed_viewed": true,
+  "scope": "Eight revised PNGs viewed individually,unedited. Four focused originals are product appearance;four reference images temporarily hide cue colour/shadow and are explicitly controlled measurement fixtures. Initial eight retained/hash-inventoried,not all viewed."
+}

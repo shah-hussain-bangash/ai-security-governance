@@ -1,0 +1,889 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "9a835bd2c066a69550effad28a205eb4a981dec8",
+  "cases": [
+    {
+      "browser": "159.0.8154.59",
+      "business_calls": 0,
+      "escape_returns_focus": true,
+      "no_run_admissions": true,
+      "observations": [
+        {
+          "computed": {
+            "color": "rgb(117, 233, 252)",
+            "dpr": 1,
+            "focusVisible": true,
+            "focused": true,
+            "offset": 4,
+            "opacity": "1",
+            "rect": {
+              "bottom": 113,
+              "left": 238,
+              "right": 282,
+              "top": 69
+            },
+            "shadow": "none",
+            "stack": [
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "HEADER"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "ops-dialog",
+                "filter": "none",
+                "image": "linear-gradient(135deg, rgb(16, 47, 75), rgb(8, 28, 50))",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "DIALOG"
+              }
+            ],
+            "style": "solid",
+            "viewport": [
+              320,
+              1000
+            ],
+            "width": 3
+          },
+          "control": "close",
+          "focused_png_sha256": "45f87fac2bfadf06b6f74bc3c6106493c618b67c6f1a7e20de52fa1d3807bf1c",
+          "reference_png_sha256": "3afc374b98ab187f754e991310d793cdc33243fdfbc9c8e075f37be518ce0942",
+          "samples": [
+            {
+              "adjacent_xy": [
+                229,
+                91
+              ],
+              "css_adjacent_ratio": 10.200306011500683,
+              "css_reference_ratio": 10.18880888727465,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                232,
+                91
+              ],
+              "original_adjacent_rgba": [
+                14,
+                43,
+                70,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                15,
+                43,
+                70,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.200306011500683,
+              "side": "left"
+            },
+            {
+              "adjacent_xy": [
+                291,
+                91
+              ],
+              "css_adjacent_ratio": 10.337891593018792,
+              "css_reference_ratio": 10.320156328932768,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                287,
+                91
+              ],
+              "original_adjacent_rgba": [
+                14,
+                42,
+                68,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                14,
+                42,
+                69,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.337891593018792,
+              "side": "right"
+            },
+            {
+              "adjacent_xy": [
+                260,
+                60
+              ],
+              "css_adjacent_ratio": 10.200306011500683,
+              "css_reference_ratio": 10.18880888727465,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                260,
+                63
+              ],
+              "original_adjacent_rgba": [
+                14,
+                43,
+                70,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                15,
+                43,
+                70,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.200306011500683,
+              "side": "top"
+            },
+            {
+              "adjacent_xy": [
+                260,
+                122
+              ],
+              "css_adjacent_ratio": 10.337891593018792,
+              "css_reference_ratio": 10.337891593018792,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                260,
+                118
+              ],
+              "original_adjacent_rgba": [
+                14,
+                42,
+                68,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                14,
+                42,
+                68,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.337891593018792,
+              "side": "bottom"
+            }
+          ],
+          "scope": "Four cardinal midpoints only;nominal midpoint rendered cue colours and computed opaque sRGB outline colours are recorded separately;cue pixel must differ from paired reference. Original adjacent pixels and controlled cue-hidden reference beneath stroke are separate comparisons. Reference hides outline colour/shadow only;same focus,geometry,viewport restored. No full perimeter,AA/corners,all-controls/text,clipping/occlusion,forced-colours,spoken screen reader or WCAG conformance claim."
+        },
+        {
+          "computed": {
+            "color": "rgb(117, 233, 252)",
+            "dpr": 1,
+            "focusVisible": true,
+            "focused": true,
+            "offset": 4,
+            "opacity": "1",
+            "rect": {
+              "bottom": 873.1875,
+              "left": 203.15625,
+              "right": 282,
+              "top": 827.1875
+            },
+            "shadow": "none",
+            "stack": [
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "FOOTER"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "FORM"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "ops-dialog-body",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "DIV"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "ops-dialog",
+                "filter": "none",
+                "image": "linear-gradient(135deg, rgb(16, 47, 75), rgb(8, 28, 50))",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "DIALOG"
+              }
+            ],
+            "style": "solid",
+            "viewport": [
+              320,
+              1000
+            ],
+            "width": 3
+          },
+          "control": "cancel",
+          "focused_png_sha256": "f43a85faee1d9be8b1100c50f675bc6fbb3f8be3f3e1bb840df75adc0df0f78d",
+          "reference_png_sha256": "3f9e56e4c7e17ccdd3e8c8a449eb89565dd3a114807e0fc7cd4ee3e7fb7e9bf5",
+          "samples": [
+            {
+              "adjacent_xy": [
+                194,
+                850
+              ],
+              "css_adjacent_ratio": 11.751809454181265,
+              "css_reference_ratio": 11.751809454181265,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                197,
+                850
+              ],
+              "original_adjacent_rgba": [
+                9,
+                31,
+                54,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                9,
+                31,
+                54,
+                255
+              ],
+              "rendered_adjacent_ratio": 11.751809454181265,
+              "side": "left"
+            },
+            {
+              "adjacent_xy": [
+                291,
+                850
+              ],
+              "css_adjacent_ratio": 11.9916751201499,
+              "css_reference_ratio": 11.895757130497813,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                287,
+                850
+              ],
+              "original_adjacent_rgba": [
+                8,
+                29,
+                52,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                8,
+                30,
+                52,
+                255
+              ],
+              "rendered_adjacent_ratio": 11.9916751201499,
+              "side": "right"
+            },
+            {
+              "adjacent_xy": [
+                242,
+                818
+              ],
+              "css_adjacent_ratio": 11.751809454181265,
+              "css_reference_ratio": 11.73979295896837,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                242,
+                821
+              ],
+              "original_adjacent_rgba": [
+                9,
+                31,
+                54,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                10,
+                31,
+                54,
+                255
+              ],
+              "rendered_adjacent_ratio": 11.751809454181265,
+              "side": "top"
+            },
+            {
+              "adjacent_xy": [
+                242,
+                882
+              ],
+              "css_adjacent_ratio": 10.648249285206752,
+              "css_reference_ratio": 11.163281859624885,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                112,
+                227,
+                252,
+                255
+              ],
+              "cue_xy": [
+                242,
+                878
+              ],
+              "original_adjacent_rgba": [
+                10,
+                39,
+                70,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                10,
+                35,
+                64,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.119800807838216,
+              "side": "bottom"
+            }
+          ],
+          "scope": "Four cardinal midpoints only;nominal midpoint rendered cue colours and computed opaque sRGB outline colours are recorded separately;cue pixel must differ from paired reference. Original adjacent pixels and controlled cue-hidden reference beneath stroke are separate comparisons. Reference hides outline colour/shadow only;same focus,geometry,viewport restored. No full perimeter,AA/corners,all-controls/text,clipping/occlusion,forced-colours,spoken screen reader or WCAG conformance claim."
+        }
+      ],
+      "pillow": "13.0.0",
+      "reference_style_removed": true,
+      "theme": "dark",
+      "width": 320
+    },
+    {
+      "browser": "159.0.8154.59",
+      "business_calls": 0,
+      "escape_returns_focus": true,
+      "no_run_admissions": true,
+      "observations": [
+        {
+          "computed": {
+            "color": "rgb(117, 233, 252)",
+            "dpr": 1,
+            "focusVisible": true,
+            "focused": true,
+            "offset": 4,
+            "opacity": "1",
+            "rect": {
+              "bottom": 182.65625,
+              "left": 1061,
+              "right": 1105,
+              "top": 138.65625
+            },
+            "shadow": "none",
+            "stack": [
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "HEADER"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "ops-dialog",
+                "filter": "none",
+                "image": "linear-gradient(135deg, rgb(16, 47, 75), rgb(8, 28, 50))",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "DIALOG"
+              }
+            ],
+            "style": "solid",
+            "viewport": [
+              1440,
+              1000
+            ],
+            "width": 3
+          },
+          "control": "close",
+          "focused_png_sha256": "8f0bdec21114a5f96a9b1272c6526c1915bcc9941e79cd94e2db581fb8ab2e94",
+          "reference_png_sha256": "4f1097b7227bf931fc6ba252cdcfc999b5affbe38a32a7b5cfcf1f6054012f2c",
+          "samples": [
+            {
+              "adjacent_xy": [
+                1052,
+                160
+              ],
+              "css_adjacent_ratio": 10.858137687344554,
+              "css_reference_ratio": 10.858137687344554,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                1055,
+                160
+              ],
+              "original_adjacent_rgba": [
+                12,
+                38,
+                63,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                12,
+                38,
+                63,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.858137687344554,
+              "side": "left"
+            },
+            {
+              "adjacent_xy": [
+                1114,
+                160
+              ],
+              "css_adjacent_ratio": 10.977466932983791,
+              "css_reference_ratio": 10.977466932983791,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                1110,
+                160
+              ],
+              "original_adjacent_rgba": [
+                12,
+                37,
+                62,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                12,
+                37,
+                62,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.977466932983791,
+              "side": "right"
+            },
+            {
+              "adjacent_xy": [
+                1083,
+                129
+              ],
+              "css_adjacent_ratio": 10.977466932983791,
+              "css_reference_ratio": 10.977466932983791,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                1083,
+                133
+              ],
+              "original_adjacent_rgba": [
+                12,
+                37,
+                62,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                12,
+                37,
+                62,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.977466932983791,
+              "side": "top"
+            },
+            {
+              "adjacent_xy": [
+                1083,
+                191
+              ],
+              "css_adjacent_ratio": 11.107944280209333,
+              "css_reference_ratio": 10.977466932983791,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                1083,
+                188
+              ],
+              "original_adjacent_rgba": [
+                11,
+                36,
+                61,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                12,
+                37,
+                62,
+                255
+              ],
+              "rendered_adjacent_ratio": 11.107944280209333,
+              "side": "bottom"
+            }
+          ],
+          "scope": "Four cardinal midpoints only;nominal midpoint rendered cue colours and computed opaque sRGB outline colours are recorded separately;cue pixel must differ from paired reference. Original adjacent pixels and controlled cue-hidden reference beneath stroke are separate comparisons. Reference hides outline colour/shadow only;same focus,geometry,viewport restored. No full perimeter,AA/corners,all-controls/text,clipping/occlusion,forced-colours,spoken screen reader or WCAG conformance claim."
+        },
+        {
+          "computed": {
+            "color": "rgb(117, 233, 252)",
+            "dpr": 1,
+            "focusVisible": true,
+            "focused": true,
+            "offset": 4,
+            "opacity": "1",
+            "rect": {
+              "bottom": 861.34375,
+              "left": 832.78125,
+              "right": 911.625,
+              "top": 815.34375
+            },
+            "shadow": "none",
+            "stack": [
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "FOOTER"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "FORM"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "ops-dialog-body",
+                "filter": "none",
+                "image": "none",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "DIV"
+              },
+              {
+                "background": "rgba(0, 0, 0, 0)",
+                "className": "ops-dialog",
+                "filter": "none",
+                "image": "linear-gradient(135deg, rgb(16, 47, 75), rgb(8, 28, 50))",
+                "mix": "normal",
+                "opacity": "1",
+                "tag": "DIALOG"
+              }
+            ],
+            "style": "solid",
+            "viewport": [
+              1440,
+              1000
+            ],
+            "width": 3
+          },
+          "control": "cancel",
+          "focused_png_sha256": "6e81fb3cd301158e4a573b6d9530b0ccd06446581f011f37b8db5e156a4eee72",
+          "reference_png_sha256": "e3e79d6f0c663979fd78a823b675d417d3162aaf48f7f4437ff89e3d638d0a9b",
+          "samples": [
+            {
+              "adjacent_xy": [
+                823,
+                838
+              ],
+              "css_adjacent_ratio": 11.606942155013847,
+              "css_reference_ratio": 11.606942155013847,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                827,
+                838
+              ],
+              "original_adjacent_rgba": [
+                10,
+                32,
+                56,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                10,
+                32,
+                56,
+                255
+              ],
+              "rendered_adjacent_ratio": 11.606942155013847,
+              "side": "left"
+            },
+            {
+              "adjacent_xy": [
+                920,
+                838
+              ],
+              "css_adjacent_ratio": 10.787246186012663,
+              "css_reference_ratio": 10.981619147032374,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                112,
+                229,
+                252,
+                255
+              ],
+              "cue_xy": [
+                917,
+                838
+              ],
+              "original_adjacent_rgba": [
+                10,
+                38,
+                68,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                10,
+                37,
+                63,
+                255
+              ],
+              "rendered_adjacent_ratio": 10.41212601021236,
+              "side": "right"
+            },
+            {
+              "adjacent_xy": [
+                872,
+                806
+              ],
+              "css_adjacent_ratio": 11.606942155013847,
+              "css_reference_ratio": 11.624585989834726,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                872,
+                809
+              ],
+              "original_adjacent_rgba": [
+                10,
+                32,
+                56,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                10,
+                32,
+                55,
+                255
+              ],
+              "rendered_adjacent_ratio": 11.606942155013847,
+              "side": "top"
+            },
+            {
+              "adjacent_xy": [
+                872,
+                870
+              ],
+              "css_adjacent_ratio": 11.624585989834726,
+              "css_reference_ratio": 11.624585989834726,
+              "cue_css_rgb": [
+                117,
+                233,
+                252
+              ],
+              "cue_pixel_rgba": [
+                117,
+                233,
+                252,
+                255
+              ],
+              "cue_xy": [
+                872,
+                866
+              ],
+              "original_adjacent_rgba": [
+                10,
+                32,
+                55,
+                255
+              ],
+              "reference_under_cue_rgba": [
+                10,
+                32,
+                55,
+                255
+              ],
+              "rendered_adjacent_ratio": 11.624585989834726,
+              "side": "bottom"
+            }
+          ],
+          "scope": "Four cardinal midpoints only;nominal midpoint rendered cue colours and computed opaque sRGB outline colours are recorded separately;cue pixel must differ from paired reference. Original adjacent pixels and controlled cue-hidden reference beneath stroke are separate comparisons. Reference hides outline colour/shadow only;same focus,geometry,viewport restored. No full perimeter,AA/corners,all-controls/text,clipping/occlusion,forced-colours,spoken screen reader or WCAG conformance claim."
+        }
+      ],
+      "pillow": "13.0.0",
+      "reference_style_removed": true,
+      "theme": "dark",
+      "width": 1440
+    }
+  ],
+  "selected_points": 16,
+  "comparisons": 48,
+  "control_minima": [
+    {
+      "width": 320,
+      "control": "close",
+      "rendered_adjacent_min": 10.200306011500683,
+      "css_adjacent_min": 10.200306011500683,
+      "css_reference_min": 10.18880888727465
+    },
+    {
+      "width": 320,
+      "control": "cancel",
+      "rendered_adjacent_min": 10.119800807838216,
+      "css_adjacent_min": 10.648249285206752,
+      "css_reference_min": 11.163281859624885
+    },
+    {
+      "width": 1440,
+      "control": "close",
+      "rendered_adjacent_min": 10.858137687344554,
+      "css_adjacent_min": 10.858137687344554,
+      "css_reference_min": 10.858137687344554
+    },
+    {
+      "width": 1440,
+      "control": "cancel",
+      "rendered_adjacent_min": 10.41212601021236,
+      "css_adjacent_min": 10.787246186012663,
+      "css_reference_min": 10.981619147032374
+    }
+  ],
+  "minimum_rendered_adjacent_ratio": 10.119800807838216,
+  "wcag_conformance_accepted": false,
+  "scope": "Selected illustrative rendered/CSS observations,not normative full-gradient/perimeter/human/AT acceptance. Initial2 equality guards retained;no product defect or rendering root cause inferred."
+}
