@@ -1,0 +1,1 @@
+{"model":"qwen2.5:3b","created_at":"2026-12-16T08:48:12.0641581Z","message":{"role":"assistant","content":"الصيانة تستغرق 45 دقيقة [1]."},"done":true,"done_reason":"stop","total_duration":92686500,"load_duration":8802300,"prompt_eval_count":163,"prompt_eval_cached_count":106,"prompt_eval_duration":16808000,"eval_count":13,"eval_duration":60138000}

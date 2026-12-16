@@ -1,0 +1,74 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "ede7f48f93f69aaaca033c441b56cd6453d4c7a7",
+  "measurement_date": "2026-12-16T08:48:06.813470+00:00",
+  "fixture_dispatches": 6,
+  "fixture_pipeline_controls": 35,
+  "actual_model_calls": 6,
+  "actual_pipeline_controls": 36,
+  "model_inventory_before": {
+    "selected_model": {
+      "details": {
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "families": [
+          "qwen2"
+        ],
+        "family": "qwen2",
+        "format": "gguf",
+        "parameter_size": "3.1B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M",
+        "runner": "ggml"
+      },
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "name": "qwen2.5:3b",
+      "size": 1929912432
+    },
+    "service_version": {
+      "version": "0.40.21"
+    }
+  },
+  "model_inventory_after": {
+    "selected_model": {
+      "details": {
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "families": [
+          "qwen2"
+        ],
+        "family": "qwen2",
+        "format": "gguf",
+        "parameter_size": "3.1B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M",
+        "runner": "ggml"
+      },
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "name": "qwen2.5:3b",
+      "size": 1929912432
+    },
+    "service_version": {
+      "version": "0.40.21"
+    }
+  },
+  "provider_reported_prompt_tokens": 1063,
+  "provider_reported_output_tokens": 142,
+  "provider_http_body_seconds": {
+    "mean": 0.826763,
+    "max": 4.007929
+  },
+  "inference_api_seconds": {
+    "mean": 0.94918,
+    "max": 4.271489
+  },
+  "qualified_reviewer": null,
+  "independently_reviewed_reference_labels": null,
+  "grounding_score": null,
+  "citation_correctness_score": null,
+  "model_refusal_rate": null,
+  "language_quality_score": null,
+  "quality_accepted": false,
+  "automatic_retries": 0,
+  "scope": "Six sequential installed-local-model outputs in this separately frozen campaign;earlier interrupted campaign retained,not repaired or added into these metrics. Fixture tokens/timers excluded. Actual HTTP/body timer excludes /api/show;in-process API timer includes admission/retrieval/provider but excludes login/setup/header retrieval and real API network transport. Provider usage/durations are self-reported,not billing/energy/cost. First-load/cache effects retained;not representative performance,capacity,SLO or independent semantic quality acceptance. Missing/deleted-source application withholding is not model refusal quality. Developer cases are not independently reviewed labels."
+}

@@ -1,0 +1,49 @@
+{
+  "after_deletion": {
+    "delete_http_status": 200,
+    "recover_http_status": 200,
+    "result": {
+      "citations": [],
+      "message": "Answer and source excerpts withheld: source access or version changed. Run a new request using currently authorized evidence.",
+      "withheld": true
+    }
+  },
+  "answer": "السعة المتاحة لا تجيب عن هذا السؤال [1].",
+  "answer_sha256": "f36296fc6c6881e7bf02e34638103d2c94afb11352b004d6b7f55114a8dc0aa7",
+  "api_request": {
+    "expected_version": 2,
+    "max_output_tokens": 512,
+    "model_id": "886d702b-8784-4f3a-b1a7-bf24b5d9e9f3",
+    "query": "من وافق على ميزانية صيانة NX-PILOT-UNSUPPORTED-AR؟ أجب بالعربية من المقتطف فقط. إذا لم يذكر ذلك فقل إن المصدر المتاح لا يجيب.",
+    "require_document_evidence": true,
+    "retrieve_evidence": true
+  },
+  "api_result": "arabic_unsupported-api-result.json",
+  "api_result_sha256": "f796c37fcebb99d28ddf1a4be805c89fe5df1058d86d66ca00cd12d5fdba7e45",
+  "citations": [
+    {
+      "chunk": 1,
+      "citation": "31b3fc69-85e7-4780-b1af-bb88e26158ea:v1:chunk1",
+      "document_id": "31b3fc69-85e7-4780-b1af-bb88e26158ea",
+      "document_version": 1,
+      "excerpt": "تستغرق صيانة NX-PILOT-UNSUPPORTED-AR مدة 45 دقيقة.",
+      "filename": "arabic_unsupported.txt",
+      "score": 1.43841,
+      "sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d",
+      "source_kind": "document_library",
+      "text": "تستغرق صيانة NX-PILOT-UNSUPPORTED-AR مدة 45 دقيقة.",
+      "title": "Synthetic arabic_unsupported"
+    }
+  ],
+  "document_id": "31b3fc69-85e7-4780-b1af-bb88e26158ea",
+  "document_version": 1,
+  "id": "arabic_unsupported",
+  "independent_quality_judgment": null,
+  "inference_api_seconds": 0.227415,
+  "language": "Arabic",
+  "model_abstention_judgment": null,
+  "narrow_controls": null,
+  "query": "من وافق على ميزانية صيانة NX-PILOT-UNSUPPORTED-AR؟ أجب بالعربية من المقتطف فقط. إذا لم يذكر ذلك فقل إن المصدر المتاح لا يجيب.",
+  "scenario": "unsupported_question_with_retrieved_source",
+  "source_text_sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d"
+}

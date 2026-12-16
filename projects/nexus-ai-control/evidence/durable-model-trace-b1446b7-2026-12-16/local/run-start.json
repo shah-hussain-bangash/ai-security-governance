@@ -1,0 +1,8 @@
+{
+  "actual_model_calls": 0,
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "cases_sha256": "3f0edce828e05cd6fed798fb4292e89a42eb4cd2ce43d198e269caa72639521c",
+  "max_actual_chat_calls": 6,
+  "mode": "local",
+  "protocol_sha256": "35de972285daa789b86a34a853d1fdc2b0cd5a74a70b3eb019f978d3226e5d85"
+}
