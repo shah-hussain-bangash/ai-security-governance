@@ -1,0 +1,14 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "8374e455576eca0a82d29f4eca51ccece1a014bc",
+  "started_at_utc": "2026-12-16T12:55:03.764216+00:00",
+  "bounds": {
+    "process_seconds": 90,
+    "opa_startup_polls": 100,
+    "poll_wait_seconds": 0.05,
+    "health_timeout_seconds": 0.2,
+    "child_exit_seconds": 10,
+    "workers": 0,
+    "model_calls": 0
+  }
+}

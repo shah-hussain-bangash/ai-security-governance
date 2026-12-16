@@ -1,0 +1,30 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "8374e455576eca0a82d29f4eca51ccece1a014bc",
+  "protocol_folder": "docs/evidence/live-opa-http-protocol-2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "cleanup.json": "38e6fb0338b9e953a183ce6e91e88a86503fb990a05ffd1a3bdb6d75d7c3162c",
+    "download.json": "458fe11f5774ef1efdd91b9fab3b3ccf7146b27c6835b3fec644f72a67210e8f",
+    "environment.json": "e9c9fcbe73716fa311c90e01cfa13fa26e2308da8507c934cd9009d541886d7c",
+    "opa_windows_amd64.exe.sha256": "72c53426d9925753a055e940d59d34ad1573e2dab83f99bf0f8a96d31898cb5b",
+    "README.md": "f6ce0ddc28744cfea6b2734a4cf1534f72315fec4a13c7539bbb025bc5a39b58",
+    "release-metadata.json": "dc79de919dadae0a4b2c673257e31622528bb453d34e021378451d4e8b7fbc0d",
+    "results.xml": "aadfc5ddd57c95223b27bb1fff2dfa0fb2904c8ab288981a75fa337e7d9f49df",
+    "run.json": "8fa13924b84650ff14b95500e62cc6c043ad372868de79a1b054d4ecabb7062a",
+    "run.log": "898be9f1da395f3df157eb9c55404c3941e124fcb885087c99d9175841d8ca47",
+    "selected-synthetic-rows.json": "52e0804c6e16c94f402cfb14e75d6f1616fa46edecb160946f16e3413d34d4f4",
+    "skip-register.json": "dedab2f637106a4b049719d9064194977f1c4ee74ea9ead93c80bfafc97dfc2d",
+    "skip_register_collector.py": "5873a5b9bad63240da259dc29dd7956aa697c4bb698a51c436cff515d214591e",
+    "started.json": "9fd33138d291a222aec1fae765533fe5d8b666bb7533876ab8ff6bebc9ee4996",
+    "verify.py": "77b1d5e65ad10c7dd7353550d2153ec4430e98ca19994b069933853278fd21cb",
+    "version.txt": "fe64a91db945d128efa5002416ba7b91871263f9c8d6df6af75d71e9de1d639a",
+    "protocol/.gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "protocol/freeze-manifest.json": "6255441fb4288551dd72c0c2be46d5f79b752c48f806a18253408f146db56880",
+    "protocol/original_test_opa_integration.py": "13cae614ce69a656c5511abe61d64c0418701a99011563feed8b0361dfe142f7",
+    "protocol/protocol.json": "7d2205103d77d2bc5dcadc790758d6620732ed214def4dd92a0869824b4a980a",
+    "protocol/README.md": "72b968fcdc775cc1b270c6753ff0c8e9c93d1516fb4acb8ae73efa98f85ac197",
+    "protocol/test_live_opa_current.py": "aa9d66de72b795dad6784078f68f6ef9c6278790a55116e249814afcaa128e8e"
+  },
+  "scope": "Unsigned checksum inventory only."
+}

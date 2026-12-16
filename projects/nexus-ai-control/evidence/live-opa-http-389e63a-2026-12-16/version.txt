@@ -1,0 +1,8 @@
+Version: 1.0.1
+Build Commit: a5afc5ab5074ae6b17fd0b167ff3d5053303a58c
+Build Timestamp: 2025-01-21T19:28:53Z
+Build Hostname: 
+Go Version: go1.23.5
+Platform: windows/amd64
+Rego Version: v1
+WebAssembly: available

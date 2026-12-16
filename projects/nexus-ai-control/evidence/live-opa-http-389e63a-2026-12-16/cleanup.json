@@ -1,0 +1,12 @@
+{
+  "targets": [
+    "fixtures",
+    "opa_windows_amd64.exe"
+  ],
+  "fixture_files": 12,
+  "binary_bytes": 98898268,
+  "reparse_points": 0,
+  "owned_processes_exited": 3,
+  "scope": "Only this task-owned OPA binary and disposable fixture databases;primary state and global installation untouched",
+  "removed": true
+}
