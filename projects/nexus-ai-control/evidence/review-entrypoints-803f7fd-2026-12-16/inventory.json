@@ -1,0 +1,197 @@
+{
+  "prepared_at_utc": "2026-12-16T07:18:18.562522+00:00",
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "assessed_tree": "7fc5472b7020d93692a9b6ffcaddd23055f27f83",
+  "preassembly_application_documentation_head": "d1c74bc22c27c1e1190585ef4f8a22d643fd8be8",
+  "preassembly_security_head": "864b7cebc4e1a811d21ea28c06a0161f7435247a",
+  "schema": 12,
+  "console": "0.16.2",
+  "product_subtrees": {
+    "backend": "0d40b7171bd09aca498cbf2caaa2805c74cc0614",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64",
+    "contracts": "9761689f2f6fef5e2a3bc62d22b3c4d6d43fe1e5",
+    "policies": "4a39695e321e008da365e05f7fb5951ae95a20aa",
+    "sdk": "dd0f3814f54e5b1f846312722b6159ac6e1daa9a"
+  },
+  "source_root_files_sha256_lf": {
+    "Dockerfile": "41d68f500acb7d8c57a14f149b049dfb10f4f38c8416b91e8162bbc2a7385cf8",
+    ".dockerignore": "e0694071a163939c9c20dd4a67e29b08b545e602fded01eb9020c432ec89e5e1",
+    "compose.yaml": "56a9fbbea03b9c06e4f1b24121471a56eb4550900569e20324ec5815f0c4953a",
+    "package.json": "fb68cc33f1480fb166a6f71391ae56fb1f7e193e49fe24a454b8d341af655906",
+    ".env.example": "8e2451632c4518e4ff36f7c58f380fc6c9869e4f1fc5c509751bf19c61dafb41"
+  },
+  "required_stack_ancestors": [
+    "c0dd93040204119af3904840230f1e43068b8dd3",
+    "4e42cadb8219655db92ef929a462491f11832a0f",
+    "624c4108751a5996d9b862e213bf625ebe1294a1"
+  ],
+  "pr119_regression": {
+    "original_commit": "d721c21f68a4d148bdca31da25226b69a7311c3b",
+    "original_git_blob_sha": "0317d559776de8542601e20ac216e7a12686feb3",
+    "path": "backend/tests/test_approval_dispatch_membership.py",
+    "canonical_sha256": "1fb9ffcfdf97aa5a5741e8dcb337c15deb3dccefb8e80481f228a5798769d34b",
+    "scope": "Public test bytes from retained original API extract,not freshly downloaded here. Original Git blob identity and canonical current-source port checked. PR119 is not asserted to be an ancestor."
+  },
+  "packets": [
+    {
+      "label": "core",
+      "commit": "6d0df6e60827744903ace32fc29061a9611332ce",
+      "folder": "projects/nexus-ai-control/evidence/dispatch-cutoff-803f7fd-2026-12-16",
+      "manifest_sha256": "9ad0a80ee76a7dceb90235df00bd2aed79c311480836863bcfcbf64bd6afe23c",
+      "payload_file_count": 172,
+      "immutable_evidence_url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/6d0df6e60827744903ace32fc29061a9611332ce/projects/nexus-ai-control/evidence/dispatch-cutoff-803f7fd-2026-12-16"
+    },
+    {
+      "label": "stale",
+      "commit": "43bd93e09b37bfd1132614d3c754c7fda9f40708",
+      "folder": "projects/nexus-ai-control/evidence/stale-cancel-803f7fd-2026-12-16",
+      "manifest_sha256": "5b2bfa8d1b73ed49d84cc6543b822a907807b4cb304a39db21d2be712b2f0572",
+      "payload_file_count": 21,
+      "immutable_evidence_url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/43bd93e09b37bfd1132614d3c754c7fda9f40708/projects/nexus-ai-control/evidence/stale-cancel-803f7fd-2026-12-16"
+    },
+    {
+      "label": "restart",
+      "commit": "43a5b4f706a538a4ce918fd02dec812144d64b59",
+      "folder": "projects/nexus-ai-control/evidence/unknown-restart-803f7fd-2026-12-16",
+      "manifest_sha256": "e2eab872d3ffc0c10561e6974059864ea35a27427bb1d5c93aa1a49640d40218",
+      "payload_file_count": 10,
+      "immutable_evidence_url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/43a5b4f706a538a4ce918fd02dec812144d64b59/projects/nexus-ai-control/evidence/unknown-restart-803f7fd-2026-12-16"
+    },
+    {
+      "label": "crash",
+      "commit": "864b7cebc4e1a811d21ea28c06a0161f7435247a",
+      "folder": "projects/nexus-ai-control/evidence/inflight-crash-803f7fd-2026-12-16",
+      "manifest_sha256": "6604bc83f0c90ba2c5d093fdebf5e87636720c1047216309ad2e3bbd949f818c",
+      "payload_file_count": 10,
+      "immutable_evidence_url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/864b7cebc4e1a811d21ea28c06a0161f7435247a/projects/nexus-ai-control/evidence/inflight-crash-803f7fd-2026-12-16"
+    }
+  ],
+  "payload_file_hash_count": 213,
+  "ci_reports": {
+    "backend-tests-3.14/test-results.xml": {
+      "tests": 2790,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 22,
+      "passed": 2768
+    },
+    "postgresql-tests/postgresql-ci-results.xml": {
+      "tests": 2766,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 17,
+      "passed": 2749
+    },
+    "postgresql-tests/postgresql-recovery-ci-results.xml": {
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 24
+    },
+    "browser-tests/browser-results.xml": {
+      "tests": 86,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 86
+    },
+    "backend-tests-3.12/test-results.xml": {
+      "tests": 2790,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 22,
+      "passed": 2768
+    },
+    "windows-local-tests/windows-local-results.xml": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "passed": 22
+    }
+  },
+  "images": {
+    "default": {
+      "image": "sha256:38820e08a4a53c27c30e26657e80971f1398eb680a92a0b893d9686018e86416",
+      "inventory_identity": {
+        "imageID": "sha256:13084ba8954ea307a4c91edf10a6a52a4cec4fe520fdbeedf1ca365a97f016ec",
+        "manifestDigest": "sha256:e30e168385cc940634850edbf87745310defcc0e32ac815005a50e08f8ea89bb",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:38820e08a4a53c27c30e26657e80971f1398eb680a92a0b893d9686018e86416"
+        ]
+      },
+      "source_revision": "9f963e40af9b5c375b3550926fd6589077c4ce39",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-15T06:25:18Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-15T00:24:49Z_1797315918.tar.zst?checksum=sha256%3A12fa62a9471914b1380ed63adce1fa09f16b3d7fdbe176120aea25fa204e164f",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-16T05:43:57.07355956Z",
+      "scan_sha256": "8643f8e12a1dadc51b106a06008c7951b8f106617843b434bca6130461f5e06c",
+      "sbom_sha256": "b2f89570fd1c3ff11cdc28a846f8bade77682b6ef5eaa3f5c9219a92ae380922",
+      "findings": {
+        "High": 58,
+        "Low": 14,
+        "Medium": 68,
+        "Negligible": 55,
+        "Unknown": 2
+      },
+      "governed_image_checks": 21
+    },
+    "experimental": {
+      "image": "sha256:9836ef689d3395a588cf2b41868645452d921218aeee74b2c53c256d803c10ac",
+      "inventory_identity": {
+        "imageID": "sha256:13d72cf15d1701c56a23cfa08ac9f40d022cc1dd41d977a747d2b7938949e648",
+        "manifestDigest": "sha256:754e215c6d8c477eafb5e0b9c2c2d945f19779f1aac88968067b2d78d055bfe5",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:9836ef689d3395a588cf2b41868645452d921218aeee74b2c53c256d803c10ac"
+        ]
+      },
+      "source_revision": "9f963e40af9b5c375b3550926fd6589077c4ce39",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-15T00:24:49Z_1797315918.tar.zst?checksum=sha256%3A12fa62a9471914b1380ed63adce1fa09f16b3d7fdbe176120aea25fa204e164f",
+        "built": "2026-12-15T06:25:18Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-16T05:43:35.219494245Z",
+      "scan_sha256": "9d363b3775783c8f45e1298ba73836646ee75bb12cbb172c8e6e535068079299",
+      "sbom_sha256": "bfc7ce13a8090c643a3dd24cc9b27504a4f5106659ebdf737c6c6748ec687f96",
+      "findings": {
+        "Low": 6,
+        "Medium": 184
+      },
+      "governed_image_checks": 21
+    }
+  },
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "independent_bilingual_review": "PENDING_BY_USER_DECISION",
+  "production_acceptance": false,
+  "new_runtime_ci_image_model_runs": 0,
+  "scope": "Unsigned offline review inventory over four immutable current-source packets.213 payload-file hashes plus four original manifest hashes,not213 tests or the older6a9e50b ten-packet inventory. Original measurements,source,dates,failures,skips,warnings and gates retain their scopes. No new CI/build/scan/model/receiver run or independent acceptance;root/source identity is not proof of an active installation or identical future image rebuild. Mutable package repositories and image provenance labels require fresh evidence for any new build."
+}

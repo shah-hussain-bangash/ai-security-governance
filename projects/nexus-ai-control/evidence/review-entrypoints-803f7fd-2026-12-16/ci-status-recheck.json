@@ -1,0 +1,152 @@
+{
+  "checked_at_utc": "2026-12-16T07:16:20.534448+00:00",
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "run": {
+    "id": 49728489635,
+    "head_sha": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635",
+    "created_at": "2026-12-16T05:41:26Z",
+    "updated_at": "2026-12-16T06:09:04Z"
+  },
+  "jobs": [
+    {
+      "id": 153188676355,
+      "name": "candidate-image",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676355"
+    },
+    {
+      "id": 153188676513,
+      "name": "postgresql",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676513"
+    },
+    {
+      "id": 153188676583,
+      "name": "frontend (24)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676583"
+    },
+    {
+      "id": 153188676589,
+      "name": "opa",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676589"
+    },
+    {
+      "id": 153188676595,
+      "name": "browser",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676595"
+    },
+    {
+      "id": 153188676613,
+      "name": "frontend (22)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676613"
+    },
+    {
+      "id": 153188676630,
+      "name": "pilot-image",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676630"
+    },
+    {
+      "id": 153188676645,
+      "name": "windows-local",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676645"
+    },
+    {
+      "id": 153188676653,
+      "name": "pilot-compose",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676653"
+    },
+    {
+      "id": 153188676691,
+      "name": "backend (3.14)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676691"
+    },
+    {
+      "id": 153188676718,
+      "name": "backend (3.12)",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676718"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16968210919,
+      "name": "backend-tests-3.14",
+      "digest": "sha256:a778c5c0552897ffd49412a7d0741943fbf474e01b2297ccfc76b74763a7807d",
+      "size_in_bytes": 54818,
+      "created_at": "2026-12-16T05:57:18Z",
+      "expired": false
+    },
+    {
+      "id": 16968003282,
+      "name": "postgresql-tests",
+      "digest": "sha256:58af66f34fee93fd87e25a26ed887b56399662a569bdf4274a6bcbe39fed3b6d",
+      "size_in_bytes": 56045,
+      "created_at": "2026-12-16T06:09:01Z",
+      "expired": false
+    },
+    {
+      "id": 16967910654,
+      "name": "browser-tests",
+      "digest": "sha256:9e2867c6381bf083f76656899b10d886e49c2b71f06888f63c38039a404ddfe5",
+      "size_in_bytes": 6643,
+      "created_at": "2026-12-16T05:50:40Z",
+      "expired": false
+    },
+    {
+      "id": 16967665795,
+      "name": "pilot-image-evidence",
+      "digest": "sha256:9dbdc29b0bcef44bfb2d6e2ac68b5d926d299519dbef4fd2d7af2f3e42c7161f",
+      "size_in_bytes": 1058817,
+      "created_at": "2026-12-16T05:44:06Z",
+      "expired": false
+    },
+    {
+      "id": 16967629433,
+      "name": "backend-tests-3.12",
+      "digest": "sha256:a8b20f08674ffe39371be889d6cb679a0f64091d0ed3012f8b1c51e80c9cdd09",
+      "size_in_bytes": 55197,
+      "created_at": "2026-12-16T06:01:25Z",
+      "expired": false
+    },
+    {
+      "id": 16967341861,
+      "name": "windows-local-tests",
+      "digest": "sha256:5f365b5ab54de89a9fd3cc44bc9e07e5a1482dc0a2186823227dd9bc263a16d3",
+      "size_in_bytes": 1422,
+      "created_at": "2026-12-16T05:42:39Z",
+      "expired": false
+    },
+    {
+      "id": 16967158821,
+      "name": "candidate-image-evidence",
+      "digest": "sha256:2efe045cf739cad48a396c0173864f3b5d852484ea72db7654c35a8b56d75aa8",
+      "size_in_bytes": 1032209,
+      "created_at": "2026-12-16T05:43:37Z",
+      "expired": false
+    }
+  ],
+  "scope": "Read-only API status/artifact metadata recheck,not new jobs or redownloaded/rehashed archive bytes. Source guard/archive verification retains original collection scope."
+}

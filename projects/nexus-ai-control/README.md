@@ -1,4 +1,24 @@
-# nexus-ai-control: Security and Governance
+# NEXUS AI Control: security and governance evidence
+
+Assessed product **803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be**, schema **12** / console **0.16.2**. Start with the [current reviewer entry point](evidence/review-entrypoints-803f7fd-2026-12-16/README.md) and its [offline verifier](evidence/review-entrypoints-803f7fd-2026-12-16/verify.py). This is one governed procurement candidate, not acceptance of the 216-function design catalogue.
+
+| Pinned current-source packet | Payload-file hashes | Original security commit |
+| --- | ---: | --- |
+| [core](https://github.com/shah-hussain-bangash/ai-security-governance/tree/6d0df6e60827744903ace32fc29061a9611332ce/projects/nexus-ai-control/evidence/dispatch-cutoff-803f7fd-2026-12-16/README.md) | 172 | `6d0df6e` |
+| [stale](https://github.com/shah-hussain-bangash/ai-security-governance/tree/43bd93e09b37bfd1132614d3c754c7fda9f40708/projects/nexus-ai-control/evidence/stale-cancel-803f7fd-2026-12-16/README.md) | 21 | `43bd93e` |
+| [restart](https://github.com/shah-hussain-bangash/ai-security-governance/tree/43a5b4f706a538a4ce918fd02dec812144d64b59/projects/nexus-ai-control/evidence/unknown-restart-803f7fd-2026-12-16/README.md) | 10 | `43a5b4f` |
+| [crash](https://github.com/shah-hussain-bangash/ai-security-governance/tree/864b7cebc4e1a811d21ea28c06a0161f7435247a/projects/nexus-ai-control/evidence/inflight-crash-803f7fd-2026-12-16/README.md) | 10 | `864b7ce` |
+
+The 213 selected payload-file hashes across these four packets are **not 213 tests**. Four original manifest hashes and the review bundle's own hashes are checked separately. All reports keep their actual source/date/environment, failures/skips/warnings and measurement limits. Source code, root build instructions/dependencies, CI/image identities, screenshot hashes and the original PR119 regression port are bound together. This consolidation performs no new runtime, CI, build, scan, model or receiver experiment; it does not sign or independently certify the evidence.
+
+Both image paths remain **HOLD**, all findings **OPEN**. Independent supported-remediation/native applicability, English–Arabic reference/answer review by user decision, full human accessibility, representative operations/key custody/off-host recovery and authorized customer/real-IdP/managed-secret/cloud/production acceptance remain pending. No waiver, VEX/risk acceptance, reviewer or quality score is invented.
+
+Next decision: maintainer preservation/scope review of [draft app PR #120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120) with [security PR #2](https://github.com/shah-hussain-bangash/ai-security-governance/pull/2), then conditional older-PR disposition. Nothing merged/closed/retargeted. Testing stays archived; its NEXUS-only proposal remains in app docs. Cloud/MLOps and System Design drafts stay local. Primary state/services preserved; no primary upgrade, paid resource or deployment. Synthetic local/hosted evidence is not production acceptance.
+
+<details>
+<summary>Historical publication notes at their original revisions</summary>
+
+The notes below retain their original wording/source/date. Earlier uses of current/latest are historical to each entry, not a new-source or production-acceptance claim. The reviewer entry point above is the active navigation path.
 
 **Worker loss after receiver commit:** [One abrupt exact-owned-worker case at803f7fd](evidence/inflight-crash-803f7fd-2026-12-16/README.md) passes,zero failures/errors/skips,one existing warning. Real TLS receiver commits and holds response;worker terminated while executing;replacement observes natural60s lease expiry then authorized GET verifies original receipt. Actual receiver POST1/GET1,one effect/claim and original audit/approval preserved. No clock/lease/database/auth/worker patch;process-local resolver fixture explicit. Not power loss,multi-host/customer/universal exactly-once or production acceptance. No product/CI/image/scan/model change;holds and independent gates remain.
 
@@ -1418,3 +1438,5 @@ All paths here are relative to the original project at the **local development c
 This review publishes security/governance findings and sanitized evidence metadata only. Application source, deployed configuration, personal records, credentials and unrelated images remain outside this repository.
 
 [Current expired-approval UI verification](evidence/expiry-ui-e2835ac-2026-12-14/README.md): four cases passed plus one overlapping capture confirmation. No dispatch; expiry usability guidance remains OPEN.
+
+</details>
