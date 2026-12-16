@@ -1,0 +1,24 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "03b7dbf5336055147e979775d6346d3116f3f340",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "fixture-cleanup.json": "f6840e24dca7fd0c20f29f7c9b0c20eaaeb4083f9060bba2e7a1aee92dd971bd",
+    "observations.json": "4b6d3ac911ea5ba5bf6c01c74f934df873e531225b97709bff4e00a372e800eb",
+    "protocol.json": "5f0d128a9a18e1c3f6b345b11df7c3bb65ac8ee49c4dc339f93140d669969b84",
+    "README.md": "4d3a57145aa33c2e8165f1a5613a00871a65a1a30ba7438c4e4a6f0bca80321e",
+    "results.xml": "b4b00c6ab4cdc776ec756473191f7a5225b227ee4aa72bd6d1d51e5993c83b78",
+    "run.json": "fa033763be49b73b62631a36c788f8a77c88e15b92c9a4b17ccebe153f4b5151",
+    "run.log": "c0e35641ae407943ebfc9821b1f551946ec896667dcb2ae3a3625c0b3213a371",
+    "runtime.json": "4e607a1b7142c8f0b8a7a8da75d38937efe45bc1414a656341277e45a17db3b3",
+    "source-binding.json": "e14e8f1669ed77187dd2f735d5828cdfe37e361e6ea41b4cc78556037ba90836",
+    "stored-effects-and-audit.json": "6f028399af07a6042608a1152fbcbc325b0137497acd5e0629960b107d5ede5e",
+    "verify.py": "a9bcdddf2321c18832632d168470f2fbbe01ed25276dec1a73932e59cad604dd",
+    "frozen-protocol/.gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "frozen-protocol/freeze-manifest.json": "a996cde561f1bee0932e6a66023ceb9a63d18e370a0ba6845ab38fa45b76eb6d",
+    "frozen-protocol/protocol.json": "2a31bce3bc9dabb01954735451a9a0d8d9d2d7d00a8966445b79718edeb17276",
+    "frozen-protocol/README.md": "89f5867f7890c8b557ee4a549476d5d412bc255a245220d97cd469c84ca91c23",
+    "frozen-protocol/test_tls_negative_lookup.py": "d6fe9d94115c40b6cdb7c15e2f484f9586795fc5f1e2f9eb25c4bd8fb84b2ee8"
+  },
+  "scope": "Unsigned synthetic local acceptance evidence;not production or universal exactly-once."
+}
