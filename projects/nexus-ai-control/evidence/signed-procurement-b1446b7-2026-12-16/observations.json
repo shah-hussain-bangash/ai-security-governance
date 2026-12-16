@@ -1,0 +1,53 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "c6ae3bd0ec1c48348d8f6eb5a7d1ec875c918e8e",
+  "case": {
+    "action_id": "e8425a2f-95e5-4523-b979-b101464c4122",
+    "audit_completeness_or_immutability_accepted": false,
+    "authenticated_independent_approval": true,
+    "business_rows_byte_identical": true,
+    "execution_claims": 1,
+    "final_status": "verified",
+    "fixture_anchor_generated_before_export": true,
+    "metadata_records": 8,
+    "offline_cli_outcomes": [
+      {
+        "exit_code": 0,
+        "name": "valid"
+      },
+      {
+        "exit_code": 1,
+        "name": "tampered"
+      },
+      {
+        "exit_code": 1,
+        "name": "wrong_key"
+      },
+      {
+        "exit_code": 1,
+        "name": "wrong_scope"
+      }
+    ],
+    "original_approval_fingerprint_audit_preserved": true,
+    "production_acceptance": false,
+    "production_key_trust_accepted": false,
+    "receipt_contents_signed": false,
+    "receiver_methods": [
+      "POST",
+      "GET"
+    ],
+    "scope": "One synthetic recovered real-TLS purchase through signed bounded metadata export and unchanged standalone CLI. Disposable fixture key/anchor,not independently trusted organization custody. No metadata detail/receipt/fingerprint authentication,DB completeness,pre-export immutability,independent timestamping,retention,universal exactly-once or customer/production acceptance.",
+    "self_approval_status": 403,
+    "signature_key_id": "921d84d06e48a0856e998b71deb05d517bac01758c64538295b53f26750522a2",
+    "signed_action_records": 6,
+    "snapshot_intent_replay_same_snapshot": true,
+    "snapshot_untruncated": true,
+    "stored_calls": 1,
+    "stored_effects": 1
+  },
+  "warnings": [
+    "One existing installed TestClient/httpx deprecation warning."
+  ],
+  "suite_seconds": 1.811,
+  "scope": "One bounded synthetic integration case;four recorded CLI invocations are one valid and three expected rejections,not four new business workflows. Suite time includes fixtures/crypto/login/TLS/teardown and is not a latency/capacity/SLO target."
+}

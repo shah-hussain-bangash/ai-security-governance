@@ -1,0 +1,23 @@
+# Recovered procurement through signed audit metadata — 16 December 2026
+
+Product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. Protocol frozen and pushed at **c6ae3bd0ec1c48348d8f6eb5a7d1ec875c918e8e** before execution. [Frozen probe](frozen-protocol/README.md) · [JUnit](results.xml) · [observations](observations.json) · [signed metadata](public/signed-metadata.json) · [fixture public anchor](public/fixture-public-key.pem) · [selected synthetic receipt/rows](public/selected-synthetic-records.json) · [source binding](source-binding.json) · [runtime](runtime.json) · [cleanup](fixture-cleanup.json).
+
+**1 passed, 0 failures/errors/skips**, one existing TestClient/httpx deprecation warning. Authenticated requester submits a purchase,self-review403,independent account approves. Owned real loopback TLS receiver commits then closes its socket without a response. Unmodified worker records unknown;authorized GET verifies the original receipt. One receiver POST/GET,one actual stored result/call/claim;original approval/policy/fingerprint/audit IDs and byte-identical receiver rows preserved. Three empty worker polls and repeated snapshot intent create no extra purchase.
+
+Signing is initially disabled in the disposable API. A new Ed25519 fixture key is generated before export,its public key computed directly from the fixture key and passed explicitly to verification. The API's expected signing identity must match. Untruncated snapshot contains the action's **6 signed metadata records**, matched exactly to pre-export action event IDs. That is completeness relative to this observed fixture selection,not proof that the database was complete or immutable before export. Repeated snapshot intent returns the original snapshot;its own export event is outside the earlier snapshot cutoff.
+
+The unchanged standalone CLI verifies the original envelope with explicit fixture key/workspace/environment (exit0). Tampered event,wrong key and wrong workspace each reject (exit1),with no stderr. These are expected negative controls,not three product failures. [Tampered fixture](public/tampered-metadata.json) and [wrong fixture public key](public/wrong-fixture-public-key.pem) are explicitly negative artifacts. No private key,token,session or whole database is published. The offline packet verifier also checks the signature and all three negative inputs.
+
+**Only bounded audit metadata is signed.** It includes event IDs/types/actors/action/trace references/timestamps;it excludes audit detail,request fingerprints,arguments and receiver receipt contents. The selected synthetic receipt/fingerprint/row file is an unsigned join through action IDs. A valid signature on metadata does not authenticate that whole purchase record. A public key distributed with its envelope is not an independently trusted organizational key;this fixture does not close key custody,signing trust,off-host archive,retention,independent timestamping,current state,database completeness or pre-export immutability gates.
+
+Control API/worker are in process;receiver uses real TLS/private CA and existing process-local localhost:443 mapping to an owned ephemeral port. Separate receiver/control SQLite. Owned listener closes in teardown;exact host fixture directory,including disposable private keys and databases,was removed after filtered public projection. Primary services/state/schema/settings/credentials were not selected or changed. No browser/OS-worker restart,external customer,load,power-loss,multi-host or production acceptance. No universal exactly-once claim.
+
+Both images HOLD/all findings OPEN. Independent English–Arabic review remains PENDING BY USER DECISION;human accessibility,native remediation,representative operations,key custody/off-host and authorized customer/IdP/secrets/cloud/production gates remain pending. Existing CI/images keep their original source/date;no new full CI/build/scan/model/browser run,product patch,merge,paid resource or deployment. Earlier frozen evidence remains unchanged.
+
+Using the existing application Python environment with its declared cryptography dependency:
+
+```powershell
+python -B projects/nexus-ai-control/evidence/signed-procurement-b1446b7-2026-12-16/verify.py --security . --application ../nexus-ai-control
+```
+
+[Verifier](verify.py) performs offline retained Git/hash/JUnit/selected-row/cryptographic checks against an explicit fixture anchor. It runs no new API/worker/TLS/SQL/model/browser/CI/build/scan and grants no organizational trust or independent attestation. The aggregate review checker only checks retained hashes/report facts;this verifier has the separate cryptography requirement.
