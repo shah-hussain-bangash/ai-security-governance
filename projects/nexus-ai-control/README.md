@@ -1,12 +1,12 @@
 # NEXUS AI Control: security and governance evidence
 
-Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. [Current evidence and exact CI/images](evidence/runtime-focus-b1446b7-2026-12-16/README.md) · [Offline verifier](evidence/runtime-focus-b1446b7-2026-12-16/verify.py). One governed procurement candidate; the216-function catalogue is design scope.
+Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. [Current evidence and exact CI/images](evidence/runtime-focus-b1446b7-2026-12-16/README.md) · [Offline verifier](evidence/runtime-focus-b1446b7-2026-12-16/verify.py). One governed procurement candidate; the 216-function catalogue is design scope.
 
-The light runtime-dialog keyboard focus contrast defect is fixed, with supported-domain baseline failures retained. New source-bound11-job CI,88 browser passes,14 keyboard journeys,4 stale-command cases,TLS/restore/restart/burst/fresh-setup replays and12 inspected raw captures are recorded. File hashes are consistency evidence,not test counts. The new bounded AI capture is INTERRUPTED / INTEGRITY FAILED; no valid actual trace total,usage,latency or quality acceptance is claimed. Independent English–Arabic review stays pending by user decision.
+The light runtime-dialog keyboard focus contrast defect is fixed, with supported-domain baseline failures retained. New source-bound 11-job CI,88 browser passes,14 keyboard journeys,4 stale-command cases,TLS/restore/restart/burst/fresh-setup replays and 12 inspected raw captures are recorded. File hashes are consistency evidence,not test counts. The new bounded AI capture is INTERRUPTED / INTEGRITY FAILED; no valid actual trace total,usage,latency or quality acceptance is claimed. Independent English–Arabic review stays pending by user decision.
 
 Default59 High/6 Unknown and experimental190 Medium remain OPEN; both images HOLD. New scans preserve source/digest/scanner/database/date and24 official vendor pages. Native applicability,supported fixes,full human accessibility,representative operations and authorized customer/IdP/secrets/cloud/production acceptance stay pending. No suppression or invented risk acceptance.
 
-Next decision: maintainer preservation/scope review of [draft app PR120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120) with [security PR2](https://github.com/shah-hussain-bangash/ai-security-governance/pull/2). No merge,primary upgrade,paid resource or deployment. Testing remains archived; only its NEXUS proposal is in app docs. Cloud/MLOps and System Design drafts stay local. Synthetic evidence is not production acceptance.
+Next decision: maintainer preservation/scope review of [draft app PR #120](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120) with [security PR #2](https://github.com/shah-hussain-bangash/ai-security-governance/pull/2). No merge,primary upgrade,paid resource or deployment. Testing remains archived; only its NEXUS proposal is in app docs. Cloud/MLOps and System Design drafts stay local. Synthetic evidence is not production acceptance.
 
 [Prior803f7fd review bundle](https://github.com/shah-hussain-bangash/ai-security-governance/tree/107b11e2009350eed0a0218ca1614b1931a583e5/projects/nexus-ai-control/evidence/review-entrypoints-803f7fd-2026-12-16) remains historical,with its original source/CI/scans/model/probe failures. Its verifier intentionally targets803f7fd,not this frontend/backend test revision.
 
@@ -15,11 +15,11 @@ Next decision: maintainer preservation/scope review of [draft app PR120](https:/
 
 The notes below retain their original wording/source/date. Earlier uses of current/latest are historical to each entry, not a new-source or production-acceptance claim. The reviewer entry point above is the active navigation path.
 
-**Worker loss after receiver commit:** [One abrupt exact-owned-worker case at803f7fd](evidence/inflight-crash-803f7fd-2026-12-16/README.md) passes,zero failures/errors/skips,one existing warning. Real TLS receiver commits and holds response;worker terminated while executing;replacement observes natural60s lease expiry then authorized GET verifies original receipt. Actual receiver POST1/GET1,one effect/claim and original audit/approval preserved. No clock/lease/database/auth/worker patch;process-local resolver fixture explicit. Not power loss,multi-host/customer/universal exactly-once or production acceptance. No product/CI/image/scan/model change;holds and independent gates remain.
+**Worker loss after receiver commit:** [One abrupt exact-owned-worker case at 803f7fd](evidence/inflight-crash-803f7fd-2026-12-16/README.md) passes,zero failures/errors/skips,one existing warning. Real TLS receiver commits and holds response;worker terminated while executing;replacement observes natural60s lease expiry then authorized GET verifies original receipt. Actual receiver POST1/GET1,one effect/claim and original audit/approval preserved. No clock/lease/database/auth/worker patch;process-local resolver fixture explicit. Not power loss,multi-host/customer/universal exactly-once or production acceptance. No product/CI/image/scan/model change;holds and independent gates remain.
 
-**Recorded unknown outcome across restart:** [One actual local launcher stop/start case at803f7fd](evidence/unknown-restart-803f7fd-2026-12-16/README.md) passes with zero failures/errors/skips and one existing TestClient warning. The saved unknown purchase survives restart, then authorized lookup verifies the original receipt with one attempt/effect and original audit IDs. Two owned lifetimes exit130/close ports/no held survivors. Built-in MockBusiness/stub UI scope;not a crash during the external call,independent receiver,RTO or production acceptance. No product/CI/image/scan/model change;holds and independent gates remain.
+**Recorded unknown outcome across restart:** [One actual local launcher stop/start case at 803f7fd](evidence/unknown-restart-803f7fd-2026-12-16/README.md) passes with zero failures/errors/skips and one existing TestClient warning. The saved unknown purchase survives restart, then authorized lookup verifies the original receipt with one attempt/effect and original audit IDs. Two owned lifetimes exit130/close ports/no held survivors. Built-in MockBusiness/stub UI scope;not a crash during the external call,independent receiver,RTO or production acceptance. No product/CI/image/scan/model change;holds and independent gates remain.
 
-**Supplementary stale-command UI check:** [Four controlled keyboard cases at803f7fd](evidence/stale-cancel-803f7fd-2026-12-16/README.md) pass:deliberately stale list delivery,409 STALE_VERSION,explicit close/refresh/review,then200cancel;zero purchase attempts/effects,one pause and one cancellation audit. Two owner sessions are the same user;workflow reviewer differs. Initial2passes/1private capture-target failure/1unexecuted retained. No product/CI/image/scan/model change;both image holds and independent gates remain.
+**Supplementary stale-command UI check:** [Four controlled keyboard cases at 803f7fd](evidence/stale-cancel-803f7fd-2026-12-16/README.md) pass:deliberately stale list delivery,409 STALE_VERSION,explicit close/refresh/review,then200cancel;zero purchase attempts/effects,one pause and one cancellation audit. Two owner sessions are the same user;workflow reviewer differs. Initial2passes/1private capture-target failure/1unexecuted retained. No product/CI/image/scan/model change;both image holds and independent gates remain.
 
 **Current assessed product 803f7fd — 16 December:** [Real PostgreSQL dispatch-cutoff fix and fresh complete evidence](evidence/dispatch-cutoff-803f7fd-2026-12-16/README.md). Old-source1pass/1failure; fixed PostgreSQL 3, SQLite 25 and keyboard 14 pass; fresh11-job CI/images, receiver/recovery/restart/burst/setup and six actual local-model outputs. Initial UI and private-probe failures retained. Default58High+2 Unknown and experimental 184 Medium remain OPEN/HOLD; independent review/production gates pending. Entries below retain their original historical sources, even where their original heading says current.
 
@@ -446,7 +446,7 @@ Original application: [NEXUS AI Control](https://github.com/shah-hussain-bangash
 
 [Sanitized durable verification receipt](evidence/durable-candidate-2026-12-04.json). Earlier records below preserve the initial incomplete and failed attempts at their original scope.
 
-<!-- NEXUS_PR116_REVIEW_20261204_START -->
+<!-- NEXUS_PR #116_REVIEW_20261204_START -->
 ## PyJWT and candidate-runtime review — 4 December 2026
 
 Original source: [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control). Review [draft PR #116](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116) at `e47b14b70af517d2ae6eedee01d981b9f3cc094c` is stacked on unmerged PR #115 `c0dd930`; neither PR has been merged. The previously described PR #115 results remain historical. [Current CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47333025408) reports **10/10 successful jobs**, conclusion `success`. The test-merge `bd5c60e1bfc3ce7a1dfa9f31f54544c59c0d63a1` shares the reviewed source tree. Hosted Python 3.12.16/3.14.10 and Node 22.23.5/24.22.3 are separate from local candidate Python 3.14.4.
@@ -464,11 +464,11 @@ The minimal candidate still reports **237 Medium/6 Low**, including231 open Medi
 **Source inspection only:** XLSX enforces stored/deflated ZIP entries; DOCX has count/size/ratio checks, process timeout and POSIX resource limits, but no matching compression-method allowlist. No exploit was executed in this follow-up. A focused negative-test/allowlist review remains planned, separate from proving all retained runtime advisories unreachable.
 
 **Governance boundary:** merge, workspace upgrade, actual-record backup and cloud deployment remain outside this approval. Existing-account sourcec89707b/schema11, configuration and UI edits were preserved; readiness returned200 at the existing local portal. NAWA contract agreement is pending. Customer/institutional identity, live provider, sustained load, independent off-host evidence and production acceptance are not established. Operations/design drafts remain local and the testing repository stays archived. No organization-specific risk owner or institutional approval is invented.
-<!-- NEXUS_PR116_REVIEW_20261204_END -->
+<!-- NEXUS_PR #116_REVIEW_20261204_END -->
 
 [sanitized receipt](evidence/pr116-review-2026-12-04.json). Earlier reviews below retain their original revision and scope.
 
-<!-- NEXUS_PR115_REVIEW_20261204_START -->
+<!-- NEXUS_PR #115_REVIEW_20261204_START -->
 ## PR #115 review and image dispositions — 4 December 2026
 
 [PR #115](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/115) review head `c0dd93040204119af3904840230f1e43068b8dd3` remains unmerged. [Exact-head CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47309028693): **all ten jobs passed on the current head, first attempt; backend Python 3.12/3.14 each 2, 589 passed and 21 skipped, PostgreSQL 2, 570 passed and 16 skipped plus 24 recovery checks, Windows 7 passed and 1 skipped, browser 1 passed; frontend Node 22/24 each 206 passed and built**. Earlier `96374b8` results below remain historical. The application dispatch/authentication/schema modules and Dockerfile are unchanged in this review follow-up.
@@ -499,7 +499,7 @@ The full skip lists are retained in the linked CI artifacts and review receipt. 
 Commands: from isolated backend, `python -m pytest tests/test_governed_image_cleanup.py -q`; from project root, `python scripts/verify_governed_image.py --image <owned-image> --output <new-receipt>`. Pinned Linux Syft used a read-only image archive with no network/Docker socket and owned writable scratch. No actual workspace data or credentials were used.
 
 The existing account workspace remains `c89707b` / schema 11, with settings/UI fingerprints preserved and HTTP 200 at its existing local portal. NAWA contract agreement remains pending; neither integration nor merge was authorized. Cloud/MLOps and System Design drafts stay local. The testing repository remains archived; its review addendum is prepared locally without changing archive state.
-<!-- NEXUS_PR115_REVIEW_20261204_END -->
+<!-- NEXUS_PR #115_REVIEW_20261204_END -->
 
 Historical review below is retained at its originally recorded revisions and scope.
 
