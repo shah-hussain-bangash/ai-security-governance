@@ -1,0 +1,35 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "39e9f8a88ed994dcb177334f7497efa06a465414",
+  "protocol_folder": "docs/evidence/unmatched-lookup-ui-b1446b7-protocol-2026-12-16",
+  "production_assets_sha256": {
+    "index.html": "75da6f839a3ba51aeebfb6a7725ca81d438f17c463bfaa9c80b1b0ca3b64b81d",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-B16Wyoo0.js": "d0ed6fa9dbe03ab4a12492e19d39570c8efa3b2ebacf45d3ad61e7ca290f0158",
+    "assets/EnvironmentSetupPanel-B_sUvsIC.js": "302062a39f62e1a129e51a140e3a5c4510bf0c9572301b130cb65b83e5154907",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-B_g9E6V6.js": "74f99903b81193f80e30b98b3709806c122b42407fb35a6cd21557a5125826fa",
+    "assets/index-CO7Vx6if.css": "554cc8c466f8e904d43e18a07af1153297732b8079bd1078b12bb7f67c2b5687",
+    "assets/IntakeQueue-C0-CVSD2.js": "08256b7844d9b27b19d44242eb190dec261fd2cbd74c5d6f25ce852a2afd80ea",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CLU55g8T.js": "6d398c72e93ddcc6a84a93baf1ec32387379eecc1be71b11a36d10c3d65104d9",
+    "assets/RetrievalQuality-BqabJGzh.js": "6ef9044c28413c0d8374a2ca849bd2b50901a108a2e6f358e1327b5e1534b864",
+    "assets/RuntimeOperations-Diai77Py.js": "2eb23dfaa3c56cf4281ca8f040cf781af298bb46b79b4c5d0004a67a567976a4"
+  },
+  "probe_files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330",
+    "keyboard_helpers.py": "1dc6e3569dc515304574b0cd63e415d38f4cb0eca995a309e722f0ae37e44d39",
+    "protocol.json": "ed239b62ee3dd9b6192cb635598d9c148cbc141c82aff1016bae7cfdbe18b65f",
+    "README.md": "e897919c65c92883abf48d0d80071a52050bd02a9c761f87fe4ee493eec93cde",
+    "test_unmatched_operator.py": "753dd589fe85da98ebe2436085ceea4a0a378780bd769359a66b60e2cefd7abf"
+  },
+  "expected_cases": 4,
+  "bounded_seconds": 600,
+  "started_at_utc": "2026-12-16T10:29:02.683396+00:00",
+  "protocol_pushed_before_execution": true,
+  "production_build": "Reused exact14 existing assessed assets after hash equality,not a new build or dependency install.",
+  "scope": "Keyboard-only guarded browser journey;API-side first-lookup None fixture,then original MockBusiness.lookup. Unmodified owned OS worker,disposable API/SQLite. Not actual TLS/remote GET,AT/human/load/customer/production acceptance."
+}

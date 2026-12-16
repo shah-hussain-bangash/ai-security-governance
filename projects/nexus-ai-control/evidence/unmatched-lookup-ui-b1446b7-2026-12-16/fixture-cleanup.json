@@ -1,0 +1,8 @@
+{
+  "exact_owned_fixture_removed": true,
+  "resolved_task_root_bound": true,
+  "reparse_points": 0,
+  "fixture_files_removed": 16,
+  "primary_state_changed": false,
+  "fixture_teardown": "Four completed cases invoke fixture finally: owned browser closed, API joined and exact held worker handles waited;no broad process or port cleanup."
+}

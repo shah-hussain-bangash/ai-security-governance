@@ -1,0 +1,280 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "39e9f8a88ed994dcb177334f7497efa06a465414",
+  "cases": [
+    {
+      "approver_auditor_reconcile_disabled_and_skipped_by_tab": true,
+      "attempts": 1,
+      "audit_events": [
+        "execution.outcome_unknown",
+        "execution.reconciled",
+        "execution.started",
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.reconciled"
+      ],
+      "automatic_reconcile_close_returns_focus": true,
+      "browser": "159.0.8154.59",
+      "business_rows_byte_identical": true,
+      "escape_returns_focus": true,
+      "final_status": "verified",
+      "first_matched": false,
+      "first_reconcile_status": 200,
+      "independent_exact_request_approval": true,
+      "initial_status": "outcome_unknown",
+      "intermediate_reconcile_enabled": true,
+      "intermediate_reconciled_audit_status": "outcome_unknown",
+      "intermediate_status": "outcome_unknown",
+      "intermediate_toast_and_unknown_row_visible": true,
+      "intermediate_uncertain_events": 2,
+      "intermediate_verified_events": 0,
+      "keyboard_history_refreshes": 1,
+      "lookup_intents": [
+        "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+        "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8"
+      ],
+      "native_choices": [
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Procurement Atlas"
+          ],
+          "target": "Procurement Atlas"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Supplier directory",
+            "Purchase requests"
+          ],
+          "target": "Purchase requests"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Normal result",
+            "Timeout after commit (unknown outcome)"
+          ],
+          "target": "Timeout after commit (unknown outcome)"
+        }
+      ],
+      "original_fingerprint_and_audit_ids_preserved": true,
+      "owner_ui_reconcile_status": 200,
+      "page_errors": [],
+      "requester_self_decision_disabled": true,
+      "scope": "Page.keyboard input after navigation,app-managed focus/read-only DOM/SQL and response observations. API-side explicit first-lookup None fixture followed by original MockBusiness.lookup;unmodified OS worker. Synthetic local MockBusiness,not independent receiver/real TLS/remote GET count,five-checkpoint recovery,API403/repeat409,natural expiry,screen reader/human/full accessibility or production acceptance.",
+      "stored_call_rows": 1,
+      "stored_result_rows": 1,
+      "theme": "light",
+      "width": 320
+    },
+    {
+      "approver_auditor_reconcile_disabled_and_skipped_by_tab": true,
+      "attempts": 1,
+      "audit_events": [
+        "execution.started",
+        "approval.required",
+        "execution.reconciled",
+        "approval.approved",
+        "execution.reconciled",
+        "execution.outcome_unknown",
+        "policy.require_approval"
+      ],
+      "automatic_reconcile_close_returns_focus": true,
+      "browser": "159.0.8154.59",
+      "business_rows_byte_identical": true,
+      "escape_returns_focus": true,
+      "final_status": "verified",
+      "first_matched": false,
+      "first_reconcile_status": 200,
+      "independent_exact_request_approval": true,
+      "initial_status": "outcome_unknown",
+      "intermediate_reconcile_enabled": true,
+      "intermediate_reconciled_audit_status": "outcome_unknown",
+      "intermediate_status": "outcome_unknown",
+      "intermediate_toast_and_unknown_row_visible": true,
+      "intermediate_uncertain_events": 2,
+      "intermediate_verified_events": 0,
+      "keyboard_history_refreshes": 3,
+      "lookup_intents": [
+        "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+        "750d4974-992c-4b8c-9bdf-9296be75fa4a"
+      ],
+      "native_choices": [
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Procurement Atlas"
+          ],
+          "target": "Procurement Atlas"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Supplier directory",
+            "Purchase requests"
+          ],
+          "target": "Purchase requests"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Normal result",
+            "Timeout after commit (unknown outcome)"
+          ],
+          "target": "Timeout after commit (unknown outcome)"
+        }
+      ],
+      "original_fingerprint_and_audit_ids_preserved": true,
+      "owner_ui_reconcile_status": 200,
+      "page_errors": [],
+      "requester_self_decision_disabled": true,
+      "scope": "Page.keyboard input after navigation,app-managed focus/read-only DOM/SQL and response observations. API-side explicit first-lookup None fixture followed by original MockBusiness.lookup;unmodified OS worker. Synthetic local MockBusiness,not independent receiver/real TLS/remote GET count,five-checkpoint recovery,API403/repeat409,natural expiry,screen reader/human/full accessibility or production acceptance.",
+      "stored_call_rows": 1,
+      "stored_result_rows": 1,
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "approver_auditor_reconcile_disabled_and_skipped_by_tab": true,
+      "attempts": 1,
+      "audit_events": [
+        "execution.outcome_unknown",
+        "policy.require_approval",
+        "execution.started",
+        "approval.approved",
+        "approval.required",
+        "execution.reconciled",
+        "execution.reconciled"
+      ],
+      "automatic_reconcile_close_returns_focus": true,
+      "browser": "159.0.8154.59",
+      "business_rows_byte_identical": true,
+      "escape_returns_focus": true,
+      "final_status": "verified",
+      "first_matched": false,
+      "first_reconcile_status": 200,
+      "independent_exact_request_approval": true,
+      "initial_status": "outcome_unknown",
+      "intermediate_reconcile_enabled": true,
+      "intermediate_reconciled_audit_status": "outcome_unknown",
+      "intermediate_status": "outcome_unknown",
+      "intermediate_toast_and_unknown_row_visible": true,
+      "intermediate_uncertain_events": 2,
+      "intermediate_verified_events": 0,
+      "keyboard_history_refreshes": 0,
+      "lookup_intents": [
+        "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+        "634d4dfc-52aa-48ad-aeba-40e7c37fb269"
+      ],
+      "native_choices": [
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Procurement Atlas"
+          ],
+          "target": "Procurement Atlas"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Supplier directory",
+            "Purchase requests"
+          ],
+          "target": "Purchase requests"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Normal result",
+            "Timeout after commit (unknown outcome)"
+          ],
+          "target": "Timeout after commit (unknown outcome)"
+        }
+      ],
+      "original_fingerprint_and_audit_ids_preserved": true,
+      "owner_ui_reconcile_status": 200,
+      "page_errors": [],
+      "requester_self_decision_disabled": true,
+      "scope": "Page.keyboard input after navigation,app-managed focus/read-only DOM/SQL and response observations. API-side explicit first-lookup None fixture followed by original MockBusiness.lookup;unmodified OS worker. Synthetic local MockBusiness,not independent receiver/real TLS/remote GET count,five-checkpoint recovery,API403/repeat409,natural expiry,screen reader/human/full accessibility or production acceptance.",
+      "stored_call_rows": 1,
+      "stored_result_rows": 1,
+      "theme": "dark",
+      "width": 320
+    },
+    {
+      "approver_auditor_reconcile_disabled_and_skipped_by_tab": true,
+      "attempts": 1,
+      "audit_events": [
+        "execution.started",
+        "approval.required",
+        "execution.outcome_unknown",
+        "execution.reconciled",
+        "approval.approved",
+        "execution.reconciled",
+        "policy.require_approval"
+      ],
+      "automatic_reconcile_close_returns_focus": true,
+      "browser": "159.0.8154.59",
+      "business_rows_byte_identical": true,
+      "escape_returns_focus": true,
+      "final_status": "verified",
+      "first_matched": false,
+      "first_reconcile_status": 200,
+      "independent_exact_request_approval": true,
+      "initial_status": "outcome_unknown",
+      "intermediate_reconcile_enabled": true,
+      "intermediate_reconciled_audit_status": "outcome_unknown",
+      "intermediate_status": "outcome_unknown",
+      "intermediate_toast_and_unknown_row_visible": true,
+      "intermediate_uncertain_events": 2,
+      "intermediate_verified_events": 0,
+      "keyboard_history_refreshes": 3,
+      "lookup_intents": [
+        "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+        "f602742c-1f5a-4ddc-990b-b3f6e08b396f"
+      ],
+      "native_choices": [
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Procurement Atlas"
+          ],
+          "target": "Procurement Atlas"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Supplier directory",
+            "Purchase requests"
+          ],
+          "target": "Purchase requests"
+        },
+        {
+          "confirmed_after_tab": true,
+          "observed_choices": [
+            "Normal result",
+            "Timeout after commit (unknown outcome)"
+          ],
+          "target": "Timeout after commit (unknown outcome)"
+        }
+      ],
+      "original_fingerprint_and_audit_ids_preserved": true,
+      "owner_ui_reconcile_status": 200,
+      "page_errors": [],
+      "requester_self_decision_disabled": true,
+      "scope": "Page.keyboard input after navigation,app-managed focus/read-only DOM/SQL and response observations. API-side explicit first-lookup None fixture followed by original MockBusiness.lookup;unmodified OS worker. Synthetic local MockBusiness,not independent receiver/real TLS/remote GET count,five-checkpoint recovery,API403/repeat409,natural expiry,screen reader/human/full accessibility or production acceptance.",
+      "stored_call_rows": 1,
+      "stored_result_rows": 1,
+      "theme": "dark",
+      "width": 1440
+    }
+  ],
+  "suite_seconds": 39.578,
+  "warnings": [],
+  "real_tls_receiver_exercised": false,
+  "human_accessibility_accepted": false,
+  "production_acceptance": false,
+  "measurement_scope": "Four keyboard-only guarded synthetic browser journeys at320/1440 light/dark,not human/AT/WCAG acceptance or representative latency/load/capacity. Suite time includes login/fixture/natural worker/history polling/browser/process teardown."
+}

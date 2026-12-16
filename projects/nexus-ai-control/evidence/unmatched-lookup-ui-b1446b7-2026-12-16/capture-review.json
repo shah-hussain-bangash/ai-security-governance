@@ -1,0 +1,20 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "captures_sha256": {
+    "unmatched-operator-1440-dark-recovered.png": "82c9b4d450b0b72c126b3746aff2f4c9138fdde4e259cfe2cf9816b4ae78073c",
+    "unmatched-operator-1440-dark-still-unknown.png": "110e56dc4036abfab4223e4fd4f41b44d58ad9126999294330db994186de5267",
+    "unmatched-operator-1440-dark-unknown.png": "ea06447b7c69e9a06b58158e99654d63911c692fdcebd7c01c376e0fb9180dfc",
+    "unmatched-operator-1440-light-recovered.png": "215c53a6bcd810f8ca1f3d6f7e3efa24de69f217e88cb2a7b1af0c12d0cf7f69",
+    "unmatched-operator-1440-light-still-unknown.png": "b9ebc37dfb879bda34fbab237efc0bebe52c4a9f68b2059f7472b49d0e250cf8",
+    "unmatched-operator-1440-light-unknown.png": "9c37936d7cbea7cf0291d9de6cdd39f3a0c8c9c60b712cfa01c3fd324ac61cd3",
+    "unmatched-operator-320-dark-recovered.png": "55a8b04ce901991f4686ea4761b4b4ff2e19d481cb6428744f27837d09c9e481",
+    "unmatched-operator-320-dark-still-unknown.png": "2fbea33b93aa3789696e308559977a0f3de717a0bafbec55c3de2040d8c480ce",
+    "unmatched-operator-320-dark-unknown.png": "0458c3311985e317fbba922dc14f679f6670e421004e272c5dcb90830e80873a",
+    "unmatched-operator-320-light-recovered.png": "67d228178cedc93b9eec5bfb6ae0322076a76a1e9018c5a8628d9e996d64c84d",
+    "unmatched-operator-320-light-still-unknown.png": "38ac61421b517655aaaecdf7d5d54fa7624ea71e61795df65f6643be9415c677",
+    "unmatched-operator-320-light-unknown.png": "82a8d474e1ade49a5e5f52519a8ab1bab30b34d1a1b0be42fdba21e8d7bfccbe"
+  },
+  "raw_original_pngs": true,
+  "inspected_all_12": true,
+  "scope": "All12 originals visually inspected for synthetic content and supported stage. Unknown/unmatched captures show warning and enabled focused Reconcile;recovered captures show verified header and original receipt,with timeline partially below scroll viewport. DOM assertions supply separate event counts. No image editing,cropping,pixel contrast recomputation,whole-gradient/WCAG/human/AT acceptance."
+}
