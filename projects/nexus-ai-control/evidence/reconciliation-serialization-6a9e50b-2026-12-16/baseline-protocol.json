@@ -1,0 +1,8 @@
+{
+  "baseline_application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "documentation_checkout": "92a9abc175483cfe4b5caee5c23bc02fbbbbb84e",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "probe_sha256": "aed1d3fdaf17e7562ed4a783927b82702cc9b4421d84188033aaadc935ef2f4f",
+  "protocol_written_before_execution": true,
+  "scope": "Two disposable SQLite/in-process API thread/Event cases,same owner two sessions,independent reviewer;one committed uncertain purchase and no external service."
+}

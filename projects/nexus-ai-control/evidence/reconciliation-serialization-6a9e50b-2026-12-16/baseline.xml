@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="22.691" timestamp="2026-12-16T09:15:54.061882+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="work.test_reconciliation_race_probe" name="test_late_reconciliation_cannot_overwrite_verified_evidence[matching]" time="10.799"><failure message="TimeoutError">ctx = {'app': &lt;fastapi.applications.FastAPI object at MEMORY_ADDRESS&gt;, 'db': sessionmaker(class_='Session', bind=Engine(..._token='', operational_metrics_workspace='', operational_metrics_environment='', operational_metrics_owner_id=''), ...}
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at MEMORY_ADDRESS&gt;
+delayed_receipt = 'matching'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('delayed_receipt',['matching','missing'])
+    def test_late_reconciliation_cannot_overwrite_verified_evidence(ctx,monkeypatch,delayed_receipt,record_testsuite_property):
+     app=ctx['app'];connector=ctx['connector'];entered=threading.Event();release=threading.Event();lock=threading.Lock();lookups=[]
+     with TestClient(app) as first,TestClient(app) as second,TestClient(app) as reviewer:
+      h1=login(first,'owner@nexus.local');h2=login(second,'owner@nexus.local');rh=login(reviewer,'reviewer@nexus.local')
+      payload=request_body(ctx);payload['request']['simulation']='timeout_after_commit';submitted=first.post('/v1/console/actions',headers={**h1,'Idempotency-Key':'concurrent-reconciliation-0001'},json=payload);assert submitted.status_code==202;aid=submitted.json()['id'];approval=next(x for x in reviewer.get('/v1/approvals').json() if x['action_id']==aid);assert decision(first,h1,approval).status_code==403 and decision(reviewer,rh,approval).status_code==200
+      assert run_once(ctx['db'],ctx['settings'],connector) and connector.count()==1
+      with ctx['db']() as db:
+       a=db.get(Action,aid);assert a.status=='outcome_unknown' and a.attempts==1;original_events={(x.id,x.event) for x in db.scalars(select(Audit).where(Audit.action_id==aid))}
+      def stored():
+       with closing(connector.connect()) as db:return db.execute('SELECT intent,payload FROM results ORDER BY intent').fetchall(),db.execute('SELECT id,intent FROM calls ORDER BY id').fetchall()
+      before=stored();lookup=connector.lookup;receipt=lookup(aid)
+      def held_lookup(key,envelope=None):
+       with lock:index=len(lookups);lookups.append(key)
+       if index==0:
+        entered.set();assert release.wait(15),'Owned delayed reconciliation release deadline'
+        return receipt if delayed_receipt=='matching' else None
+       return lookup(key,envelope)
+      monkeypatch.setattr(connector,'lookup',held_lookup)
+      with ThreadPoolExecutor(max_workers=2) as pool:
+       slow=pool.submit(first.post,'/v1/actions/'+aid+'/reconcile',headers=h1)
+       try:
+        assert entered.wait(10),'Owned first reconciliation did not reach lookup'
+&gt;       fast=pool.submit(second.post,'/v1/actions/'+aid+'/reconcile',headers=h2).result(timeout=10);assert fast.status_code==200 and fast.json()['status']=='verified';winner=fast.json()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+..\..\..\work\test_reconciliation_race_probe.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = None, timeout = 10
+
+    def result(self, timeout=None):
+        """Return the result of the call that the future represents.
+    
+        Args:
+            timeout: The number of seconds to wait for the result if the
+                future isn't done.  If None, then there is no limit on the
+                wait time.
+    
+        Returns:
+            The result of the call that the future represents.
+    
+        Raises:
+            CancelledError: If the future was cancelled.
+            TimeoutError: If the future didn't finish executing before the
+                given timeout.
+            Exception: If the call raised then that exception will be
+                raised.
+        """
+        try:
+            with self._condition:
+                if self._state in [CANCELLED, CANCELLED_AND_NOTIFIED]:
+                    raise CancelledError()
+                elif self._state == FINISHED:
+                    return self.__get_result()
+    
+                self._condition.wait(timeout)
+    
+                if self._state in [CANCELLED, CANCELLED_AND_NOTIFIED]:
+                    raise CancelledError()
+                elif self._state == FINISHED:
+                    return self.__get_result()
+                else:
+&gt;                   raise TimeoutError()
+E                   TimeoutError
+
+C:\Python314\Lib\concurrent\futures\_base.py:456: TimeoutError</failure></testcase><testcase classname="work.test_reconciliation_race_probe" name="test_late_reconciliation_cannot_overwrite_verified_evidence[missing]" time="11.016"><failure message="TimeoutError">ctx = {'app': &lt;fastapi.applications.FastAPI object at MEMORY_ADDRESS&gt;, 'db': sessionmaker(class_='Session', bind=Engine(..._token='', operational_metrics_workspace='', operational_metrics_environment='', operational_metrics_owner_id=''), ...}
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at MEMORY_ADDRESS&gt;
+delayed_receipt = 'missing'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('delayed_receipt',['matching','missing'])
+    def test_late_reconciliation_cannot_overwrite_verified_evidence(ctx,monkeypatch,delayed_receipt,record_testsuite_property):
+     app=ctx['app'];connector=ctx['connector'];entered=threading.Event();release=threading.Event();lock=threading.Lock();lookups=[]
+     with TestClient(app) as first,TestClient(app) as second,TestClient(app) as reviewer:
+      h1=login(first,'owner@nexus.local');h2=login(second,'owner@nexus.local');rh=login(reviewer,'reviewer@nexus.local')
+      payload=request_body(ctx);payload['request']['simulation']='timeout_after_commit';submitted=first.post('/v1/console/actions',headers={**h1,'Idempotency-Key':'concurrent-reconciliation-0001'},json=payload);assert submitted.status_code==202;aid=submitted.json()['id'];approval=next(x for x in reviewer.get('/v1/approvals').json() if x['action_id']==aid);assert decision(first,h1,approval).status_code==403 and decision(reviewer,rh,approval).status_code==200
+      assert run_once(ctx['db'],ctx['settings'],connector) and connector.count()==1
+      with ctx['db']() as db:
+       a=db.get(Action,aid);assert a.status=='outcome_unknown' and a.attempts==1;original_events={(x.id,x.event) for x in db.scalars(select(Audit).where(Audit.action_id==aid))}
+      def stored():
+       with closing(connector.connect()) as db:return db.execute('SELECT intent,payload FROM results ORDER BY intent').fetchall(),db.execute('SELECT id,intent FROM calls ORDER BY id').fetchall()
+      before=stored();lookup=connector.lookup;receipt=lookup(aid)
+      def held_lookup(key,envelope=None):
+       with lock:index=len(lookups);lookups.append(key)
+       if index==0:
+        entered.set();assert release.wait(15),'Owned delayed reconciliation release deadline'
+        return receipt if delayed_receipt=='matching' else None
+       return lookup(key,envelope)
+      monkeypatch.setattr(connector,'lookup',held_lookup)
+      with ThreadPoolExecutor(max_workers=2) as pool:
+       slow=pool.submit(first.post,'/v1/actions/'+aid+'/reconcile',headers=h1)
+       try:
+        assert entered.wait(10),'Owned first reconciliation did not reach lookup'
+&gt;       fast=pool.submit(second.post,'/v1/actions/'+aid+'/reconcile',headers=h2).result(timeout=10);assert fast.status_code==200 and fast.json()['status']=='verified';winner=fast.json()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+..\..\..\work\test_reconciliation_race_probe.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = None, timeout = 10
+
+    def result(self, timeout=None):
+        """Return the result of the call that the future represents.
+    
+        Args:
+            timeout: The number of seconds to wait for the result if the
+                future isn't done.  If None, then there is no limit on the
+                wait time.
+    
+        Returns:
+            The result of the call that the future represents.
+    
+        Raises:
+            CancelledError: If the future was cancelled.
+            TimeoutError: If the future didn't finish executing before the
+                given timeout.
+            Exception: If the call raised then that exception will be
+                raised.
+        """
+        try:
+            with self._condition:
+                if self._state in [CANCELLED, CANCELLED_AND_NOTIFIED]:
+                    raise CancelledError()
+                elif self._state == FINISHED:
+                    return self.__get_result()
+    
+                self._condition.wait(timeout)
+    
+                if self._state in [CANCELLED, CANCELLED_AND_NOTIFIED]:
+                    raise CancelledError()
+                elif self._state == FINISHED:
+                    return self.__get_result()
+                else:
+&gt;                   raise TimeoutError()
+E                   TimeoutError
+
+C:\Python314\Lib\concurrent\futures\_base.py:456: TimeoutError</failure></testcase></testsuite></testsuites>

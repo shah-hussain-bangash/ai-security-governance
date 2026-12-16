@@ -1,0 +1,15 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "documentation_checkout": "92a9abc175483cfe4b5caee5c23bc02fbbbbb84e",
+  "probe_sha256": "a2f6292ce28080e862abbec411a3099223f8bca958cab2656c8b4f365ecb3706",
+  "source_files_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/nexus/service.py": "72c948fc84701445b720378409b1d95840c6bc163f750977263517a62bfe9bb8",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146"
+  },
+  "protocol_written_before_execution": true,
+  "scope": "Corrected source-informed scheduler:observe second workspace write admission,release held first lookup,then assert serialized outcomes. No source behavior/auth/DB lock patched. Read-only SQL execution observer and explicit first lookup result injection."
+}

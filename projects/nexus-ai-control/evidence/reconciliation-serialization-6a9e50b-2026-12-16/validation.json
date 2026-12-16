@@ -1,0 +1,157 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "documentation_checkout": "92a9abc175483cfe4b5caee5c23bc02fbbbbb84e",
+  "security_base": "18cc2e633b0da8fae1e09fdd4bd2a8c64ca34f12",
+  "date": "2026-12-16",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "baseline": {
+      "counts": {
+        "tests": 2,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "exit_code": 1,
+      "raw_private_report_sha256": "a6051ccf51daf8d2e6edc06b43dcfe8d5a857f56542fcef759a9f8fcf82e939e",
+      "sanitized_report_sha256": "fbce7c50ffe5fb15028983734a60aa91a92ee871d5ab6bcc4b68586a63605f05",
+      "probe_sha256": "aed1d3fdaf17e7562ed4a783927b82702cc9b4421d84188033aaadc935ef2f4f",
+      "protocol_sha256": "08b193028a573be9ff7403508c1c3ec07f1fc8a0d4cfd41067594c4a570ce7d4",
+      "suite_seconds": 22.691,
+      "runner_seconds": 23.506,
+      "warning": "One existing installed Starlette/httpx TestClient deprecation warning retained."
+    },
+    "corrected": {
+      "counts": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "exit_code": 0,
+      "raw_private_report_sha256": "13ed17dfaef6f236d0b5890f5ee5cd690de52290b3d0a50730643f49a71f9d01",
+      "sanitized_report_sha256": "571370266ff431656784ea37d3a8f5bd704aa0203b03dea149466ffa84f34934",
+      "probe_sha256": "a2f6292ce28080e862abbec411a3099223f8bca958cab2656c8b4f365ecb3706",
+      "protocol_sha256": "b176658c95dcf037f09b688a0963da3dfaded96854a559799a8af9f1405e7ff1",
+      "suite_seconds": 1.751,
+      "runner_seconds": 2.351,
+      "warning": "One existing installed Starlette/httpx TestClient deprecation warning retained."
+    }
+  },
+  "cases": [
+    {
+      "execution_attempts": 1,
+      "final_status": "verified",
+      "final_verification": {
+        "matched": true,
+        "reconciled": true,
+        "result": {
+          "amount": "12500.00",
+          "currency": "USD",
+          "external_ref": "PR-37D85BDB",
+          "purpose": "Synthetic approved procurement request",
+          "state": "created",
+          "supplier_id": "SUP-DEMO-104"
+        }
+      },
+      "first_lookup": "matching",
+      "first_response_outcome": "verified",
+      "first_response_status": 200,
+      "lookup_calls": 1,
+      "original_audit_ids_preserved": true,
+      "reconciled_audit_statuses": [
+        "verified"
+      ],
+      "repeated_verified_adds_lookup_or_audit": false,
+      "repeated_verified_reconcile_status": 409,
+      "scope": "Two authenticated local-owner sessions and independent purchase reviewer;disposable SQLite,in-process API and MockBusiness,read-only SQL execution observer plus ThreadPool/Event scheduling. Missing first result is explicit lookup fault injection despite one stored effect. Not PostgreSQL runtime,OS worker,real network/TLS,physical human,load/timeout/SLO or production acceptance.",
+      "second_lookup_not_entered_while_first_held": true,
+      "second_pending_while_first_lookup_held": true,
+      "second_response_code": "NOT_UNKNOWN",
+      "second_response_outcome": null,
+      "second_response_status": 409,
+      "second_write_observed_at_organization_admission": true,
+      "stored_business_rows_unchanged": true,
+      "stored_mock_calls": 1
+    },
+    {
+      "execution_attempts": 1,
+      "final_status": "verified",
+      "final_verification": {
+        "matched": true,
+        "reconciled": true,
+        "result": {
+          "amount": "12500.00",
+          "currency": "USD",
+          "external_ref": "PR-69DA41B0",
+          "purpose": "Synthetic approved procurement request",
+          "state": "created",
+          "supplier_id": "SUP-DEMO-104"
+        }
+      },
+      "first_lookup": "missing",
+      "first_response_outcome": "outcome_unknown",
+      "first_response_status": 200,
+      "lookup_calls": 2,
+      "original_audit_ids_preserved": true,
+      "reconciled_audit_statuses": [
+        "outcome_unknown",
+        "verified"
+      ],
+      "repeated_verified_adds_lookup_or_audit": false,
+      "repeated_verified_reconcile_status": 409,
+      "scope": "Two authenticated local-owner sessions and independent purchase reviewer;disposable SQLite,in-process API and MockBusiness,read-only SQL execution observer plus ThreadPool/Event scheduling. Missing first result is explicit lookup fault injection despite one stored effect. Not PostgreSQL runtime,OS worker,real network/TLS,physical human,load/timeout/SLO or production acceptance.",
+      "second_lookup_not_entered_while_first_held": true,
+      "second_pending_while_first_lookup_held": true,
+      "second_response_code": null,
+      "second_response_outcome": "verified",
+      "second_response_status": 200,
+      "second_write_observed_at_organization_admission": true,
+      "stored_business_rows_unchanged": true,
+      "stored_mock_calls": 1
+    }
+  ],
+  "source_files_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/nexus/service.py": "72c948fc84701445b720378409b1d95840c6bc163f750977263517a62bfe9bb8",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146"
+  },
+  "product_subtrees": {
+    "backend": "abb045be05b60dffe04ed41651463c43f1e09117",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "environment": {
+    "system": "Windows",
+    "version": "10.0.26300",
+    "python": "3.14.8",
+    "sqlite": "3.50.4",
+    "packages": {
+      "fastapi": "0.141.1",
+      "starlette": "1.10.0",
+      "httpx": "0.28.1",
+      "sqlalchemy": "2.0.57",
+      "pytest": "9.2.0"
+    }
+  },
+  "baseline_interpretation": "Two test-scheduler TimeoutError failures:incorrect assumption that a second organization-serialized write could complete while first lookup held the admission lock. Not a reproduced stale-overwrite product defect;incorrect race assumption withdrawn. No production code/auth/lock behavior changed.",
+  "measurement_scope": "Suite/runner durations include artificial Thread/Event scheduling and baseline ten-second Future waits;not request latency,blocking/load/timeout/SLO/RPO/RTO measurements.",
+  "new_product_fix": false,
+  "new_ci_build_scan_model_runs": 0,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "risk_acceptance": null,
+  "production_acceptance": false,
+  "limits": "Two owner sessions and independent purchase reviewer;disposable SQLite/in-process API/MockBusiness;read-only SQL execution observer and explicit first-lookup miss injection. No PostgreSQL runtime,new HTTP GET transport assertion,OS worker/TLS/customer/production or qualified security acceptance."
+}

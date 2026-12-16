@@ -1,0 +1,9 @@
+{
+  "owned_fixture_roots_removed": [
+    "baseline-fixtures",
+    "corrected-fixtures"
+  ],
+  "count": 2,
+  "primary_state_untouched": true,
+  "scope": "Removed only two resolved task-owned fixture roots after API contexts closed,ThreadPoolExecutor joined and engines disposed. Synthetic SQLite control/business state removed; frozen protocols,probes,sanitized reports retained. No primary schema,settings,credentials or service changed."
+}

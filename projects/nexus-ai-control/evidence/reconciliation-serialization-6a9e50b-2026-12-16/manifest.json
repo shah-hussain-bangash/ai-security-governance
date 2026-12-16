@@ -1,0 +1,18 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "baseline-probe.py": "aed1d3fdaf17e7562ed4a783927b82702cc9b4421d84188033aaadc935ef2f4f",
+    "baseline-protocol.json": "08b193028a573be9ff7403508c1c3ec07f1fc8a0d4cfd41067594c4a570ce7d4",
+    "baseline.xml": "fbce7c50ffe5fb15028983734a60aa91a92ee871d5ab6bcc4b68586a63605f05",
+    "cleanup.json": "12153e96aa7f82d2548ac6524301c30797f4e077c889a14d8004c26d54069fd6",
+    "corrected-probe.py": "a2f6292ce28080e862abbec411a3099223f8bca958cab2656c8b4f365ecb3706",
+    "corrected-protocol.json": "b176658c95dcf037f09b688a0963da3dfaded96854a559799a8af9f1405e7ff1",
+    "corrected.xml": "571370266ff431656784ea37d3a8f5bd704aa0203b03dea149466ffa84f34934",
+    "README.md": "317db1416c4459280dce03d3f80acec118fcb294ceacbc186b4f0b8abdd8f073",
+    "validation.json": "b3bccf11b0f7300df12ff68eece08581af6c3adbf3d8d93f595a5984eee02c76",
+    "verify.py": "7d26028d201894fc47cddb1cbfe7c167473a8f1e55c22740cfdd06867e36d83a"
+  },
+  "scope": "Two corrected disposable SQLite reconciliation-ordering cases plus two retained initial scheduling failures. No product fix,PostgreSQL/network/load or qualified/production acceptance."
+}

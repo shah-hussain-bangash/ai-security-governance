@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Reconciliation ordering:** [Two corrected SQLite cases pass](evidence/reconciliation-serialization-6a9e50b-2026-12-16/README.md); the workspace write-admission fence preserves original receipt/audit with one stored purchase. Two initial scheduler timeouts are retained; the overlap assumption is withdrawn, no product race fix claimed. One existing TestClient warning per run, source6a9e50b unchanged; no new PostgreSQL/network/CI/image/scan/model or qualified acceptance.
+
 **Recorded-image handoff review:** [Seven CI ZIPs verified](evidence/image-recovery-review-6a9e50b-2026-12-16/README.md) contain18 JSON/XML reports and no image exports/layers. They cannot restore the locally missing recorded default image identities. A bounded opt-in archive proposal is documented only,subject to existing quota/no-paid-resource constraints. No image rebuild/import,workflow/retention change or acceptance;both image holds remain.
 
 **16 December default-image review:** [Fresh vendor facts and Docker availability](evidence/vendor-review-6a9e50b-2026-12-16/README.md): 17 pages/58 High matches, zero selected Trixie fixed rows, no target/policy change and four raw HTML changes versus 15 December. Docker server29.8.2 is reachable outside the restricted shell; three recorded default-image identities were not found in the active context, so configured APT/exact-image execution remain NOT_RUN. No pull,container,build/scan or risk acceptance; both images HOLD.
