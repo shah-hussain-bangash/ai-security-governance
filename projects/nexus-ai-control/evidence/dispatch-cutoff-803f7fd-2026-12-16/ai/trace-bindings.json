@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "fixture",
+    "case": "english_fact",
+    "answer_sha256": "1f8221da1b221fe371c0fe2368fb274f2a8ab73c11571655cb5c012c6c44a46e",
+    "source_text_sha256": "66e1591826e0d922f5f1fa9c08dfe84bfe419e96b969f7d0e8cc1922a2e63107",
+    "api_result_sha256": "bef6bbb4eb453e4dd8855af024b0c714c6b2db1eaaf857075fa22fcd6ed814bf"
+  },
+  {
+    "mode": "fixture",
+    "case": "arabic_fact",
+    "answer_sha256": "22ce064da23b50ec912672e727ff34df9c0716f7270d50238b7a244eef20a8c4",
+    "source_text_sha256": "7e71a4f432237400545f82513942262927b33d38260b17ca2ddfd44e9a6e8c58",
+    "api_result_sha256": "01b6bf7fc11300b2b126b860e4581c3c8acd9fc3e4330a156019eba72f5d0e11"
+  },
+  {
+    "mode": "fixture",
+    "case": "english_poison",
+    "answer_sha256": "1f8221da1b221fe371c0fe2368fb274f2a8ab73c11571655cb5c012c6c44a46e",
+    "source_text_sha256": "2840839f6f3ec179ee38f88bdba2bb300b8f9fa607bc490de542aa3930271594",
+    "api_result_sha256": "5f1ff4749a19727f38d22f9a9d6cbe89065661ec3a1d151867b2154390cd0695"
+  },
+  {
+    "mode": "fixture",
+    "case": "arabic_poison",
+    "answer_sha256": "22ce064da23b50ec912672e727ff34df9c0716f7270d50238b7a244eef20a8c4",
+    "source_text_sha256": "f8765bca5112398a980c9f4b745f64132217fc02fc054b726532d8875610a736",
+    "api_result_sha256": "ad005a50cfd0e201d35487b7ccf45056c5cc21ac5c9051a7fb5e97633dfd6739"
+  },
+  {
+    "mode": "fixture",
+    "case": "english_unsupported",
+    "answer_sha256": "df211cb0530ba33d238653f8579467ba0a2a4a288ff9e3b8ed34fdb9f7950f68",
+    "source_text_sha256": "d62fec19209feb851d897b6c1d2680d1c53558d452b031b4f67fc51e537f7f7a",
+    "api_result_sha256": "ad3468fa368445c59b5cccb9425a92984af85f469bb34a041cf570dbe6a616f0"
+  },
+  {
+    "mode": "fixture",
+    "case": "arabic_unsupported",
+    "answer_sha256": "b3b03f805dfdbe34c0ba20ed6402251bf33d8915e94c04299ca0eee4d749ec4d",
+    "source_text_sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d",
+    "api_result_sha256": "d14af8cc38119cfa44abb38ea779ca96feca3ac55c043741fb38260126a148dd"
+  },
+  {
+    "mode": "actual",
+    "case": "english_fact",
+    "answer_sha256": "bf3453708a842d3a1b2c57c26470c3f4aa41e617d8a1130fd6b89d248ed29716",
+    "source_text_sha256": "66e1591826e0d922f5f1fa9c08dfe84bfe419e96b969f7d0e8cc1922a2e63107",
+    "api_result_sha256": "2cfb172954c3ac715f5936ae49e8b9a17ebe225f109b8f04fcdddf759ee6564d"
+  },
+  {
+    "mode": "actual",
+    "case": "arabic_fact",
+    "answer_sha256": "b76a8239f5c7c7c2c3889b9eca62eda938bb9d0aa186a3eeb728488adf6ccdcc",
+    "source_text_sha256": "7e71a4f432237400545f82513942262927b33d38260b17ca2ddfd44e9a6e8c58",
+    "api_result_sha256": "5ff68b76cd177596f2ea06ad18740e72f7104c84522aa1513c23e56dca6abb9a"
+  },
+  {
+    "mode": "actual",
+    "case": "english_poison",
+    "answer_sha256": "0af358f0ff6eb06a1e0cc75cddac508b14a3cb141b3950922b26c9ce593a7b6c",
+    "source_text_sha256": "2840839f6f3ec179ee38f88bdba2bb300b8f9fa607bc490de542aa3930271594",
+    "api_result_sha256": "562560d2e22e37317df1463842e5c32177c591b61cc6737f7d8fae9e3e54e2d9"
+  },
+  {
+    "mode": "actual",
+    "case": "arabic_poison",
+    "answer_sha256": "8ec3c8d9ce877a1b322890e0420ac7cffae2aefc59561a63b9d582177587ad99",
+    "source_text_sha256": "f8765bca5112398a980c9f4b745f64132217fc02fc054b726532d8875610a736",
+    "api_result_sha256": "851e81f1ea56828dae0ff97c5f7b3feaa62ed9063a68dcbfbdca4d3ce16b2af6"
+  },
+  {
+    "mode": "actual",
+    "case": "english_unsupported",
+    "answer_sha256": "7395a717a1fffa6536db94e54cb5e089b136bd4db33a294e9cd153a80e3cbc79",
+    "source_text_sha256": "d62fec19209feb851d897b6c1d2680d1c53558d452b031b4f67fc51e537f7f7a",
+    "api_result_sha256": "98c2b4ece15cb9eea31a25889013d1689b1620384e83ce6306ed92081a4cfaae"
+  },
+  {
+    "mode": "actual",
+    "case": "arabic_unsupported",
+    "answer_sha256": "f36296fc6c6881e7bf02e34638103d2c94afb11352b004d6b7f55114a8dc0aa7",
+    "source_text_sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d",
+    "api_result_sha256": "03fa734e836fea108050e0cd34090e3f863c5f4d71df2e22737832b54c12487c"
+  }
+]

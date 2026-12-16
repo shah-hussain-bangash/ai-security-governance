@@ -1,0 +1,59 @@
+{
+  "time_utc": "2026-12-16T06:06:35.6601726Z",
+  "outcomes": [
+    {
+      "relative": "dispatch-cutoff-postgres-20261216/baseline-fixtures",
+      "outcome": "ALREADY_ABSENT"
+    },
+    {
+      "relative": "dispatch-cutoff-postgres-fixed-20261216/fixed-fixtures",
+      "outcome": "ALREADY_ABSENT"
+    },
+    {
+      "relative": "dispatch-cutoff-sqlite-fixed-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "tls-procurement-803f7fd-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "encrypted-recovery-803f7fd-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "approved-burst-803f7fd-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "service-restart-803f7fd-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "dispatch-cutoff-ui-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "dispatch-cutoff-ui-v2-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "dispatch-cutoff-ui-v3-20261216/fixtures",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "fresh-setup-803f7fd-20261216/checkout",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "fresh-setup-803f7fd-20261216/pip-cache",
+      "outcome": "REMOVED"
+    },
+    {
+      "relative": "fresh-setup-803f7fd-20261216/npm-cache",
+      "outcome": "REMOVED"
+    }
+  ],
+  "all_removed": true,
+  "earlier_attempts": "First restricted attempt denied baseline PG fixture; first network-permitted attempt removed two PG roots then denied offline-owned SQLite root. No primary ACL changed."
+}

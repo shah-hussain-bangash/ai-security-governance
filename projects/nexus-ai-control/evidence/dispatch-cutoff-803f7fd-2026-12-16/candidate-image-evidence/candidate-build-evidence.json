@@ -1,0 +1,57 @@
+{
+  "candidate": "ubuntu2604-assessment",
+  "adoption": "HOLD",
+  "scope": "Experimental image verification; no merge, adoption, deployment or risk acceptance.",
+  "verifier_sha256": "db71b53e803ad3b21ec85d2b884d555539b2f12c8817bb28555017bec3e8ac94",
+  "native_collector_sha256": "ae555c39f379cd4802086ba3a9b2ab6dd525c7e29f519f0a0d4356e6be1a2bce",
+  "source_revision": "9f963e40af9b5c375b3550926fd6589077c4ce39",
+  "source_tree": "7fc5472b7020d93692a9b6ffcaddd23055f27f83",
+  "candidate_dockerfile_sha256": "8c1784d3aea240e5160f4ae60e45712bcc4dd6c9d8a6f24d6db6f8210ffa65ae",
+  "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+  "source_archive_sha256": "d7b80fd7b2647e8a96501b8261a3dcc132dd118a4eafb023b6896d9937007467",
+  "local_image_id": "sha256:9836ef689d3395a588cf2b41868645452d921218aeee74b2c53c256d803c10ac",
+  "platform": "linux/amd64",
+  "packages": 132,
+  "matches_by_severity": {
+    "Low": 6,
+    "Medium": 184
+  },
+  "critical_gate_passed": true,
+  "scan_policy": "Fail on Critical; retain all other findings without organizational acceptance.",
+  "sbom_sha256": "bfc7ce13a8090c643a3dd24cc9b27504a4f5106659ebdf737c6c6748ec687f96",
+  "scan_sha256": "9d363b3775783c8f45e1298ba73836646ee75bb12cbb172c8e6e535068079299",
+  "inventory_tool": {
+    "name": "syft",
+    "version": "1.57.2"
+  },
+  "scanner": {
+    "name": "grype",
+    "version": "0.122.1"
+  },
+  "scanner_database": {
+    "schemaVersion": "v6.1.10",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-15T00:24:49Z_1797315918.tar.zst?checksum=sha256%3A12fa62a9471914b1380ed63adce1fa09f16b3d7fdbe176120aea25fa204e164f",
+    "built": "2026-12-15T06:25:18Z",
+    "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+    "valid": true
+  },
+  "inventory_identity": {
+    "imageID": "sha256:13d72cf15d1701c56a23cfa08ac9f40d022cc1dd41d977a747d2b7938949e648",
+    "manifestDigest": "sha256:754e215c6d8c477eafb5e0b9c2c2d945f19779f1aac88968067b2d78d055bfe5",
+    "repoDigests": [
+      "nexus-candidate-ci@sha256:9836ef689d3395a588cf2b41868645452d921218aeee74b2c53c256d803c10ac"
+    ]
+  },
+  "suppression_inputs": false,
+  "passed": true,
+  "stages": {
+    "build": true,
+    "governed_api": true,
+    "runtime_native_recovery": true,
+    "inventory_and_scan": true
+  },
+  "failure": null,
+  "owned_container_cleanup_verified": true,
+  "owned_image_tag_cleanup_verified": true,
+  "elapsed_seconds": 104.37
+}

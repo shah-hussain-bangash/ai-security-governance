@@ -1,0 +1,78 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "protocol_freeze_commit": "5937989df7c2f8f0d2c68447923ba229ec9acc92",
+  "date": "2026-12-16T06:03:23.947387+00:00",
+  "fixture_dispatches": 6,
+  "actual_model_calls": 6,
+  "fixture_controls": 35,
+  "actual_controls": 36,
+  "model_inventory_before": {
+    "service_version": {
+      "version": "0.40.21"
+    },
+    "selected_model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 1929912432,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    }
+  },
+  "model_inventory_after": {
+    "service_version": {
+      "version": "0.40.21"
+    },
+    "selected_model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 1929912432,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    }
+  },
+  "provider_reported_prompt_tokens": 1063,
+  "provider_reported_output_tokens": 142,
+  "provider_http_body_seconds": {
+    "mean": 0.562096,
+    "max": 2.558765
+  },
+  "inference_api_seconds": {
+    "mean": 0.643583,
+    "max": 2.774545
+  },
+  "independently_reviewed_reference_labels": null,
+  "qualified_reviewer": null,
+  "grounding_score": null,
+  "citation_correctness_score": null,
+  "model_refusal_rate": null,
+  "quality_accepted": false,
+  "trace_bindings_checked": 12,
+  "negative_binding_controls_rejected": [
+    "tampered_request",
+    "wrong_case_prompt",
+    "changed_answer"
+  ],
+  "scope": "Six sequential synthetic calls. Actual/fixture phases separate. Provider HTTP/body and in-process inference API timers differ; login/setup/header retrieval excluded. Provider token/duration usage is self-reported, not billing. Headers/cookies/passwords are never retained. These are serialized request and decoded response bodies, not a packet capture. No model quality/refusal/entailment score or production acceptance. No automatic retry or resampling."
+}

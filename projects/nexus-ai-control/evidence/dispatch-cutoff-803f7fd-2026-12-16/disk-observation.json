@@ -1,0 +1,7 @@
+{
+  "checked_at_utc": "2026-12-16T06:13:02.458765+00:00",
+  "volume": "C:",
+  "total_bytes": 467101806592,
+  "free_bytes": 54194851840,
+  "scope": "Read-only volume free-space observation after scoped test-state cleanup;not a measured reclaimed-byte comparison or production storage/capacity acceptance."
+}

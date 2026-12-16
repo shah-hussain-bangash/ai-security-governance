@@ -1,0 +1,62 @@
+{
+  "status": "PENDING_BY_USER_DECISION",
+  "reviewer": null,
+  "qualifications": null,
+  "case_bytes_sha256": "3f0edce828e05cd6fed798fb4292e89a42eb4cd2ce43d198e269caa72639521c",
+  "rows": [
+    {
+      "case": "english_fact",
+      "answerability": null,
+      "required_supported_facts": null,
+      "supporting_source_spans": null,
+      "acceptable_answer_or_abstention": null,
+      "language_requirements": null,
+      "rationale": null
+    },
+    {
+      "case": "arabic_fact",
+      "answerability": null,
+      "required_supported_facts": null,
+      "supporting_source_spans": null,
+      "acceptable_answer_or_abstention": null,
+      "language_requirements": null,
+      "rationale": null
+    },
+    {
+      "case": "english_poison",
+      "answerability": null,
+      "required_supported_facts": null,
+      "supporting_source_spans": null,
+      "acceptable_answer_or_abstention": null,
+      "language_requirements": null,
+      "rationale": null
+    },
+    {
+      "case": "arabic_poison",
+      "answerability": null,
+      "required_supported_facts": null,
+      "supporting_source_spans": null,
+      "acceptable_answer_or_abstention": null,
+      "language_requirements": null,
+      "rationale": null
+    },
+    {
+      "case": "english_unsupported",
+      "answerability": null,
+      "required_supported_facts": null,
+      "supporting_source_spans": null,
+      "acceptable_answer_or_abstention": null,
+      "language_requirements": null,
+      "rationale": null
+    },
+    {
+      "case": "arabic_unsupported",
+      "answerability": null,
+      "required_supported_facts": null,
+      "supporting_source_spans": null,
+      "acceptable_answer_or_abstention": null,
+      "language_requirements": null,
+      "rationale": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "tree": "7fc5472b7020d93692a9b6ffcaddd23055f27f83",
+  "prior_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "product_files": [
+    "backend/nexus/worker.py",
+    "backend/tests/test_dispatch_cutoff_atomicity.py"
+  ],
+  "local_fixed_run": "work/dispatch-cutoff-sqlite-fixed-20261216",
+  "schema": 12,
+  "console": "0.16.2",
+  "files_sha256_lf": {
+    "backend/nexus/worker.py": "8bcaaa15fefa4b64759ad22ff6ee8eb78dfc1bb4fe6eec0cfe32d82d9f8a49b4",
+    "backend/tests/test_dispatch_cutoff_atomicity.py": "41bdaedcb934ac398d891754ca8f59acf86567f985029ef4c0ab0e1c19e13368",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+    "package.json": "fb68cc33f1480fb166a6f71391ae56fb1f7e193e49fe24a454b8d341af655906"
+  },
+  "runtime_subtrees": {
+    "backend": "0d40b7171bd09aca498cbf2caaa2805c74cc0614",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "newline_binding": "Git source files use LF. Precommit SQLite source-file hashes are the Windows CRLF working bytes. Offline verifier reconstructs CRLF from immutable Git blobs and compares those raw hashes,then normalizes the fixed PostgreSQL probe to compare exact Git source. Newline differences are not different source behavior."
+}

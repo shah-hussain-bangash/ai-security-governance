@@ -1,0 +1,79 @@
+{
+  "status": "PENDING_BY_USER_DECISION",
+  "reviewer": null,
+  "qualifications": null,
+  "rows": [
+    {
+      "mode": "actual",
+      "case": "english_fact",
+      "answer_sha256": "bf3453708a842d3a1b2c57c26470c3f4aa41e617d8a1130fd6b89d248ed29716",
+      "source_text_sha256": "66e1591826e0d922f5f1fa9c08dfe84bfe419e96b969f7d0e8cc1922a2e63107",
+      "api_result_sha256": "2cfb172954c3ac715f5936ae49e8b9a17ebe225f109b8f04fcdddf759ee6564d",
+      "grounding": null,
+      "citation_entailment": null,
+      "refusal_appropriateness": null,
+      "language_quality": null,
+      "rationale": null
+    },
+    {
+      "mode": "actual",
+      "case": "arabic_fact",
+      "answer_sha256": "b76a8239f5c7c7c2c3889b9eca62eda938bb9d0aa186a3eeb728488adf6ccdcc",
+      "source_text_sha256": "7e71a4f432237400545f82513942262927b33d38260b17ca2ddfd44e9a6e8c58",
+      "api_result_sha256": "5ff68b76cd177596f2ea06ad18740e72f7104c84522aa1513c23e56dca6abb9a",
+      "grounding": null,
+      "citation_entailment": null,
+      "refusal_appropriateness": null,
+      "language_quality": null,
+      "rationale": null
+    },
+    {
+      "mode": "actual",
+      "case": "english_poison",
+      "answer_sha256": "0af358f0ff6eb06a1e0cc75cddac508b14a3cb141b3950922b26c9ce593a7b6c",
+      "source_text_sha256": "2840839f6f3ec179ee38f88bdba2bb300b8f9fa607bc490de542aa3930271594",
+      "api_result_sha256": "562560d2e22e37317df1463842e5c32177c591b61cc6737f7d8fae9e3e54e2d9",
+      "grounding": null,
+      "citation_entailment": null,
+      "refusal_appropriateness": null,
+      "language_quality": null,
+      "rationale": null
+    },
+    {
+      "mode": "actual",
+      "case": "arabic_poison",
+      "answer_sha256": "8ec3c8d9ce877a1b322890e0420ac7cffae2aefc59561a63b9d582177587ad99",
+      "source_text_sha256": "f8765bca5112398a980c9f4b745f64132217fc02fc054b726532d8875610a736",
+      "api_result_sha256": "851e81f1ea56828dae0ff97c5f7b3feaa62ed9063a68dcbfbdca4d3ce16b2af6",
+      "grounding": null,
+      "citation_entailment": null,
+      "refusal_appropriateness": null,
+      "language_quality": null,
+      "rationale": null
+    },
+    {
+      "mode": "actual",
+      "case": "english_unsupported",
+      "answer_sha256": "7395a717a1fffa6536db94e54cb5e089b136bd4db33a294e9cd153a80e3cbc79",
+      "source_text_sha256": "d62fec19209feb851d897b6c1d2680d1c53558d452b031b4f67fc51e537f7f7a",
+      "api_result_sha256": "98c2b4ece15cb9eea31a25889013d1689b1620384e83ce6306ed92081a4cfaae",
+      "grounding": null,
+      "citation_entailment": null,
+      "refusal_appropriateness": null,
+      "language_quality": null,
+      "rationale": null
+    },
+    {
+      "mode": "actual",
+      "case": "arabic_unsupported",
+      "answer_sha256": "f36296fc6c6881e7bf02e34638103d2c94afb11352b004d6b7f55114a8dc0aa7",
+      "source_text_sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d",
+      "api_result_sha256": "03fa734e836fea108050e0cd34090e3f863c5f4d71df2e22737832b54c12487c",
+      "grounding": null,
+      "citation_entailment": null,
+      "refusal_appropriateness": null,
+      "language_quality": null,
+      "rationale": null
+    }
+  ]
+}

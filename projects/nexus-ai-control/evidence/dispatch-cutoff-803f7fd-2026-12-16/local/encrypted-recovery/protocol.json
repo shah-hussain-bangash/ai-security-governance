@@ -1,0 +1,40 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "source_tree": "7fc5472b7020d93692a9b6ffcaddd23055f27f83",
+  "documentation_checkout": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "security_base": "580d2410668877b43c1a183c5fbbf2555e73b288",
+  "schema": 12,
+  "console": "0.16.2",
+  "runtime_subtrees": {
+    "backend": "0d40b7171bd09aca498cbf2caaa2805c74cc0614",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "dependencies_sha256": {
+    "backend/nexus/encrypted_backup.py": "9d5f3d2e634938f7104d4eab72af651a2a4a771962a9faa3426ab1deb3c6a07c",
+    "backend/nexus/backup.py": "d205e13d18b2be8a2dad2c4922068bb8f11c64cc621f5304ef8a5d1663fc1b34",
+    "backend/nexus/backup_drill.py": "1df3cf34536cbb6003281d43868d188caea8f4bbfada33c8e161678052aaff8a",
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "8bcaaa15fefa4b64759ad22ff6ee8eb78dfc1bb4fe6eec0cfe32d82d9f8a49b4",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/nexus/db.py": "2e83213a927489f48af23ba4e0971574a5c3875e9c692ea290b24dbe895c1b77",
+    "backend/nexus/config.py": "676ef58c481877d6e2bbb015044a37757a585af07fe215d510a11de2faa292b7",
+    "backend/tests/test_business_reference.py": "7430765329e665ff5097397de2eb0e67669d8ed5127bd6c65e576951a0c956d5",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "probe_sha256": "41cde572526334d0af5deb2467f3767f530d1184ad2959ad63e4fd86aa39c8b5",
+  "prior_probe_security_revision": "956955a76f22604176e38fb3b867b95fc09d6a55",
+  "prior_probe_folder": "projects/nexus-ai-control/evidence/procurement-recovery-e15a012-2026-12-14/",
+  "expected_cases": [
+    "approved_queue",
+    "revoked_reviewer",
+    "committed_unknown"
+  ],
+  "protocol_written_before_execution": true,
+  "scope": "Three separate synthetic in-process API/MockTransport/synchronous-worker encrypted SQLite copy/reopening cases. Receiver state outside snapshot. Not real TLS,OS restart,arbitrary older-snapshot activation,live key custody,cloud/customer or production recovery."
+}

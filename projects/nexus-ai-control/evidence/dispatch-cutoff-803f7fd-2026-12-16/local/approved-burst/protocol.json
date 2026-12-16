@@ -1,0 +1,41 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "source_tree": "7fc5472b7020d93692a9b6ffcaddd23055f27f83",
+  "documentation_checkout": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "security_base": "580d2410668877b43c1a183c5fbbf2555e73b288",
+  "schema": 12,
+  "console": "0.16.2",
+  "runtime_subtrees": {
+    "backend": "0d40b7171bd09aca498cbf2caaa2805c74cc0614",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "dependencies_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "8bcaaa15fefa4b64759ad22ff6ee8eb78dfc1bb4fe6eec0cfe32d82d9f8a49b4",
+    "backend/nexus/business_connector.py": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d",
+    "backend/nexus/business_reference.py": "307963e9fc303268082aa5ecf68e7fdffe764631f2ee2b42d25c1f0a1180953f",
+    "backend/nexus/runtime_operations.py": "6efc3f5cd37a19987cf50c7e6fa5cfbd18338d939881715d9ff276fd8e9efc2b",
+    "backend/tests/test_business_reference.py": "7430765329e665ff5097397de2eb0e67669d8ed5127bd6c65e576951a0c956d5",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "probe_sha256": "02359c33b95ba5b87b79dc383595116278cc5dff78c6c157b4aaf3c311b1d4f7",
+  "prior_probe_security_revision": "3dcdac8dd3c6a8a8489e12d137ae8b25d88275c3",
+  "prior_probe_folder": "projects/nexus-ai-control/evidence/approved-purchase-burst-e15a012-2026-12-14/",
+  "expected_cases": [
+    [
+      8,
+      2
+    ],
+    [
+      16,
+      4
+    ]
+  ],
+  "protocol_written_before_execution": true,
+  "scope": "Two frozen bounded approved-purchase batches: serial authenticated in-process submit/review,then competing synchronous worker threads and separately persisted reference receiver through MockTransport. One committed lost-response per batch,reconciled separately. No real network/TLS/UI/OS workers,multi-host,arrival-rate,sustained/overload/CPU-RSS or capacity/SLO/RPO/RTO/production acceptance."
+}
