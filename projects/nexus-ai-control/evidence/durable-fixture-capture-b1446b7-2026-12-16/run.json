@@ -1,0 +1,29 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "freeze_commit": "034faf6e04408c1e905075f612dbbd08bdd75f09",
+  "folder": "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16",
+  "files": [
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/.gitattributes",
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/artifact_store.py",
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/capture_fixture.py",
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/cases.json",
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/protocol.json",
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/README.md",
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/test_artifact_store.py",
+    "docs/evidence/answer-trace-durable-fixture-protocol-2026-12-16/freeze-manifest.json"
+  ],
+  "phases": [
+    {
+      "phase": "storage-faults",
+      "exit_code": 0,
+      "elapsed_seconds": 0.932
+    },
+    {
+      "phase": "fixture",
+      "exit_code": 0,
+      "elapsed_seconds": 3.306
+    }
+  ],
+  "actual_model_calls": 0,
+  "scope": "Frozen fixture-only capture and owned-process artifact tests. No model/service inventory calls or source/runtime/settings changes. No retry/resampling."
+}

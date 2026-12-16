@@ -2,6 +2,8 @@
 
 Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, schema **12** / console **0.16.2**. [Current evidence and exact CI/images](evidence/runtime-focus-b1446b7-2026-12-16/README.md) · [Offline verifier](evidence/runtime-focus-b1446b7-2026-12-16/verify.py). One governed procurement candidate; the 216-function catalogue is design scope.
 
+[Separate fixture-only capture hardening](evidence/durable-fixture-capture-b1446b7-2026-12-16/README.md): 18 storage/fault cases and six canned dispatches/35 pipeline controls pass; 27 payloads/27 receipts and six trace/checkpoint bindings reopen consistently. Three exact-owned-child exits remain honestly incomplete. Actual model calls 0; earlier interrupted actual campaign and all semantic/independent gates remain pending. Product source, CI and images are unchanged.
+
 The light runtime-dialog keyboard focus contrast defect is fixed, with supported-domain baseline failures retained. New source-bound 11-job CI,88 browser passes,14 keyboard journeys,4 stale-command cases,TLS/restore/restart/burst/fresh-setup replays and 12 inspected raw captures are recorded. File hashes are consistency evidence,not test counts. The new bounded AI capture is INTERRUPTED / INTEGRITY FAILED; no valid actual trace total,usage,latency or quality acceptance is claimed. Independent English–Arabic review stays pending by user decision.
 
 Default59 High/6 Unknown and experimental190 Medium remain OPEN; both images HOLD. New scans preserve source/digest/scanner/database/date and24 official vendor pages. Native applicability,supported fixes,full human accessibility,representative operations and authorized customer/IdP/secrets/cloud/production acceptance stay pending. No suppression or invented risk acceptance.
