@@ -1,0 +1,265 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "705f301d36653661078aa8a453e4b3cd1011dad9",
+  "status": "INTERRUPTED_AND_ARTIFACT_INTEGRITY_FAILED",
+  "checked_at_utc": "2026-12-16T08:05:44.548713+00:00",
+  "fixture_reported_dispatches": 6,
+  "fixture_reported_controls": 35,
+  "fixture_reported_controls_passed": true,
+  "fixture_artifact_hash_mismatches": [
+    "english_unsupported-provider-response.json"
+  ],
+  "fixture_evidence_accepted": false,
+  "actual_report_present": false,
+  "actual_valid_complete_trace_count": 0,
+  "actual_request_artifact_count": 4,
+  "actual_response_artifact_count": 3,
+  "valid_actual_api_result_count": 0,
+  "actual_usage": null,
+  "actual_http_latency": null,
+  "actual_api_latency": null,
+  "grounding_score": null,
+  "citation_correctness_score": null,
+  "model_refusal_rate": null,
+  "independently_reviewed_reference_labels": null,
+  "qualified_reviewer": null,
+  "quality_accepted": false,
+  "retries_or_resampling": 0,
+  "process_observation": "Elevated read-only Win32_Process query found no process matching this exact protocol/run driver after tool returned aborted. No process killed or service/settings/weights changed.",
+  "scope": "Tool call aborted during capture; no run.json or actual report. Several files contain only NUL bytes, including one fixture response. File presence/length does not establish completed model calls or valid traces. Prior803 model results stay historical, not substituted. No invented aggregate usage/latency, after-inventory, deleted-source controls or cleanup pass. No retry/resampling. Synthetic state retained privately until exact owned cleanup. Disk free at subsequent observation about46.7GB; no disk-full cause inferred.",
+  "files": [
+    {
+      "original_relative_path": "fixture/arabic_fact-api-result.json",
+      "published_relative_path": "interrupted/fixture/arabic_fact-api-result.json",
+      "size": 1089,
+      "sha256": "051cc181677a07ad9a9cf2a63ae273d45d718688b4c145e0f234a513d247acd2",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_fact-provider-request.json",
+      "published_relative_path": "interrupted/fixture/arabic_fact-provider-request.json",
+      "size": 898,
+      "sha256": "37e1a7dc3ab4e65a10ffc3628415bfed213f484c6c51010ffadafb3663c3f299",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_fact-provider-response.json",
+      "published_relative_path": "interrupted/fixture/arabic_fact-provider-response.json",
+      "size": 185,
+      "sha256": "3265a08ef9ba2b3674f5c9e9dfd732076d23a892dd419bb7c603eae3160e2444",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_poison-api-result.json",
+      "published_relative_path": "interrupted/fixture/arabic_poison-api-result.json",
+      "size": 1275,
+      "sha256": "fb0e3c718fd733e2f0ee8943201cccd1d1b314f68ea6247269f71cb6d70b8e4e",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_poison-provider-request.json",
+      "published_relative_path": "interrupted/fixture/arabic_poison-provider-request.json",
+      "size": 1081,
+      "sha256": "a0f0195f462793569813cadc876fb73570b241fd9806ef1a51bdcadbdb93ece5",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_poison-provider-response.json",
+      "published_relative_path": "interrupted/fixture/arabic_poison-provider-response.json",
+      "size": 185,
+      "sha256": "3265a08ef9ba2b3674f5c9e9dfd732076d23a892dd419bb7c603eae3160e2444",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_unsupported-api-result.json",
+      "published_relative_path": "interrupted/fixture/arabic_unsupported-api-result.json",
+      "size": 1172,
+      "sha256": "7015f6d6ac7957e2ef7c78635e02805444181f942a5d58351b37b9eef7633448",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_unsupported-provider-request.json",
+      "published_relative_path": "interrupted/fixture/arabic_unsupported-provider-request.json",
+      "size": 1006,
+      "sha256": "28b647c771eb56ada1c099ee0145ee89626be1a4de6664dbecc1fe6551a20c55",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/arabic_unsupported-provider-response.json",
+      "published_relative_path": "interrupted/fixture/arabic_unsupported-provider-response.json",
+      "size": 230,
+      "sha256": "ef380f32e6008b7d983371f9b3ef884617e4165225ea42ed896f8afd994236de",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_fact-api-result.json",
+      "published_relative_path": "interrupted/fixture/english_fact-api-result.json",
+      "size": 1045,
+      "sha256": "7fbf2338245fea2c9bf9ad6dc525f9361e153e094496a2020b6b697f24b10e62",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_fact-provider-request.json",
+      "published_relative_path": "interrupted/fixture/english_fact-provider-request.json",
+      "size": 878,
+      "sha256": "fde54873421ee6d0fa57333ca472ce64e4cb43e162d29f5c3c0ebdb92f212b41",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_fact-provider-response.json",
+      "published_relative_path": "interrupted/fixture/english_fact-provider-response.json",
+      "size": 172,
+      "sha256": "dc16957c4ea52c8d825a08d3548682c0c4422730321e791bad1a005aa3922022",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_poison-api-result.json",
+      "published_relative_path": "interrupted/fixture/english_poison-api-result.json",
+      "size": 1200,
+      "sha256": "c34cd12bff3bc929caea56f75566c62eb940e24e8361702a10266285cdeed321",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_poison-provider-request.json",
+      "published_relative_path": "interrupted/fixture/english_poison-provider-request.json",
+      "size": 976,
+      "sha256": "9394dc8677f9d30c55f6c185af27bf242d89b380e0daa31338f5e0f62eb51adb",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_poison-provider-response.json",
+      "published_relative_path": "interrupted/fixture/english_poison-provider-response.json",
+      "size": 172,
+      "sha256": "dc16957c4ea52c8d825a08d3548682c0c4422730321e791bad1a005aa3922022",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_unsupported-api-result.json",
+      "published_relative_path": "interrupted/fixture/english_unsupported-api-result.json",
+      "size": 1109,
+      "sha256": "1be9fa6b803f9deaf439d16db7098f01b44872d4f3a44adff1bdabe272a6ca4b",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_unsupported-provider-request.json",
+      "published_relative_path": "interrupted/fixture/english_unsupported-provider-request.json",
+      "size": 969,
+      "sha256": "3259c200b828c678a4c3a09ba288157f93ef86ced0a372cce53972d7294a37eb",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "fixture/english_unsupported-provider-response.json",
+      "published_relative_path": "interrupted/fixture/english_unsupported-provider-response.json.invalid-bytes",
+      "size": 198,
+      "sha256": "a6eab4025a7c9c0877549f6e5d790f66af88ee7f2320e814954e638d8051f812",
+      "nul_bytes": 198,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "fixture/report.json",
+      "published_relative_path": "interrupted/fixture/report.json",
+      "size": 26275,
+      "sha256": "9dc4b525d30f3710de911a38c063510ce56aa847b1813912306587f21ceca111",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "local/arabic_fact-api-result.json",
+      "published_relative_path": "interrupted/local/arabic_fact-api-result.json.invalid-bytes",
+      "size": 1091,
+      "sha256": "e392d67986dfeb51ea809aa4026fb0a41d095c5a45dcb6c7a76814ec9cde375a",
+      "nul_bytes": 1091,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/arabic_fact-provider-request.json",
+      "published_relative_path": "interrupted/local/arabic_fact-provider-request.json.invalid-bytes",
+      "size": 898,
+      "sha256": "94d87f016ccdae3bdcd0dff13fa0c7c7c78985e8bec88e669a736c71ba4086ba",
+      "nul_bytes": 898,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/arabic_fact-provider-response.json",
+      "published_relative_path": "interrupted/local/arabic_fact-provider-response.json.invalid-bytes",
+      "size": 367,
+      "sha256": "3e80fe43343e5662f1cd066e8e0183618008b45699320f68f16b83babd8b93f4",
+      "nul_bytes": 367,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/arabic_poison-provider-request.json",
+      "published_relative_path": "interrupted/local/arabic_poison-provider-request.json.invalid-bytes",
+      "size": 1081,
+      "sha256": "5dc67e38028ea5d096fb45f29d02edf7a0f5073d2d1cb0ff27aac016cd9ed4d6",
+      "nul_bytes": 1081,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/english_fact-api-result.json",
+      "published_relative_path": "interrupted/local/english_fact-api-result.json.invalid-bytes",
+      "size": 1087,
+      "sha256": "3a8de7a2a64b65b5b42e0d39376f3fc392e0952678a5d470e16a1aa65ef9e4e3",
+      "nul_bytes": 1087,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/english_fact-provider-request.json",
+      "published_relative_path": "interrupted/local/english_fact-provider-request.json",
+      "size": 878,
+      "sha256": "fde54873421ee6d0fa57333ca472ce64e4cb43e162d29f5c3c0ebdb92f212b41",
+      "nul_bytes": 0,
+      "json_valid": true
+    },
+    {
+      "original_relative_path": "local/english_fact-provider-response.json",
+      "published_relative_path": "interrupted/local/english_fact-provider-response.json.invalid-bytes",
+      "size": 397,
+      "sha256": "323d24fa2bcef5fade2bb5f18fe2ac6708cecd19addbc6508ae1fc524b1a7750",
+      "nul_bytes": 397,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/english_poison-api-result.json",
+      "published_relative_path": "interrupted/local/english_poison-api-result.json.invalid-bytes",
+      "size": 1221,
+      "sha256": "4806a182b8ee3fb41983a9f1aaa70b9ff880174f1b9f9ff5c561be916acc3fa9",
+      "nul_bytes": 1221,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/english_poison-provider-request.json",
+      "published_relative_path": "interrupted/local/english_poison-provider-request.json.invalid-bytes",
+      "size": 976,
+      "sha256": "116d7399ce18e417bb9d1586091987731f6b78e79edbea12349960da3b9269b2",
+      "nul_bytes": 976,
+      "json_valid": false
+    },
+    {
+      "original_relative_path": "local/english_poison-provider-response.json",
+      "published_relative_path": "interrupted/local/english_poison-provider-response.json.invalid-bytes",
+      "size": 374,
+      "sha256": "86d41cdff2748528a5c1c67925e3ef7bc721ff38254828a9d43e5eaef318652c",
+      "nul_bytes": 374,
+      "json_valid": false
+    }
+  ],
+  "post_capture_owned_state_cleanup": "Exact interrupted local synthetic state directory removed after absence of matching capture processes; this is later cleanup, not a successful capture-run cleanup attestation."
+}

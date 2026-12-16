@@ -1,0 +1,7 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "documentation_checkout": "862410db1eb8b17d39b179cf81cb6a05a7f7d28e",
+  "probe_sha256": "7d1fc98c3c683fffcfef0672259cff03fa8828199abff298da82281e1b3489bc",
+  "protocol_written_before_execution": true,
+  "scope": "Two light-theme cases against unchanged803f7fd production assets. Initial broad4case run retained2 actual light contrast failures and2 dark unsupported-background guard failures;dark contrast not graded. Supported-domain probe selection narrowed without changing source,threshold or light measurements."
+}

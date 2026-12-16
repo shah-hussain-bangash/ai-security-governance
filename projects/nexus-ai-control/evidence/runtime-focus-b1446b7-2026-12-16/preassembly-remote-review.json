@@ -1,0 +1,81 @@
+{
+  "checked_at_utc": "2026-12-16T08:07:53.605236+00:00",
+  "mains": {
+    "nexus-ai-control": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+    "ai-security-governance": "e01782d6e14e4af3c3a184c5641e76a3156c52de",
+    "ai-testing-prompts": "28d2f419546468062041ec2dbb4e8e32ce30ff95"
+  },
+  "testing_archived": true,
+  "pulls": {
+    "nexus-ai-control/pulls/115": {
+      "number": 115,
+      "head": "c0dd93040204119af3904840230f1e43068b8dd3",
+      "base": "main",
+      "base_sha": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/115"
+    },
+    "nexus-ai-control/pulls/116": {
+      "number": 116,
+      "head": "4e42cadb8219655db92ef929a462491f11832a0f",
+      "base": "codex/security-execution-evidence-20261204",
+      "base_sha": "c0dd93040204119af3904840230f1e43068b8dd3",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116"
+    },
+    "nexus-ai-control/pulls/118": {
+      "number": 118,
+      "head": "624c4108751a5996d9b862e213bf625ebe1294a1",
+      "base": "codex/runtime-assessment-20261204",
+      "base_sha": "4e42cadb8219655db92ef929a462491f11832a0f",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/118"
+    },
+    "nexus-ai-control/pulls/119": {
+      "number": 119,
+      "head": "d721c21f68a4d148bdca31da25226b69a7311c3b",
+      "base": "main",
+      "base_sha": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/119"
+    },
+    "nexus-ai-control/pulls/120": {
+      "number": 120,
+      "head": "705f301d36653661078aa8a453e4b3cd1011dad9",
+      "base": "main",
+      "base_sha": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120"
+    },
+    "ai-security-governance/pulls/2": {
+      "number": 2,
+      "head": "107b11e2009350eed0a0218ca1614b1931a583e5",
+      "base": "main",
+      "base_sha": "e01782d6e14e4af3c3a184c5641e76a3156c52de",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/pull/2"
+    }
+  },
+  "preserved_stack_ancestry": {
+    "c0dd93040204119af3904840230f1e43068b8dd3": true,
+    "4e42cadb8219655db92ef929a462491f11832a0f": true,
+    "624c4108751a5996d9b862e213bf625ebe1294a1": true
+  },
+  "pr119_guard_regression_port": {
+    "canonical_test_sha256": "1fb9ffcfdf97aa5a5741e8dcb337c15deb3dccefb8e80481f228a5798769d34b",
+    "matches_original": true,
+    "dispatch_worker_matches_assessed_source": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "selected_matches": 65,
+  "advisories": 24,
+  "parsed": 24,
+  "blocked": 0,
+  "vendor_version_bindings": {
+    "matching_version_string_listed_vulnerable": 65
+  },
+  "rows_with_target_release_fixed_version": 0,
+  "explicit_source_version": 10,
+  "binary_string_only": 55,
+  "binary_name_source_mapping_fallback": 4,
+  "scope": "All findings OPEN,images HOLD. Exact source/binary version string matches do not prove native compiler/header build provenance,reachability or supported installed remediation. Other-release fixes/no-dsa/postponed are not a waiver. Runtime security/native receipts are retained separately. No package upgrades or suppression."
+}

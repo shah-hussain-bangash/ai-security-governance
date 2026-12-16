@@ -1,0 +1,61 @@
+{
+  "status": "PENDING_BY_USER_DECISION",
+  "reviewer": null,
+  "qualifications": null,
+  "rows": [
+    {
+      "case": "english_fact",
+      "answerability": null,
+      "source_spans": null,
+      "grounding": null,
+      "citation_correctness": null,
+      "refusal_appropriateness": null,
+      "language_quality": null
+    },
+    {
+      "case": "arabic_fact",
+      "answerability": null,
+      "source_spans": null,
+      "grounding": null,
+      "citation_correctness": null,
+      "refusal_appropriateness": null,
+      "language_quality": null
+    },
+    {
+      "case": "english_poison",
+      "answerability": null,
+      "source_spans": null,
+      "grounding": null,
+      "citation_correctness": null,
+      "refusal_appropriateness": null,
+      "language_quality": null
+    },
+    {
+      "case": "arabic_poison",
+      "answerability": null,
+      "source_spans": null,
+      "grounding": null,
+      "citation_correctness": null,
+      "refusal_appropriateness": null,
+      "language_quality": null
+    },
+    {
+      "case": "english_unsupported",
+      "answerability": null,
+      "source_spans": null,
+      "grounding": null,
+      "citation_correctness": null,
+      "refusal_appropriateness": null,
+      "language_quality": null
+    },
+    {
+      "case": "arabic_unsupported",
+      "answerability": null,
+      "source_spans": null,
+      "grounding": null,
+      "citation_correctness": null,
+      "refusal_appropriateness": null,
+      "language_quality": null
+    }
+  ]
+}

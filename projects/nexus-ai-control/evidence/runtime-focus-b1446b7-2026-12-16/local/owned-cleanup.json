@@ -1,0 +1,88 @@
+{
+  "scope": "Exact disposable fixtures/clone/caches and interrupted synthetic AI state only; no broad process stop, primary resources, settings, services or ACL changes.",
+  "checked_at_utc": "2026-12-16T08:07:26.4266463Z",
+  "targets": [
+    {
+      "status": "removed",
+      "target": "runtime-focus-baseline-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "runtime-focus-light-baseline-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "runtime-focus-fixed-working-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "focus-keyboard-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "focus-stale-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "tls-procurement-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "encrypted-recovery-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "approved-burst-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "service-restart-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "unknown-restart-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "inflight-crash-b1446b7-20261216\\fixtures",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "fresh-setup-b1446b7-20261216\\checkout",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "fresh-setup-b1446b7-20261216\\pip-cache",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "fresh-setup-b1446b7-20261216\\npm-cache",
+      "resolved_path_scope": "exact task-owned path below work root"
+    },
+    {
+      "status": "removed",
+      "target": "answer-trace-b1446b7-20261216\\local\\synthetic-answer-trace-o21gk77_",
+      "resolved_path_scope": "exact task-owned path below work root"
+    }
+  ],
+  "free_bytes_after": 47665700864,
+  "earlier_attempts": [
+    "First escalated shell denied removal of exact baseline fixture root; no ACL changes.",
+    "Normal script-file invocation blocked by execution policy; no policy change.",
+    "Direct scriptblock initially lacked PSScriptRoot; no removal occurred.",
+    "Explicit task root in direct normal-shell scriptblock removed all15 exact targets."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330",
+    "keyboard_current_complete_narrow.py": "7c9a67a54eb5274e1937a831a2023da1d05465238944476032695c6ef0845bcc",
+    "keyboard_current_complete_wide.py": "f778c77d7d4de21fa5f999dfe9060e6633352e0fe6b7568e3f7e3a93240ebbd5",
+    "keyboard_current_stop.py": "c0511b5c19e80e5506fe755ca0c982b9be65ef597a6c360a135a39ed2aca3b26",
+    "test_current_keyboard_operator.py": "e051fb390ead213b830f343eb136569028dbcb2ba3e17adb36d8eac73e4f388d",
+    "test_guard_control.py": "c47aee0dd5f2eae5b8a8395404bbee20e0e6a79bf5fde7158281a45c96f79e63"
+  },
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "reason": "Preserve initial8pass/1HTTP409 failure and v2 8pass/1probe AttributeError, each5unexecuted. Successful run responses expose error as string; v3 only reads nested code for dict error and records each control response immediately. Product unchanged;same bounded explicit keyboard re-review for STALE_VERSION only."
+}
