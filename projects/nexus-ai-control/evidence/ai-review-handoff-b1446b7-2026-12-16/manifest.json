@@ -9,8 +9,8 @@
     "reference-only-template.json": "51949d37f0d7666b16eea69a810dd98be8f9d1cb1d37a9588d3ab58a9c4e65c0",
     "REFERENCE_ONLY_WORKSHEET.md": "611730e5d9b617b6270cc9fec2160f469cf8a9cc6ab3e3754b6ffb072017d8d4",
     "source-binding.json": "5494c698f941306b418a1c7c0f98f6f80daa39a1ee63a5abd72d7636cdce2714",
-    "validation.json": "285e7276516e12570fb5abae78352c991fd546b7431efda1ebb37ca27401dbd5",
-    "verify.py": "ce5d6e3e07a90c42af3c7e4113000f07fe304dd06eb566a088eb6c2a4013773d"
+    "validation.json": "95274e8897d6d4fc3e38a2b61477ad0d9dd46d4711e21195b153fa597b530893",
+    "verify.py": "7d3ce04b7ca56930de0ade6d2e08f46c949feca966433d07431f9e89398781c9"
   },
   "scope": "Derivative pending-review worksheet,not an eighth runtime/model evidence campaign or independent quality acceptance."
 }

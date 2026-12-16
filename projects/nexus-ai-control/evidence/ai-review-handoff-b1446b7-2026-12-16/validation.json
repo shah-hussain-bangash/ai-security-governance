@@ -14,5 +14,12 @@
   "all_judgments_null": true,
   "quality_accepted": false,
   "new_model_calls": 0,
-  "scope": "Offline projection/integrity controls only;not six new model runs or a semantic/citation/refusal/language score,independent reference review or production acceptance."
+  "scope": "Offline projection/integrity controls only;not six new model runs or a semantic/citation/refusal/language score,independent reference review or production acceptance.",
+  "checker_portability": {
+    "initial_exit_code": 1,
+    "initial_checker_commit": "d598a02ac1c36ad064d44dd311f03684e372fef2",
+    "initial_failure": "UnicodeDecodeError: standalone checker read UTF8 Arabic Markdown with Windows default cp1252.",
+    "correction": "Explicit encoding=utf-8 for both worksheet reads;source questions,excerpts,answers,bindings and blank judgments unchanged.",
+    "scope": "Offline checker portability defect,not a model/runtime or independent-review failure. Corrected invocation must run without forced UTF8 mode."
+  }
 }
