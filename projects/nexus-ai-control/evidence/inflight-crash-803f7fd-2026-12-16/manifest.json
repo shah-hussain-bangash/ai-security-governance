@@ -1,0 +1,17 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "date": "2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "8d2f8b2591dd1f06d5b44ed23906ff0002c50c9d9054d458b512d75f9925f1b8",
+    "protocol.json": "7b5d20e6c1bb70023a7c4783274e7fa6c89ce770c2ec37655c1c3208c54e9661",
+    "README.md": "713508248c5a9ffc40f8f912bc56eb2dfbc54e7c8760b3cff5ad3853b87ed244",
+    "results.xml": "d324a8deb8856cb660e253101264d1c723edc57f0190bac170858a17c9e9e493",
+    "run.json": "11c71ff52bfd297746029d1c805fac083d2dfdf2600795a75dea3ea57ddc82d1",
+    "stored-state.json": "1789945b0a85ae93f9dd6e86d74844256635d887e83fd739c099fee182f2d8cf",
+    "test_inflight_crash.py": "162582e0e375fb1a662e49c408c446630d0220cfec658dceac255d865c89b972",
+    "validation.json": "75951d2137ab3c9167b7aec32757b7bb6ce05bfde09e3c4ba52ffbb4dff83c90",
+    "verify.py": "0d43db6fa66a7bb828e56275cdfd73f4da7e0d59044cd9f53239218402bd469b"
+  },
+  "scope": "Unsigned consistency evidence for one abrupt owned-worker loss after synthetic receiver commit,unmodified replacement,natural lease expiry and actual HTTPS reconciliation. No product change,universal exactly-once,independent or production acceptance."
+}
