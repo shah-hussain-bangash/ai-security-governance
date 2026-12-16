@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**Recorded-image handoff review:** [Seven CI ZIPs verified](evidence/image-recovery-review-6a9e50b-2026-12-16/README.md) contain18 JSON/XML reports and no image exports/layers. They cannot restore the locally missing recorded default image identities. A bounded opt-in archive proposal is documented only,subject to existing quota/no-paid-resource constraints. No image rebuild/import,workflow/retention change or acceptance;both image holds remain.
+
 **16 December default-image review:** [Fresh vendor facts and Docker availability](evidence/vendor-review-6a9e50b-2026-12-16/README.md): 17 pages/58 High matches, zero selected Trixie fixed rows, no target/policy change and four raw HTML changes versus 15 December. Docker server29.8.2 is reachable outside the restricted shell; three recorded default-image identities were not found in the active context, so configured APT/exact-image execution remain NOT_RUN. No pull,container,build/scan or risk acceptance; both images HOLD.
 
 **History freshness source review:** [Read-only review at 6a9e50b](evidence/history-snapshot-review-6a9e50b-2026-12-15/README.md) confirms manual action-history refresh, criteria retention and fresh detail GET at row open. Five existing browser cases rebound, not rerun; no product/polling/UI change or new acceptance. Operator instructions distinguish saved rows and an already-open detail snapshot. Both image holds and independent gates remain.
