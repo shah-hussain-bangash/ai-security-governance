@@ -1,0 +1,16 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "docker-access.json": "3b00d401d6acdc992a34986d76ee2eb1ea634a74f634fa72096c5f93020f41ad",
+    "high-match-review.csv": "82bc38c225e764ca34a8575a2574caa48c076c1d9f7630a814a7be70f48e35e4",
+    "README.md": "7890610b1b9b94220a2d55fadd0841876fc1bb767f62228cdb3390b30c5b9781",
+    "source-image-binding.json": "844f0c9c33d3eb418b1f2bddae1da62f1bec5fdb89ef05f47e9b96dd028f68dd",
+    "table_parser.py": "5235d4173b94adb618e8886df53d5199fdbcca5d7cb5bb2281f32c302e7625d2",
+    "vendor-delta.json": "f5400963a8516143b166fc0d2f2b6e8509db0aafbb680a74da88a0625f7a8e93",
+    "vendor-review.json": "e986dcc4b93b84c7a7d7e1b8668c9807b586dfccc6bb44e4913bd725cd48a260",
+    "verify.py": "1b72d9886ff2da7109066e2e798a39c885c384453ad0dd5e62e25f7bf080a08a"
+  },
+  "scope": "Dated official vendor table/source/hash audit and read-only Docker availability/named-image lookups. No new runtime,build/scan,qualified native or production acceptance."
+}

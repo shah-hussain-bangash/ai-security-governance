@@ -1,5 +1,7 @@
 # nexus-ai-control: Security and Governance
 
+**16 December default-image review:** [Fresh vendor facts and Docker availability](evidence/vendor-review-6a9e50b-2026-12-16/README.md): 17 pages/58 High matches, zero selected Trixie fixed rows, no target/policy change and four raw HTML changes versus 15 December. Docker server29.8.2 is reachable outside the restricted shell; three recorded default-image identities were not found in the active context, so configured APT/exact-image execution remain NOT_RUN. No pull,container,build/scan or risk acceptance; both images HOLD.
+
 **History freshness source review:** [Read-only review at 6a9e50b](evidence/history-snapshot-review-6a9e50b-2026-12-15/README.md) confirms manual action-history refresh, criteria retention and fresh detail GET at row open. Five existing browser cases rebound, not rerun; no product/polling/UI change or new acceptance. Operator instructions distinguish saved rows and an already-open detail snapshot. Both image holds and independent gates remain.
 
 **Consolidated candidate review:** [One offline inventory](evidence/review-entrypoints-6a9e50b-2026-12-15/README.md) binds 213 selected retained file hashes across ten immutable packets: 200 current-source and 13 historical handoff hashes. Source remains 6a9e50b; this is a documentation/hash audit, not 213 tests or a new runtime/model/build/scan run. Both image holds and independent gates remain.

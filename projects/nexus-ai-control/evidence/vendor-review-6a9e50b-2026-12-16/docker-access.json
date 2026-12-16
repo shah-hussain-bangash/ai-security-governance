@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-16",
+  "recorded_at_utc": "2026-12-16T04:58:31.590323+00:00",
+  "initial_restricted_shell": {
+    "command": "docker version --format Server.Version",
+    "exit_code": 1,
+    "result": "Docker config read and daemon-pipe access denied; no configuration content exported"
+  },
+  "elevated_readonly_retry": {
+    "command": "docker version --format Server.Version",
+    "exit_code": 0,
+    "server_version": "29.8.2"
+  },
+  "server_platform": {
+    "command": "docker info --format OSType/Architecture",
+    "exit_code": 0,
+    "value": "linux/x86_64"
+  },
+  "image_lookups": [
+    {
+      "identity": "sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b",
+      "command": "docker image inspect --format Id",
+      "exit_code": 1,
+      "result": "No such image"
+    },
+    {
+      "identity": "sha256:7852b7fc419b1fc80f29d1b68208e8808a86898e20bb0a2be5f6b5e621521232",
+      "command": "docker image inspect --format Id",
+      "exit_code": 1,
+      "result": "No such image"
+    },
+    {
+      "identity": "nexus-pilot-smoke@sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b",
+      "command": "docker image inspect --format Id",
+      "exit_code": 1,
+      "result": "No such image"
+    }
+  ],
+  "active_context_scope": "The CLI active configured context only;context settings not changed. These named-identity failures do not establish absence under all contexts,registries or alternate names.",
+  "configured_apt_query": "NOT_RUN_REQUIRED_RECORDED_IMAGE_NOT_FOUND",
+  "new_exact_image_execution": "NOT_RUN",
+  "containers_started": 0,
+  "images_pulled_or_built": 0,
+  "existing_services_changed": false,
+  "credentials_or_settings_changed": false,
+  "scope": "Retained observations of read-only CLI calls on16December;not a permanent Docker-unavailable claim or proof of universal image absence. No native/application/risk/production acceptance."
+}
