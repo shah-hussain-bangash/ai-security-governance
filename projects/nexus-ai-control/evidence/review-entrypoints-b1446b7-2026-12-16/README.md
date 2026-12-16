@@ -12,9 +12,13 @@ Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, full tree **dd1be
 
 | [tls-negative-lookup](https://github.com/shah-hussain-bangash/ai-security-governance/tree/904523bc06c636f7b21d290f19582e962f96fdd9/projects/nexus-ai-control/evidence/tls-negative-lookup-b1446b7-2026-12-16/README.md) | 17 | `904523bc06c636f7b21d290f19582e962f96fdd9` |
 
-These **442 per-packet file entries** include overlapping copies; they are not tests, unique workflows or independent sign-off. Six original manifest hashes and this bundle's own hashes are checked separately. Original packet bytes/source/date/environment/failures/warnings/skips remain unchanged. Core packet includes the earlier interrupted AI campaign; the separately frozen actual-model packet supplies its own six-call observations, not a repaired earlier pass. Dark-focus packet retains two initial measurement-guard failures and 2 revised passes, not a whole-WCAG verdict.
+| [unmatched-lookup-ui](https://github.com/shah-hussain-bangash/ai-security-governance/tree/9b1fed5eade52ad93a57a65df72fbb3a182a3ced/projects/nexus-ai-control/evidence/unmatched-lookup-ui-b1446b7-2026-12-16/README.md) | 32 | `9b1fed5eade52ad93a57a65df72fbb3a182a3ced` |
+
+These **474 per-packet file entries** include overlapping copies; they are not tests, unique workflows or independent sign-off. Seven original manifest hashes and this bundle's own hashes are checked separately. Original packet bytes/source/date/environment/failures/warnings/skips remain unchanged. Core packet includes the earlier interrupted AI campaign; the separately frozen actual-model packet supplies its own six-call observations, not a repaired earlier pass. Dark-focus packet retains two initial measurement-guard failures and 2 revised passes, not a whole-WCAG verdict.
 
 Four separately frozen negative TLS lookup cases pass:404 missing,200 mismatched receipt,503 unavailable and200 wrong tenant each preserve unknown before a later valid GET verifies the original receipt. One POST/two GETs/one stored effect and claim per case;26 selected final action audit rows retained. Not browser/restart/customer/production or universal exactly-once acceptance.
+
+Four separately frozen production-built keyboard UI cases pass with zero failures/errors/skips/warnings at320/1440 light/dark. An explicit API-side first-lookup None fixture retains unknown, warning, uncertain audit tone and enabled reconciliation; a later original lookup verifies one stored purchase. All12 raw synthetic captures inspected. Distinct from real TLS fault tests; not human/AT/full accessibility or production acceptance.
 
 ## What the retained measurements support
 
