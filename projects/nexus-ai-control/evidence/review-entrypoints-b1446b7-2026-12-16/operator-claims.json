@@ -1,0 +1,58 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "schema": 12,
+  "console": "0.16.2",
+  "source_files_sha256_lf": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "8bcaaa15fefa4b64759ad22ff6ee8eb78dfc1bb4fe6eec0cfe32d82d9f8a49b4",
+    "backend/nexus/service.py": "72c948fc84701445b720378409b1d95840c6bc163f750977263517a62bfe9bb8",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/nexus/business_connector.py": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d",
+    "backend/nexus/mock_connector.py": "4b37c00be39818445fe624e7fb885cac9e12adfb01acb849bd781fd855d5282d",
+    "backend/nexus/durable.py": "05b5817e848584291aaee8d950ad82d845f1e96d837b86e2fb902b070cf471b8",
+    "backend/nexus/approval_history.py": "428aa1b5139488cc152d38f107ff5d4395e688a38d0f6a1891af6e64500a918b",
+    "backend/nexus/db.py": "2e83213a927489f48af23ba4e0971574a5c3875e9c692ea290b24dbe895c1b77",
+    "backend/nexus/__init__.py": "cc0dc8b3deb7ca2712fed24a0b64a323c02baf5f878846b7202623d6e8fc409d"
+  },
+  "operator_roles": [
+    "engineer",
+    "owner",
+    "security"
+  ],
+  "approval_roles": [
+    "approver"
+  ],
+  "reconcile": {
+    "path": "/v1/actions/{id}/reconcile",
+    "permission": "operate",
+    "write_authenticated": true,
+    "original_operation_arguments": [
+      "a.id",
+      "a.envelope"
+    ],
+    "invoke_calls_in_handler": 0,
+    "explicit_errors": [
+      {
+        "http": 409,
+        "code": "DESTINATION_CHANGED"
+      },
+      {
+        "http": 409,
+        "code": "NOT_UNKNOWN"
+      },
+      {
+        "http": 503,
+        "code": "RECONCILIATION_UNAVAILABLE"
+      }
+    ],
+    "unmatched_result_retains_matched_false": true,
+    "source_line": 291
+  },
+  "http_lookup": {
+    "method": "GET",
+    "original_operation_path": "/operations/{action_id}",
+    "source_line": 111
+  },
+  "worker_lease_seconds": 60,
+  "scope": "Read-only static AST facts at pinned source,not new runtime/role/receiver/incident acceptance. Transaction ordering,HTTP behavior and recovery rely on separately scoped retained source-bound tests. No application imports,service/state changes or database/model calls."
+}

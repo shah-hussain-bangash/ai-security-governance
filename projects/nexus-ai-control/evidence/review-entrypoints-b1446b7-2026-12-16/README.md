@@ -1,0 +1,44 @@
+# Current NEXUS review entry point — 16 December 2026
+
+Assessed product **b1446b761433e6b5e4e0bcd75f51127e37aa7c4b**, full tree **dd1be9dd261075da40a6afb80a95bb00fbb5b287**, schema **12** / console **0.16.2**. [Pinned inventory](inventory.json) · [offline verifier](verify.py) · [operator source facts](operator-claims.json) · [dated preassembly GitHub snapshot](preassembly-remote-review.json). Product eight subtrees/root build inputs are unchanged; later documentation heads are not another full-tree CI run.
+
+| Pinned packet | Payload-file entries | Original security commit |
+| --- | ---: | --- |
+| [procurement-ci-images](https://github.com/shah-hussain-bangash/ai-security-governance/tree/11e8e3875c1cb3d895ae618c0dcfe62dca492d7c/projects/nexus-ai-control/evidence/runtime-focus-b1446b7-2026-12-16/README.md) | 171 | `11e8e3875c1cb3d895ae618c0dcfe62dca492d7c` |
+| [fixture-writer](https://github.com/shah-hussain-bangash/ai-security-governance/tree/56e2dfc84c81c5eca0cabea8db1abe99048014f3/projects/nexus-ai-control/evidence/durable-fixture-capture-b1446b7-2026-12-16/README.md) | 69 | `56e2dfc84c81c5eca0cabea8db1abe99048014f3` |
+| [actual-model](https://github.com/shah-hussain-bangash/ai-security-governance/tree/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16/README.md) | 130 | `309c4f231547b99d82d6c6175173a4d69742868e` |
+| [dark-focus](https://github.com/shah-hussain-bangash/ai-security-governance/tree/3f58e8f72d568e97f7449595f43369d5d306da76/projects/nexus-ai-control/evidence/dark-focus-pixels-b1446b7-2026-12-16/README.md) | 41 | `3f58e8f72d568e97f7449595f43369d5d306da76` |
+
+These **411 per-packet file entries** include overlapping copies; they are not 411 tests, unique workflows or independent sign-off. Four original manifest hashes and this bundle's own hashes are checked separately. Original packet bytes/source/date/environment/failures/warnings/skips remain unchanged. Core packet includes the earlier interrupted AI campaign; the separately frozen actual-model packet supplies its own six-call observations, not a repaired earlier pass. Dark-focus packet retains two initial measurement-guard failures and 2 revised passes, not a whole-WCAG verdict.
+
+## What the retained measurements support
+
+Hosted CI 49746730370:11 successful jobs, 11 original source guards, 7 ZIP-hash receipts. Product tree matches hosted checkout 9240d9787e22f91c4eb0df3aedffbb1fd0c3df34. Backend Python 3.12/3.14 each 2768 passed/22 skipped; PostgreSQL 2749/17 plus recovery 24/0; browser 88/0; Windows 22/1; frontend Node 22/24 each 219 passes. Three dispatch-cutoff cases pass in each selected backend/PostgreSQL report. These overlapping suites remain their original run, not new tests or archive downloads.
+
+Current-source local core includes 14 keyboard and 4 stale-command cases, TLS 8, encrypted recovery 3, same-state restart 2, bounded batches 2, graceful unknown restart 1, abrupt in-flight loss 1 and fresh setup 8 stages, with separate scopes. Abrupt receiver-commit/worker-loss uses natural 60s lease recovery, POST 1/GET 1, one actual stored effect/claim and original receipt/approval/audit. Receiver idempotency and authoritative lookup remain adapter obligations, not universal exactly-once execution.
+
+New actual-model packet: 18 storage/fault tests, six canned dispatches/35 controls and six actual local-model calls/36 controls. All 56 payloads/56 receipts reopen, 12 trace/checkpoint bindings and 6 negative controls verify. Actual provider usage 1063/142 prompt/output tokens; HTTP/body mean/max 0.826763/4.007929s, in-process API 0.949180/4.271489s, with explicit six-call/local/self-reported measurement limits. Grounding, citation correctness, model refusal, language quality and independent English–Arabic references/answers remain ungraded/PENDING BY USER DECISION.
+
+Dark-focus observations:Chrome 159.0.8154.59, 16 nominal points/48 comparisons, lowest rendered-cue/original-neighbour 10.119800807838:1. Four focused originals/four controlled cue-hidden references inspected. Full perimeter/gradient, AA/corners, text/all-controls, forced-colours, clipping/occlusion and human/spoken-screen-reader acceptance remain pending. The aggregate checker does not recompute PNG pixels; use that packet's separate Pillow verifier for its retained-pixel scope.
+
+## Operator-source corrections
+
+The app runbook is reconciled from its earlier 6a9e50b heading to this source. Static AST inspection confirms operate roles **owner/security/engineer**, approval role **approver**; active session/workspace/environment/CSRF/context controls still apply. Reconciliation calls original-operation lookup, not invoke; HTTP adapter lookup uses GET. NOT_UNKNOWN/DESTINATION_CHANGED 409 and RECONCILIATION_UNAVAILABLE 503 are explicit. A successful HTTP response or execution.reconciled audit may still represent unmatched/unknown state. Claims/attempts are not remote purchase counts; failed status alone is not proof of no effect. These are source facts and operational distinctions, not newly exercised role/incident acceptance.
+
+The dispatch cutoff remains the committed authorization transaction:current requester/reviewer eligibility, fingerprint, policy, grant/tool/destination/expiry are checked under workspace admission; post-commit revocation cannot undo an authorized external invocation. Claim expiry moves uncertain work to outcome_unknown on worker polling, not automatic requeue/replay. The new runbook separates purchase-action and workflow state, explicit stale-version refresh/review, and same-version isolated restore from any primary/customer operation.
+
+## One offline check
+
+From full-history security/application checkouts containing these objects:
+
+```powershell
+python -B projects/nexus-ai-control/evidence/review-entrypoints-b1446b7-2026-12-16/verify.py --security . --application ../nexus-ai-control
+```
+
+Python standard library/Git only; no install, network, app, model, receiver, database, browser or process-control calls. Checks 411 pinned payload hashes/four original manifests plus bundle hashes; unchanged product/root inputs, schema/version, stack ancestry and canonical PR #119 regression; static operator facts; retained CI/image/AI/accessibility status. It does not redownload CI archives, rebuild/scan images, regenerate answers, recompute PNG pixels, authenticate an independent reviewer or establish publisher trust. Packet-specific verifiers retain their separate requirements and measurement scope. This unsigned read-only consistency command does not grant incident authority.
+
+## Release decisions and holds
+
+Both image paths **HOLD**, all findings **OPEN**. Current default receipt 9e0113b476d24d5c80ece2a0054340062ee0509cded8d0ca1664d5ebefa3b5e7 has 59 High/68 Medium/14 Low/55 Negligible/6 Unknown; experimental b9753a0da3f71893cbbf4ddbe49bf7f41567ac513fff9df939ce11bdbd380597 has 190 Medium/6 Low. Core retains exact SBOM/config/manifest, scanner/database/date/vendor/native scope. Supported remediation/native applicability, independent semantic/bilingual review, human/AT accessibility, representative contention/capacity, key custody/off-host recovery and authorized customer/real-IdP/managed-secret/cloud/production acceptance remain pending. No waiver, VEX, risk acceptance or reviewer is invented.
+
+Next decision:maintainer preservation/scope review of draft app PR #120 with security PR #2, then conditional older-PR disposition. PR #115→116→118 ancestry and the separately based PR #119 canonical regression port remain preserved; none merged/closed/retargeted. PR #118's historical successful run belongs to 624c410/run 47774681432. Preassembly snapshot is dated, not live verification. Testing stays archived with its NEXUS-only proposal in app docs; Cloud/MLOps and System Design stay local. No merge, primary workspace/schema/state/credentials/settings/services upgrade, paid resource or deployment. Synthetic local/hosted evidence is not production acceptance.

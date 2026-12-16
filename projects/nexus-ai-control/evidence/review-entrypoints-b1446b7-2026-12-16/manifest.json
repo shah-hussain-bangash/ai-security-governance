@@ -1,0 +1,13 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "inventory.json": "89eeb74d136a713226847fc22f0c6a9c2821cd76c06d68b0ff60df6c06679f46",
+    "operator-claims.json": "d70f97d976efe942794c0b58409fea02954f8527ef9d02745d303af5c47caf7c",
+    "operator_source_review.py": "ce517b802fdaf67e924289d37f8d686506558a5d2640294e18cac3675746d7fa",
+    "preassembly-remote-review.json": "c5cedf93de9517f8d9917420993bd4be9b3e4beb0306833d4167c23f32ef5367",
+    "README.md": "95c33dbbbc847aa888f0f46d5347f536f63f811a836d2de0eaa0344deffe7e6f",
+    "verify.py": "10f70174e9fbb0739e4f9386e2f5402b4457d9f9da1a242aadd3807eb1b57ef4"
+  },
+  "scope": "Unsigned bundle consistency,not new runtime/independent or production acceptance."
+}
