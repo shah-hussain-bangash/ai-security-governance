@@ -24,3 +24,9 @@ Maintainer preservation/scope review of draft app PR #120/security PR #2 is next
 ## Offline export check
 
 [Reproduction instructions and measured receipt](evidence/offline-portability-7309990-2026-12-17/README.md): four checks completed, zero unexpected failures, two expected corruption rejections. This checks the pinned public packet from a disposable local export; it adds no application execution, new CI/image/model result, independent provenance or acceptance. Product source remains 7309990cb39bea01586ea3fa5651871504814d56.
+
+## Fresh local setup at the current product revision
+
+**New current-source local setup:** [Frozen plan, measured report, dependency checks and cleanup](https://github.com/shah-hussain-bangash/ai-security-governance/blob/621de83978ef57051ec38cdc80fd72793358930c/projects/nexus-ai-control/evidence/fresh-local-setup-7309990-2026-12-17/README.md). A new disposable local clone at **7309990cb39bea01586ea3fa5651871504814d56** completed all **8 setup stages** with exit 0. The in-process smoke denied anonymous access/self-approval, required an independent reviewer, then saved one MockBusiness calls-ledger row and matching verified-action/audit records. `pip check` passed; the read-only npm audit reported zero findings for the locked frontend tree; all **14 rebuilt assets match** the current captured build. The five exact new checkout/cache/configuration roots were removed. This was not a GitHub network clone, independent receiver purchase-table assertion, OS-worker restart, full UI rerun, new image/model run or production acceptance. Earlier setup/load/native-drill records retain their original sources; both image holds and all 14 unaccepted release gates remain.
+
+Current application documentation: **3c7d824905a2adf2cf8dfa5393ad5c45e5f5bd97**. This supplemental packet has **12 payload hashes** plus its manifest; it leaves the earlier 128-entry core and offline-export packet unchanged. File counts are not test counts.
