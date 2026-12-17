@@ -1,0 +1,13 @@
+{
+  "application_source": "c8f6421c4f2b6ab4fc6e60819e03c1459620c9cf",
+  "group": "components",
+  "exit_code": 0,
+  "elapsed_seconds": 12.493,
+  "counts": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "captures_sha256": {}
+}

@@ -1,0 +1,12 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "85cfb3c31756bfbf38f101f644075682d5143d23",
+  "started_at_utc": "2026-12-17T05:21:01.743970+00:00",
+  "bounds": {
+    "process_seconds": 240,
+    "keyboard_target_tabs": 90,
+    "expected_screenshots": 8,
+    "run_admissions": 0,
+    "receiver_effects": 0
+  }
+}
