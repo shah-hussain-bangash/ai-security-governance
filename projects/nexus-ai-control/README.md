@@ -20,3 +20,7 @@ Maintainer preservation/scope review of draft app PR #120/security PR #2 is next
 ## Historical evidence at its actual source
 
 [Previous 389e63a project index](https://github.com/shah-hussain-bangash/ai-security-governance/blob/ff72f1465c965ac69ded548280d2bd7c0e1e48da/projects/nexus-ai-control/README.md) preserves the original 244-entry core, 15-entry contention, 22-entry real OPA/skip and 5-entry review-map documentation scopes. Their raw bytes and strict original verifiers remain unchanged and require matching historical source. Earlier archived timelines remain reachable there. No old scan/model/UI/native measurement is silently relabeled as this final candidate.
+
+## Offline export check
+
+[Reproduction instructions and measured receipt](evidence/offline-portability-7309990-2026-12-17/README.md): four checks completed, zero unexpected failures, two expected corruption rejections. This checks the pinned public packet from a disposable local export; it adds no application execution, new CI/image/model result, independent provenance or acceptance. Product source remains 7309990cb39bea01586ea3fa5651871504814d56.
