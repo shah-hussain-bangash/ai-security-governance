@@ -1,0 +1,11 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "source_tree": "fadf8fcc7ac5d3411619328f1faee2bf5fbbb0b9",
+  "prepared_at_utc": "2026-12-17T06:37:13.872981+00:00",
+  "runner_sha256": "6cef0a19796577c57d2194204a8e136cdf32095c82b818b30f2e7dacc0e48040",
+  "written_before_execution": true,
+  "expected_setup_stages": 8,
+  "expected_schema": 12,
+  "expected_stored_mock_dispatch_calls": 1,
+  "scope": "New local Git clone from existing repository; new venv, public-registry installs/build and fixture init plus in-process synthetic governance smoke. Not a GitHub network clone, OS-process restart, backup/restore, actual independent receiver purchase table, model/image scan or production acceptance. No primary state/settings/service/credentials changes."
+}

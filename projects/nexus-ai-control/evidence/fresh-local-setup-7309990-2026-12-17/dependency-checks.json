@@ -1,0 +1,41 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "checked_at_utc": "2026-12-17T06:40:02.192438+00:00",
+  "pip_check": {
+    "exit_code": 0,
+    "passed": true
+  },
+  "npm_version": "11.19.0",
+  "npm_audit_exit_code": 0,
+  "npm_audit_elapsed_seconds": 1.526,
+  "frontend_lock_sha256_lf": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+  "registry": "https://registry.npmjs.org",
+  "advisory_database_version": "Not exposed by npm audit response",
+  "scope": "Read-only audit of fresh locked frontend dependency tree including build/dev dependencies. Not shipped-bundle exploitability,final-image scan,supported upgrade verification or accepted risk. No npm audit fix/upgrade/suppression.",
+  "audit_status": "COMPLETED_NO_REPORTED_FINDINGS",
+  "raw_report_sha256": "2207183731d18b137e5b63d3d7d31ec2893887170f7a5f835d455c1a33353776",
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 5,
+      "dev": 117,
+      "optional": 53,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 121
+    }
+  },
+  "finding_records": [],
+  "asset_receipt_security_path": "projects/nexus-ai-control/evidence/forced-surface-7309990-2026-12-17/captures/receipt.json",
+  "fresh_production_assets_match_current_captured_build": true,
+  "fresh_asset_count": 14,
+  "captured_asset_count": 14,
+  "fresh_tracked_source_unchanged": true
+}

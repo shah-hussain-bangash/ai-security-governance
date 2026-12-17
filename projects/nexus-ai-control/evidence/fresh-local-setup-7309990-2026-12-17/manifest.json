@@ -1,0 +1,19 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "source_tree": "fadf8fcc7ac5d3411619328f1faee2bf5fbbb0b9",
+  "files_sha256": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "cleanup.json": "78b65e54ef4ad0afc436c4d2c8ea2615012a15fd13ce2d89407f973aee16541a",
+    "dependency-check-runner.py": "c6abcaf4811a968a9ecbb31093041a23c7c97aaf20f134b8d3a5351f96b9ee2d",
+    "dependency-checks.json": "69e164fca625b755cdb121970d69967464cc9254a23b7322635162fb6486feca",
+    "dependency-protocol.json": "fe9be5fac22c7cadc756165a87d05d067dbd4ad2bb53d1e8b4bd4cbf7720ad53",
+    "npm-audit.json": "2207183731d18b137e5b63d3d7d31ec2893887170f7a5f835d455c1a33353776",
+    "protocol.json": "14ce606196e7d322fceb7d901e4f1a81ed2039cde1674913f45b12c695723c2e",
+    "README.md": "d65fd13f1abd037abe9b66ccb310cce3e7d857d74571ce251e7d7a580685c6fd",
+    "setup-report.json": "55b6a03df9222b8f68867d305cd06d58fa1a569ffa1bf2a8c4c98ff864c76813",
+    "setup-runner.py": "6cef0a19796577c57d2194204a8e136cdf32095c82b818b30f2e7dacc0e48040",
+    "source-binding.json": "33a89a3704495b7e1abf591b829c4325889121fc80d911f617f095630451dc07",
+    "verify.py": "aaa6d62630ad5e82c4decb1cbdd23551a7a5adc16f9861d0deb45549af6bd1ad"
+  },
+  "scope": "Unsigned evidence consistency; file count is not test count; no acceptance"
+}
