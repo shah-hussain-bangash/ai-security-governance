@@ -1,0 +1,32 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "files_sha256": {
+    ".gitattributes": "3b177a15b34c33ce5f7dd63a555e90b8d07f573bc6fe3f7dbe7e544730e46053",
+    "cleanup.json": "c725f484b47e4b6640d2904ab4075ed8908601cf7accd091e7c76f9a7c029559",
+    "download.json": "89b182a1648ef52d21ca9f3452bcfc702adf0ffe92f6f055679c6b5b283251fc",
+    "environment.json": "e9c9fcbe73716fa311c90e01cfa13fa26e2308da8507c934cd9009d541886d7c",
+    "opa_windows_amd64.exe.sha256": "72c53426d9925753a055e940d59d34ad1573e2dab83f99bf0f8a96d31898cb5b",
+    "protocol/freeze-manifest.json": "08c449cafa1b51684026fa4223d5479206b09002c220811820d0aab324112ebb",
+    "protocol/original_test_opa_integration.py": "13cae614ce69a656c5511abe61d64c0418701a99011563feed8b0361dfe142f7",
+    "protocol/protocol.json": "fd474d23bbddd4eca6cf46b8b043ec1f28178269f6b821710b7648083274ca19",
+    "protocol/test_live_opa_current.py": "aa9d66de72b795dad6784078f68f6ef9c6278790a55116e249814afcaa128e8e",
+    "README.md": "5ac7ddf10ee662b66a593b2b3825989d577062ce2932cc112d0937e8c004af4f",
+    "release-metadata.json": "442f2dbd9c347bcd0a985563774b54a17560177d79198c47495755abc0684c63",
+    "report-transform.json": "27b249cceb6e5341ccfb00f998af46e7df60865d2fc51ca8b3c2bcf00457b113",
+    "results.xml": "c23cc37c43b2eed068cf3335e07ef6a2a3d1ac2fd6d742021d3130461666ba46",
+    "run.json": "f032b326a559cc5b48d4edf571763ffdd8a1411b06153480354bd0373157e515",
+    "runner.py": "e8451d2adc2061d5eb06b0d926e494661b25cbb7e38b896eeb12090c8d357261",
+    "selected-synthetic-rows.json": "b1dde5b9867f2e558fb8d5bec0ba0a14da2f107ade1701b7573a3a634395b34e",
+    "selected_row_collector.py": "783e271e8a35974b814caf19582886f9272975d575c0cf0bbaa6454f8fcb4f47",
+    "skip-register.json": "3c4875d84191895115bbeea693590f4fa779e122710760df348799a1ab29e03d",
+    "skip_register_collector.py": "871f792eb7647ef32a3b19b4110ddd134182ee212f3380518de3cbc2f4821dfe",
+    "verify.py": "2e989830eb8deeaf029cfa848caca64cb39a0263b75176dffadfdc3a0dd26c20",
+    "version.txt": "fe64a91db945d128efa5002416ba7b91871263f9c8d6df6af75d71e9de1d639a"
+  },
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "production_acceptance": false,
+  "scope": "Unsigned retained evidence consistency;not independent authenticity/acceptance."
+}

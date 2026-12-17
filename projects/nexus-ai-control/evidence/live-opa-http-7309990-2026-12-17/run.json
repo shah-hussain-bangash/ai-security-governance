@@ -1,0 +1,142 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "protocol_sha256": "fd474d23bbddd4eca6cf46b8b043ec1f28178269f6b821710b7648083274ca19",
+  "binary_sha256": "100c670c28844018c8f5ed90e9fed4866f39eb03c79be59426dfd54ad79c9fc3",
+  "exit_code": 0,
+  "elapsed_seconds": 3.872,
+  "ended_at_utc": "2026-12-17T07:23:10.314387+00:00",
+  "counts": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "cases": {
+    "live_opa.case.allow": {
+      "amount": "5000.00",
+      "approval_status": null,
+      "attempts": 0,
+      "audit_events": [
+        "policy.allow"
+      ],
+      "decision": "allow",
+      "envelope": {
+        "action": "purchase:create",
+        "agent_id": "34eddc96-7d9c-4e85-96e4-f1190044efbc",
+        "arguments": {
+          "amount": "5000.00",
+          "currency": "USD",
+          "purpose": "Synthetic test request",
+          "supplier_id": "SUP-DEMO-104"
+        },
+        "destination": "mock-business-v1",
+        "env": "staging",
+        "org_id": "northstar",
+        "policy_version": 1,
+        "resource": "purchase_requests",
+        "schema_version": "1",
+        "simulation": "normal",
+        "tool_id": "38424643-5779-4e38-90db-1732d66142b5",
+        "tool_version": "1.0"
+      },
+      "payload_hash": "12bcf99824f40239112788b2c0b7d011def057c741204f422c3ac76444a0c98b",
+      "policy_version": 1,
+      "receiver_effects": 0,
+      "scope": "Original source test body unchanged;real loopback OPA HTTP decision;no worker dispatch or end-to-end purchase claimed.",
+      "status": "queued"
+    },
+    "live_opa.case.require_approval": {
+      "amount": "12500.00",
+      "approval_status": "pending",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "decision": "require_approval",
+      "envelope": {
+        "action": "purchase:create",
+        "agent_id": "e17010b1-f7a7-44e4-bf05-564febd4e1ec",
+        "arguments": {
+          "amount": "12500.00",
+          "currency": "USD",
+          "purpose": "Synthetic test request",
+          "supplier_id": "SUP-DEMO-104"
+        },
+        "destination": "mock-business-v1",
+        "env": "staging",
+        "org_id": "northstar",
+        "policy_version": 1,
+        "resource": "purchase_requests",
+        "schema_version": "1",
+        "simulation": "normal",
+        "tool_id": "7a4b9d7b-e4f1-40b6-8e18-30d5122f4d5b",
+        "tool_version": "1.0"
+      },
+      "payload_hash": "c3f196c8c7e6d19d73f051e302677203897fd110960009a020035796ec074b3f",
+      "policy_version": 1,
+      "receiver_effects": 0,
+      "scope": "Original source test body unchanged;real loopback OPA HTTP decision;no worker dispatch or end-to-end purchase claimed.",
+      "status": "awaiting_approval"
+    },
+    "live_opa.case.deny": {
+      "amount": "30000.00",
+      "approval_status": null,
+      "attempts": 0,
+      "audit_events": [
+        "policy.deny"
+      ],
+      "decision": "deny",
+      "envelope": {
+        "action": "purchase:create",
+        "agent_id": "d59dc79f-17a7-4f4f-b668-64a380512b7d",
+        "arguments": {
+          "amount": "30000.00",
+          "currency": "USD",
+          "purpose": "Synthetic test request",
+          "supplier_id": "SUP-DEMO-104"
+        },
+        "destination": "mock-business-v1",
+        "env": "staging",
+        "org_id": "northstar",
+        "policy_version": 1,
+        "resource": "purchase_requests",
+        "schema_version": "1",
+        "simulation": "normal",
+        "tool_id": "231a307b-6c3c-49ec-8fe6-ba6c86456cbc",
+        "tool_version": "1.0"
+      },
+      "payload_hash": "33ff8608fc3668927aaaf6b77101f76cc77de0414f4f597d18fd5f30e2f0cf13",
+      "policy_version": 1,
+      "receiver_effects": 0,
+      "scope": "Original source test body unchanged;real loopback OPA HTTP decision;no worker dispatch or end-to-end purchase claimed.",
+      "status": "denied"
+    }
+  },
+  "processes": [
+    {
+      "binary_sha256": "100c670c28844018c8f5ed90e9fed4866f39eb03c79be59426dfd54ad79c9fc3",
+      "elapsed_seconds": 0.360888,
+      "loopback_only": true,
+      "owned_direct_process_exited": true,
+      "ready": true,
+      "telemetry_disabled": true
+    },
+    {
+      "binary_sha256": "100c670c28844018c8f5ed90e9fed4866f39eb03c79be59426dfd54ad79c9fc3",
+      "elapsed_seconds": 0.326321,
+      "loopback_only": true,
+      "owned_direct_process_exited": true,
+      "ready": true,
+      "telemetry_disabled": true
+    },
+    {
+      "binary_sha256": "100c670c28844018c8f5ed90e9fed4866f39eb03c79be59426dfd54ad79c9fc3",
+      "elapsed_seconds": 0.373762,
+      "loopback_only": true,
+      "owned_direct_process_exited": true,
+      "ready": true,
+      "telemetry_disabled": true
+    }
+  ]
+}
