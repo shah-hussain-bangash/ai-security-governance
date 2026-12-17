@@ -1,0 +1,361 @@
+{
+  "checked_at_utc": "2026-12-17T06:45:40.417707+00:00",
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "source_tree": "fadf8fcc7ac5d3411619328f1faee2bf5fbbb0b9",
+  "counts": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "cases": [
+    {
+      "actions": 8,
+      "amount_per_action_usd": "12500.00",
+      "before_reconciliation": {
+        "actual_receiver_purchase_rows": 8,
+        "outcome_unknown": 1,
+        "verified": 7
+      },
+      "final": {
+        "actual_receiver_operations": 8,
+        "actual_receiver_purchase_rows": 8,
+        "claim_attempts_per_action": 1,
+        "exact_stored_arguments_receipts_and_audit_verified": true,
+        "unexpected_action_failures": 0,
+        "verified": 8
+      },
+      "gateway_requests": [
+        {
+          "case_index": 0,
+          "gateway_request_ms": 24.995,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 1,
+          "gateway_request_ms": 29.447,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 2,
+          "gateway_request_ms": 40.693,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 3,
+          "gateway_request_ms": 46.851,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 4,
+          "gateway_request_ms": 38.274,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 5,
+          "gateway_request_ms": 30.719,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 6,
+          "gateway_request_ms": 31.599,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 7,
+          "gateway_request_ms": 40.855,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 0,
+          "gateway_request_ms": 2.68,
+          "method": "GET",
+          "status": 200
+        }
+      ],
+      "independent_approvals": 8,
+      "initial_queue": 8,
+      "initial_receiver_rows": 0,
+      "measurement": {
+        "actions_consumed_per_worker_phase_second": 28.528,
+        "approved_queue_worker_phase_seconds": 0.280431,
+        "decision_api_ms": {
+          "max": 12.205,
+          "mean": 10.592,
+          "min": 9.49,
+          "p95_nearest_rank": 12.205,
+          "samples": 8
+        },
+        "serial_admission_and_review_phase_seconds": 0.247763,
+        "submit_api_ms": {
+          "max": 19.282,
+          "mean": 11.953,
+          "min": 10.235,
+          "p95_nearest_rank": 19.282,
+          "samples": 8
+        },
+        "unknown_reconciliation_api_ms": 23.543
+      },
+      "operator_signals": {
+        "after": {
+          "actions": {
+            "verified": 8
+          },
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 0
+        },
+        "before": {
+          "actions": {
+            "queued": 8
+          },
+          "pending_unexpired_approvals": 0
+        },
+        "uncertain": {
+          "actions": {
+            "outcome_unknown": 1,
+            "verified": 7
+          },
+          "recent_execution_failures": 0
+        }
+      },
+      "per_worker_claim_counts": [
+        {
+          "claims_completed": 4,
+          "worker": 0
+        },
+        {
+          "claims_completed": 4,
+          "worker": 1
+        }
+      ],
+      "scope": "Two bounded synthetic approved-action batches at8/2 and16/4, authenticated in-process API, serial submit/review then concurrent synchronous worker threads and MockTransport receiver. No real network/TLS/UI/OS worker/multi-host/arrival-rate/soak/CPU-RSS/load acceptance. Human think time/login/setup excluded; all24 actions are distinct synthetic purchases, not real money. One injected lost response per batch is expected, not an unexpected failure. Nearest-rank p95 over8/16 samples is descriptive, not tail-SLO evidence.",
+      "transport_counts": {
+        "GET": 1,
+        "POST": 8
+      },
+      "worker_threads": 2
+    },
+    {
+      "actions": 16,
+      "amount_per_action_usd": "12500.00",
+      "before_reconciliation": {
+        "actual_receiver_purchase_rows": 16,
+        "outcome_unknown": 1,
+        "verified": 15
+      },
+      "final": {
+        "actual_receiver_operations": 16,
+        "actual_receiver_purchase_rows": 16,
+        "claim_attempts_per_action": 1,
+        "exact_stored_arguments_receipts_and_audit_verified": true,
+        "unexpected_action_failures": 0,
+        "verified": 16
+      },
+      "gateway_requests": [
+        {
+          "case_index": 0,
+          "gateway_request_ms": 14.485,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 1,
+          "gateway_request_ms": 14.67,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 2,
+          "gateway_request_ms": 19.376,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 3,
+          "gateway_request_ms": 14.353,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 4,
+          "gateway_request_ms": 10.795,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 5,
+          "gateway_request_ms": 20.818,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 6,
+          "gateway_request_ms": 14.84,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 7,
+          "gateway_request_ms": 19.888,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 8,
+          "gateway_request_ms": 24.632,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 9,
+          "gateway_request_ms": 15.785,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 10,
+          "gateway_request_ms": 10.291,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 11,
+          "gateway_request_ms": 20.268,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 12,
+          "gateway_request_ms": 22.801,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 13,
+          "gateway_request_ms": 20.903,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 14,
+          "gateway_request_ms": 12.229,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 15,
+          "gateway_request_ms": 10.742,
+          "method": "POST",
+          "status": 201
+        },
+        {
+          "case_index": 0,
+          "gateway_request_ms": 2.527,
+          "method": "GET",
+          "status": 200
+        }
+      ],
+      "independent_approvals": 16,
+      "initial_queue": 16,
+      "initial_receiver_rows": 0,
+      "measurement": {
+        "actions_consumed_per_worker_phase_second": 35.724,
+        "approved_queue_worker_phase_seconds": 0.447873,
+        "decision_api_ms": {
+          "max": 19.172,
+          "mean": 14.37,
+          "min": 10.458,
+          "p95_nearest_rank": 19.172,
+          "samples": 16
+        },
+        "serial_admission_and_review_phase_seconds": 0.687463,
+        "submit_api_ms": {
+          "max": 25.586,
+          "mean": 15.048,
+          "min": 10.446,
+          "p95_nearest_rank": 25.586,
+          "samples": 16
+        },
+        "unknown_reconciliation_api_ms": 19.455
+      },
+      "operator_signals": {
+        "after": {
+          "actions": {
+            "verified": 16
+          },
+          "expired_executing_claims": 0,
+          "recent_execution_failures": 0
+        },
+        "before": {
+          "actions": {
+            "queued": 16
+          },
+          "pending_unexpired_approvals": 0
+        },
+        "uncertain": {
+          "actions": {
+            "outcome_unknown": 1,
+            "verified": 15
+          },
+          "recent_execution_failures": 0
+        }
+      },
+      "per_worker_claim_counts": [
+        {
+          "claims_completed": 3,
+          "worker": 0
+        },
+        {
+          "claims_completed": 0,
+          "worker": 1
+        },
+        {
+          "claims_completed": 7,
+          "worker": 2
+        },
+        {
+          "claims_completed": 6,
+          "worker": 3
+        }
+      ],
+      "scope": "Two bounded synthetic approved-action batches at8/2 and16/4, authenticated in-process API, serial submit/review then concurrent synchronous worker threads and MockTransport receiver. No real network/TLS/UI/OS worker/multi-host/arrival-rate/soak/CPU-RSS/load acceptance. Human think time/login/setup excluded; all24 actions are distinct synthetic purchases, not real money. One injected lost response per batch is expected, not an unexpected failure. Nearest-rank p95 over8/16 samples is descriptive, not tail-SLO evidence.",
+      "transport_counts": {
+        "GET": 1,
+        "POST": 16
+      },
+      "worker_threads": 4
+    }
+  ],
+  "environment": {
+    "python": "3.14.8",
+    "system": "Windows",
+    "sqlite": "3.50.4",
+    "packages": {
+      "fastapi": "0.141.1",
+      "starlette": "1.10.0",
+      "httpx": "0.28.1",
+      "sqlalchemy": "2.0.57",
+      "pydantic": "2.13.4",
+      "cryptography": "51.0.1",
+      "uvicorn": "0.52.1",
+      "pytest": "9.2.0"
+    }
+  },
+  "warning": "One existing Starlette/httpx TestClient deprecation warning; retained as warning, not suppressed or repaired.",
+  "junit_transform": {
+    "raw_private_sha256": "03133d853b6649bbadc4e23c9163f33bec3906340f01f77d5a6fcea79e851deb",
+    "public_sha256": "1ac192d4c74e8d09303885f833c33d33a77d340e950e89ca2643cf52dde1c803",
+    "changes": "Replace suite hostname and local workspace/home paths; XML reserialized. All test names/counts/properties retained."
+  },
+  "runner_sha256": "7f4afd933f5948642036dbfd0575a61fe39c884a7fc63b5f843fb644b595adab",
+  "scope": "Two frozen bounded approved-purchase batches: serial authenticated in-process submit/review,then competing synchronous worker threads and separately persisted reference receiver through MockTransport. One committed lost-response per batch,reconciled separately. No real network/TLS/UI/OS workers,multi-host,arrival-rate,sustained/overload/CPU-RSS or capacity/SLO/RPO/RTO/production acceptance.",
+  "production_acceptance": false
+}

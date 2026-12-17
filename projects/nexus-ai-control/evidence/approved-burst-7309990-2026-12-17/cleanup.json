@@ -1,0 +1,9 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "relative_root": "work/approved-burst-7309990-20261217/fixtures",
+  "files": 6,
+  "bytes": 1298432,
+  "reparse_points": 0,
+  "process_scope": "Synchronous in-process test and worker threads exited; no server/OS worker was started or killed.",
+  "removed": true
+}
