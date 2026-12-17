@@ -1,0 +1,22 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "3f086410ba994e6dfbca1b13c22355e9e294bcfee0296db10dfdac1f15c8c7bc",
+    "probe.py": "6a443043e9d041b1a121d8bc0f12b38f6c0ee383ba7f51fcd322e4ad81af937b",
+    "protocol.json": "e396d8714ef428bc0513968de6641f74996f0a77a9f843160bc5a18f37e0dd7f",
+    "README.md": "92be9ad58a8d556ff5a9ebe99a7c94f915d94911bbceb28ae1273ba241540244",
+    "runner.py": "896b6b5b3d0182e8d2b034b5081133c28cd66450247b3b59c7a61cd5e14bdc4e",
+    "source-binding.json": "33a89a3704495b7e1abf591b829c4325889121fc80d911f617f095630451dc07",
+    "validation.json": "656d9628d468bbb3672edda2535751f897c14f7b72a9bf6f95d9f9cc8098a2e7",
+    "verified.xml": "3fda6dfd5d98c34749464bf895b7f6fe4216ea3e3943a42a4082528d2b5c88ae",
+    "verify.py": "f670126d11ebc8cf39ae69846f41b783d4d3dd13e44a46fb038546edf88aa16c"
+  },
+  "production_acceptance": false,
+  "risk_acceptance": null,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "scope": "Unsigned retained-evidence consistency; file count is not test count"
+}
