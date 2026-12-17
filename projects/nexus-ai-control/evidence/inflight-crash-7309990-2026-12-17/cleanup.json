@@ -1,0 +1,10 @@
+{
+  "relative_root": "work/inflight-crash-7309990-20261217/fixtures",
+  "files": 11,
+  "bytes": 639436,
+  "reparse_points": 0,
+  "owned_fixture_root_removed": true,
+  "owned_processes_reaped": true,
+  "receiver_teardown_scope": "Successful probe finally closed server,joined receiver thread,and asserted it stopped. No independent post-test port scan.",
+  "scope": "Exact task-owned fixture root only; includes private CA/key/token/session/databases/bootstrap/logs. Selected synthetic control/receiver records were read-only exported separately. No primary/other process or state touched."
+}

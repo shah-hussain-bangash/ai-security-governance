@@ -1,0 +1,24 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "38c56ea8643d080eca9635d51d695e4d596d0a99f9e0983ada1f36aa5acb62ff",
+    "protocol.json": "8aeb91789ac71cf1e55ada2167de49438f9b9b2577255653ea460b727ae5bae6",
+    "README.md": "d797797299d36076f3a0a64919fb0a079aa58a548baa6c561f509f936f86a984",
+    "results.xml": "5ffba18e32ff047e0a8769d2a0b21888e1b64e2e64e0455f45859012d65b0919",
+    "run.json": "a1bba410db94c5c8ac06ca33b8fbe0ca72f0ebd92c91e8a7e3c85960bbbc32c4",
+    "runner.py": "05bb109bf45e016fe35410bc5453b091b6a582ff285e5afe5f7427c0d6406dad",
+    "source-binding.json": "33a89a3704495b7e1abf591b829c4325889121fc80d911f617f095630451dc07",
+    "stored-state.json": "2d30f6a439351b89e3dd000204989769573d2f32665c04879b68beeeb2ae68ed",
+    "test_inflight_crash.py": "162582e0e375fb1a662e49c408c446630d0220cfec658dceac255d865c89b972",
+    "validation.json": "b58dfdf47d651398fc63a3eb4d711484bab52028a5a61742aff88005fd3af2b9",
+    "verify.py": "8ce18d81b486d920ff67896a3f37697d63d584abe7dd2f5abc96ea0ef98dd4e0"
+  },
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "production_acceptance": false,
+  "risk_acceptance": null,
+  "scope": "Unsigned retained-evidence consistency only"
+}
