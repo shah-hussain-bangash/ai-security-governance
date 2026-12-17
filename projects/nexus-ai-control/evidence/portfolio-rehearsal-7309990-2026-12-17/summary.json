@@ -1,0 +1,80 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "documentation_checkout": "63a43e32a9426c589c381cc8c640876665ff0f38",
+  "final_counts": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "initial_attempts": [
+    {
+      "label": "initial",
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0
+      },
+      "classification": "Automation selected an unfiltered Review request button during second scenario; earlier approved and current pending cards coexist. No result accepted for the incomplete whole attempt."
+    },
+    {
+      "label": "retry",
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0
+      },
+      "classification": "Automation selected an unfiltered Review request button during second scenario; earlier approved and current pending cards coexist. No result accepted for the incomplete whole attempt."
+    }
+  ],
+  "guide_correction": "Use Human approvals > Find by request reference > exact ACT reference > Search history before opening Review request, for requester and reviewer. Exact button name alone did not resolve multiple recorded cards.",
+  "observations": [
+    {
+      "scenario": "normal",
+      "status": "verified",
+      "attempts": 1,
+      "stored_result_rows": 1,
+      "stored_call_rows": 1,
+      "independent_approver": true,
+      "approval_binding_matches": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "elapsed_seconds": 3.609
+    },
+    {
+      "scenario": "timeout_after_commit",
+      "status": "verified",
+      "attempts": 1,
+      "stored_result_rows": 1,
+      "stored_call_rows": 1,
+      "independent_approver": true,
+      "approval_binding_matches": true,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "elapsed_seconds": 3.207
+    }
+  ],
+  "browser_version": "159.0.8154.59",
+  "matching_recorded_production_assets": 14,
+  "new_screenshots": 4,
+  "screenshots_inspected_unedited": true,
+  "fixture_teardown": "Each attempt completed borrowed fixture teardown without pytest teardown errors; it waits for owned worker(s), joins/asserts API thread exit, and disposes its engine. No independent process-handle/port probe added.",
+  "private_fixture_roots_removed": 3,
+  "new_setup_model_image_runs": 0,
+  "production_acceptance": false,
+  "gate_signoffs_added": 0,
+  "scope": "One browser context; real sign-out/account switches; live original worker never paused/restarted; reference policy and separate MockBusiness SQLite result/call rows; no external HTTPS receiver, model or human acceptance."
+}
