@@ -1,0 +1,12 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "pinned_base": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+  "product_diff_paths": 1521,
+  "non_documentation_or_evidence_paths": 90,
+  "publication_snapshot_paths": 67,
+  "historical_bodies_preserved": 16,
+  "runtime_trees_unchanged": 8,
+  "selected_inputs_unchanged": 12,
+  "gates_unaccepted": 14,
+  "scope": "Static Git/document checks only;no new test,CI,build,scan,model or acceptance."
+}

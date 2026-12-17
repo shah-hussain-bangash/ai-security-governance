@@ -1,0 +1,5 @@
+{
+  "disposable_cleanup_passed": true,
+  "remaining_fixture_state_directories": 0,
+  "scope": "Capture helper removed its own TemporaryDirectory after disposing synthetic SQLite/API state. No primary data,settings,credentials or services changed."
+}

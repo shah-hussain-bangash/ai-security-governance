@@ -1,0 +1,56 @@
+[
+  {
+    "file": "archive-key.asc",
+    "url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xF6ECB3762474EDA9D21B7022871920D1991BC93C",
+    "retrieved_at_utc": "2026-12-11T08:11:17.165382+00:00",
+    "http_status": 200,
+    "final_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xF6ECB3762474EDA9D21B7022871920D1991BC93C",
+    "bytes": 4747,
+    "sha256": "85309b698b7bdac6f21de64aa1eaa998470bbd9c8c853ea274d0c27a95013210"
+  },
+  {
+    "file": "ubuntu-key-faq.html",
+    "url": "https://wiki.ubuntu.com/SecurityTeam/FAQ",
+    "retrieved_at_utc": "2026-12-11T08:11:17.165859+00:00",
+    "http_status": 200,
+    "final_url": "https://wiki.ubuntu.com/SecurityTeam/FAQ",
+    "bytes": 135424,
+    "sha256": "dd8942690955a415a4671a26223e8ccd03a6fc91649bb5ecccdbd2c87e72e4de"
+  },
+  {
+    "file": "ubuntu-archive-verification.html",
+    "url": "https://documentation.ubuntu.com/security/software-integrity/archive-verification/",
+    "retrieved_at_utc": "2026-12-11T08:11:17.166180+00:00",
+    "http_status": 200,
+    "final_url": "https://documentation.ubuntu.com/security/software-integrity/archive-verification/",
+    "bytes": 52446,
+    "sha256": "6f5151cc85910714d327e0079ccccdb480eb9a203271d0903e9fb5785c6b28b0"
+  },
+  {
+    "file": "resolute.InRelease",
+    "url": "https://archive.ubuntu.com/ubuntu/dists/resolute/InRelease",
+    "retrieved_at_utc": "2026-12-11T08:11:17.166447+00:00",
+    "http_status": 200,
+    "final_url": "https://archive.ubuntu.com/ubuntu/dists/resolute/InRelease",
+    "bytes": 135549,
+    "sha256": "45f95ce276cdba3e41870516a130e03c58b8b7a79e9546b0efe9e526d255740c"
+  },
+  {
+    "file": "resolute-updates.InRelease",
+    "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/InRelease",
+    "retrieved_at_utc": "2026-12-11T08:11:17.602167+00:00",
+    "http_status": 200,
+    "final_url": "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/InRelease",
+    "bytes": 137401,
+    "sha256": "9b00bae96bec59244c0252eb85f274ba9b94a1c8ff32e85ca89ad66f71f6fb7c"
+  },
+  {
+    "file": "resolute-security.InRelease",
+    "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-security/InRelease",
+    "retrieved_at_utc": "2026-12-11T08:11:17.656731+00:00",
+    "http_status": 200,
+    "final_url": "https://archive.ubuntu.com/ubuntu/dists/resolute-security/InRelease",
+    "bytes": 137403,
+    "sha256": "974ff04c41a7f5d48615a4b5c9b6c4655cc508f994cf110e747be16f7a4dfd15"
+  }
+]

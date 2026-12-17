@@ -1,0 +1,123 @@
+{
+  "action": {
+    "id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+    "status": "verified",
+    "attempts": 1,
+    "lease_until": 1797404260.2882595,
+    "payload_hash": "f50ee289355adecef9175b2ced529951b37f9a37055daa8ecdeb166fcb1a7fdb",
+    "requester_id": "2cac05f1-d22b-4c8d-ab41-e117bcad4ff2",
+    "envelope": {
+      "org_id": "northstar",
+      "env": "staging",
+      "agent_id": "cef3bb30-9ccd-44db-b260-f0bb82c0fff4",
+      "tool_id": "b640304f-0bce-4292-8253-fc3cb2272cb6",
+      "tool_version": "1.0",
+      "schema_version": "1",
+      "destination": "http-business-v1:c643ded95ce07be950b911e0d4e57a9a0104b8e716d1aaf9e34c0bbf1c8ad573",
+      "action": "purchase:create",
+      "resource": "purchase_requests",
+      "arguments": {
+        "supplier_id": "SUP-DEMO-104",
+        "amount": "12500.00",
+        "currency": "USD",
+        "purpose": "Synthetic approved procurement request"
+      },
+      "policy_version": 1,
+      "simulation": "normal"
+    },
+    "verification": {
+      "matched": true,
+      "result": {
+        "external_ref": "PR-1A16BCB9",
+        "state": "created",
+        "supplier_id": "SUP-DEMO-104",
+        "amount": "12500.00",
+        "currency": "USD",
+        "purpose": "Synthetic approved procurement request"
+      },
+      "reconciled": true
+    },
+    "external_ref": "PR-1A16BCB9"
+  },
+  "approval": {
+    "id": "baec7d88-716d-4286-a213-6bee9bd13387",
+    "action_id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+    "status": "approved",
+    "version": 2,
+    "payload_hash": "f50ee289355adecef9175b2ced529951b37f9a37055daa8ecdeb166fcb1a7fdb",
+    "approver_id": "6c9f759d-9a89-491a-bbf0-37028998d717"
+  },
+  "audit_events": [
+    {
+      "id": "d140d966-e840-4ba4-81ca-4340366147fd",
+      "event": "policy.require_approval",
+      "actor": "human:2cac05f1-d22b-4c8d-ab41-e117bcad4ff2",
+      "action_id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+      "detail": {
+        "reason": "AMOUNT_REQUIRES_APPROVAL",
+        "policy_version": 1
+      },
+      "created": 1797404199.6042676
+    },
+    {
+      "id": "e542982a-f717-4851-8669-616fd5543828",
+      "event": "approval.required",
+      "actor": "human:2cac05f1-d22b-4c8d-ab41-e117bcad4ff2",
+      "action_id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+      "detail": {},
+      "created": 1797404199.6042702
+    },
+    {
+      "id": "1283ffa1-211b-4413-98cd-ceb2559cefad",
+      "event": "approval.approved",
+      "actor": "6c9f759d-9a89-491a-bbf0-37028998d717",
+      "action_id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+      "detail": {
+        "comment": "Independently reviewed exact synthetic purchase"
+      },
+      "created": 1797404199.6362345
+    },
+    {
+      "id": "704a7272-edec-4480-96ee-29615bcc8cea",
+      "event": "execution.started",
+      "actor": "worker",
+      "action_id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+      "detail": {
+        "attempt": 1
+      },
+      "created": 1797404200.2985888
+    },
+    {
+      "id": "fb8b0f23-8c7a-4f33-9545-125a30c2d7a7",
+      "event": "execution.lease_expired",
+      "actor": "worker",
+      "action_id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+      "detail": {},
+      "created": 1797404260.6903727
+    },
+    {
+      "id": "17d8e75e-bd7a-4c27-80f2-c58050e24a56",
+      "event": "execution.reconciled",
+      "actor": "2cac05f1-d22b-4c8d-ab41-e117bcad4ff2",
+      "action_id": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+      "detail": {
+        "status": "verified"
+      },
+      "created": 1797404260.917197
+    }
+  ],
+  "receiver_results": [
+    {
+      "intent": "1a16bcb9-948a-4720-9307-995182a9e7a4",
+      "payload": "{\"supplier_id\": \"SUP-DEMO-104\", \"amount\": \"12500.00\", \"currency\": \"USD\", \"purpose\": \"Synthetic approved procurement request\", \"external_ref\": \"PR-1A16BCB9\", \"state\": \"created\"}"
+    }
+  ],
+  "receiver_committed_calls": [
+    {
+      "id": 1,
+      "intent": "1a16bcb9-948a-4720-9307-995182a9e7a4"
+    }
+  ],
+  "receiver_rows_sha256": "7f3b430de237c074a761b432dacab54a29573d8c011d3aebc453f0bf10459ba2",
+  "scope": "Selected synthetic final control/receiver records read-only after process/server teardown. Canonical result/call tuple-row hash equals the in-test before-crash and after-reconciliation hashes. No user/session/password/config tables,auth headers,CA private key or operator state exported. Receiver calls table counts inserted effects;the separate HTTP request list observes POST/GET attempts for this case."
+}

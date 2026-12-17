@@ -1,0 +1,5 @@
+{
+  "task_owned_fixture_trees_removed": 1,
+  "path": "work/review-panel-paint-6a9e50b-20261214/fixtures",
+  "scope": "Exact disposable probe fixture tree only;test teardown stopped owned browsers/API/workers. Primary state/settings/credentials/services untouched."
+}

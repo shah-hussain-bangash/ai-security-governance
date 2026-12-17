@@ -1,0 +1,130 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "documentation_checkout": "691599f9b51e70ca3ad22c94522a853f4e2ff9e6",
+  "counts": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 1
+  },
+  "case": {
+    "action_and_approval_hash_unchanged": true,
+    "approval_version_unchanged": true,
+    "call_table_scope": "Built-in calls table records inserted effects;deduplicated invoke returns do not append. Not all invocation or network-attempt telemetry.",
+    "checkpoint": "committed_unknown",
+    "cycles": [
+      {
+        "exit_code": 130,
+        "number": 1,
+        "owned": [
+          {
+            "created": 134418768946298895,
+            "image": "python.exe",
+            "pid": 36056
+          },
+          {
+            "created": 134418768946403231,
+            "image": "conhost.exe",
+            "pid": 32416
+          },
+          {
+            "created": 134418768946681000,
+            "image": "python.exe",
+            "pid": 24060
+          },
+          {
+            "created": 134418768953191261,
+            "image": "python.exe",
+            "pid": 18132
+          }
+        ],
+        "port_closed": true,
+        "startup_observation_seconds": 1.28,
+        "stop_observation_seconds": 2.484,
+        "survivors": []
+      },
+      {
+        "exit_code": 130,
+        "number": 2,
+        "owned": [
+          {
+            "created": 134418768995841098,
+            "image": "python.exe",
+            "pid": 49600
+          },
+          {
+            "created": 134418768995927379,
+            "image": "conhost.exe",
+            "pid": 53492
+          },
+          {
+            "created": 134418768996177033,
+            "image": "python.exe",
+            "pid": 41860
+          },
+          {
+            "created": 134418769003173637,
+            "image": "python.exe",
+            "pid": 26912
+          }
+        ],
+        "port_closed": true,
+        "startup_observation_seconds": 1.38,
+        "stop_observation_seconds": 2.503,
+        "survivors": []
+      }
+    ],
+    "exact_original_receipt_and_arguments_verified": true,
+    "external_write_automatically_repeated": false,
+    "final_status": "verified",
+    "independent_reviewer": true,
+    "missing_csrf_reconcile_status": 403,
+    "new_reconciliation_audit_entries": 1,
+    "original_audit_ids_preserved": true,
+    "purchase_attempts_before_after": [
+      1,
+      1
+    ],
+    "purchase_audit_events": [
+      "policy.require_approval",
+      "approval.required",
+      "approval.approved",
+      "execution.started",
+      "execution.outcome_unknown",
+      "execution.reconciled"
+    ],
+    "reconcile_status": 200,
+    "reconciliation_api_seconds": 0.013876,
+    "repeated_reconcile_code": "NOT_UNKNOWN",
+    "repeated_reconcile_status": 409,
+    "reviewer_without_operate_reconcile_status": 403,
+    "schema": 12,
+    "scope": "Actual Windows local launcher/API/worker gracefully stopped after outcome_unknown is durably recorded,then restarted on same disposable SQLite/config and built-in MockBusiness store. Natural OS worker,real loopback HTTP control API,stub frontend. timeout_after_commit is the explicit local built-in connector simulation. Lookup is an adapter read of that store,not a measured external HTTP GET. No source/auth/database/clock/worker patch. Not a kill during in-flight execution,power loss,lease-expiry crash,independent TLS/customer receiver,UI,backup/restore,failover,SLO/RTO or production acceptance.",
+    "self_approval_status": 403,
+    "state_after_restart_before_lookup": "outcome_unknown",
+    "state_before_stop": "outcome_unknown",
+    "stored_business_rows_byte_for_row_unchanged": true,
+    "stored_call_rows": 1,
+    "stored_result_rows": 1,
+    "total_case_seconds": 11.471
+  },
+  "raw_private_junit_sha256": "4e52eac8fd651f25c975b84bd451f4154b06d48455e5313840ec65fbdcd750cd",
+  "sanitized_junit_sha256": "536d20f90652d2933d42a30f2e19eeb1efcabd3532dcb6dc013c79f545588ca0",
+  "protocol_sha256": "8d8662cd9b230c26546d2aea32a3260698c082c9c954490019272e8d77c0338f",
+  "suite_seconds": 12.678,
+  "runner_seconds": 13.532,
+  "warnings": {
+    "count": 1,
+    "category": "Installed StarletteDeprecationWarning for existing httpx/TestClient integration;no dependency upgrade performed."
+  },
+  "new_product_changes": 0,
+  "new_ci_image_scan_model_runs": 0,
+  "scope": "One recorded committed-unknown graceful same-state launcher restart;not in-flight crash,power loss,independent customer/TLS receiver,full UI or production acceptance. Measurements include process scheduling/login/controlled waits;not SLO/RTO.",
+  "independent_bilingual_review": "PENDING_BY_USER_DECISION",
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "production_acceptance": false
+}

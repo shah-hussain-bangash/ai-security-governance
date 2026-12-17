@@ -1,0 +1,597 @@
+{
+  "checked_at_utc": "2026-12-11T07:00:00.932841+00:00",
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "actual_ci_checkout": "a8da6a055f326c37ed4b08dc1afd38f82c9c6ac9",
+  "image_id": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "manifest_sha256": "2413485ed20edcc71377d8d6bddebd3965a2ec670f1bd9bed7b369031fce64db",
+  "packages": [
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "filename": "numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "wheel_url": "https://files.pythonhosted.org/packages/c8/f6/07ec185b90ec9d7217a00eeeed7383b73d7e709dae2a9a021b051542a708/numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "wheel_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+      "wheel_size": 16597350,
+      "wheel_path": "<PROJECT_WORKSPACE>\\work\\b676-native-proof-20261211\\verification-workspace\\wheels\\numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "registry_url": "https://pypi.org/pypi/numpy/2.3.5/json",
+      "registry_sha256": "dc96580590c5f59a7c1486f46ec022d31340d8d6ae64870670d7e16d885f99fc",
+      "project_urls": {
+        "documentation": "https://numpy.org/doc/",
+        "download": "https://pypi.org/project/numpy/#files",
+        "homepage": "https://numpy.org",
+        "release notes": "https://numpy.org/doc/stable/release",
+        "source": "https://github.com/numpy/numpy",
+        "tracker": "https://github.com/numpy/numpy/issues"
+      },
+      "provenance_url": "https://pypi.org/integrity/numpy/2.3.5/numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl/provenance",
+      "provenance_http_status": 200,
+      "provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "native_files": [
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+          "wheel_member": "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+          "sha256": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+          "size_bytes": 2833617,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+          "wheel_member": "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+          "sha256": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+          "size_bytes": 250985,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+          "wheel_member": "numpy.libs/libscipy_openblas64_-fdde5778.so",
+          "sha256": "ee2039cf13a45e1e89f04d0cea9585657d93ffaa425594e1935161013fdf4e12",
+          "size_bytes": 25034001,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "3feea367b8255d95f15f7fba53b744dcc460dd97a898ca698dc9bffe94fa7db4",
+          "size_bytes": 141784,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "61052ef771d926665ca135b1840662516f058d5c98843aa429ef2abdd7f46a04",
+          "size_bytes": 10800697,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "559782780e07a8c30b803bf13c970639def8dd4a142dd73ce606a10c4ebeb285",
+          "size_bytes": 16800,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "4954272da8a4eca78ee8dd28ed0cc6d8f0f99a2e9ccb1194a038c01a5f2ff31a",
+          "size_bytes": 59592,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "1d7c394a8123928d832361e18cfaf2a515cdbbfbf107a921c495102e49c286b9",
+          "size_bytes": 2882368,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "35444b4cc677b34b99099db3859581930cf6f90a75d4471685aa4a500702166b",
+          "size_bytes": 16928,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "f79260e2f5d3461deb0be77d9a8b5e5d519e854d27dd6a31c3714755c3e5d46d",
+          "size_bytes": 50304,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "91b9d342ade664c164039a20700fb062299e55ed7359185534580fe9c88daedb",
+          "size_bytes": 539072,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "ce9f59d6d4adf07b7ad262400d87484af53a3c3bafbfcca10c25327cbc75f5e9",
+          "size_bytes": 231833,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "12c8585b6342c78d06cfbafd58e6f7f2dbea4cef2fa4da6822b193464287aa20",
+          "size_bytes": 29985,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "bbcdcd9e4d0f6ee9f1e838a188e60db65ff0c7b59850a52e263f8f4329c3a0c8",
+          "size_bytes": 311864,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "15f6b44633cb382139e5471bffa67d8bc32401ed7bacd3d7c56de01d3f2691ab",
+          "size_bytes": 241304,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "e0be61876f9a32008477174de2fef9e559bb14d4a76f9639fd11c45edee1c23f",
+          "size_bytes": 813416,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "53d2ea7472112313cf3e12542eeeaeffa859f1ba010ae302341052e7571f594c",
+          "size_bytes": 130336,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "f1a2cbe33d6cf51cc266436801ce006e63656877f8cba7bf710178a9611a4a34",
+          "size_bytes": 141312,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "425ab97eeb9c98b7872288bf269d7969634661a7fc74263e171e71d959003a3a",
+          "size_bytes": 117920,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "a932a1a983901972ebd15a16e5939959279768823dc32dee40b249294df2daa8",
+          "size_bytes": 87408,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "cd3a8d37c8213c57c1db81429cd12d34558789667d89188836b4d16ce8b5b497",
+          "size_bytes": 222000,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "0aced4f75a7d2209d0813f927bc160c2584650540493cd0b58b529dd4b19d7b1",
+          "size_bytes": 623680,
+          "matches_current_ci_measurement": true
+        }
+      ]
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.13.0",
+      "filename": "pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "wheel_url": "https://files.pythonhosted.org/packages/d3/7c/74a2fb48e5b0d2402d9ca64b39074c722d67e9a8a2c58449a843a8c2329a/pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "wheel_sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8",
+      "wheel_size": 3730077,
+      "wheel_path": "<PROJECT_WORKSPACE>\\work\\b676-native-proof-20261211\\verification-workspace\\wheels\\pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "registry_url": "https://pypi.org/pypi/pypdfium2/5.13.0/json",
+      "registry_sha256": "3dac05a4e34a4f71c4251bb4f7c980cec14247d6d7f0b8813057ddb17e5ea475",
+      "project_urls": {
+        "Changelog": "https://pypdfium2.readthedocs.io/en/stable/changelog.html",
+        "Documentation": "https://pypdfium2.readthedocs.io",
+        "Homepage": "https://github.com/pypdfium2-team/pypdfium2",
+        "Source": "https://github.com/pypdfium2-team/pypdfium2",
+        "Tracker": "https://github.com/pypdfium2-team/pypdfium2/issues"
+      },
+      "provenance_url": "https://pypi.org/integrity/pypdfium2/5.13.0/pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl/provenance",
+      "provenance_http_status": 200,
+      "provenance_sha256": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09",
+      "expected_repository": "https://github.com/pypdfium2-team/pypdfium2",
+      "native_files": [
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pypdfium2_raw/libpdfium.so",
+          "wheel_member": "pypdfium2_raw/libpdfium.so",
+          "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d",
+          "size_bytes": 7669256,
+          "matches_current_ci_measurement": true
+        }
+      ]
+    },
+    {
+      "package": "cryptography",
+      "version": "51.0.1",
+      "filename": "cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "wheel_url": "https://files.pythonhosted.org/packages/fa/c2/26ca25185c0c1c42b6fbb1ec514c6fdf139be1d791c9071fd36d88987503/cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "wheel_sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54",
+      "wheel_size": 4922676,
+      "wheel_path": "<PROJECT_WORKSPACE>\\work\\b676-native-proof-20261211\\verification-workspace\\wheels\\cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "registry_url": "https://pypi.org/pypi/cryptography/51.0.1/json",
+      "registry_sha256": "53f651e6247078b4b1588591b02e090fb6c1155ddbfd29e8c128228af9cec30b",
+      "project_urls": {
+        "changelog": "https://cryptography.io/en/latest/changelog/",
+        "documentation": "https://cryptography.io/",
+        "homepage": "https://github.com/pyca/cryptography",
+        "issues": "https://github.com/pyca/cryptography/issues",
+        "source": "https://github.com/pyca/cryptography/"
+      },
+      "provenance_url": "https://pypi.org/integrity/cryptography/51.0.1/cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl/provenance",
+      "provenance_http_status": 200,
+      "provenance_sha256": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2",
+      "expected_repository": "https://github.com/pyca/cryptography",
+      "native_files": [
+        {
+          "path_in_environment": "lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+          "wheel_member": "cryptography/hazmat/bindings/_rust.abi3.so",
+          "sha256": "a4293d463889c7d16c69908e36d32a3ee2c983cfe76eb24ff207bdf9a1a3d424",
+          "size_bytes": 14884664,
+          "matches_current_ci_measurement": true
+        }
+      ]
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "filename": "psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheel_url": "https://files.pythonhosted.org/packages/2a/d5/ba4839c38d9d35daa815cb18dfe462582f783ba83b9d932692bb903fba01/psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheel_sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7",
+      "wheel_size": 3918359,
+      "wheel_path": "<PROJECT_WORKSPACE>\\work\\b676-native-proof-20261211\\verification-workspace\\wheels\\psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "registry_url": "https://pypi.org/pypi/psycopg-binary/3.3.9/json",
+      "registry_sha256": "40ebec39421929f8ca01161cb90b9cc959c6b1c11f3b0ee82198f5ca387b3ac2",
+      "project_urls": {
+        "Changes": "https://psycopg.org/psycopg3/docs/news.html",
+        "Code": "https://github.com/psycopg/psycopg",
+        "Documentation": "https://psycopg.org/psycopg3/docs/",
+        "Funding": "https://github.com/sponsors/dvarrazzo",
+        "Homepage": "https://psycopg.org/",
+        "Issue Tracker": "https://github.com/psycopg/psycopg/issues"
+      },
+      "provenance_url": "https://pypi.org/integrity/psycopg-binary/3.3.9/psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance",
+      "provenance_http_status": 404,
+      "provenance_sha256": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+      "expected_repository": "https://github.com/psycopg/psycopg",
+      "native_files": [
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libcom_err-2abe824b.so.2.1",
+          "wheel_member": "psycopg_binary.libs/libcom_err-2abe824b.so.2.1",
+          "sha256": "5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257",
+          "size_bytes": 17497,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libcom_err-55c5739a.so.3.0",
+          "wheel_member": "psycopg_binary.libs/libcom_err-55c5739a.so.3.0",
+          "sha256": "c4455194ec84307401ae1dc0049e53703d383c1f1094e613e4a54b19f90094e3",
+          "size_bytes": 25257,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libcrypt-bc2db45e.so.1",
+          "wheel_member": "psycopg_binary.libs/libcrypt-bc2db45e.so.1",
+          "sha256": "e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65",
+          "size_bytes": 221657,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libcrypto-3a0647ea.so.3",
+          "wheel_member": "psycopg_binary.libs/libcrypto-3a0647ea.so.3",
+          "sha256": "e1a48391f48cb5f8392140b43ef9f2fa52f58321f8eadd8a83dc20f7fe398b9e",
+          "size_bytes": 5863273,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libgssapi_krb5-923083ce.so.2.2",
+          "wheel_member": "psycopg_binary.libs/libgssapi_krb5-923083ce.so.2.2",
+          "sha256": "7355c441d02abe41d34959c6f51caa5fac17014799935673ad3cb987b03226e4",
+          "size_bytes": 329425,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libk5crypto-459efceb.so.3.1",
+          "wheel_member": "psycopg_binary.libs/libk5crypto-459efceb.so.3.1",
+          "sha256": "f4901987c99506969fb156c455d3774fad5aad7bff950fd572dfab8a59a901a6",
+          "size_bytes": 178817,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libkeyutils-dfe70bd6.so.1.5",
+          "wheel_member": "psycopg_binary.libs/libkeyutils-dfe70bd6.so.1.5",
+          "sha256": "c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488",
+          "size_bytes": 17913,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libkrb5-f18b4d11.so.3.3",
+          "wheel_member": "psycopg_binary.libs/libkrb5-f18b4d11.so.3.3",
+          "sha256": "066e6f8c94967fa3f91f0c723834bde429a18a387e8ec791d34ac56c05bf975b",
+          "size_bytes": 821993,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libkrb5support-93fbab13.so.0.1",
+          "wheel_member": "psycopg_binary.libs/libkrb5support-93fbab13.so.0.1",
+          "sha256": "3404c3db9216ffbbe10f13e5b65b122e1ac6744082c639891f69f0ef28711a2f",
+          "size_bytes": 55905,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/liblber-7b3e3cc5.so.2.0.200",
+          "wheel_member": "psycopg_binary.libs/liblber-7b3e3cc5.so.2.0.200",
+          "sha256": "42e1b323980f325b3fc45b888d026a8fd8cb669997b54885f863f50e48f8f6ef",
+          "size_bytes": 56881,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libldap-fb847fea.so.2.0.200",
+          "wheel_member": "psycopg_binary.libs/libldap-fb847fea.so.2.0.200",
+          "sha256": "841d1b8a667ab165835b08203fb10cf18904e161d5c3a8b1e4b2c623b04ad505",
+          "size_bytes": 402281,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libpq-e9b5c9ac.so.5.18",
+          "wheel_member": "psycopg_binary.libs/libpq-e9b5c9ac.so.5.18",
+          "sha256": "ee8ad7e6497816c693acc1a9691528e3600db2dc0f5f97634653ec5c025ac565",
+          "size_bytes": 420153,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libsasl2-84219a89.so.3.0.0",
+          "wheel_member": "psycopg_binary.libs/libsasl2-84219a89.so.3.0.0",
+          "sha256": "a01821d4716316892f28751616ad586f679ec66bc18a775205e1a0fab579f00b",
+          "size_bytes": 142953,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary.libs/libssl-6a9b88ec.so.3",
+          "wheel_member": "psycopg_binary.libs/libssl-6a9b88ec.so.3",
+          "sha256": "5b9d9f1923a0ffd4fd2666819846d61c5bad31f1bf3a16c65bf1fccf5aa37d17",
+          "size_bytes": 1048985,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary/_psycopg.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "psycopg_binary/_psycopg.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "46d47fe3e1a509caca98f8ff4e1d3f45f92b3872f5b4c9352fd6d0c06614cd00",
+          "size_bytes": 825057,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/psycopg_binary/pq.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "psycopg_binary/pq.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "0ff188f70e7050e21e6eb4e4f1932473994c6314efb96f8a21645f9d0d80ed40",
+          "size_bytes": 354009,
+          "matches_current_ci_measurement": true
+        }
+      ]
+    },
+    {
+      "package": "Pillow",
+      "version": "13.0.0",
+      "filename": "pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "wheel_url": "https://files.pythonhosted.org/packages/1d/f2/1371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "wheel_sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+      "wheel_size": 7142574,
+      "wheel_path": "<PROJECT_WORKSPACE>\\work\\b676-native-proof-20261211\\verification-workspace\\wheels\\pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "registry_url": "https://pypi.org/pypi/Pillow/13.0.0/json",
+      "registry_sha256": "183d4151cbc909acf39d4d5d48469d6bc66d5516e7f506854241839d0611b69e",
+      "project_urls": {
+        "Changelog": "https://github.com/python-pillow/Pillow/releases",
+        "Documentation": "https://pillow.readthedocs.io",
+        "Funding": "https://tidelift.com/lifter/search/pypi/pillow",
+        "Homepage": "https://python-pillow.org",
+        "Mastodon": "https://fosstodon.org/@pillow",
+        "Release notes": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "Security": "https://pillow.readthedocs.io/en/stable/handbook/security.html",
+        "Source": "https://github.com/python-pillow/Pillow"
+      },
+      "provenance_url": "https://pypi.org/integrity/Pillow/13.0.0/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl/provenance",
+      "provenance_http_status": 200,
+      "provenance_sha256": "a31bfd03755e7d9cc813cd466b680b5a920b0a142c8aa71bc92707814e6d09c6",
+      "expected_repository": "https://github.com/python-pillow/Pillow",
+      "native_files": [
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_avif.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_avif.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "e5a30b964816159559d639be5b35aba6ec312c3c2e5232a379af3002fab93db0",
+          "size_bytes": 97873,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_imaging.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_imaging.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "ab913e97d2dd06360033e26a2af3a28fd7d8980f6b103c1d498ec119b35a3ba2",
+          "size_bytes": 3486065,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_imagingcms.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_imagingcms.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "bb9a2459261d5eb238af21feda5f5ae10aeadfc1525cbb50c2d34865dae1f33e",
+          "size_bytes": 163721,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_imagingft.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_imagingft.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "dbd7d3f53e94b1503de8b2111f613593489aac7458867814a8d2b608973ae21b",
+          "size_bytes": 345257,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_imagingmath.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_imagingmath.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "c48c80c879ac57373af368c4dc4d2c1e8dd6a4e31844abeb745134a8dc0ae14d",
+          "size_bytes": 142464,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_imagingmorph.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_imagingmorph.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "9e79386a8b4b38c1c38c045d346f512af1c70c7f5dc6b4e7f20c150fd4e530f9",
+          "size_bytes": 39536,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_imagingtk.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_imagingtk.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "cf6031c484aab36ec3af1dd3fd2432631f60c59d4a1972001bfbd44cdae6c38b",
+          "size_bytes": 47456,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/PIL/_webp.cpython-314-x86_64-linux-gnu.so",
+          "wheel_member": "PIL/_webp.cpython-314-x86_64-linux-gnu.so",
+          "sha256": "a43dc8018f754a58ed5348c1285a83a18ded63f3fbba7aa75e495b18c4e58b8f",
+          "size_bytes": 106505,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libXau-154567c4.so.6.0.0",
+          "wheel_member": "pillow.libs/libXau-154567c4.so.6.0.0",
+          "sha256": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+          "size_bytes": 2100545,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libavif-c6062d5f.so.16.4.2",
+          "wheel_member": "pillow.libs/libavif-c6062d5f.so.16.4.2",
+          "sha256": "d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a",
+          "size_bytes": 4918457,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+          "wheel_member": "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+          "sha256": "72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe",
+          "size_bytes": 146089,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+          "wheel_member": "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+          "sha256": "1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c",
+          "size_bytes": 68105,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libfreetype-57f805ba.so.6.20.6",
+          "wheel_member": "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+          "sha256": "5be086dea47fd1c3fadd431ee79fe0b5e5a0c6c38e78f1db55cf2dad17dea430",
+          "size_bytes": 1179825,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+          "wheel_member": "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+          "sha256": "4a30b9e3a12a72691b70b14945f3e8adaa8c2bc191bd8b706aae6ed0f0fa9fc0",
+          "size_bytes": 1529553,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+          "wheel_member": "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+          "sha256": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+          "size_bytes": 859489,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+          "wheel_member": "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+          "sha256": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+          "size_bytes": 422689,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/liblzma-de26b416.so.5.8.4",
+          "wheel_member": "pillow.libs/liblzma-de26b416.so.5.8.4",
+          "sha256": "ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9",
+          "size_bytes": 202625,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+          "wheel_member": "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+          "sha256": "eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24",
+          "size_bytes": 476905,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libpng16-1d1ba958.so.16.58.0",
+          "wheel_member": "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+          "sha256": "38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f",
+          "size_bytes": 226481,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+          "wheel_member": "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+          "sha256": "8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996",
+          "size_bytes": 47841,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libtiff-20b7e810.so.6.3.0",
+          "wheel_member": "pillow.libs/libtiff-20b7e810.so.6.3.0",
+          "sha256": "729883f61144533eb3215d405e4daad528a68f89e9a1fccf51e9862819f30020",
+          "size_bytes": 617449,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+          "wheel_member": "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+          "sha256": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259",
+          "size_bytes": 745233,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+          "wheel_member": "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+          "sha256": "5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7",
+          "size_bytes": 35985,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+          "wheel_member": "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+          "sha256": "6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820",
+          "size_bytes": 65921,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libxcb-9065bb12.so.1.1.0",
+          "wheel_member": "pillow.libs/libxcb-9065bb12.so.1.1.0",
+          "sha256": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+          "size_bytes": 228569,
+          "matches_current_ci_measurement": true
+        },
+        {
+          "path_in_environment": "lib/python3.14/site-packages/pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+          "wheel_member": "pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+          "sha256": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea",
+          "size_bytes": 815025,
+          "matches_current_ci_measurement": true
+        }
+      ]
+    }
+  ],
+  "scope": "Rechecked registry digests and wheel bytes against fresh b676f65 image CI measurements; not a fresh container measurement. No inspected wheel or native binary executed. Publisher verification is a separate subsequent step."
+}

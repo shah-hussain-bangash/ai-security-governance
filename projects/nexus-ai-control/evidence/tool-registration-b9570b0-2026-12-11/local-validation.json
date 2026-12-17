@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b9570b05651f92b33231c5969d42b7cf3a996cdc",
+  "tree": "168ba6a95d0bfc7d3a67c06daeef0420033ce1aa",
+  "schema": 12,
+  "console_version": "0.16.2",
+  "files_sha256": {
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146"
+  },
+  "reports": {
+    "before": {
+      "counts": {
+        "tests": 2,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0
+      },
+      "raw_private_sha256": "30536bf350507297a6479c174fe9f5c783477895261a9e11e0b0b4b557f42a6d",
+      "published_sha256": "a57742d0cdf44c8696c8a83940b628cce217ce5ea88f2644d7076b824fd29643",
+      "sanitization": "Local user/workspace/temp/hostname labels only; tests, result counts and assertion values unchanged."
+    },
+    "targeted": {
+      "counts": {
+        "tests": 128,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "raw_private_sha256": "aa5f63437ac931c16b97dda7f2408cbc35044643c6a7d4ad801f2453ed72f83a",
+      "published_sha256": "f8f7538b2209843dbb42046634352254a78a5e454e3c659c7922bcd7e41c848a",
+      "sanitization": "Local user/workspace/temp/hostname labels only; tests, result counts and assertion values unchanged."
+    }
+  },
+  "before_scope": "Two added fixture-driven registration mutations against pre-fix worker identical to b676f65; tests uncommitted at that stage. Not a clean baseline full-suite run. Both observed one receiver operation and one synthetic purchase, contrary to required zero. No externally reachable tool-management API or exploit severity is inferred.",
+  "fix": "At persisted dispatch cutoff, lock/read current organization/environment-scoped Tool; require validated status and exact immutable envelope tool_version. Existing reviewer/payload/policy/grant/expiry/destination checks remain.",
+  "after_assertions": "Each of 11 dispatch revalidation variants asserts no receiver operation/purchase or transport call; one blocked audit, no started event, one claim attempt and empty verification. Focused normal/recovery paths also passed.",
+  "hosted_ci": {
+    "id": 48744642538,
+    "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48744642538",
+    "scope": "Completion, exact checkout/tree, report skips and rebuilt image evidence assessed separately. No older scan transferred.",
+    "status_when_local_record_prepared": "in_progress"
+  },
+  "unchanged": [
+    "schema 12",
+    "dependency pins and image recipes",
+    "frontend source",
+    "primary workspace/credentials/settings/databases/services"
+  ],
+  "acceptance": "Both image paths HOLD; independent security/native/applicability, qualified bilingual/accessibility and external acceptance pending."
+}

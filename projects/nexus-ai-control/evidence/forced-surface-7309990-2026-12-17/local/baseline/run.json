@@ -1,0 +1,321 @@
+{
+  "kind": "baseline",
+  "checkout": "5418e13808b49875a353e55524acc26b46f36f9d",
+  "freeze_commit": "5418e13808b49875a353e55524acc26b46f36f9d",
+  "exit_code": 1,
+  "elapsed_seconds": 12.029,
+  "counts": {
+    "tests": 4,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0
+  },
+  "cases": {
+    "forced_motion.320.light": {
+      "browser": "159.0.8154.59",
+      "dialog_accessibility_snapshot": "- dialog \"Start a persisted agent run\":\n  - heading \"Start a persisted agent run\" [level=2]\n  - button \"Close runtime dialog\":\n    - img\n  - text: Start once at (this computer\u2019s local time; leave empty to start now)\n  - textbox \"Start once at (this computer\u2019s local time; leave empty to start now)\"\n  - paragraph: Choose a future time within seven days. This does not create a recurring schedule or guarantee an exact start time.\n  - paragraph: This creates real database records and sends authorized work tothe synthetic business connector. It is separate from design studio rehearsals.\n  - text: Workflow\n  - combobox \"Workflow\":\n    - option \"Supplier lookup\" [selected]\n    - option \"Supervised procurement\"\n  - text: Active requesting agent\n  - combobox \"Active requesting agent\":\n    - option \"Select agent\"\n    - option \"Procurement Atlas\" [selected]\n    - option \"Supplier Scout\"\n  - text: Supplier reference\n  - combobox \"Supplier reference\":\n    - option \"SUP-DEMO-104\" [selected]\n    - option \"SUP-DEMO-205\"\n  - button \"Cancel\"\n  - button \"Create and queue run\"",
+      "escape_restores_focus": true,
+      "focus": {
+        "cancel": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 46,
+            "width": 78.84375,
+            "x": 203.15625,
+            "y": 827.1875
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 320
+          }
+        },
+        "close": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 44,
+            "width": 44,
+            "x": 238,
+            "y": 69
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 320
+          }
+        }
+      },
+      "media": {
+        "appearance": "light",
+        "forced_colors": true,
+        "reduced_motion": true
+      },
+      "motion": {
+        "elements": 321,
+        "failures": []
+      },
+      "page_errors": [],
+      "receiver_effects": 0,
+      "run_or_action_admissions": 0,
+      "scope": "One keyboard-only production-built sign-in/navigation/dialog schedule per theme/width with Chromium forced-colors active and reduced-motion reduce emulation. Computed focus outline and control rectangle only;not pixel/text/gradient contrast,outline clipping/occlusion or full zoom/reflow. Motion observes DOM element computed styles in this dialog state,not pseudo-elements,video,canvas,JS animation or all routes. Accessible-role/snapshot observations are not spoken screen-reader feedback,native Windows high-contrast settings or independent human/WCAG acceptance.",
+      "surface": {
+        "background_alpha": 1,
+        "background_color": "rgb(255, 255, 255)",
+        "background_image": "none"
+      },
+      "theme": "light",
+      "viewport": {
+        "height": 1000,
+        "width": 320
+      }
+    },
+    "forced_motion.320.dark": {
+      "browser": "159.0.8154.59",
+      "dialog_accessibility_snapshot": "- dialog \"Start a persisted agent run\":\n  - heading \"Start a persisted agent run\" [level=2]\n  - button \"Close runtime dialog\":\n    - img\n  - text: Start once at (this computer\u2019s local time; leave empty to start now)\n  - textbox \"Start once at (this computer\u2019s local time; leave empty to start now)\"\n  - paragraph: Choose a future time within seven days. This does not create a recurring schedule or guarantee an exact start time.\n  - paragraph: This creates real database records and sends authorized work tothe synthetic business connector. It is separate from design studio rehearsals.\n  - text: Workflow\n  - combobox \"Workflow\":\n    - option \"Supplier lookup\" [selected]\n    - option \"Supervised procurement\"\n  - text: Active requesting agent\n  - combobox \"Active requesting agent\":\n    - option \"Select agent\"\n    - option \"Procurement Atlas\" [selected]\n    - option \"Supplier Scout\"\n  - text: Supplier reference\n  - combobox \"Supplier reference\":\n    - option \"SUP-DEMO-104\" [selected]\n    - option \"SUP-DEMO-205\"\n  - button \"Cancel\"\n  - button \"Create and queue run\"",
+      "escape_restores_focus": true,
+      "focus": {
+        "cancel": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 46,
+            "width": 78.84375,
+            "x": 203.15625,
+            "y": 827.1875
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 320
+          }
+        },
+        "close": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 44,
+            "width": 44,
+            "x": 238,
+            "y": 69
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 320
+          }
+        }
+      },
+      "media": {
+        "appearance": "dark",
+        "forced_colors": true,
+        "reduced_motion": true
+      },
+      "motion": {
+        "elements": 321,
+        "failures": []
+      },
+      "page_errors": [],
+      "receiver_effects": 0,
+      "run_or_action_admissions": 0,
+      "scope": "One keyboard-only production-built sign-in/navigation/dialog schedule per theme/width with Chromium forced-colors active and reduced-motion reduce emulation. Computed focus outline and control rectangle only;not pixel/text/gradient contrast,outline clipping/occlusion or full zoom/reflow. Motion observes DOM element computed styles in this dialog state,not pseudo-elements,video,canvas,JS animation or all routes. Accessible-role/snapshot observations are not spoken screen-reader feedback,native Windows high-contrast settings or independent human/WCAG acceptance.",
+      "surface": {
+        "background_alpha": 0,
+        "background_color": "rgba(255, 255, 255, 0)",
+        "background_image": "none"
+      },
+      "theme": "dark",
+      "viewport": {
+        "height": 1000,
+        "width": 320
+      }
+    },
+    "forced_motion.1440.light": {
+      "browser": "159.0.8154.59",
+      "dialog_accessibility_snapshot": "- dialog \"Start a persisted agent run\":\n  - heading \"Start a persisted agent run\" [level=2]\n  - button \"Close runtime dialog\":\n    - img\n  - text: Start once at (this computer\u2019s local time; leave empty to start now)\n  - textbox \"Start once at (this computer\u2019s local time; leave empty to start now)\"\n  - paragraph: Choose a future time within seven days. This does not create a recurring schedule or guarantee an exact start time.\n  - paragraph: This creates real database records and sends authorized work tothe synthetic business connector. It is separate from design studio rehearsals.\n  - text: Workflow\n  - combobox \"Workflow\":\n    - option \"Supplier lookup\" [selected]\n    - option \"Supervised procurement\"\n  - text: Active requesting agent\n  - combobox \"Active requesting agent\":\n    - option \"Select agent\"\n    - option \"Procurement Atlas\" [selected]\n    - option \"Supplier Scout\"\n  - text: Supplier reference\n  - combobox \"Supplier reference\":\n    - option \"SUP-DEMO-104\" [selected]\n    - option \"SUP-DEMO-205\"\n  - button \"Cancel\"\n  - button \"Create and queue run\"",
+      "escape_restores_focus": true,
+      "focus": {
+        "cancel": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 46,
+            "width": 78.84375,
+            "x": 832.78125,
+            "y": 815.34375
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 1440
+          }
+        },
+        "close": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 44,
+            "width": 44,
+            "x": 1061,
+            "y": 138.65625
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 1440
+          }
+        }
+      },
+      "media": {
+        "appearance": "light",
+        "forced_colors": true,
+        "reduced_motion": true
+      },
+      "motion": {
+        "elements": 321,
+        "failures": []
+      },
+      "page_errors": [],
+      "receiver_effects": 0,
+      "run_or_action_admissions": 0,
+      "scope": "One keyboard-only production-built sign-in/navigation/dialog schedule per theme/width with Chromium forced-colors active and reduced-motion reduce emulation. Computed focus outline and control rectangle only;not pixel/text/gradient contrast,outline clipping/occlusion or full zoom/reflow. Motion observes DOM element computed styles in this dialog state,not pseudo-elements,video,canvas,JS animation or all routes. Accessible-role/snapshot observations are not spoken screen-reader feedback,native Windows high-contrast settings or independent human/WCAG acceptance.",
+      "surface": {
+        "background_alpha": 1,
+        "background_color": "rgb(255, 255, 255)",
+        "background_image": "none"
+      },
+      "theme": "light",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      }
+    },
+    "forced_motion.1440.dark": {
+      "browser": "159.0.8154.59",
+      "dialog_accessibility_snapshot": "- dialog \"Start a persisted agent run\":\n  - heading \"Start a persisted agent run\" [level=2]\n  - button \"Close runtime dialog\":\n    - img\n  - text: Start once at (this computer\u2019s local time; leave empty to start now)\n  - textbox \"Start once at (this computer\u2019s local time; leave empty to start now)\"\n  - paragraph: Choose a future time within seven days. This does not create a recurring schedule or guarantee an exact start time.\n  - paragraph: This creates real database records and sends authorized work tothe synthetic business connector. It is separate from design studio rehearsals.\n  - text: Workflow\n  - combobox \"Workflow\":\n    - option \"Supplier lookup\" [selected]\n    - option \"Supervised procurement\"\n  - text: Active requesting agent\n  - combobox \"Active requesting agent\":\n    - option \"Select agent\"\n    - option \"Procurement Atlas\" [selected]\n    - option \"Supplier Scout\"\n  - text: Supplier reference\n  - combobox \"Supplier reference\":\n    - option \"SUP-DEMO-104\" [selected]\n    - option \"SUP-DEMO-205\"\n  - button \"Cancel\"\n  - button \"Create and queue run\"",
+      "escape_restores_focus": true,
+      "focus": {
+        "cancel": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 46,
+            "width": 78.84375,
+            "x": 832.78125,
+            "y": 815.34375
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 1440
+          }
+        },
+        "close": {
+          "box_shadow": "none",
+          "focus_visible": true,
+          "focused": true,
+          "forced_color_adjust": "auto",
+          "outline_color": "rgb(55, 0, 110)",
+          "outline_offset": 4,
+          "outline_style": "solid",
+          "outline_width": 3,
+          "rect": {
+            "height": 44,
+            "width": 44,
+            "x": 1061,
+            "y": 138.65625
+          },
+          "viewport": {
+            "height": 1000,
+            "width": 1440
+          }
+        }
+      },
+      "media": {
+        "appearance": "dark",
+        "forced_colors": true,
+        "reduced_motion": true
+      },
+      "motion": {
+        "elements": 321,
+        "failures": []
+      },
+      "page_errors": [],
+      "receiver_effects": 0,
+      "run_or_action_admissions": 0,
+      "scope": "One keyboard-only production-built sign-in/navigation/dialog schedule per theme/width with Chromium forced-colors active and reduced-motion reduce emulation. Computed focus outline and control rectangle only;not pixel/text/gradient contrast,outline clipping/occlusion or full zoom/reflow. Motion observes DOM element computed styles in this dialog state,not pseudo-elements,video,canvas,JS animation or all routes. Accessible-role/snapshot observations are not spoken screen-reader feedback,native Windows high-contrast settings or independent human/WCAG acceptance.",
+      "surface": {
+        "background_alpha": 0,
+        "background_color": "rgba(255, 255, 255, 0)",
+        "background_image": "none"
+      },
+      "theme": "dark",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      }
+    }
+  },
+  "assets_sha256": {
+    "index.html": "75da6f839a3ba51aeebfb6a7725ca81d438f17c463bfaa9c80b1b0ca3b64b81d",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-B16Wyoo0.js": "d0ed6fa9dbe03ab4a12492e19d39570c8efa3b2ebacf45d3ad61e7ca290f0158",
+    "assets/EnvironmentSetupPanel-B_sUvsIC.js": "302062a39f62e1a129e51a140e3a5c4510bf0c9572301b130cb65b83e5154907",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-B_g9E6V6.js": "74f99903b81193f80e30b98b3709806c122b42407fb35a6cd21557a5125826fa",
+    "assets/index-CO7Vx6if.css": "554cc8c466f8e904d43e18a07af1153297732b8079bd1078b12bb7f67c2b5687",
+    "assets/IntakeQueue-C0-CVSD2.js": "08256b7844d9b27b19d44242eb190dec261fd2cbd74c5d6f25ce852a2afd80ea",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CLU55g8T.js": "6d398c72e93ddcc6a84a93baf1ec32387379eecc1be71b11a36d10c3d65104d9",
+    "assets/RetrievalQuality-BqabJGzh.js": "6ef9044c28413c0d8374a2ca849bd2b50901a108a2e6f358e1327b5e1534b864",
+    "assets/RuntimeOperations-Diai77Py.js": "2eb23dfaa3c56cf4281ca8f040cf781af298bb46b79b4c5d0004a67a567976a4"
+  },
+  "captures_sha256": {
+    "forced-motion-1440-dark-cancel.png": "96e4ce1ed3ec88a149d612d339be58dd728f9a96a43fd18aed4b6da8d37cf4b3",
+    "forced-motion-1440-dark-close.png": "fcd5e43c833bb138851a1d34240c7ce7952dc65f4b6eecb82e9803c3c85a78de",
+    "forced-motion-1440-light-cancel.png": "fb60081c44799543030bcca5aa5c2dd87e71bb82fc035788e44cd196265a4a93",
+    "forced-motion-1440-light-close.png": "202a35bd0f2491418b4cdc20f506bfb660fee55a2452295d802a5c6fcf94edab",
+    "forced-motion-320-dark-cancel.png": "9d012fcafc7c72b7908a857b1902b42d6542a5c29d51bcdc88e5dd5c977dced9",
+    "forced-motion-320-dark-close.png": "62a3a4090d7bb7ff5e2af1684f0d2ac559738d0a79d4b2fbf76a7ad2de2915b5",
+    "forced-motion-320-light-cancel.png": "cc828c8b95c3aaee0d9fe7ff9249024c2b73f2317bbf58eee4c54ec08d625c92",
+    "forced-motion-320-light-close.png": "b5b6305b7008fee016ef59eb6102c3d4671bed699dfdf0af63e0544515bd85fa"
+  }
+}

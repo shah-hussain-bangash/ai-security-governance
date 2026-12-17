@@ -1,0 +1,1029 @@
+{
+  "source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "tree": "58af09b5228540b5180465598ab1415ca08c9097",
+  "schema": 12,
+  "console": "0.16.2",
+  "date": "2026-12-14",
+  "reports": {
+    "before": {
+      "counts": {
+        "tests": 4,
+        "failures": 4,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_report_sha256": "d17e350918d766be22c1cfc4d50b7c8b3150f0121d29bc840da5fc2b044c4904",
+      "run": {
+        "exit_code": 1,
+        "elapsed_seconds": 14.841,
+        "probe_sha256": "167b2299002a693b66b0e16af5bc814f243a36d6f1020ccba9a5da7936d120ce",
+        "production_assets_sha256": {
+          "index.html": "024f6625fed830e01d51db32df41d48f86f054ce66dfe391de1ba1caba867512",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-BlF0er2u.js": "b10f2206a67f111038e27cb993bb1ae3f3cd548a6272d486f2984a108c52035a",
+          "assets/EnvironmentSetupPanel-BE-8ixdl.js": "7d8bd0989663b430da1283d514b2fc2a8908e41254a1e0ac57fd9360439d1de5",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/index-Ns1_BK3F.js": "c9158c34d0e1be6fe813f67d28a81ce942580187a8b6bac51956c0fbb604f10b",
+          "assets/index-p2mbGCYJ.css": "2e5cec29ad5fa8751925d5d59a73aad14b8f99cc2637164d57b8b4c40951f515",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/IntakeQueue-LGgU8zLr.js": "6a431e3c718725644cc2ab34c40fd5e1c04e8c4a417e05be3b3a2e83b5f01605",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-CrdlILdp.js": "ef89d8605c35b6ef1cb9b93caefd04925af6f47382cf321090afdb272a33f537",
+          "assets/RetrievalQuality-CwAtctJL.js": "97e51f26bf05c2a905ad604758fc83ab8fa28cf7ea22624e497674ecb8d910f5",
+          "assets/RuntimeOperations-DTVIcFMd.js": "5c7d40e5b72b4320f48218c349fc316db3f638577c122c818cd589f9cfbdae60"
+        },
+        "scope": "Owned disposable fixture, existing production assets/dependencies, no primary service or state changes."
+      },
+      "observations": {},
+      "failure_messages": [
+        "assert (False)\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x000001C22A00E670>)",
+        "assert (False)\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x000001C22A4BFD30>)",
+        "assert (False)\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x000001C22AAB4450>)",
+        "assert (False)\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x000001C22C044D40>)"
+      ]
+    },
+    "diagnostic": {
+      "counts": {
+        "tests": 2,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_report_sha256": "db64f6dee22ff9c5f6d6fe2dfcaf5c4fd97696f112df0ad107293f06278e228d",
+      "run": {
+        "exit_code": 1,
+        "elapsed_seconds": 9.489,
+        "probe_sha256": "305d66bb693a854630c1a4213650057754536f21b4d627af8ca31f83ea6e06ef",
+        "production_assets_sha256": {
+          "index.html": "024f6625fed830e01d51db32df41d48f86f054ce66dfe391de1ba1caba867512",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-BlF0er2u.js": "b10f2206a67f111038e27cb993bb1ae3f3cd548a6272d486f2984a108c52035a",
+          "assets/EnvironmentSetupPanel-BE-8ixdl.js": "7d8bd0989663b430da1283d514b2fc2a8908e41254a1e0ac57fd9360439d1de5",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/index-Ns1_BK3F.js": "c9158c34d0e1be6fe813f67d28a81ce942580187a8b6bac51956c0fbb604f10b",
+          "assets/index-p2mbGCYJ.css": "2e5cec29ad5fa8751925d5d59a73aad14b8f99cc2637164d57b8b4c40951f515",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/IntakeQueue-LGgU8zLr.js": "6a431e3c718725644cc2ab34c40fd5e1c04e8c4a417e05be3b3a2e83b5f01605",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-CrdlILdp.js": "ef89d8605c35b6ef1cb9b93caefd04925af6f47382cf321090afdb272a33f537",
+          "assets/RetrievalQuality-CwAtctJL.js": "97e51f26bf05c2a905ad604758fc83ab8fa28cf7ea22624e497674ecb8d910f5",
+          "assets/RuntimeOperations-DTVIcFMd.js": "5c7d40e5b72b4320f48218c349fc316db3f638577c122c818cd589f9cfbdae60"
+        },
+        "scope": "Owned disposable fixture, existing production assets/dependencies, no primary service or state changes."
+      },
+      "observations": {
+        "runtime_close.320.light": {
+          "browser": "158.0.8127.108",
+          "business_calls": 0,
+          "escape_returns_focus": true,
+          "height": 1000,
+          "no_run_admissions": true,
+          "observations": [
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(201, 233, 255)",
+                "foreground": [
+                  201,
+                  233,
+                  255,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(201, 233, 255)",
+                "svgOpacity": "1"
+              },
+              "ratio": 1.2663520114177123,
+              "state": "default"
+            },
+            {
+              "computed": {
+                "background": [
+                  23,
+                  65,
+                  112
+                ],
+                "color": "rgb(201, 233, 255)",
+                "foreground": [
+                  201,
+                  233,
+                  255,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgb(23, 65, 112)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  }
+                ],
+                "stroke": "rgb(201, 233, 255)",
+                "svgOpacity": "1"
+              },
+              "ratio": 8.18302330590217,
+              "state": "hover"
+            },
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(201, 233, 255)",
+                "foreground": [
+                  201,
+                  233,
+                  255,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(201, 233, 255)",
+                "svgOpacity": "1"
+              },
+              "ratio": 1.2663520114177123,
+              "state": "focus"
+            }
+          ],
+          "scope": "Computed authored SVG stroke versus composited ancestor background, opaque/no-image/no-filter assumptions checked. Programmatic initial focus and mouse hover helpers; not full keyboard/focus/contrast, native picker, screen-reader or independent accessibility acceptance.",
+          "theme": "light",
+          "width": 320
+        },
+        "runtime_close.1440.light": {
+          "browser": "158.0.8127.108",
+          "business_calls": 0,
+          "escape_returns_focus": true,
+          "height": 1000,
+          "no_run_admissions": true,
+          "observations": [
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(201, 233, 255)",
+                "foreground": [
+                  201,
+                  233,
+                  255,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(201, 233, 255)",
+                "svgOpacity": "1"
+              },
+              "ratio": 1.2663520114177123,
+              "state": "default"
+            },
+            {
+              "computed": {
+                "background": [
+                  23,
+                  65,
+                  112
+                ],
+                "color": "rgb(201, 233, 255)",
+                "foreground": [
+                  201,
+                  233,
+                  255,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgb(23, 65, 112)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  }
+                ],
+                "stroke": "rgb(201, 233, 255)",
+                "svgOpacity": "1"
+              },
+              "ratio": 8.18302330590217,
+              "state": "hover"
+            },
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(201, 233, 255)",
+                "foreground": [
+                  201,
+                  233,
+                  255,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(201, 233, 255)",
+                "svgOpacity": "1"
+              },
+              "ratio": 1.2663520114177123,
+              "state": "focus"
+            }
+          ],
+          "scope": "Computed authored SVG stroke versus composited ancestor background, opaque/no-image/no-filter assumptions checked. Programmatic initial focus and mouse hover helpers; not full keyboard/focus/contrast, native picker, screen-reader or independent accessibility acceptance.",
+          "theme": "light",
+          "width": 1440
+        }
+      },
+      "failure_messages": [
+        "AssertionError: [('default', 1.2663520114177123), ('hover', 8.18302330590217), ('focus', 1.2663520114177123)]\nassert False\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x0000026127E02330>)",
+        "AssertionError: [('default', 1.2663520114177123), ('hover', 8.18302330590217), ('focus', 1.2663520114177123)]\nassert False\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x000002612812B030>)"
+      ]
+    },
+    "verified": {
+      "counts": {
+        "tests": 2,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_report_sha256": "6431c0d9b660426da7d7fe1298def696ce7c7e32339ad186d6e9ced2f0b7e713",
+      "run": {
+        "exit_code": 1,
+        "elapsed_seconds": 9.65,
+        "probe_sha256": "305d66bb693a854630c1a4213650057754536f21b4d627af8ca31f83ea6e06ef",
+        "production_assets_sha256": {
+          "index.html": "be732e7c72d86006f47997f1261fb9fe6ad99ea3404873a5ea1a2a6891a578df",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-DyR41Q0r.js": "da2f867626e4e6a6e4d298b8c88a38f7c37a6659af834abe12db1bdccf27a2a1",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/EnvironmentSetupPanel-H9vPzFcJ.js": "20f304432ab4e2bc296088030cf9d6e006a7baeaa57ac61eddc37cccd98b56e2",
+          "assets/index-BZVLZkpn.css": "1bb8216302d1a1c8c728e622950cd394efab7f1fb0e6e4352fc5a7fa340d25c3",
+          "assets/index-DEgGwzGQ.js": "294b3c12a973520d8d74695e98cd607033bc57e053f0f19e39b7e29d7a6df34a",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/IntakeQueue-DSAO_7dV.js": "a74baecd34d29e52d12edb135053bdc0fbf321d77c8b7200ac094de6c307f354",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-CvBR6J6w.js": "1f926cb08452fdf7cd503c91efd623309812c5d22a528f030d644347cbd17983",
+          "assets/RetrievalQuality-B4m4mslk.js": "602359a513c46e37a556514a1ca072718829ba6e4610f28edca5bb3fe4311579",
+          "assets/RuntimeOperations-eOiKwSs-.js": "a6ce581dcfa0ba660e09ccb2e0cce351cca95d527222d29cf26b6dfc9b676720"
+        },
+        "scope": "Owned disposable fixture, existing production assets/dependencies, no primary service or state changes."
+      },
+      "observations": {
+        "runtime_close.320.light": {
+          "browser": "158.0.8127.108",
+          "business_calls": 0,
+          "escape_returns_focus": true,
+          "height": 1000,
+          "no_run_admissions": true,
+          "observations": [
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "default"
+            },
+            {
+              "computed": {
+                "background": [
+                  23,
+                  65,
+                  112
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgb(23, 65, 112)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 1.0480269173219905,
+              "state": "hover"
+            },
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "focus"
+            }
+          ],
+          "scope": "Computed authored SVG stroke versus composited ancestor background, opaque/no-image/no-filter assumptions checked. Programmatic initial focus and mouse hover helpers; not full keyboard/focus/contrast, native picker, screen-reader or independent accessibility acceptance.",
+          "theme": "light",
+          "width": 320
+        },
+        "runtime_close.1440.light": {
+          "browser": "158.0.8127.108",
+          "business_calls": 0,
+          "escape_returns_focus": true,
+          "height": 1000,
+          "no_run_admissions": true,
+          "observations": [
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "default"
+            },
+            {
+              "computed": {
+                "background": [
+                  23,
+                  65,
+                  112
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgb(23, 65, 112)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 1.0480269173219905,
+              "state": "hover"
+            },
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "focus"
+            }
+          ],
+          "scope": "Computed authored SVG stroke versus composited ancestor background, opaque/no-image/no-filter assumptions checked. Programmatic initial focus and mouse hover helpers; not full keyboard/focus/contrast, native picker, screen-reader or independent accessibility acceptance.",
+          "theme": "light",
+          "width": 1440
+        }
+      },
+      "failure_messages": [
+        "AssertionError: [('default', 10.860271181125244), ('hover', 1.0480269173219905), ('focus', 10.860271181125244)]\nassert False\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x000001D744302190>)",
+        "AssertionError: [('default', 10.860271181125244), ('hover', 1.0480269173219905), ('focus', 10.860271181125244)]\nassert False\n +  where False = all(<generator object test_runtime_close_contrast.<locals>.<genexpr> at 0x000001D744872F60>)"
+      ]
+    },
+    "final": {
+      "counts": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "raw_private_report_sha256": "76e593e5da9ff3c1dee34bfd8d4c09a828ebdc94d0cbdee87f22b0ef4f0d52f7",
+      "run": {
+        "exit_code": 0,
+        "elapsed_seconds": 9.191,
+        "probe_sha256": "305d66bb693a854630c1a4213650057754536f21b4d627af8ca31f83ea6e06ef",
+        "production_assets_sha256": {
+          "index.html": "2cc1b40908556eea3198bb4f10899d3403913d92f764d462b8a60836ef4adb7c",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-DvCQGduE.js": "d4606af356c91c1e03ec58315850b389f2f6e06e753b5a5334815d03affa5e73",
+          "assets/EnvironmentSetupPanel-Bb6X2GYl.js": "fc7678f2f6f2eaf1c87603a87bf355407af746de3dbcc45b45e137f29edbdbc6",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/index-BLyffr1Z.js": "c48d633ef8ab1ef4de44f144fd0110be7e69549865267284889b10c42a32f6ee",
+          "assets/index-C0IRZp-g.css": "c8b1e7944805d347a519202857363ea2a9ceaa2b12b40e98ea4aab99d4bd5879",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/IntakeQueue-u0znI1Rm.js": "0a2f9bbd53026d884d23a1948a246ef38321d88040e849e44d913a8231a524dd",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-CJz1is2u.js": "af60dd51dc78b99fb09c25e431f19ebc4af4256ad09ab242c2435d93eef3b95e",
+          "assets/RetrievalQuality-Bn8gTEvc.js": "b757a32b068074158069a8ceb58a58e75ea333b42e551fbc4fc7a3afe443e40c",
+          "assets/RuntimeOperations-BBnQbIKP.js": "d8d1f28ce423076d6368e0bf95ee8b736d46f7a565171084faf94ba6f2c876d8"
+        },
+        "scope": "Owned disposable fixture, existing production assets/dependencies, no primary service or state changes."
+      },
+      "observations": {
+        "runtime_close.320.light": {
+          "browser": "158.0.8127.108",
+          "business_calls": 0,
+          "escape_returns_focus": true,
+          "height": 1000,
+          "no_run_admissions": true,
+          "observations": [
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "default"
+            },
+            {
+              "computed": {
+                "background": [
+                  237,
+                  243,
+                  250
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgb(237, 243, 250)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 9.723339041336088,
+              "state": "hover"
+            },
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "focus"
+            }
+          ],
+          "scope": "Computed authored SVG stroke versus composited ancestor background, opaque/no-image/no-filter assumptions checked. Programmatic initial focus and mouse hover helpers; not full keyboard/focus/contrast, native picker, screen-reader or independent accessibility acceptance.",
+          "theme": "light",
+          "width": 320
+        },
+        "runtime_close.1440.light": {
+          "browser": "158.0.8127.108",
+          "business_calls": 0,
+          "escape_returns_focus": true,
+          "height": 1000,
+          "no_run_admissions": true,
+          "observations": [
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "default"
+            },
+            {
+              "computed": {
+                "background": [
+                  237,
+                  243,
+                  250
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgb(237, 243, 250)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 9.723339041336088,
+              "state": "hover"
+            },
+            {
+              "computed": {
+                "background": [
+                  255,
+                  255,
+                  255
+                ],
+                "color": "rgb(36, 63, 90)",
+                "foreground": [
+                  36,
+                  63,
+                  90,
+                  1
+                ],
+                "stack": [
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "BUTTON"
+                  },
+                  {
+                    "background": "rgba(0, 0, 0, 0)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "HEADER"
+                  },
+                  {
+                    "background": "rgb(255, 255, 255)",
+                    "filter": "none",
+                    "image": "none",
+                    "mix": "normal",
+                    "opacity": "1",
+                    "tag": "DIALOG"
+                  }
+                ],
+                "stroke": "rgb(36, 63, 90)",
+                "svgOpacity": "1"
+              },
+              "ratio": 10.860271181125244,
+              "state": "focus"
+            }
+          ],
+          "scope": "Computed authored SVG stroke versus composited ancestor background, opaque/no-image/no-filter assumptions checked. Programmatic initial focus and mouse hover helpers; not full keyboard/focus/contrast, native picker, screen-reader or independent accessibility acceptance.",
+          "theme": "light",
+          "width": 1440
+        }
+      },
+      "failure_messages": []
+    },
+    "native": {
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "raw_private_report_sha256": "86b739903c5cb99dcfc48fa7fe650cbf30a37a28b97f3d4095a09c6c095cd8ef",
+      "run": {
+        "exit_code": 0,
+        "elapsed_seconds": 13.285,
+        "probe_sha256": "53af589a3aa7e3681c26fe4c6cfb2b58c9854dcb044a49f0459c7876847ed14c",
+        "production_assets_sha256": {
+          "index.html": "2cc1b40908556eea3198bb4f10899d3403913d92f764d462b8a60836ef4adb7c",
+          "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+          "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+          "assets/EnterpriseRuntime-DvCQGduE.js": "d4606af356c91c1e03ec58315850b389f2f6e06e753b5a5334815d03affa5e73",
+          "assets/EnvironmentSetupPanel-Bb6X2GYl.js": "fc7678f2f6f2eaf1c87603a87bf355407af746de3dbcc45b45e137f29edbdbc6",
+          "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+          "assets/index-BLyffr1Z.js": "c48d633ef8ab1ef4de44f144fd0110be7e69549865267284889b10c42a32f6ee",
+          "assets/index-C0IRZp-g.css": "c8b1e7944805d347a519202857363ea2a9ceaa2b12b40e98ea4aab99d4bd5879",
+          "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+          "assets/IntakeQueue-u0znI1Rm.js": "0a2f9bbd53026d884d23a1948a246ef38321d88040e849e44d913a8231a524dd",
+          "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+          "assets/ProductExperienceView-CJz1is2u.js": "af60dd51dc78b99fb09c25e431f19ebc4af4256ad09ab242c2435d93eef3b95e",
+          "assets/RetrievalQuality-Bn8gTEvc.js": "b757a32b068074158069a8ceb58a58e75ea333b42e551fbc4fc7a3afe443e40c",
+          "assets/RuntimeOperations-BBnQbIKP.js": "d8d1f28ce423076d6368e0bf95ee8b736d46f7a565171084faf94ba6f2c876d8"
+        },
+        "scope": "Owned disposable fixture, existing production assets/dependencies, no primary service or state changes."
+      },
+      "observations": {},
+      "failure_messages": []
+    }
+  },
+  "production_assets_sha256": {
+    "index.html": "2cc1b40908556eea3198bb4f10899d3403913d92f764d462b8a60836ef4adb7c",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-DvCQGduE.js": "d4606af356c91c1e03ec58315850b389f2f6e06e753b5a5334815d03affa5e73",
+    "assets/EnvironmentSetupPanel-Bb6X2GYl.js": "fc7678f2f6f2eaf1c87603a87bf355407af746de3dbcc45b45e137f29edbdbc6",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-BLyffr1Z.js": "c48d633ef8ab1ef4de44f144fd0110be7e69549865267284889b10c42a32f6ee",
+    "assets/index-C0IRZp-g.css": "c8b1e7944805d347a519202857363ea2a9ceaa2b12b40e98ea4aab99d4bd5879",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/IntakeQueue-u0znI1Rm.js": "0a2f9bbd53026d884d23a1948a246ef38321d88040e849e44d913a8231a524dd",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CJz1is2u.js": "af60dd51dc78b99fb09c25e431f19ebc4af4256ad09ab242c2435d93eef3b95e",
+    "assets/RetrievalQuality-Bn8gTEvc.js": "b757a32b068074158069a8ceb58a58e75ea333b42e551fbc4fc7a3afe443e40c",
+    "assets/RuntimeOperations-BBnQbIKP.js": "d8d1f28ce423076d6368e0bf95ee8b736d46f7a565171084faf94ba6f2c876d8"
+  },
+  "capture_files_sha256": {
+    "runtime-close-320-light.png": "1c74a3525a147aafdd10f6dcafcd815fb58af0c2626738229e1a17c6aad54c63",
+    "runtime-close-1440-light.png": "047b814fd19c9b23be0e036e8d2118c915ae55b3f195854d5d6f786297ef2271"
+  },
+  "final_local_passed": 6,
+  "final_failures_errors_skipped": 0,
+  "frontend_tests_passed": 219,
+  "production_build_passed": true,
+  "build_warning": "Existing chunk larger than 500kB warning remains; dependencies reused, no clean installation.",
+  "finding": "UI-CONTRAST-RUNTIME-CLOSE-001",
+  "finding_status": "IMPLEMENTED_AND_LOCALLY_REGRESSION_VERIFIED; hosted and qualified manual acceptance separately recorded",
+  "initial_preparation": "Four assumption failures incorrectly included backgrounds behind the opaque dialog. Corrected to stop at the first opaque ancestor. Not product contrast verdicts.",
+  "baseline": "Two light-theme cases fail default/focus contrast at 1.2663520114177123; hover8.18302330590217. Each completes Escape/focus-return and no effects before threshold assertion.",
+  "intermediate": "Two cases fail after text-only color change: default/focus10.860271181125244 but dark hover background leaves1.0480269173219905. Final fix also scopes light hover background.",
+  "limits": "Computed SVG stroke against composited opaque background, checked no images/opacity/filter/blend in the relevant ancestor segment. This probe measures two light widths/default-hover-focus icon states only, not the focus-ring contrast. Dark-gradient contrast not measured; no full accessibility or independent/production acceptance. Existing native Home/Arrow four-case light/dark suite rerun separately.",
+  "visual_review": "Both final screenshots inspected: dark close icon visible in light dialogs at320/1440; narrow footer below frame, desktop footer visible. No inference of complete focus/contrast/reading order."
+}

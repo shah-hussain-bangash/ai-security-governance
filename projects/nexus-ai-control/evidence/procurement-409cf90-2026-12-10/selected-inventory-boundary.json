@@ -1,0 +1,162 @@
+{
+  "application_source": "409cf909b45505c3028e57ade63c28e815c6a32c",
+  "actual_checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+  "experimental_image": "sha256:2acaecbfa31180cf3bf62501e7b9c14af870b589efe2a94e50ee4b3f51345d19",
+  "sbom_sha256": "d7600e622a1cd4d0db69c8bf0943906ae086e49c608d1745f95aa0731660e639",
+  "python_distributions_in_sbom": 28,
+  "distributions_with_record_listed_so": 9,
+  "record_listed_so_total": 76,
+  "selected_collector_so_total": 66,
+  "excluded_record_listed_so_total": 10,
+  "rows": [
+    {
+      "package": "cffi",
+      "version": "2.1.1",
+      "record_listed_shared_object_count": 1,
+      "collector_and_wheel_publisher_scope": "excluded_pending",
+      "record_paths": [
+        "_cffi_backend.cpython-314-x86_64-linux-gnu.so"
+      ]
+    },
+    {
+      "package": "cryptography",
+      "version": "51.0.1",
+      "record_listed_shared_object_count": 1,
+      "collector_and_wheel_publisher_scope": "included",
+      "record_paths": [
+        "cryptography/hazmat/bindings/_rust.abi3.so"
+      ]
+    },
+    {
+      "package": "greenlet",
+      "version": "3.5.6",
+      "record_listed_shared_object_count": 3,
+      "collector_and_wheel_publisher_scope": "excluded_pending",
+      "record_paths": [
+        "greenlet/_greenlet.cpython-314-x86_64-linux-gnu.so",
+        "greenlet/tests/_test_extension.cpython-314-x86_64-linux-gnu.so",
+        "greenlet/tests/_test_extension_cpp.cpython-314-x86_64-linux-gnu.so"
+      ]
+    },
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "record_listed_shared_object_count": 22,
+      "collector_and_wheel_publisher_scope": "included",
+      "record_paths": [
+        "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+        "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+        "numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+        "numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+        "numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+        "numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+        "numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+        "numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+        "numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+        "numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+        "numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+        "numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+        "numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so"
+      ]
+    },
+    {
+      "package": "pillow",
+      "version": "13.0.0",
+      "record_listed_shared_object_count": 26,
+      "collector_and_wheel_publisher_scope": "included",
+      "record_paths": [
+        "PIL/_avif.cpython-314-x86_64-linux-gnu.so",
+        "PIL/_imaging.cpython-314-x86_64-linux-gnu.so",
+        "PIL/_imagingcms.cpython-314-x86_64-linux-gnu.so",
+        "PIL/_imagingft.cpython-314-x86_64-linux-gnu.so",
+        "PIL/_imagingmath.cpython-314-x86_64-linux-gnu.so",
+        "PIL/_imagingmorph.cpython-314-x86_64-linux-gnu.so",
+        "PIL/_imagingtk.cpython-314-x86_64-linux-gnu.so",
+        "PIL/_webp.cpython-314-x86_64-linux-gnu.so",
+        "pillow.libs/libXau-154567c4.so.6.0.0",
+        "pillow.libs/libavif-c6062d5f.so.16.4.2",
+        "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+        "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+        "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+        "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+        "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+        "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+        "pillow.libs/liblzma-de26b416.so.5.8.4",
+        "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+        "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+        "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+        "pillow.libs/libtiff-20b7e810.so.6.3.0",
+        "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+        "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+        "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+        "pillow.libs/libxcb-9065bb12.so.1.1.0",
+        "pillow.libs/libzstd-40ad5e7e.so.1.5.7"
+      ]
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "record_listed_shared_object_count": 16,
+      "collector_and_wheel_publisher_scope": "included",
+      "record_paths": [
+        "psycopg_binary.libs/libcom_err-2abe824b.so.2.1",
+        "psycopg_binary.libs/libcom_err-55c5739a.so.3.0",
+        "psycopg_binary.libs/libcrypt-bc2db45e.so.1",
+        "psycopg_binary.libs/libcrypto-3a0647ea.so.3",
+        "psycopg_binary.libs/libgssapi_krb5-923083ce.so.2.2",
+        "psycopg_binary.libs/libk5crypto-459efceb.so.3.1",
+        "psycopg_binary.libs/libkeyutils-dfe70bd6.so.1.5",
+        "psycopg_binary.libs/libkrb5-f18b4d11.so.3.3",
+        "psycopg_binary.libs/libkrb5support-93fbab13.so.0.1",
+        "psycopg_binary.libs/liblber-7b3e3cc5.so.2.0.200",
+        "psycopg_binary.libs/libldap-fb847fea.so.2.0.200",
+        "psycopg_binary.libs/libpq-e9b5c9ac.so.5.18",
+        "psycopg_binary.libs/libsasl2-84219a89.so.3.0.0",
+        "psycopg_binary.libs/libssl-6a9b88ec.so.3",
+        "psycopg_binary/_psycopg.cpython-314-x86_64-linux-gnu.so",
+        "psycopg_binary/pq.cpython-314-x86_64-linux-gnu.so"
+      ]
+    },
+    {
+      "package": "pydantic-core",
+      "version": "2.46.4",
+      "record_listed_shared_object_count": 1,
+      "collector_and_wheel_publisher_scope": "excluded_pending",
+      "record_paths": [
+        "pydantic_core/_pydantic_core.cpython-314-x86_64-linux-gnu.so"
+      ]
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.13.0",
+      "record_listed_shared_object_count": 1,
+      "collector_and_wheel_publisher_scope": "included",
+      "record_paths": [
+        "pypdfium2_raw/libpdfium.so"
+      ]
+    },
+    {
+      "package": "sqlalchemy",
+      "version": "2.0.57",
+      "record_listed_shared_object_count": 5,
+      "collector_and_wheel_publisher_scope": "excluded_pending",
+      "record_paths": [
+        "sqlalchemy/cyextension/collections.cpython-314-x86_64-linux-gnu.so",
+        "sqlalchemy/cyextension/immutabledict.cpython-314-x86_64-linux-gnu.so",
+        "sqlalchemy/cyextension/processors.cpython-314-x86_64-linux-gnu.so",
+        "sqlalchemy/cyextension/resultproxy.cpython-314-x86_64-linux-gnu.so",
+        "sqlalchemy/cyextension/util.cpython-314-x86_64-linux-gnu.so"
+      ]
+    }
+  ],
+  "scope": "Read-only cross-check of current Syft Python distribution RECORD metadata against the selected collector path set. Unsigned metadata is not independent file authenticity or complete ELF/native discovery. Four additional distributions/10 RECORD-listed shared objects remain outside the collector/publisher proof. OS libraries, CPython and files absent from wheel RECORD are outside this denominator. Not a whole-image coverage percentage or security acceptance."
+}

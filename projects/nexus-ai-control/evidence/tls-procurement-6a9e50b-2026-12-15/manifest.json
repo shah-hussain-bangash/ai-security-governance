@@ -1,0 +1,22 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "fa47e1f6fac8e07ea95c63fc741defcc558ee097cf4e4b487a5483117cf9e53c",
+    "probe.py": "fccad9a27e63373ce25a25ede0001aac87da222ff06b786b73e7be6c4a34c3f9",
+    "protocol.json": "327ea7c7e0327e19690aed4968467e19f299405d931df074df86a86094974013",
+    "README.md": "84516c9e5fbdcc9c3a4b6a34969c9041bdcfd15d5df68fb80ed50438ebf2c766",
+    "stale-claim-test.py": "52877d5300decffcf465146b47eb97fd590e2daac5d4027d84afc6b28ae8ce00",
+    "validation.json": "d5027bc2a9440b37bc9efeded3555d6f2991abb91e1c30ae8d215816d383a793",
+    "verified.xml": "08a6db00c043abe00cccad8ef4a715fd8a228e80cb8d6fb3d096a5f4e8ae7a36",
+    "verify.py": "b6b2f1af9e488cad218d7992e7432ee7a9c621efec77f84f499d2067a0443471"
+  },
+  "production_acceptance": false,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "risk_acceptance": null,
+  "scope": "Two local real-TLS synthetic receiver protocols and six separate deterministic in-process stale-claim cases. Not customer,OS restart,full UI,model,image or production acceptance."
+}

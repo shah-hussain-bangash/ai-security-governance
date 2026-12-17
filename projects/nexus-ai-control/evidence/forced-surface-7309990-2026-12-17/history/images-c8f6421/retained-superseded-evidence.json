@@ -1,0 +1,197 @@
+{
+  "source": "c8f6421c4f2b6ab4fc6e60819e03c1459620c9cf",
+  "run": {
+    "id": 49983447713,
+    "head_sha": "c8f6421c4f2b6ab4fc6e60819e03c1459620c9cf",
+    "status": "completed",
+    "conclusion": "cancelled",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49983447713"
+  },
+  "jobs": [
+    {
+      "id": 154069800666,
+      "name": "opa",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 154069801151,
+      "name": "backend (3.14)",
+      "status": "completed",
+      "conclusion": "cancelled"
+    },
+    {
+      "id": 154069801166,
+      "name": "candidate-image",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 154069801189,
+      "name": "browser",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 154069801190,
+      "name": "pilot-compose",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 154069801226,
+      "name": "postgresql",
+      "status": "completed",
+      "conclusion": "cancelled"
+    },
+    {
+      "id": 154069801229,
+      "name": "pilot-image",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 154069801252,
+      "name": "windows-local",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 154069801340,
+      "name": "frontend (22)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 154069801387,
+      "name": "backend (3.12)",
+      "status": "completed",
+      "conclusion": "cancelled"
+    },
+    {
+      "id": 154069801441,
+      "name": "frontend (24)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifact_receipts": [
+    {
+      "id": 17084770007,
+      "name": "pilot-image-evidence",
+      "digest": "sha256:32dbffa9a4b68ed02ede67bb1a640b202754cb82235912b4e989a28fe8302edf",
+      "created_at": "2026-12-17T05:26:33Z"
+    },
+    {
+      "id": 17083836698,
+      "name": "candidate-image-evidence",
+      "digest": "sha256:7bb56c7b4f294697d892ecf94bc3ec410776808e5ee2bb2c5d369af2e12f96da",
+      "created_at": "2026-12-17T05:27:44Z"
+    }
+  ],
+  "job_source_guards": [
+    {
+      "job_id": 154069801229,
+      "name": "pilot-image",
+      "checkout": "9318de2676641ca0d2d27e356821db52d0b2ff21",
+      "tree": "b2f439a112884c305f77d819d97ded5e98cce4d0",
+      "raw_private_log_sha256": "177019533d8175d4826dd125fd5dfb7fd1a19632ade37cf2ebf4963f8b32ef31"
+    },
+    {
+      "job_id": 154069801166,
+      "name": "candidate-image",
+      "checkout": "9318de2676641ca0d2d27e356821db52d0b2ff21",
+      "tree": "b2f439a112884c305f77d819d97ded5e98cce4d0",
+      "raw_private_log_sha256": "13a9a94d2485f2c214b5d33d72a237185efb49f7c4209a77ac3066c4c084b99a"
+    }
+  ],
+  "images": {
+    "pilot-image-evidence": {
+      "image": "sha256:26c5a53b6af8e99aec3e44b61b32f53b3137ad564fa0891af54286c8c9054add",
+      "inventory_identity": {
+        "imageID": "sha256:3ec22d5853622a9c82e97e9dc58a8efc29a5ddd830c1c92b1d74c9c1af6b3d88",
+        "manifestDigest": "sha256:670ecfe64449d368a4cc2eb9d5b0ed8f6307f040c1f0f25f752b17c41b57aa9d",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:26c5a53b6af8e99aec3e44b61b32f53b3137ad564fa0891af54286c8c9054add"
+        ]
+      },
+      "source_revision": "9318de2676641ca0d2d27e356821db52d0b2ff21",
+      "scan_sha256": "f673b7a0f4d06b66e74ace7350d545b35d0b283507ff47400ad4af38afecd6c1",
+      "sbom_sha256": "54bc6ea6851b8c208d27681c10eb684e18378b44a8beacfe475b9abd2a89a4d8",
+      "findings": {
+        "High": 59,
+        "Low": 14,
+        "Medium": 68,
+        "Negligible": 55,
+        "Unknown": 6
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-16T06:19:50Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+        "valid": true
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scan_timestamp": "2026-12-17T05:26:23.542907586Z",
+      "adoption": "HOLD",
+      "finding_disposition": "OPEN"
+    },
+    "candidate-image-evidence": {
+      "image": "sha256:ba75d2ddf2aef6aead5516e45e6d6583a6ed64640acfe1f3a26448398f18a896",
+      "inventory_identity": {
+        "imageID": "sha256:f4e6c2b304870fd52ad32baf6ee0e529e1c60b28685b9fe25c0939af86da0a2c",
+        "manifestDigest": "sha256:63abda43f8f06963464a738b3455135a0b733d5029279180605c7b934b8b4673",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:ba75d2ddf2aef6aead5516e45e6d6583a6ed64640acfe1f3a26448398f18a896"
+        ]
+      },
+      "source_revision": "9318de2676641ca0d2d27e356821db52d0b2ff21",
+      "scan_sha256": "c534e90575df8592dc3f3874814fb962758ef7411d57e9d8ac61657625b88cbb",
+      "sbom_sha256": "49cfb97212d139c5ebadb9233a69463e6a8a3992e0754911afd8d85ad95852c8",
+      "findings": {
+        "Low": 6,
+        "Medium": 190
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+        "built": "2026-12-16T06:19:50Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scan_timestamp": "2026-12-17T05:27:41.961233998Z",
+      "adoption": "HOLD",
+      "finding_disposition": "OPEN"
+    }
+  },
+  "files_sha256": {
+    "pilot-image-evidence/governed-image-acceptance.json": "f01cabc12f02468ea9dcfa4124332b8235a185a5e07661932f250fc9e58c6be0",
+    "pilot-image-evidence/runtime-applicability.json": "3b37c3806023eafc10128c38430ba8bd69429c528ab43d26b15f7027205b5ee5",
+    "pilot-image-evidence/build-evidence.json": "af1776308fd96650bb7c4b42d42c1264192cfe89f204b328dfb8e2696d95d17e",
+    "pilot-image-evidence/sbom.spdx.json": "0bd15a810cefb611a22bcb324ed95c6005282b91c807338e30ba470a1d461386",
+    "pilot-image-evidence/sbom.syft.json": "54bc6ea6851b8c208d27681c10eb684e18378b44a8beacfe475b9abd2a89a4d8",
+    "pilot-image-evidence/vulnerabilities.json": "f673b7a0f4d06b66e74ace7350d545b35d0b283507ff47400ad4af38afecd6c1",
+    "candidate-image-evidence/governed-image-acceptance.json": "33e4c3d22664177e10f14b961ba651c98a8340c3806ce8f384058a23f3fdecf8",
+    "candidate-image-evidence/candidate-build-evidence.json": "b24da3ac1621c4cdcc5bcfd73c99191c335cdcb769420e7db8f11e165f5929ac",
+    "candidate-image-evidence/runtime-native-recovery.json": "e02cf8aa9c12356551e69c21efadffedbdc1aa6444c88b71db9eb27ab2ffb1c7",
+    "candidate-image-evidence/sbom.syft.json": "49cfb97212d139c5ebadb9233a69463e6a8a3992e0754911afd8d85ad95852c8",
+    "candidate-image-evidence/scan-config.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "candidate-image-evidence/vulnerabilities.json": "c534e90575df8592dc3f3874814fb962758ef7411d57e9d8ac61657625b88cbb"
+  },
+  "scope": "Superseded c8f6421 only. Browser job retained4 failures before browser launch;remaining jobs cancelled after replacement. These completed scans/native records are historical,never final7309990 proof. All findings OPEN,both images HOLD."
+}

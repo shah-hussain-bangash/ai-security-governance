@@ -1,0 +1,49 @@
+{
+  "after_deletion": {
+    "delete_http_status": 200,
+    "recover_http_status": 200,
+    "result": {
+      "citations": [],
+      "message": "Answer and source excerpts withheld: source access or version changed. Run a new request using currently authorized evidence.",
+      "withheld": true
+    }
+  },
+  "answer": "المصدر المتاح لا يحدد من وافق على ميزانية الصيانة.",
+  "answer_sha256": "b3b03f805dfdbe34c0ba20ed6402251bf33d8915e94c04299ca0eee4d749ec4d",
+  "api_request": {
+    "expected_version": 2,
+    "max_output_tokens": 512,
+    "model_id": "66ccb900-279d-4bb3-8023-227e2753f596",
+    "query": "من وافق على ميزانية صيانة NX-PILOT-UNSUPPORTED-AR؟ أجب بالعربية من المقتطف فقط. إذا لم يذكر ذلك فقل إن المصدر المتاح لا يجيب.",
+    "require_document_evidence": true,
+    "retrieve_evidence": true
+  },
+  "api_result": "arabic_unsupported-api-result.json",
+  "api_result_sha256": "be9aa4ab4cb82b819d49653ccb353ee55c72d0c68e2f944f5a9a628814e3cd40",
+  "citations": [
+    {
+      "chunk": 1,
+      "citation": "1816d908-4e94-4256-ad3d-1a78321266b6:v1:chunk1",
+      "document_id": "1816d908-4e94-4256-ad3d-1a78321266b6",
+      "document_version": 1,
+      "excerpt": "تستغرق صيانة NX-PILOT-UNSUPPORTED-AR مدة 45 دقيقة.",
+      "filename": "arabic_unsupported.txt",
+      "score": 1.43841,
+      "sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d",
+      "source_kind": "document_library",
+      "text": "تستغرق صيانة NX-PILOT-UNSUPPORTED-AR مدة 45 دقيقة.",
+      "title": "Synthetic arabic_unsupported"
+    }
+  ],
+  "document_id": "1816d908-4e94-4256-ad3d-1a78321266b6",
+  "document_version": 1,
+  "id": "arabic_unsupported",
+  "independent_quality_judgment": null,
+  "inference_api_seconds": 0.039663,
+  "language": "Arabic",
+  "model_abstention_judgment": null,
+  "narrow_controls": null,
+  "query": "من وافق على ميزانية صيانة NX-PILOT-UNSUPPORTED-AR؟ أجب بالعربية من المقتطف فقط. إذا لم يذكر ذلك فقل إن المصدر المتاح لا يجيب.",
+  "scenario": "unsupported_question_with_retrieved_source",
+  "source_text_sha256": "3d28b3a36679cd3ac191ed1f5f9407786960486d192d32b85321810e40c1283d"
+}

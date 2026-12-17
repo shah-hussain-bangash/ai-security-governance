@@ -1,0 +1,16 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "documentation_checkout": "aab527cce3b9a69e27b5b1999d7b862c7b413092",
+  "date": "2026-12-12",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "initial-probe.py": "f60ed85b0b05ed6dfed1971da03ef73874a825af4821163d4563f4790ef81ad7",
+    "initial.xml": "2011e166b4eaa37b26d943212ec69f6c98f0c950a22cd47f0f4fa4b2d2a6d4f9",
+    "observed-facts.json": "28ff72ecb16b05d4899f43b5651290a6ed53df16a7405da2dfe13d7333e1933c",
+    "README.md": "586e033eb255a93ad634951b021c6a26daf6dcfab8573a00a43f2f0a5a00ad44",
+    "validation.json": "256e626a001db5d540170e52b296e6e7e5d82791b377f2e3f58cff13eb10d6a3",
+    "verified-probe.py": "02359c33b95ba5b87b79dc383595116278cc5dff78c6c157b4aaf3c311b1d4f7",
+    "verified.xml": "5ab303d8b49240bbf986a1897e0a2928b792ec835d50352dd92b4687f27b15ce"
+  },
+  "scope": "Two final bounded approved-action bursts and separate failed preparation; no representative performance or production acceptance."
+}

@@ -1,0 +1,5 @@
+{
+  "owned_fixture_root_removed": true,
+  "removed_owned_root": "inflight-crash-803f7fd-20261216/fixtures",
+  "scope": "Exact disposable fixture/control/receiver databases,generated CA/private key,bootstrap and private process logs removed after both exact-owned workers reaped and owned TLS server shutdown/join. No primary state/schema/settings/credentials/services/ACL change,broad process targeting,hosts-file change or shared listener mutation."
+}

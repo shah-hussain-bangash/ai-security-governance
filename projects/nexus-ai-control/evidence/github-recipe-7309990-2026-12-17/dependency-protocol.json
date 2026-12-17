@@ -1,0 +1,4 @@
+{
+  "driver_sha256": "38c7dae64efec1b5e082fb5ddca3c10246851bfaf10b89b6c199b2cd24d438b7",
+  "scope": "Read-only inventory/pip consistency and prior production-asset equality after owned recipe shutdown. No package install/update/advisory query or application start."
+}

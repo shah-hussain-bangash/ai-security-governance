@@ -1,0 +1,13 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "documentation_checkout": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "security_base": "107b11e2009350eed0a0218ca1614b1931a583e5",
+  "expected_cases": 1,
+  "probe_sha256": "162582e0e375fb1a662e49c408c446630d0220cfec658dceac255d865c89b972",
+  "receiver_hold_max_seconds": 25,
+  "business_timeout_seconds": 30,
+  "worker_lease_source_seconds": 60,
+  "natural_expiry_wait_bound_seconds": 85,
+  "scope": "Locally frozen one-case protocol before execution. Abrupt termination of exact owned OS worker after synthetic TLS receiver commit/before response;unmodified replacement worker,natural lease expiry,authoritative HTTPS lookup,no secondPOST. No primary resources or clock/database/auth/lease patch.",
+  "prior_protocol_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be"
+}

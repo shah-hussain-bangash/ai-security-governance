@@ -1,0 +1,38 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "documentation_checkout": "a9c0091643f3d0e143ce97c29d18a938666b84b2",
+  "source_tree": "7fc5472b7020d93692a9b6ffcaddd23055f27f83",
+  "files_sha256": {
+    "conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330",
+    "test_stale_cancel.py": "f4aaf7a79ac4886836b8f42e35789e4c79c3682c44ac09d4f910b78f9ac57091"
+  },
+  "expected_cases": 4,
+  "scope": "Frozen private keyboard-only probe. Real separate owner session pauses via UI while requester cancel modal retains an earlier genuine authorized list snapshot. Read-only list responses deliberately replay that snapshot;underlying GET still fetches live state. Command bodies,authorization,database,clock,poll settings,worker and product source unchanged. Verify409STALE_VERSION,no cancel audit/no purchase effect,visible error,explicit keyboard close/refresh/review then200cancel. Four light/dark320/1440 cases;not natural network incidence,human/AT or production acceptance.",
+  "protocol_correction": "Initial2pass/1probe scroll-target failure/1unexecuted. Wide case message frame top727.09375,bottom781.46875 in1000px viewport was visible but inherited780px capture target was too strict. Corrected private capture traversal uses actual viewport height minus20px;authorization/version/state/effect/audit assertions unchanged. No product fix or hidden failure.",
+  "production_assets_sha256": {
+    "index.html": "1aae80790020e004e2796274fb8607795bf23baaffa14bf6800c4d0a159b6db9",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-ClE2bjKO.js": "938c973e983902bbabdcc8db8939c903b0591e04772853905fc57a0d8133aca3",
+    "assets/EnvironmentSetupPanel-BH-DWzUS.js": "de90206d2f189876f0fdb4f98462cc12cb9fb75a0581c5765aff79737715d6ae",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-BfsKZEjm.css": "a2daf3756b2497d0cae948d08ff25edb18b2bd3c10e46cb177a7f780e114c39c",
+    "assets/index-CcFTU85c.js": "49ccd73ea516801b1f0c3d87560b697cc9e14c3daaa039061dd19efc849ae990",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/IntakeQueue-mm9Mgqua.js": "cafeea0f5626212044e9ab271434aa5b22c6a76a7d420f587e90034dceb205dc",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-DuYcBEcQ.js": "71ddf18ed5bda1a56cdb817b6c748f294662bf4ca7fb8b8e533a0146193a26d6",
+    "assets/RetrievalQuality-yE1uVzf0.js": "9afa4fcf9b8bf67d75cee07dcbac2e58dc1e63f4b6a6bb23ee750d95815f2424",
+    "assets/RuntimeOperations-BQtOwNxW.js": "86c7ab5fb4d79cc19913131a42c7810fcd661624934ec5c8fa6165201470d1ed"
+  },
+  "source_files_sha256_lf": {
+    "backend/nexus/worker.py": "8bcaaa15fefa4b64759ad22ff6ee8eb78dfc1bb4fe6eec0cfe32d82d9f8a49b4",
+    "backend/nexus/durable.py": "05b5817e848584291aaee8d950ad82d845f1e96d837b86e2fb902b070cf471b8",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/browser_tests/test_governed_purchase.py": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88",
+    "frontend/src/LiveWorkspaces.tsx": "ff12276eff67dabe9665e88a743b128a273d093bb745e63ae5e765d94a5aaafe",
+    "frontend/src/RuntimeDialog.tsx": "aac87bc637dc04ec82d5d288b9a3bfd001a9c1fd8171ad1582dc66da207ec0a3"
+  },
+  "protocol_written_before_execution": true,
+  "build_elapsed_seconds": 8.429
+}

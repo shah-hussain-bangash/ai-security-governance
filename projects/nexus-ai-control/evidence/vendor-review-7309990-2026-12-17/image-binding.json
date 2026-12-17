@@ -1,0 +1,105 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "source_tree": "fadf8fcc7ac5d3411619328f1faee2bf5fbbb0b9",
+  "schema": 12,
+  "console": "0.16.2",
+  "source_packet_commit": "c459de06b157a643bfe34fbfb2856dee0285f9cb",
+  "source_packet_folder": "projects/nexus-ai-control/evidence/forced-surface-7309990-2026-12-17",
+  "default": {
+    "source_revision": "7309990cb39bea01586ea3fa5651871504814d56",
+    "local_image_id": "sha256:93e1f2cfb9389244341a4957f06f6c4454fc05a6390b09b661f8bcb6b9da8d20",
+    "smoke_test": "passed",
+    "scan_policy": "fail on Critical; report High and below without risk acceptance",
+    "critical_gate_passed": true,
+    "packages": 123,
+    "matches_by_severity": {
+      "High": 59,
+      "Low": 14,
+      "Medium": 68,
+      "Negligible": 55,
+      "Unknown": 6
+    },
+    "sbom_sha256": "16aca9d990393fa6b1004c19b15aaba477ba80af8b363de337e441ef21a28488",
+    "scan_sha256": "fe6acce6767ba4465016d6a112dea1f35275cc44e8028c27ee6730d6fe96b2e7",
+    "inventory_tool": {
+      "name": "syft",
+      "version": "1.57.2"
+    },
+    "scanner": {
+      "name": "grype",
+      "version": "0.122.1"
+    },
+    "scanner_database": {
+      "schemaVersion": "v6.1.10",
+      "built": "2026-12-16T06:19:50Z",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+      "valid": true
+    },
+    "image_inventory_identity": {
+      "imageID": "sha256:7f3e0adc7469405f79f50540fbf045a88f7c1f1175fe7a21936598bb59a4533c",
+      "manifestDigest": "sha256:76597f5f8779bb8924b2b616ada902ee8358b0915ff1b47b621b6a251401b100",
+      "repoDigests": [
+        "nexus-pilot-smoke@sha256:93e1f2cfb9389244341a4957f06f6c4454fc05a6390b09b661f8bcb6b9da8d20"
+      ]
+    },
+    "runtime_applicability_sha256": "459e1bfbe589a9dd30f2f6e2337d8ae7be3a118dacc7458eae09f0328c1a019a"
+  },
+  "experimental": {
+    "candidate": "ubuntu2604-assessment",
+    "adoption": "HOLD",
+    "scope": "Experimental image verification; no merge, adoption, deployment or risk acceptance.",
+    "verifier_sha256": "db71b53e803ad3b21ec85d2b884d555539b2f12c8817bb28555017bec3e8ac94",
+    "native_collector_sha256": "ae555c39f379cd4802086ba3a9b2ab6dd525c7e29f519f0a0d4356e6be1a2bce",
+    "source_revision": "7309990cb39bea01586ea3fa5651871504814d56",
+    "source_tree": "fadf8fcc7ac5d3411619328f1faee2bf5fbbb0b9",
+    "candidate_dockerfile_sha256": "8c1784d3aea240e5160f4ae60e45712bcc4dd6c9d8a6f24d6db6f8210ffa65ae",
+    "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "source_archive_sha256": "08dab154a4c12ffec4f2c5c9b7bd3274da07da5b3ab4348a83d23b95b97af61f",
+    "local_image_id": "sha256:54dfa4e2c83c483858e3a372ef60d41c6daccec7d2c0cf96134dcedf6242436f",
+    "platform": "linux/amd64",
+    "packages": 132,
+    "matches_by_severity": {
+      "Low": 6,
+      "Medium": 190
+    },
+    "critical_gate_passed": true,
+    "scan_policy": "Fail on Critical; retain all other findings without organizational acceptance.",
+    "sbom_sha256": "dc253d08605c14d69cfbddada5e407b34989fa8164290791f2a7ad6c00ea0f9d",
+    "scan_sha256": "efd2f2fcdc4220615c980b1f0e41ab7a48c4630c3439cc030dd33527556e0604",
+    "inventory_tool": {
+      "name": "syft",
+      "version": "1.57.2"
+    },
+    "scanner": {
+      "name": "grype",
+      "version": "0.122.1"
+    },
+    "scanner_database": {
+      "schemaVersion": "v6.1.10",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+      "built": "2026-12-16T06:19:50Z",
+      "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+      "valid": true
+    },
+    "inventory_identity": {
+      "imageID": "sha256:a68b467437cbf6705b29b4bd288c88a0ca4980a2861e40c64e9bf913c9bc9c92",
+      "manifestDigest": "sha256:8f866561dc4b618746fc7d45e150cda40160452034acd6b360e215f961f6e5fe",
+      "repoDigests": [
+        "nexus-candidate-ci@sha256:54dfa4e2c83c483858e3a372ef60d41c6daccec7d2c0cf96134dcedf6242436f"
+      ]
+    },
+    "suppression_inputs": false,
+    "passed": true,
+    "stages": {
+      "build": true,
+      "governed_api": true,
+      "runtime_native_recovery": true,
+      "inventory_and_scan": true
+    },
+    "failure": null,
+    "owned_container_cleanup_verified": true,
+    "owned_image_tag_cleanup_verified": true,
+    "elapsed_seconds": 197.541
+  },
+  "scope": "Original final-source CI build/scan/SBOM/tool/database/image identities retained; vendor responses are a separate 17 December observation. No new build/scan/database/runtime/image presence/apt-candidate query or acceptance."
+}

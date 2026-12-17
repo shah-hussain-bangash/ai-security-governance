@@ -1,0 +1,7 @@
+{
+  "classification": "Harness import failed before protocol freeze or any recipe/process/network setup execution",
+  "error": "ModuleNotFoundError: nexus",
+  "setup_runs": 0,
+  "processes_started": 0,
+  "warning": "Existing Starlette TestClient deprecation emitted during test utility import"
+}

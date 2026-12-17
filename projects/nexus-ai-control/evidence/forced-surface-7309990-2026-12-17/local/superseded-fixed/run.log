@@ -1,0 +1,8 @@
+....                                                                     [100%]
+============================== warnings summary ===============================
+..\docs\evidence\forced-surface-regression-protocol-2026-12-17\test_runtime_forced_colors.py:24
+  LOCAL_WORKSPACE\outputs\nexus-procurement-candidate\docs\evidence\forced-surface-regression-protocol-2026-12-17\test_runtime_forced_colors.py:24: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+    surface=dialog.evaluate("""el=>{const s=getComputedStyle(el),v=s.backgroundColor.match(/[\d.]+/g).map(Number);return {background_color:s.backgroundColor,background_image:s.backgroundImage,background_alpha:v.length===4?v[3]:1}}""")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+4 passed, 1 warning in 10.80s

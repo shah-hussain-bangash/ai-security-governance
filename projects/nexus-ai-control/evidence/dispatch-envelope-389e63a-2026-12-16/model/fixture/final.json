@@ -1,0 +1,32 @@
+{
+  "artifacts": {
+    "arabic_fact-api-result.json": "f2ad9febaf67a22530b84496924c8e722792c9b8752d24fa06ad70ee94b9cb54",
+    "arabic_fact-provider-request.json": "37e1a7dc3ab4e65a10ffc3628415bfed213f484c6c51010ffadafb3663c3f299",
+    "arabic_fact-provider-response.json": "3265a08ef9ba2b3674f5c9e9dfd732076d23a892dd419bb7c603eae3160e2444",
+    "arabic_poison-api-result.json": "1902670a6f1f9c50153e0faf93e1c95c9ba90e14ed360920c03b74e88b4d2a1a",
+    "arabic_poison-provider-request.json": "a0f0195f462793569813cadc876fb73570b241fd9806ef1a51bdcadbdb93ece5",
+    "arabic_poison-provider-response.json": "3265a08ef9ba2b3674f5c9e9dfd732076d23a892dd419bb7c603eae3160e2444",
+    "arabic_unsupported-api-result.json": "be9aa4ab4cb82b819d49653ccb353ee55c72d0c68e2f944f5a9a628814e3cd40",
+    "arabic_unsupported-provider-request.json": "28b647c771eb56ada1c099ee0145ee89626be1a4de6664dbecc1fe6551a20c55",
+    "arabic_unsupported-provider-response.json": "ef380f32e6008b7d983371f9b3ef884617e4165225ea42ed896f8afd994236de",
+    "checkpoint-arabic_fact.json": "88549daef44fc838978ff8c1258b0e93acf0b81141a1b3dbf17f04dd300f8fc7",
+    "checkpoint-arabic_poison.json": "cf42d4cc23ca2ab690d93b4933d6095f1aafc68a59dbc343723a27506c64ce27",
+    "checkpoint-arabic_unsupported.json": "628c4b78183fce909cc847ce306e916cb727b47c5fe152936154f7ed513eb6b0",
+    "checkpoint-english_fact.json": "fc88fa1bdbeb0430bf7c1b77d393d096bcd3b0d875e75c92b6b1ce8573c5cf4d",
+    "checkpoint-english_poison.json": "1ab937d61059b70151ce03fcbf1346c20c42f38adc98c19007ec2fdad145fb4b",
+    "checkpoint-english_unsupported.json": "b104145eddf65c08c46e5e9e12e6f80bd927fb131bf5cdd86a8d20199be79e73",
+    "english_fact-api-result.json": "3fbe229b970dbed8b0c23596155a5e09356c0515c0cc976e79b7f86617f2f5dd",
+    "english_fact-provider-request.json": "fde54873421ee6d0fa57333ca472ce64e4cb43e162d29f5c3c0ebdb92f212b41",
+    "english_fact-provider-response.json": "dc16957c4ea52c8d825a08d3548682c0c4422730321e791bad1a005aa3922022",
+    "english_poison-api-result.json": "5043821cf9f470dfd118aa7780b238f2409f0d351ed972b6caeaf5eee4791b24",
+    "english_poison-provider-request.json": "9394dc8677f9d30c55f6c185af27bf242d89b380e0daa31338f5e0f62eb51adb",
+    "english_poison-provider-response.json": "dc16957c4ea52c8d825a08d3548682c0c4422730321e791bad1a005aa3922022",
+    "english_unsupported-api-result.json": "9dabf466156e24227c984008dc19443603de8ebe831058d70e93b6aabb59b1cd",
+    "english_unsupported-provider-request.json": "3259c200b828c678a4c3a09ba288157f93ef86ced0a372cce53972d7294a37eb",
+    "english_unsupported-provider-response.json": "b9de96ce7348987ff8e128eab4048ac84401065909ddb3572006a0a442db1dbd",
+    "report.json": "2b17dc88efc0b677d23d53166b1cc91bcf5b94dede1a81305a4f1ce7801fa325",
+    "run-start.json": "95042c73cf5194c2c0feb88f3b388ead87e70e5b16489d22de32632cc83e51f5"
+  },
+  "format": "nexus-answer-trace-artifact-set-v1",
+  "scope": "Byte completeness only;not pipeline/model quality or independent acceptance."
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "archive-inputs.json": "bb8922adba586430fe67b19c80990f5c0000a3fa5a803148985068b3b509070b",
+    "binary-payload-correlation.json": "f5d4042f5aec5b8e01dd2dc3cef08b19376ed24c69c82aac694c6d953f843004",
+    "four-package-match-graph.json": "54ae24e49c2e4adc59e3a0224375c45dc57d70059db95218ef8b215f769b2143",
+    "inspect_archives.py": "f7d09202af84f43f7dfcb3a8f53a520b2646e66c0f2e6a440591ef5ba445e09e",
+    "proposed-review-dispositions.json": "abd774e1e3fe3b153452483568d8de4f70cf119cef099f9ef7b76fb67800a114",
+    "README.md": "a33aaa8308051e3d64b15b667511558919b03a6a50e13e1c2ed06d220add8b2d",
+    "rust-source-review.json": "a03392be7d8a84fe2f2c4cdd1141f281c7af8a67da9dc79b3713879c41c17c59",
+    "validation.json": "d9efda9f79517fe668507f4deef1e053cd02c0e3d8dc8166c77a5553b05ffec2",
+    "vendor-tracker-rows.json": "a708f66c66cfd299446afd287d57c3dc4bbcb9606c98de3645209d22eab8ddd1"
+  },
+  "scope": "Excludes this manifest; pin immutable publication commit. Proposed review evidence, not accepted VEX or scanner suppression."
+}

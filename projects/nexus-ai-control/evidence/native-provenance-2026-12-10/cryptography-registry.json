@@ -1,0 +1,43 @@
+{
+  "source_url": "https://pypi.org/pypi/cryptography/51.0.1/json",
+  "raw_response_sha256": "53f651e6247078b4b1588591b02e090fb6c1155ddbfd29e8c128228af9cec30b",
+  "selection_scope": "Technical asset/project identity fields only; long package description and author contact fields omitted. Raw registry response retained locally.",
+  "info": {
+    "name": "cryptography",
+    "version": "51.0.1",
+    "project_urls": {
+      "changelog": "https://cryptography.io/en/latest/changelog/",
+      "documentation": "https://cryptography.io/",
+      "homepage": "https://github.com/pyca/cryptography",
+      "issues": "https://github.com/pyca/cryptography/issues",
+      "source": "https://github.com/pyca/cryptography/"
+    },
+    "requires_python": "!=3.9.0,!=3.9.1,>=3.9"
+  },
+  "urls": [
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "ded529ae70bd0d96088af3745376f28a814adf41f465b5ec89d482dc112eed00"
+      },
+      "digests": {
+        "blake2b_256": "fac226ca25185c0c1c42b6fbb1ec514c6fdf139be1d791c9071fd36d88987503",
+        "md5": "9c6eea8ef0e0ece53696c02db731b2da",
+        "sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54"
+      },
+      "downloads": -1,
+      "filename": "cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "has_sig": false,
+      "md5_digest": "9c6eea8ef0e0ece53696c02db731b2da",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp311",
+      "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+      "size": 4922676,
+      "upload_time": "2026-12-04T04:09:07",
+      "upload_time_iso_8601": "2026-12-04T04:09:07.299772Z",
+      "url": "https://files.pythonhosted.org/packages/fa/c2/26ca25185c0c1c42b6fbb1ec514c6fdf139be1d791c9071fd36d88987503/cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ]
+}

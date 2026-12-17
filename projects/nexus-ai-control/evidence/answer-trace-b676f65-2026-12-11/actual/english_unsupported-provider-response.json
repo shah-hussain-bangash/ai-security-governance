@@ -1,0 +1,1 @@
+{"model":"qwen2.5:3b","created_at":"2026-12-11T06:34:41.1794296Z","message":{"role":"assistant","content":"The available source does not answer."},"done":true,"done_reason":"stop","total_duration":77172400,"load_duration":11483700,"prompt_eval_count":175,"prompt_eval_cached_count":106,"prompt_eval_duration":16929000,"eval_count":8,"eval_duration":36391000}

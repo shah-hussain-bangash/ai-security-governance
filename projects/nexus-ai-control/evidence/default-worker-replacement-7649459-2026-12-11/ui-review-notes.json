@@ -1,0 +1,21 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "selected_images": [
+    {
+      "file": "restart-390-light-approved-queued.png",
+      "sha256": "319a521ed8850c43525021cdec02531c4bc99dc1a098d32536e1a4205d97cf53",
+      "observation": "Narrow ledger view shows controls and the beginning of the purchase row; its Queued cell is outside the captured viewport and a review toast overlays lower content. Queued state is asserted in the DOM and database, not claimed visible here."
+    },
+    {
+      "file": "restart-1440-light-approved-queued.png",
+      "sha256": "9d72c9c24269fe17c23ba1749d08fc864f154482d30f078a7f5163976ed0d0cf",
+      "observation": "Desktop ledger visibly shows purchase Queued and supplier lookup Verified, after independent review while worker is stopped."
+    },
+    {
+      "file": "restart-1440-dark-final.png",
+      "sha256": "e77e8565a31d8f6d739be4747a2fdadbc6da8a7301e1ac32d4d8cf8400f3f94a",
+      "observation": "Dark desktop run view shows succeeded, 5/5 checkpoints, cursor5 and lease recoveries0. Lower step details are below the viewport; not all checkpoint contents are visible."
+    }
+  ],
+  "scope": "Three selected final captures visually inspected; no full manual review of all24, actual device/screen-reader/RTL or full accessibility acceptance."
+}

@@ -1,0 +1,123 @@
+{
+  "action": {
+    "id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+    "status": "verified",
+    "attempts": 1,
+    "payload_hash": "2f6fadda34e93e43f4a513c7f0c99cfa23cf810e5e032ef28ee905bc16694683",
+    "requester_id": "9fb7de49-520d-4c75-b34e-43bb6fb41899",
+    "envelope": {
+      "org_id": "northstar",
+      "env": "staging",
+      "agent_id": "8478fa05-fbce-49db-bc46-2c0726cf330a",
+      "tool_id": "11966544-ba30-4564-a063-41bebf557492",
+      "tool_version": "1.0",
+      "schema_version": "1",
+      "destination": "mock-business-v1",
+      "action": "purchase:create",
+      "resource": "purchase_requests",
+      "arguments": {
+        "supplier_id": "SUP-DEMO-104",
+        "amount": "12500.00",
+        "currency": "USD",
+        "purpose": "Synthetic committed-unknown same-state restart purchase"
+      },
+      "policy_version": 1,
+      "simulation": "timeout_after_commit"
+    },
+    "verification": {
+      "matched": true,
+      "result": {
+        "supplier_id": "SUP-DEMO-104",
+        "amount": "12500.00",
+        "currency": "USD",
+        "purpose": "Synthetic committed-unknown same-state restart purchase",
+        "external_ref": "PR-0659A233",
+        "state": "created"
+      },
+      "reconciled": true
+    },
+    "external_ref": "PR-0659A233"
+  },
+  "approval": {
+    "id": "39764549-1604-4732-a40a-7cd5123918f5",
+    "action_id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+    "status": "approved",
+    "version": 2,
+    "payload_hash": "2f6fadda34e93e43f4a513c7f0c99cfa23cf810e5e032ef28ee905bc16694683",
+    "approver_id": "7743228d-b3ff-40e9-8bd0-b0834530e3c8"
+  },
+  "audit_events": [
+    {
+      "id": "db7fcc1c-463e-4bb4-bda4-94b1997335b3",
+      "event": "policy.require_approval",
+      "actor": "human:9fb7de49-520d-4c75-b34e-43bb6fb41899",
+      "action_id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+      "detail": {
+        "reason": "AMOUNT_REQUIRES_APPROVAL",
+        "policy_version": 1
+      },
+      "created": 1797403296.0806627
+    },
+    {
+      "id": "746ed7d5-9578-4e45-9c1b-94a9167e92c5",
+      "event": "approval.required",
+      "actor": "human:9fb7de49-520d-4c75-b34e-43bb6fb41899",
+      "action_id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+      "detail": {},
+      "created": 1797403296.0806653
+    },
+    {
+      "id": "59128baf-2e7d-4d37-94dd-69c9cf497962",
+      "event": "approval.approved",
+      "actor": "7743228d-b3ff-40e9-8bd0-b0834530e3c8",
+      "action_id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+      "detail": {
+        "comment": "Independent synthetic same-state restart review"
+      },
+      "created": 1797403296.1070657
+    },
+    {
+      "id": "336d0554-f81f-47ff-ab92-54bedd8a3be7",
+      "event": "execution.started",
+      "actor": "worker",
+      "action_id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+      "detail": {
+        "attempt": 1
+      },
+      "created": 1797403296.9827044
+    },
+    {
+      "id": "ccddc8da-9d26-403c-b573-bde9b98868e0",
+      "event": "execution.outcome_unknown",
+      "actor": "worker",
+      "action_id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+      "detail": {
+        "external_ref": null
+      },
+      "created": 1797403296.9964073
+    },
+    {
+      "id": "540f86a1-5814-44a4-b8e2-cb20b8fcede2",
+      "event": "execution.reconciled",
+      "actor": "9fb7de49-520d-4c75-b34e-43bb6fb41899",
+      "action_id": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+      "detail": {
+        "status": "verified"
+      },
+      "created": 1797403302.3790977
+    }
+  ],
+  "business_results": [
+    {
+      "intent": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1",
+      "payload": "{\"supplier_id\": \"SUP-DEMO-104\", \"amount\": \"12500.00\", \"currency\": \"USD\", \"purpose\": \"Synthetic committed-unknown same-state restart purchase\", \"external_ref\": \"PR-0659A233\", \"state\": \"created\"}"
+    }
+  ],
+  "business_calls": [
+    {
+      "id": 1,
+      "intent": "0659a233-abc6-489a-bb4b-f55ba8bbc8b1"
+    }
+  ],
+  "scope": "Selected synthetic final stored records read-only after owned process teardown;no user/session/password/config tables. Frozen probe asserts original pre-stop business rows byte-for-row unchanged and original audit-ID set preserved. This final snapshot is not an independent pre-stop capture or transport attestation. Calls table counts committed inserted effects,not every possible deduplicated invocation."
+}

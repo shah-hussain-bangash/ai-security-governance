@@ -1,0 +1,18 @@
+{
+  "source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "tree": "fadf8fcc7ac5d3411619328f1faee2bf5fbbb0b9",
+  "baseline_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "protocol_freeze_commit": "5418e13808b49875a353e55524acc26b46f36f9d",
+  "changed_product_paths": [
+    "frontend/src/operational.css",
+    "backend/browser_tests/test_runtime_forced_colors.py"
+  ],
+  "schema": 12,
+  "console": "0.16.2",
+  "regression_adaptation": "First candidate added only a raw-string prefix,with full Python AST/string values unchanged from the frozen regression. Final candidate additionally makes the local browser override optional to use Playwright bundled Chromium in CI;all opacity/focus/motion assertions and JS observation strings remain unchanged.",
+  "frozen_test_sha256": "38603274be2dfcdf51818a7e99b2b94edd3e4fa2e82fcdecc3e8f4242f519fd4",
+  "permanent_test_sha256": "310ce44c58dea06e8690b154451aaf26f944e8b664a64a03cad6b0da8a3de561",
+  "superseded_source": "c8f6421c4f2b6ab4fc6e60819e03c1459620c9cf",
+  "superseded_ci_run": 49983447713,
+  "browser_selector_fix": "Optional local browser override falls back to the bundled Playwright Chromium,matching existing CI browser tests. No opacity/focus/motion assertion changed. Retain four failed CI browser cases at prior source."
+}

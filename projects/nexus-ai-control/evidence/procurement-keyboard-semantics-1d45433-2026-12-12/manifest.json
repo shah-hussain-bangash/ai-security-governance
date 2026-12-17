@@ -1,0 +1,16 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "documentation_checkout": "1209246276c6a19923c2a50da8ab33e257c543c7",
+  "date": "2026-12-12",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "focus-observations.json": "0466a75be946860b23947608cd4c40abed8351896e97627447c692d9e49e2cf0",
+    "observed-facts.json": "a92a2e891f6be5cfed578afac8d864dfa642252dac4e3b27ac9afd1eb672d8ec",
+    "probe.py": "774404ac8da7adffffc1d403929ca36f74238e9924c4edff5e90cf6910d8dbf6",
+    "README.md": "80a297b6807036d5bdf0211a45e8f8e855a97670a9f247175ef58a9ff2720ab9",
+    "selected-visual-reviews.json": "53a7cad9aef6349658db8a747f0e863726d70af2ffc18c37ef7e5ddd016d0f03",
+    "validation.json": "673ede3e354cd29ffc5093e2441f65b69f8ad2bf851da265066adf40fd583727",
+    "verified.xml": "369bcb89ac2d58f6918617ae6a1ef32d590137a4fa70bbf7c4f75b6ba227ca80"
+  },
+  "scope": "Supplemental local keyboard/AX facts at unchanged assessed source, not new CI/image or full accessibility acceptance."
+}

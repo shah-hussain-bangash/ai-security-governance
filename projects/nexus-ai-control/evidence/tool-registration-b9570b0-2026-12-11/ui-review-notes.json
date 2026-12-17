@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b9570b05651f92b33231c5969d42b7cf3a996cdc",
+  "selected_images_visually_inspected": [
+    {
+      "file": "independent-review.png",
+      "sha256": "5374b854c169c6a6f051293f1f48869c933b6af3a9322cd188f95bcce20b8ac3",
+      "observation": "Visible synthetic supplier, amount, purpose, policy, expiry, fingerprint and independent decision controls."
+    },
+    {
+      "file": "unknown-action.png",
+      "sha256": "c7cb02c76b5ce3c129f2b943961b8ed6c20fc06cbe7f31e31cc1524759a52435",
+      "observation": "Outcome Unknown, Not verified yet and one attempt are visible; evidence dialog close control has a visible focus outline."
+    },
+    {
+      "file": "verified-action-timeout_after_commit.png",
+      "sha256": "7a6dbea7434852c2522e370a48d90d42adc57adbdf1930a83cb459e47af9ff42",
+      "observation": "Verified status, original synthetic business reference and one attempt are visible; the timeline extends below the capture."
+    },
+    {
+      "file": "purchase-labels-light-390.png",
+      "sha256": "81b52e57c2a23a4154f291e77123005b69bb7c959b0b072f905a152f4b78f51c",
+      "observation": "Narrow form labels and synthetic-connector notice are visible. The collapsed native supplier select clips the final part of its displayed value; narrow-layout review remains open."
+    }
+  ],
+  "scope": "Four retained screenshots visually inspected, not every state, actual device, screen-reader, RTL or complete usability acceptance. The native select observation is a recorded review item, not silently counted as a passed manual check."
+}

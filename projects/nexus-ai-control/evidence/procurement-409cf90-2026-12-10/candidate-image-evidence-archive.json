@@ -1,0 +1,20 @@
+{
+  "id": 16410567164,
+  "node_id": "MDg6QXJ0aWZhY3QxNjQxMDU2NzE2NA==",
+  "name": "candidate-image-evidence",
+  "size_in_bytes": 1030593,
+  "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16410567164/zip",
+  "expired": false,
+  "digest": "sha256:4dfae4c3a690d0b9039e8f9f78a9f9189e48e6a93d7befd4d04b6b6155ce0191",
+  "created_at": "2026-12-10T13:23:39Z",
+  "updated_at": "2026-12-10T13:23:39Z",
+  "expires_at": "2027-03-10T13:20:33Z",
+  "workflow_run": {
+    "id": 48555190492,
+    "repository_id": 1462469625,
+    "head_repository_id": 1462469625,
+    "head_branch": "codex/nexus-procurement-candidate-20261210",
+    "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+  },
+  "archive_hash_verified": true
+}

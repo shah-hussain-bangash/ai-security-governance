@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "venv": "verifier-env",
+  "scope": "Task-owned verifier tool environment only,not the NEXUS application environment. Public registry and task-owned pip cache/config;no primary/global package upgrades."
+}

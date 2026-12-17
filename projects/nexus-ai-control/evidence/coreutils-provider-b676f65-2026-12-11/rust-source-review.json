@@ -1,0 +1,201 @@
+{
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "package_version": "0.10.0-1ubuntu2~26.04.1",
+  "source_archive_retrievals": [
+    {
+      "name": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.dsc",
+      "url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-coreutils/0.10.0-1ubuntu2~26.04.1/rust-coreutils_0.10.0-1ubuntu2~26.04.1.dsc",
+      "retrieved_at_utc": "2026-12-11T07:20:43.715344+00:00",
+      "http_status": 200,
+      "sha256": "c7eb62e7d2a07ec84c18bb2a6694331bb32bd0bde316261cfbe2f90acb2b6d28",
+      "size": 8746,
+      "final_url": "https://launchpadlibrarian.net/876363205/rust-coreutils_0.10.0-1ubuntu2~26.04.1.dsc"
+    },
+    {
+      "name": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz",
+      "url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-coreutils/0.10.0-1ubuntu2~26.04.1/rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz",
+      "retrieved_at_utc": "2026-12-11T07:20:43.715683+00:00",
+      "http_status": 200,
+      "sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+      "size": 22541108,
+      "final_url": "https://launchpadlibrarian.net/876363204/rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz"
+    },
+    {
+      "name": "rust-coreutils_0.10.0.orig.tar.gz",
+      "url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-coreutils/0.10.0-1ubuntu2~26.04.1/rust-coreutils_0.10.0.orig.tar.gz",
+      "retrieved_at_utc": "2026-12-11T07:20:43.715991+00:00",
+      "http_status": 200,
+      "sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+      "size": 2671039,
+      "final_url": "https://launchpadlibrarian.net/876363202/rust-coreutils_0.10.0.orig.tar.gz"
+    }
+  ],
+  "archive_inspection": {
+    "initial_guard": "The first whole-archive 200 MB metadata bound stopped before selected output; the Debian archive declares 202,763,076 bytes. Streaming selective-member inspection then used a 1.2 GB declared-byte/100,000-member budget and 1 MB per selected member. Only selected member bytes were written under controlled names in owned work space; no archive-path tree extraction or code execution.",
+    "archives": [
+      {
+        "archive": "rust-coreutils_0.10.0-1ubuntu2~26.04.1.debian.tar.xz",
+        "sha256": "61eda389122a85e90e542bf6b12c840ab68ee3741958db539f24a3599f5d4bb2",
+        "members_scanned": 18232,
+        "declared_uncompressed_bytes": 202763076,
+        "selected": [
+          {
+            "member": "debian/changelog",
+            "size": 39098,
+            "sha256": "5caff21a7b4d66f311422e52b6b2b3fe75049537e5eedbcd7c9b25adfa83dfd4",
+            "saved": "debian_changelog"
+          },
+          {
+            "member": "debian/patches/series",
+            "size": 816,
+            "sha256": "90890b8dda501e3212c826d070e42a9107e5a600cfe48fd3143b14e79f031a9b",
+            "saved": "debian_patches_series"
+          }
+        ]
+      },
+      {
+        "archive": "rust-coreutils_0.10.0.orig.tar.gz",
+        "sha256": "f8e68cd0e3629378f047544ead272161a83211c43f4985a9f52944e5db8f1a44",
+        "members_scanned": 2446,
+        "declared_uncompressed_bytes": 12930670,
+        "selected": [
+          {
+            "member": "coreutils-0.10.0/src/uu/id/src/id.rs",
+            "size": 25555,
+            "sha256": "de9b78d3d511f5c5ac14f42338648f8755ac5b99cae2376cf2af18e9cce5c3f0",
+            "saved": "id-source.rs"
+          }
+        ]
+      }
+    ],
+    "dsc_signature_verification": "Not performed; HTTPS retrieval and descriptor SHA-256 correlation only, not independent archive-key/source-to-binary authentication."
+  },
+  "active_quilt_patch_header_review": {
+    "active_patch_count": 14,
+    "patches": [
+      {
+        "member": "debian/patches/Tweak-release-build-profile.patch",
+        "sha256": "0fbf669c40b7ec4880a9eea78dee14c041d1a07b0d39dde4bb69bf1ee852d085",
+        "size": 1136,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/build-stty.patch",
+        "sha256": "d869d308d06cc9ccad6ab93f5e21297a8434711d286ec17a513ea76d38b5ac41",
+        "size": 152,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/cp-fix-symlink-target-permissions.patch",
+        "sha256": "53cfbb7a0376da6710985496774f8981e71d207aa97d932f73d5978c978ea100",
+        "size": 2956,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/dd-ensure-full-writes.patch",
+        "sha256": "dd2c5a3cc8dfb89dea54e68db55903859f09ab6f0bb6ff3e7cbf7c7ecc7f80b1",
+        "size": 3454,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/df-statfs-fallback.patch",
+        "sha256": "23ee682dcf37befeefd4b6f52fe56de4d6756cf831f728acc8003c0f871beb43",
+        "size": 3050,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/fix-locale-path.patch",
+        "sha256": "f24b39c73345332368f887ccdff4dfb16cebfaee87837488fb723e5b1cbb0631",
+        "size": 8908,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/fix-prefix.diff",
+        "sha256": "b6257d84300a1013651f94646911433f6d1b606159511f76513b4e74834da064",
+        "size": 310,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/improve-man.diff",
+        "sha256": "feafc91daa75d1895d85c46a4efc8ba6b1e4366f9fd0b05ecede9ede29b6fcb8",
+        "size": 3144,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/remove-workspace-members.patch",
+        "sha256": "3f60549df336e397f56dcdd8adf0c488ba13b40c6a6060ab19b32f13cfddfd5a",
+        "size": 770,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/reproducible-man-date.diff",
+        "sha256": "5426f02e0117aa33d4a28768b040ccd94297211cd3cbaa374b57736d0ebd0b4a",
+        "size": 1710,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/require-utility-to-be-invoked-at-matching-path.patch",
+        "sha256": "6761e8474f7244fa3e9e5d35038c0939aa8e34e32a2beb7254b90757a803640f",
+        "size": 4250,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/rustix-use-libc-backend.patch",
+        "sha256": "29e6bd79d75a68cd6263c0f00fed61ed32c9e3270b3d32b86abd9a8b0e0c0cc8",
+        "size": 868,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/use-l10n-translations-in-makefile.patch",
+        "sha256": "26cf17de79dbd5f6bd14ed1b5c9fcd84353e046a191197d2a140ed0d3f847ed5",
+        "size": 1414,
+        "target_id_headers": []
+      },
+      {
+        "member": "debian/patches/workspace-exclude.patch",
+        "sha256": "05ae74382b1217fe344f55ace401d2c742ece04b11a2c6e0b40de4ae628139c4",
+        "size": 678,
+        "target_id_headers": []
+      }
+    ],
+    "target_id_header_hits": 0,
+    "scope": "Read-only active quilt patch header inspection; no patch application, build or binary-source equivalence proof."
+  },
+  "id_source_file": "coreutils-0.10.0/src/uu/id/src/id.rs",
+  "id_source_sha256": "de9b78d3d511f5c5ac14f42338648f8755ac5b99cae2376cf2af18e9cce5c3f0",
+  "selected_source_observations": [
+    {
+      "cve": "CVE-2026-35371",
+      "line_numbers": [
+        512,
+        514
+      ],
+      "tokens": [
+        "let euid = geteuid().as_raw();",
+        "Passwd::locate(euid)"
+      ],
+      "observation": "The selected pretty-print source path obtains effective UID and passes that UID to the user lookup. This supports the vendor not-affected note for the described effective-GID/UID confusion, subject to source/binary and independent applicability review."
+    },
+    {
+      "cve": "CVE-2026-35370",
+      "line_numbers": [
+        264,
+        318
+      ],
+      "tokens": [
+        "entries::get_groups_gnu(Some(gid))?"
+      ],
+      "observation": "The default-format source selects real GID then passes gid to the group-list helper; the cited upstream fix changes group-list handling. The current tracker still marks Resolute needed. Retain open; no runtime privilege scenario or exploit test performed."
+    }
+  ],
+  "upstream_reference": {
+    "issue": "https://github.com/uutils/coreutils/issues/10006",
+    "commit": "https://github.com/uutils/coreutils/commit/ff382f527994b8a021ec0a086dec4c5cafa34f2a",
+    "reviewed_patch_paths": [
+      "src/uu/id/src/id.rs",
+      "tests/by-util/test_id.rs"
+    ],
+    "scope": "Read-only upstream issue/patch context, not executing its setpriv/useradd reproductions or accepting issue closure as installed security acceptance."
+  },
+  "trust_boundary": "Source archives match descriptor SHA-256 values; descriptor signature/Ubuntu archive-key chain and source-to-binary reproducibility were not verified. Four archive control/version identities and selected payload hashes correlate with retained image metadata, not complete compiler/header provenance."
+}

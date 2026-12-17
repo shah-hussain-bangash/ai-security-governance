@@ -1,0 +1,110 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "schema": 12,
+  "console": "0.16.2",
+  "product_subtrees": {
+    "backend": "abb045be05b60dffe04ed41651463c43f1e09117",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "dependency_inputs_sha256": {
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
+    "backend/requirements-browser.txt": "8943868bb4ace00a2e0deaa3cd77b16ead85524ed0c5207326b70881a9411a67",
+    "frontend/package.json": "a6cc920b9bdebe7763c0e68470ad73f8c9013a00fa94c78e21300204647a5086",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708"
+  },
+  "images": {
+    "default": {
+      "image": "sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b",
+      "inventory_identity": {
+        "imageID": "sha256:7852b7fc419b1fc80f29d1b68208e8808a86898e20bb0a2be5f6b5e621521232",
+        "manifestDigest": "sha256:f34ae924cc36f606aaa008170fa2197549b993d2915bb47fffc6dba3cd4b9f19",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b"
+        ]
+      },
+      "source_revision": "16869acc6e3b329f461dc1aab02c24a7fb3d3795",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-14T06:33:18Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-14T00:26:31Z_1797229998.tar.zst?checksum=sha256%3A934b2a8d3c38fa469767447e401aecb5860e99f94863c8513a009cea21f63bb1",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-14T11:40:15.583756406Z",
+      "scan_sha256": "9635b45c9bfde618cfe8fd27d16a87e4230cc5137fbfe55ed0b0881770e69873",
+      "sbom_sha256": "88727208c6bcb0545d4a519c39ea702e96de777bf5c5fcd942b9b29ad5f12f4d",
+      "findings": {
+        "High": 58,
+        "Low": 14,
+        "Medium": 68,
+        "Negligible": 55
+      },
+      "governed_image_checks": 21
+    },
+    "experimental": {
+      "image": "sha256:e28d85bcdb587bc15147fdd7f472dde6a07acf2a9f32de857f60db72c079ab94",
+      "inventory_identity": {
+        "imageID": "sha256:b675e82dd119f1127766bfe125d7a62486a2a74899abab130d678c36923a4b40",
+        "manifestDigest": "sha256:27127f0c32ab3a67277318df525764c2977249c07cc2c4b88f9308113b25038a",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:e28d85bcdb587bc15147fdd7f472dde6a07acf2a9f32de857f60db72c079ab94"
+        ]
+      },
+      "source_revision": "16869acc6e3b329f461dc1aab02c24a7fb3d3795",
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-14T00:26:31Z_1797229998.tar.zst?checksum=sha256%3A934b2a8d3c38fa469767447e401aecb5860e99f94863c8513a009cea21f63bb1",
+        "built": "2026-12-14T06:33:18Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "scan_timestamp": "2026-12-14T11:40:32.050806801Z",
+      "scan_sha256": "382cb03cc015ac7f9172ffb6516cddfe5a8f373603d7c4e2b3abc4ed3fe474a3",
+      "sbom_sha256": "c76d94cd68596a1ecc6ad1d6a32d91e6ddb9db6cea68caaebbe6c78d228ea52c",
+      "findings": {
+        "Low": 6,
+        "Medium": 187
+      },
+      "governed_image_checks": 21
+    }
+  },
+  "ci_actual_checkout": "16869acc6e3b329f461dc1aab02c24a7fb3d3795",
+  "documentation_snapshot": "8ffca882d4ff092caecc0cdfefe4e5f24d275bcd",
+  "security_snapshot": "52f41aea074d5254730029a8b482052843a4654d",
+  "original_release_manifest": {
+    "security_revision": "6ccd9d252a83108722f1ae2d2c86e0c8a008d0e5",
+    "path": "projects/nexus-ai-control/evidence/release-review-6a9e50b-2026-12-15/release-manifest.json",
+    "sha256": "eaf8c7638fd3ca946200c90e71300731bac446a69c4044b53f03423d66ee2d40"
+  },
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "all_findings": "OPEN",
+  "risk_acceptance": null,
+  "independent_bilingual_review": "PENDING_BY_USER_DECISION",
+  "production_acceptance": false,
+  "new_runtime_or_model_runs": 0,
+  "new_ci_build_scan_runs": 0,
+  "scope": "Consolidated entry points after five local source-bound supplements. Original release/image/scan records remain unchanged; no fresh scan,CI metadata retrieval,test run or acceptance. Main/PR states checked separately before publication."
+}

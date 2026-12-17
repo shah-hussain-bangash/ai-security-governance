@@ -1,0 +1,22 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "files_sha256": {
+    ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+    "cleanup.json": "19384c95812b73990d90b89e759a24ca0d9fca1d8b80a856dc43739be51c712b",
+    "dependencies.json": "db0cd89bb160620f60ff316412741c83c9c0134c30b605da23585336f72f888f",
+    "dependency-access-note.json": "8bf6c8e82a5969e2963b498c205cafbf085803fe9447dc74ef97ab32c23a97d2",
+    "dependency-driver.py": "38c7dae64efec1b5e082fb5ddca3c10246851bfaf10b89b6c199b2cd24d438b7",
+    "dependency-protocol.json": "fa036a3b839ba349d1aaeea5149559d13d368d70c5de41fa3b0893f9b158612b",
+    "driver.py": "f7754918707ec6051c1705df6c6a9c0d0dc058eb01d5a1e6fa06a57ddfd00eb0",
+    "initial-driver.py": "67e62f5632f67632b11377dc97fccf3d731c25ab5ceae17ff178ca9fcdf1766e",
+    "preflight.json": "868b5d1ee2961ee27ceb95bd69652a72c9962dd54531576f1239c75c1cacd2f9",
+    "protocol.json": "4487bf462635198807f510d3be2dbae6f26d08a07e3677e612d7951c923ae4dd",
+    "README.md": "3668c9feb6a0f32b9a6706d51fa2081e876a1de7a8d9d3ffb3db9055f9ddb9c6",
+    "recipe.ps1": "bed9f3b3631fe2c29ad525490399f3a1f80a35ae6311dc6bd2c3fb1c75ccb90e",
+    "run.json": "b6cff6cfd486d52b085fc92ee217daeef21444f1c5227b72c73b7d6737ae7302",
+    "source-binding.json": "d805bbc1147e38b148954fd8321a86de463cff9aca2ab0aa3f8b95c93dc2ceb0",
+    "summary.json": "547a61efb430981c39421878c559f1d7881f6cb204c76fda653d1aa7cf379587",
+    "tools.json": "ce4d0b0a2a5cedd7605718c1d0af87fe7b21d8eca9c2c57d96b1f27bc29ee9ec",
+    "verify.py": "8d5c8353e10a478d7522a59484f5c7197be6d522ba89b8962c96d7d8e0bb69ce"
+  }
+}

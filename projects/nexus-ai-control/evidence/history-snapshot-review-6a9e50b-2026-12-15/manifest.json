@@ -1,0 +1,12 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "README.md": "3b672789c7219453e982aa59303e34bf0f69fa1402eb3b2156bd9f4533ca0dfc",
+    "review.json": "8c898608e93ed0e8e21dacc6f5a14b251cf0da2574717ca6394dd3d85c9410c5",
+    "source-review.cjs": "397fd4b3e161be21ced1461eeb90187765767c9fe7ab88f72d35682e0963ebee",
+    "verify.py": "851437d126515860bc50cd6cf6393739c476f46ba98fe8dc6effc344e062030f"
+  },
+  "scope": "Read-only source AST and existing report binding,not new temporal/UI/runtime/production acceptance."
+}

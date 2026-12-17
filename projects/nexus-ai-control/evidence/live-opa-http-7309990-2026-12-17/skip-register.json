@@ -1,0 +1,679 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "core_security_revision": "c459de06b157a643bfe34fbfb2856dee0285f9cb",
+  "ci_run_id": 49985034481,
+  "report_sha256": {
+    "backend-tests-3.12/test-results.xml": "d85c3dd22a65de9db2b85d65e5c71969b543f398e72aa388e26f60f537f716ca",
+    "backend-tests-3.14/test-results.xml": "fd2c87f4e051c9b81bfef50daa46456f108670a55cbf33ac009183b00ef7ebe7",
+    "postgresql-tests/postgresql-ci-results.xml": "49e3fc3ae519c16251556b6d422b28236612e26b58cf9fe62c49304cf2ca952e",
+    "postgresql-tests/postgresql-recovery-ci-results.xml": "240bfc22e7b2fb7102fb1237b6d224078fa02742d66ed8fd2551e71629e401ff",
+    "windows-local-tests/windows-local-results.xml": "38f342348f17845c48e9010bbef6fe5f97e18e93897ff8419c3d198185de4cab",
+    "browser-tests/browser-results.xml": "70d8fe961d89205e0fa788c64ab1c962861fdee7f26e455d0c9a9306a432a8fb"
+  },
+  "reported_counts": {
+    "backend-tests-3.12/test-results.xml": {
+      "tests": 2793,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 22
+    },
+    "backend-tests-3.14/test-results.xml": {
+      "tests": 2793,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 22
+    },
+    "postgresql-tests/postgresql-ci-results.xml": {
+      "tests": 2769,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 17
+    },
+    "postgresql-tests/postgresql-recovery-ci-results.xml": {
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "windows-local-tests/windows-local-results.xml": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    "browser-tests/browser-results.xml": {
+      "tests": 92,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "unique_test_names_with_skips": 26,
+  "skipped_occurrences": 62,
+  "unique_skipped_cases_with_other_report_pass": 16,
+  "unique_unexecuted_cases": 10,
+  "unexecuted_by_group": {
+    "real-ocr": 1,
+    "disposable-keycloak": 6,
+    "live-opa-http": 3
+  },
+  "cases": [
+    {
+      "test": "tests.test_ci_postgresql_recovery.test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ci_postgresql_recovery.py:249: Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ci_postgresql_recovery.py:249: Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-recovery-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_ingestion.test_real_image_ocr_and_scanned_pdf",
+      "group": "real-ocr",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Tesseract binary required for real OCR acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Tesseract binary required for real OCR acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Tesseract binary required for real OCR acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_keycloak_integration.test_keycloak_real_authorization_code_login",
+      "group": "disposable-keycloak",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_keycloak_integration.test_keycloak_rejects_wrong_pkce_verifier",
+      "group": "disposable-keycloak",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_keycloak_integration.test_keycloak_revoked_membership_has_no_access",
+      "group": "disposable-keycloak",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_keycloak_integration.test_keycloak_totp_is_required_and_verified",
+      "group": "disposable-keycloak",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_keycloak_integration.test_keycloak_unprovisioned_verified_email_has_no_access",
+      "group": "disposable-keycloak",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_keycloak_integration.test_keycloak_untrusted_tls_certificate_is_rejected",
+      "group": "disposable-keycloak",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_local_runtime.test_local_launcher_runs_api_worker_and_verified_action",
+      "group": "launcher-platform-specific",
+      "skip_occurrences": [
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Local launcher smoke uses the disposable SQLite fixture",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_runtime.py:67: Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "report": "windows-local-tests/windows-local-results.xml",
+          "status": "skipped",
+          "reason": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing",
+          "detail": "D:\\a\\nexus-ai-control\\nexus-ai-control\\backend\\tests\\test_local_runtime.py:64: POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ],
+      "passing_other_reports": [
+        "backend-tests-3.12/test-results.xml",
+        "backend-tests-3.14/test-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_local_worker_identity.test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+      "group": "windows-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Real Windows CPython virtual environment required",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Real Windows CPython virtual environment required",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Real Windows CPython virtual environment required",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        }
+      ],
+      "passing_other_reports": [
+        "windows-local-tests/windows-local-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_opa_integration.test_real_opa_governs_http_action[12500.00-require_approval]",
+      "group": "live-opa-http",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_opa_integration.test_real_opa_governs_http_action[30000.00-deny]",
+      "group": "live-opa-http",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_opa_integration.test_real_opa_governs_http_action[5000.00-allow]",
+      "group": "live-opa-http",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        }
+      ],
+      "passing_other_reports": [],
+      "unexecuted_in_selected_hosted_reports": true
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_cross_tenant_foreign_key_rejected",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:112: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:112: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_parallel_environment_membership_changes_share_a_reviewed_version",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:43: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:43: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_parallel_environment_registration_has_one_winner",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:27: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:27: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_parallel_policy_changes_have_one_winner",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:66: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:66: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_parallel_same_key_resolves_same_action",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:82: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:82: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_parallel_schema_upgrade_preserves_data",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:119: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:119: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_parallel_workers_have_one_external_effect",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:19: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:19: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_postgresql_concurrency.test_revocation_lock_prevents_later_dispatch",
+      "group": "postgresql-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:100: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:100: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        }
+      ],
+      "passing_other_reports": [
+        "postgresql-tests/postgresql-ci-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_request_key_migration.test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+      "group": "sqlite-specific",
+      "skip_occurrences": [
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "SQLite explicit custom index verification.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:165: SQLite explicit custom index verification."
+        }
+      ],
+      "passing_other_reports": [
+        "backend-tests-3.12/test-results.xml",
+        "backend-tests-3.14/test-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_request_key_migration.test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+      "group": "sqlite-specific",
+      "skip_occurrences": [
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "SQLite custom layout preflight.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:156: SQLite custom layout preflight."
+        }
+      ],
+      "passing_other_reports": [
+        "backend-tests-3.12/test-results.xml",
+        "backend-tests-3.14/test-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_request_key_migration.test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+      "group": "sqlite-specific",
+      "skip_occurrences": [
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "SQLite table rebuild contract.",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:136: SQLite table rebuild contract."
+        }
+      ],
+      "passing_other_reports": [
+        "backend-tests-3.12/test-results.xml",
+        "backend-tests-3.14/test-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_windows_local_shutdown.test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+      "group": "windows-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Native Windows console acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Native Windows console acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Native Windows console acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ],
+      "passing_other_reports": [
+        "windows-local-tests/windows-local-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    },
+    {
+      "test": "tests.test_windows_local_shutdown.test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+      "group": "windows-specific",
+      "skip_occurrences": [
+        {
+          "report": "backend-tests-3.12/test-results.xml",
+          "status": "skipped",
+          "reason": "Native Windows console acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "report": "backend-tests-3.14/test-results.xml",
+          "status": "skipped",
+          "reason": "Native Windows console acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "report": "postgresql-tests/postgresql-ci-results.xml",
+          "status": "skipped",
+          "reason": "Native Windows console acceptance",
+          "detail": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ],
+      "passing_other_reports": [
+        "windows-local-tests/windows-local-results.xml"
+      ],
+      "unexecuted_in_selected_hosted_reports": false
+    }
+  ],
+  "scope": "Static cross-report audit of the six retained XMLs from the one exact-source hosted run. Matching qualified test names identify alternative report passes,not unique business workflows,equivalent fixtures or production acceptance. Original skips are preserved,never converted into passes;no fresh tests/network/provider execution."
+}

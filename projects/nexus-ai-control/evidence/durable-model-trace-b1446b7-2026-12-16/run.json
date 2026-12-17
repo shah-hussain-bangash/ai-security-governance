@@ -1,0 +1,34 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "freeze_commit": "ede7f48f93f69aaaca033c441b56cd6453d4c7a7",
+  "folder": "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16",
+  "files": [
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/.gitattributes",
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/artifact_store.py",
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/capture_run.py",
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/cases.json",
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/protocol.json",
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/README.md",
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/test_artifact_store.py",
+    "docs/evidence/answer-trace-durable-b1446b7-protocol-2026-12-16/freeze-manifest.json"
+  ],
+  "phases": [
+    {
+      "phase": "storage-faults",
+      "exit_code": 0,
+      "elapsed_seconds": 0.906
+    },
+    {
+      "phase": "fixture",
+      "exit_code": 0,
+      "elapsed_seconds": 3.194
+    },
+    {
+      "phase": "local",
+      "exit_code": 0,
+      "elapsed_seconds": 8.794
+    }
+  ],
+  "actual_call_scope": "At most6 calls in separate local phase;read report/artifact state for measured count,no retries.",
+  "scope": "Separately frozen storage/canned-fixture/local-model campaign. At most six actual calls;all results retained,no retries or service/settings/weights changes."
+}

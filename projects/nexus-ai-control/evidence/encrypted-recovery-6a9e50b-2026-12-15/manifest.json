@@ -1,0 +1,21 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "102590e3e99608aff819448c310d6dc6609ad5d2be42ec6c48e51409432078c0",
+    "probe.py": "41cde572526334d0af5deb2467f3767f530d1184ad2959ad63e4fd86aa39c8b5",
+    "protocol.json": "1872218eb00ada0d9281b165638ee6969bbc58d1bad84078c9881ef19e4b652b",
+    "README.md": "0d978fa4e957b94e92dc7af994ea9459e81d1c328148b228b0365cbd40064486",
+    "validation.json": "ef9ce3d09cebafd7841eb959a0f99a294f5bd26cea6d04a8c016c77202aac6d6",
+    "verified.xml": "0318fec3019dcb4cd72623c4f1b5f5255e23ac39273283522cc4fdf6e3d4f8a8",
+    "verify.py": "dd1a0fe5499f96131655f16a825881dcacc6b925826928a29294077a9e6110e1"
+  },
+  "production_acceptance": false,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "risk_acceptance": null,
+  "scope": "Three synthetic in-process encrypted SQLite recovery cases; not arbitrary older-snapshot safety,live key custody,OS restart or production acceptance."
+}

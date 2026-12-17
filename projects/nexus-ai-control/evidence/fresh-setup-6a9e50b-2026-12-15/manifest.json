@@ -1,0 +1,24 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "a5e2345ee5c0e50ce8e538405cd18cb59a25df2502b0402327464fe31f8cdafc",
+    "dependency-check-runner.py": "c5039df5c24c66920f39fd70dcc88171a65dd33e7831d5ac1d4f0626f8559f6b",
+    "dependency-checks.json": "ee9cbef540b1ec1e94ab14d0ad2f5376d5a426f45930d093eab8109d877c0aed",
+    "npm-audit.json": "2207183731d18b137e5b63d3d7d31ec2893887170f7a5f835d455c1a33353776",
+    "protocol.json": "47c8103e92f8bf00aa21b4e47f0711d918c646fe61e18b149b8e31d07ca6745c",
+    "README.md": "be6c2a34991ad586a50f10a16d667946f51c8d6bfb9cdb9deae028935da8416c",
+    "setup-report.json": "7793df12bee8943e63345307a7191bcf8149b064c2abef9f8c5488474fe413c0",
+    "setup-runner.py": "ecc8c531d8554fcf6e64ca4fd1fa102d9b44388f99d9367b0e48f3b71e3f514d",
+    "validation.json": "2f1ed1b4743a4337b667da08db364e04580557a3e3c4df7c28654ea8347b8735",
+    "verify.py": "6ad7a07ebbb4c81e54abed2a41d5f5e2092505faf709933687ba56a4996946b5"
+  },
+  "production_acceptance": false,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "risk_acceptance": null,
+  "scope": "Fresh local tracked-source clone/install/build/schema12 init plus in-process governed-purchase smoke,pip metadata check and dated frontend npm audit. Not GitHub network clone,full UI or production acceptance."
+}

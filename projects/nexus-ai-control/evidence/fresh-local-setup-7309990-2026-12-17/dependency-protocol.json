@@ -1,0 +1,13 @@
+{
+  "prepared_at_utc": "2026-12-17T06:38:42.035538+00:00",
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "runner_sha256": "c6abcaf4811a968a9ecbb31093041a23c7c97aaf20f134b8d3a5351f96b9ee2d",
+  "written_before_execution": true,
+  "checks": [
+    "pip check on new runtime environment",
+    "npm audit read-only including dev/build tree; findings remain OPEN, never npm audit fix",
+    "compare 14 production assets to current captured build; equality is recorded, not assumed",
+    "tracked source remains unchanged"
+  ],
+  "scope": "No installed upgrade, primary workspace change, model/image run or independent acceptance"
+}

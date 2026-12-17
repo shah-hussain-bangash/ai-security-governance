@@ -1,0 +1,203 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "cases": [
+    {
+      "action_audit_events": [],
+      "action_status": null,
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "queued",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_audit_events": [],
+      "action_status": null,
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "queued",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_audit_events": [],
+      "action_status": null,
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "queued",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_audit_events": [],
+      "action_status": null,
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "queued",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "action_status": "cancelled",
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "pending_approval",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "action_status": "cancelled",
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "pending_approval",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "action_status": "cancelled",
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "pending_approval",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required"
+      ],
+      "action_status": "cancelled",
+      "correlated_cancel_events": 1,
+      "mock_calls": 0,
+      "mock_result_rows": 0,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "pending_approval",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "action_status": "verified",
+      "correlated_cancel_events": 1,
+      "mock_calls": 1,
+      "mock_result_rows": 1,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "uncertain",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "action_status": "verified",
+      "correlated_cancel_events": 1,
+      "mock_calls": 1,
+      "mock_result_rows": 1,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "uncertain",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "action_status": "verified",
+      "correlated_cancel_events": 1,
+      "mock_calls": 1,
+      "mock_result_rows": 1,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "uncertain",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "action_status": "verified",
+      "correlated_cancel_events": 1,
+      "mock_calls": 1,
+      "mock_result_rows": 1,
+      "page_errors": [],
+      "run_status": "cancelled",
+      "scenario": "uncertain",
+      "theme": "dark",
+      "width": 1440
+    }
+  ],
+  "contrast_before": {
+    "durable_warning_contrast.390.light": 1.9745407570455282,
+    "durable_warning_contrast.390.dark": 11.73919600791207,
+    "durable_warning_contrast.1440.light": 1.9745407570455282,
+    "durable_warning_contrast.1440.dark": 11.73919600791207
+  },
+  "contrast_after": {
+    "durable_warning_contrast.390.light": 12.286132906326873,
+    "durable_warning_contrast.390.dark": 12.286132906326873,
+    "durable_warning_contrast.1440.light": 12.286132906326873,
+    "durable_warning_contrast.1440.dark": 12.286132906326873
+  },
+  "minimum_after": 12.286132906326873,
+  "scope": "Authenticated API-admitted three-step fixture, UI business approval/cancel/reconcile, existing in-process worker functions and fixture-only next_poll=0. MockBusiness calls/results rows, not independent external purchases. No OS restart/crash, real IdP, full UI creation, default supplier/workflow-review sequence or console-purchase cancel acceptance."
+}

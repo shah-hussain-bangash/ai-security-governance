@@ -1,0 +1,158 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "source_tree": "cb643b5871c9ed2a53bc13d821db45776c39bace",
+  "documentation_checkout": "194caa84ccf979269f637bbec1a905da41a479c7",
+  "probe_sha256": "fccad9a27e63373ce25a25ede0001aac87da222ff06b786b73e7be6c4a34c3f9",
+  "elapsed_seconds": 136.55,
+  "exit_code": 0,
+  "scope": "Two enriched real loopback TLS cases plus six separate unchanged deterministic in-process stale-claim cases. Disposable SQLite and certificates,existing dependencies; no external/customer/IdP,OS-worker restart,production or image/model acceptance.",
+  "date": "2026-12-14",
+  "schema": 12,
+  "console": "0.16.2",
+  "counts": {
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 8
+  },
+  "raw_private_junit_sha256": "ad18b0c87a0a8b1838f1db6d860b80e93a5d8cfe71dc537630c601714b206534",
+  "sanitized_junit_sha256": "4f7aabaf3a8e02d93702adf636796c17ac639452d1fdc691126a8874d0e597f0",
+  "source_dependencies_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/business_connector.py": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d",
+    "backend/nexus/mock_connector.py": "4b37c00be39818445fe624e7fb885cac9e12adfb01acb849bd781fd855d5282d",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/tests/test_business_sandbox.py": "48d699019be8b4ec807ecfbc49ffbea1141da313dfc53cd0d48bd9248516f39a",
+    "backend/tests/test_keycloak_integration.py": "edb8c772ce9f824cb7320fe340cdde7dc5440bca618958df0c2facd36591e1fe",
+    "backend/tests/test_execution_completion_fence.py": "52877d5300decffcf465146b47eb97fd590e2daac5d4027d84afc6b28ae8ce00",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "runtime_subtrees": {
+    "backend": "3a4a0d8e922aee05bca68a5aeb5f8cc3b9ad26f4",
+    "frontend": "2f88368033f52e70a1d47ae89cee7819f6a4922e",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "environment": {
+    "system": "Windows",
+    "version": "10.0.26300",
+    "python": "3.14.8",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+    "sqlite": "3.50.4",
+    "packages": {
+      "cryptography": "51.0.1",
+      "httpx": "0.28.1",
+      "fastapi": "0.141.1",
+      "starlette": "1.10.0",
+      "sqlalchemy": "2.0.57",
+      "pytest": "9.2.0"
+    }
+  },
+  "tls_cases": {
+    "tls_procurement.governed": {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "authenticated_independent_review": true,
+      "conflicting_admission_status": 409,
+      "denied_reconcile": [
+        {
+          "code": "FORBIDDEN",
+          "status": 403
+        },
+        {
+          "code": "FORBIDDEN",
+          "status": 403
+        }
+      ],
+      "duplicate_admission_same_action": true,
+      "exact_arguments_and_original_receipt_verified": true,
+      "execution_attempts": 1,
+      "final_status": "verified",
+      "original_audit_ids_preserved": true,
+      "policy_denied_before_network": true,
+      "receiver_call_rows": 1,
+      "receiver_http_methods": [
+        "POST",
+        "GET"
+      ],
+      "receiver_result_rows": 1,
+      "reconcile_status": 200,
+      "repeated_verified_reconcile_status": 409,
+      "request_fingerprint_unchanged": true,
+      "schema": 12,
+      "scope": "Authenticated in-process control API and synchronous worker; real loopback HTTPS socket,generated private CA and process-local localhost:443 resolver mapping to owned ephemeral port. Independent local role accounts,not human/customer acceptance. Receiver MockBusiness tables separate from control SQLite; no browser,OS-worker restart,external customer or production acceptance.",
+      "self_approval_status": 403,
+      "stored_receiver_bytes_unchanged": true,
+      "unknown_after_real_connection_closed": true,
+      "untrusted_ca_rejected_before_http": true,
+      "wrong_fingerprint_status": 409
+    },
+    "tls_procurement.receiver_contract": {
+      "authoritative_lookup_status": 200,
+      "conflicting_key_status": 409,
+      "duplicate_status": 200,
+      "exact_arguments_and_original_receipt_verified": true,
+      "first_post_committed_then_connection_closed": true,
+      "receiver_call_rows": 1,
+      "receiver_http_methods": [
+        "POST",
+        "POST",
+        "POST",
+        "GET"
+      ],
+      "receiver_result_rows": 1,
+      "scope": "Deliberate duplicate/conflict exercise against owned synthetic HTTPS receiver,not the governed application recovery algorithm or authority to replay uncertain real purchases. One stored MockBusiness result/call despite three explicit contract-test POSTs. No control-plane admission/approval/audit asserted in this separate case.",
+      "stored_receiver_bytes_unchanged": true
+    }
+  },
+  "stale_claim_cases": [
+    {
+      "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-success]",
+      "classname": "tests.test_execution_completion_fence",
+      "seconds": 1.157
+    },
+    {
+      "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-timeout]",
+      "classname": "tests.test_execution_completion_fence",
+      "seconds": 1.091
+    },
+    {
+      "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-rejection]",
+      "classname": "tests.test_execution_completion_fence",
+      "seconds": 1.033
+    },
+    {
+      "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-success]",
+      "classname": "tests.test_execution_completion_fence",
+      "seconds": 0.851
+    },
+    {
+      "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-timeout]",
+      "classname": "tests.test_execution_completion_fence",
+      "seconds": 0.84
+    },
+    {
+      "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-rejection]",
+      "classname": "tests.test_execution_completion_fence",
+      "seconds": 0.841
+    }
+  ],
+  "junit_suite_seconds": 134.3,
+  "existing_warning": "One installed Starlette/httpx TestClient deprecation warning retained.",
+  "tls_scope": "Generated ephemeral private test CA and localhost certificate,real TLS socket/certificate verification enabled. Process-local getaddrinfo redirects only localhost:443 to owned loopback port; no system DNS,trust store,hosts file or primary config changed. No verify=False. Certificates,private keys,auth headers or bearer tokens are not exported.",
+  "stale_claim_scope": "Six existing deterministic thread/Event cases use MockBusiness,below-approval-threshold amount3000 and an explicit SQL lease_until expiry; late success/timeout/rejection before/after reconciliation are fenced. In-process logical workers,not real TLS,OS restart,organic crash,elapsed60-second lease or distributed failover.",
+  "measurement_scope": "Suite134.300s and runner136.550s include fixture/certificate/TLS/context/thread/SQL/cleanup overhead on a shared Windows host. No isolated HTTP-phase,wire latency,downtime,SLO,RPO/RTO,capacity or performance comparison was measured.",
+  "limits": "Governed recovery POST1/GET1 and separate deliberate receiver-contract POST3/GET1 are different cases,not one recovery algorithm or authorization to blindly replay uncertain purchases. Receiver synthetic MockBusiness rows separate from control SQLite,not a customer-owned ERP or independent immutable audit. No browser,actual IdP,OS worker/restart,managed-secret/cloud/model/image/load/production acceptance or universal exactly-once guarantee. Both images HOLD and independent gates pending."
+}

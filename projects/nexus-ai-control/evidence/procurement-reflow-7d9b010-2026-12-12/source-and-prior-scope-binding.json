@@ -1,0 +1,60 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "source_tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122",
+  "previous_assessed_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "changed_source_sha256": {
+    "backend/browser_tests/test_default_procurement_rejection.py": "a91e8d9b1e34d8faf64f962eb7d8f13e263eb489913022c6d6787c1da34d357c",
+    "backend/browser_tests/test_procurement_condition_checkbox.py": "d309cfb9bdab7f58f4c819615559f019b5f82f4e4f5de37205f374f93d0c6eb7",
+    "frontend/src/LiveWorkspaces.tsx": "5ef475625867f8ad9d073c0a9fa3cb9526cee3a0db1b68c66dccc755264de0e2",
+    "frontend/src/live.css": "b0184f0f099ebcc005df831403f67d420d62ca52f82653b8faf4b9dd7facea19",
+    "frontend/src/styles.css": "9175bca34cf7ff7afdf7521101de2c380aa9721de75503ca3773e968ece68d63"
+  },
+  "unchanged_git_inputs": {
+    "backend/nexus": {
+      "current_git_object": "e0e681c5c3616b455a9af92b46afbcf5de29b1b8",
+      "prior_git_object": "e0e681c5c3616b455a9af92b46afbcf5de29b1b8",
+      "equal": true
+    },
+    "backend/requirements.txt": {
+      "current_git_object": "932f830d05e052e7606f5f33731ed3d15ce17d49",
+      "prior_git_object": "932f830d05e052e7606f5f33731ed3d15ce17d49",
+      "equal": true
+    },
+    "backend/requirements-dev.txt": {
+      "current_git_object": "34f9f1e0402b11fd29b77ba7ec058d8d3063b34f",
+      "prior_git_object": "34f9f1e0402b11fd29b77ba7ec058d8d3063b34f",
+      "equal": true
+    },
+    "frontend/package.json": {
+      "current_git_object": "8c2aebf07240a5a62fcb34530d67bfb6732c0b52",
+      "prior_git_object": "8c2aebf07240a5a62fcb34530d67bfb6732c0b52",
+      "equal": true
+    },
+    "frontend/package-lock.json": {
+      "current_git_object": "ff28fd612d91198be7859e566520645b2e0bb968",
+      "prior_git_object": "ff28fd612d91198be7859e566520645b2e0bb968",
+      "equal": true
+    },
+    "Dockerfile": {
+      "current_git_object": "d77e4ea8eb8f728824767febfe6ed368ac3e0152",
+      "prior_git_object": "d77e4ea8eb8f728824767febfe6ed368ac3e0152",
+      "equal": true
+    },
+    "scripts": {
+      "current_git_object": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+      "prior_git_object": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+      "equal": true
+    },
+    ".github/workflows": {
+      "current_git_object": "809b8d89aef764f2c08996f1987e34fed017e965",
+      "prior_git_object": "809b8d89aef764f2c08996f1987e34fed017e965",
+      "equal": true
+    },
+    "infra": {
+      "current_git_object": "297b2a3e6ac2b5a24e38efffc413aa99be08da64",
+      "prior_git_object": "297b2a3e6ac2b5a24e38efffc413aa99be08da64",
+      "equal": true
+    }
+  },
+  "scope": "Backend runtime/dependency/setup/build definitions unchanged; frontend reflow and browser tests changed. Older actual AI/load/encrypted recovery measurements retain their own source/date/environment; byte identity is not a new execution or whole-candidate acceptance. Local production build58 captures and current CI/images are separately measured."
+}

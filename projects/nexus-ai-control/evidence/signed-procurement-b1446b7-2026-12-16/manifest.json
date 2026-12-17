@@ -1,0 +1,28 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "c6ae3bd0ec1c48348d8f6eb5a7d1ec875c918e8e",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "fixture-cleanup.json": "09de3ad77cafc7f77135f31ccc603d91bb8ea6e6a7a204004d55d16592721027",
+    "observations.json": "611bb96d2ed5e88f163a6253859e7e5b7b71ef7be280d7d5e1415a28b01d7aff",
+    "protocol.json": "dcbd7d79689a7841ff4954677de918dd819f0792b66c4b3fd8f6972ed73b07d3",
+    "README.md": "279d869a6a998512d8cdada39bad1dd0bd5aca9536ddd82136dc417141c58bc5",
+    "results.xml": "19806f16b0363d15e40df4305267681004fdc7ddb5b8a6f69b7e04a40ca71b3e",
+    "run.json": "fdce999d07c08a879be8d95737b47b3a5d34bba568d6e9a3fbf007ed3d47e490",
+    "run.log": "297241f1f7626f22c7ede791048ef8843ef273ad979b6925d9f4278d9ca0d4b1",
+    "runtime.json": "4e607a1b7142c8f0b8a7a8da75d38937efe45bc1414a656341277e45a17db3b3",
+    "source-binding.json": "2e7b7dcb4ff013830b330d960711980213cd16a5db5ddae5ef24ea3840a0456b",
+    "verify.py": "0799726f8e86eb8c5f18aad44a71e6373f02430dbfb668735ae1378b80c9a859",
+    "frozen-protocol/.gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "frozen-protocol/freeze-manifest.json": "0bc008b5a8c6931554a3ccd2d771c3b79b0748c13e17f84e2e46fb5ffe985de8",
+    "frozen-protocol/protocol.json": "a92917d1b4eeb38e92e6abeb37e0d1bd708eec001926a62c2beba42b3c2abe4f",
+    "frozen-protocol/README.md": "ad152fcc4ddd1c29ad2c0a12a8b499c63d692fea5226357a147a0d85efc37f73",
+    "frozen-protocol/test_signed_procurement.py": "c80cd157d001487e8fdc4b97e92b4fbb0d341ff0138b92c1af9b213030d55eed",
+    "public/fixture-public-key.pem": "141cd4691c78310d5d22d6da03868b7148cb4b18fff83676fa6c6ccecc6e2163",
+    "public/selected-synthetic-records.json": "845bead8126883fdef94444667354a7b5a19a5fa9a7d6f5d2a819f32b72509e6",
+    "public/signed-metadata.json": "7b6b0e1701b1ae63a8e468465d4a3a20b831919d42055665b8a5a8217b3b08ec",
+    "public/tampered-metadata.json": "d8c93e52d9cd21e1b39dc55f97b322c501ecd32037bc36ec068cf310a5e37b67",
+    "public/wrong-fixture-public-key.pem": "4f91984617ccad312792bbd9945ffb8f10a90e0b70f72121173e8877f55f50fa"
+  },
+  "scope": "Bounded synthetic metadata-signing integration evidence;no production trust or acceptance."
+}

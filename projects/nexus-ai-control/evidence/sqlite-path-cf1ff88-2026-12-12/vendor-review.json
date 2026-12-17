@@ -1,0 +1,51 @@
+{
+  "application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "vendor_rows": [
+    {
+      "advisory": "CVE-2026-119373",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+      "retrieved_at_utc": "2026-12-12T09:24:39.080747+00:00",
+      "http_status": 200,
+      "response_sha256": "c36b18f0b8095c84a546a983264dd4fa8931446454f01e722538916f01598725",
+      "last_modified": null,
+      "etag": null,
+      "selected_source_package": "sqlite3",
+      "selected_release": "trixie",
+      "version_string": "3.46.1-7+deb13u2",
+      "status": "vulnerable",
+      "installed_version_string_match": true,
+      "result": "parsed"
+    },
+    {
+      "advisory": "CVE-2026-119374",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+      "retrieved_at_utc": "2026-12-12T09:24:40.100851+00:00",
+      "http_status": 200,
+      "response_sha256": "a03a0bd8fd5c839f8e4a630f9f3caf511346ab704bac0efc7566d4c3f479897b",
+      "last_modified": null,
+      "etag": null,
+      "selected_source_package": "sqlite3",
+      "selected_release": "trixie",
+      "version_string": "3.46.1-7+deb13u2",
+      "status": "vulnerable",
+      "installed_version_string_match": true,
+      "result": "parsed"
+    },
+    {
+      "advisory": "CVE-2026-119379",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+      "retrieved_at_utc": "2026-12-12T09:24:41.008701+00:00",
+      "http_status": 200,
+      "response_sha256": "93731f5a93f4d17d9a7e9e1da2e0a78a1908e3f9f66886c2dc3781625967d1a9",
+      "last_modified": null,
+      "etag": null,
+      "selected_source_package": "sqlite3",
+      "selected_release": "trixie",
+      "version_string": "3.46.1-7+deb13u2",
+      "status": "vulnerable",
+      "installed_version_string_match": true,
+      "result": "parsed"
+    }
+  ],
+  "scope": "Fresh factual official Debian source-package table rows and response hashes; no copied advisory prose, vulnerability payload, configured APT candidate check or build/applicability/risk acceptance. A fixed row in another distribution is not a supported installed-Trixie upgrade."
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "previous_application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "current_application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "previous_security_evidence_commit": "5d44c15716dfa23848a285c042627f99d0fa3b85",
+  "images": {
+    "pilot-image-evidence": {
+      "previous_scan_sha256": "986d08c0b3dab5788d9115578460a7bca1c92547eedcc7f4ab43c7db842951f7",
+      "current_scan_sha256": "6a44744337db565796a64b0a4b880a0b681ee7857034b343edb8bdd2e11cb1af",
+      "previous_sbom_sha256": "81507f384375a0e249fe1d3b8c28464095d99ad4bc58b1a1db89a3d38b2dad5a",
+      "current_sbom_sha256": "90138e9fa27de8c5dd20b00832679e4462b3d24dd74f641beb14515a28facdde",
+      "previous_counts": {
+        "High": 58,
+        "Medium": 68,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "current_counts": {
+        "High": 58,
+        "Medium": 68,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "catalog_package_identities_added": [],
+      "catalog_package_identities_removed": [],
+      "added_rows": [],
+      "removed_rows": [],
+      "changed_rows": []
+    },
+    "candidate-image-evidence": {
+      "previous_scan_sha256": "afd9fd91b06108b3078e0cbd1e9121f0e0e92f3a86f705d163eabbc731fb0da4",
+      "current_scan_sha256": "f87ff107c242111e4355987e48a124cd8ee2d927a6a940fea31380915558c923",
+      "previous_sbom_sha256": "21f4e75dd675eef4b64000f72061be8d0330fb755b87a9aab33874d3160e71c4",
+      "current_sbom_sha256": "41839e9c2cfb471bedaaacc5be9f357c51fb511813bd2387e11e505c7f12e6a1",
+      "previous_counts": {
+        "Medium": 187,
+        "Low": 6
+      },
+      "current_counts": {
+        "Medium": 187,
+        "Low": 6
+      },
+      "catalog_package_identities_added": [],
+      "catalog_package_identities_removed": [],
+      "added_rows": [],
+      "removed_rows": [],
+      "changed_rows": []
+    }
+  },
+  "scope": "New-source images rebuilt/scanned and hashes retained; no old result relabelled. Compare raw namespace/package/version/type match records, not whole-image equivalence or independent applicability. No project finding closure, suppression, waiver or accepted disposition."
+}

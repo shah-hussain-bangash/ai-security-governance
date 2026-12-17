@@ -1,0 +1,147 @@
+{
+  "previous_application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "current_application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "previous_vendor_date": "2026-12-15",
+  "current_vendor_date": "2026-12-16",
+  "previous_review_path": "projects/nexus-ai-control/evidence/vendor-review-6a9e50b-2026-12-15/vendor-review.json",
+  "previous_review_sha256": "2248bdf3ca502d9b0f29096a0645fca6b4f9aac946890abfb0235589131d03e8",
+  "previous_default_image": "sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b",
+  "current_default_image": "sha256:7ee1d627749876813ab71bee07cfa3f093acf120b460e706785037712c06ef4b",
+  "previous_scan_sha256": "9635b45c9bfde618cfe8fd27d16a87e4230cc5137fbfe55ed0b0881770e69873",
+  "current_scan_sha256": "9635b45c9bfde618cfe8fd27d16a87e4230cc5137fbfe55ed0b0881770e69873",
+  "target_row_changes": [],
+  "target_policy_changes": [],
+  "raw_page_hashes_changed": [
+    {
+      "cve": "CVE-2026-102010",
+      "previous": "5c24e4b8611e23b386962dee2fd06dc4d979bc3bac1eb23ff12343438c109d73",
+      "current": "52f5f8af0e4ac831f9682c6cd992fe401c12a20e7a59cbfe7982fcbf465b9b08"
+    },
+    {
+      "cve": "CVE-2026-146837",
+      "previous": "6ad6bc3885a3e300503e8750a1141f41e6022ce74823cbba90e7df3a4552e4e6",
+      "current": "20c3d7d6bcc399f3782a8ff5d5f55ddeda6334f8f05aa19ff7495e7b075b5fc7"
+    },
+    {
+      "cve": "CVE-2026-146838",
+      "previous": "30063040f285766d1f420f87d4ff46c8c632ea4574a4bb4ee1ab762a2c8f52f0",
+      "current": "68815eab843c7d8ff89986e232f6c124b9d6b0b6219620c987b2fd3f5cf74014"
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "previous": "addfd5c5c8f25755193ec5b15000d5d48e9a01c0d4c0113ad2ef930a9e0802df",
+      "current": "02915dd0b987f797549c5e74e62ca6df5a0c30ac3ee27a75594b46ca4bdb3f3a"
+    }
+  ],
+  "source_families": [
+    {
+      "source_package_mapping": "acl",
+      "high_match_rows": 2,
+      "binary_packages": [
+        "libacl1"
+      ],
+      "advisory_ids": [
+        "CVE-2026-54369",
+        "CVE-2026-54370"
+      ],
+      "explicit_source_version_rows": 2,
+      "binary_version_fallback_rows": 0
+    },
+    {
+      "source_package_mapping": "gcc-14",
+      "high_match_rows": 6,
+      "binary_packages": [
+        "gcc-14-base",
+        "libgcc-s1",
+        "libstdc++6"
+      ],
+      "advisory_ids": [
+        "CVE-2026-102010",
+        "CVE-2026-95619"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 6
+    },
+    {
+      "source_package_mapping": "glibc",
+      "high_match_rows": 4,
+      "binary_packages": [
+        "libc-bin",
+        "libc6"
+      ],
+      "advisory_ids": [
+        "CVE-2026-146837",
+        "CVE-2026-146838"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 4
+    },
+    {
+      "source_package_mapping": "ncurses",
+      "high_match_rows": 4,
+      "binary_packages": [
+        "libncursesw6",
+        "libtinfo6",
+        "ncurses-base",
+        "ncurses-bin"
+      ],
+      "advisory_ids": [
+        "CVE-2025-69720"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 4
+    },
+    {
+      "source_package_mapping": "perl",
+      "high_match_rows": 3,
+      "binary_packages": [
+        "perl-base"
+      ],
+      "advisory_ids": [
+        "CVE-2026-148636",
+        "CVE-2026-82560",
+        "CVE-2026-9538"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 3
+    },
+    {
+      "source_package_mapping": "sqlite3",
+      "high_match_rows": 3,
+      "binary_packages": [
+        "libsqlite3-0"
+      ],
+      "advisory_ids": [
+        "CVE-2026-119373",
+        "CVE-2026-119374",
+        "CVE-2026-119379"
+      ],
+      "explicit_source_version_rows": 0,
+      "binary_version_fallback_rows": 3
+    },
+    {
+      "source_package_mapping": "util-linux",
+      "high_match_rows": 36,
+      "binary_packages": [
+        "bsdutils",
+        "libblkid1",
+        "liblastlog2-2",
+        "libmount1",
+        "libsmartcols1",
+        "libuuid1",
+        "login",
+        "mount",
+        "util-linux"
+      ],
+      "advisory_ids": [
+        "CVE-2026-76642",
+        "CVE-2026-78408",
+        "CVE-2026-78409",
+        "CVE-2026-78410"
+      ],
+      "explicit_source_version_rows": 8,
+      "binary_version_fallback_rows": 28
+    }
+  ],
+  "scope": "16 December vendor observations compared with 15 December over the same source,default image and frozen scan/SBOM. Four raw HTML hashes change;target Trixie rows/policy unchanged. Raw HTML differences are not remediation,version ordering,applicability or accepted risk."
+}

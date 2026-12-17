@@ -1,0 +1,19 @@
+{
+  "package": "pypdfium2",
+  "version": "5.13.0",
+  "url": "https://pypi.org/pypi/pypdfium2/5.13.0/json",
+  "raw_response_sha256": "3dac05a4e34a4f71c4251bb4f7c980cec14247d6d7f0b8813057ddb17e5ea475",
+  "selected_asset": {
+    "filename": "pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/d3/7c/74a2fb48e5b0d2402d9ca64b39074c722d67e9a8a2c58449a843a8c2329a/pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "size": 3730077,
+    "digests": {
+      "blake2b_256": "d37c74a2fb48e5b0d2402d9ca64b39074c722d67e9a8a2c58449a843a8c2329a",
+      "md5": "7f4919e5e1e2c3ebd4436a1eab20466c",
+      "sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8"
+    },
+    "upload_time_iso_8601": "2026-08-13T10:57:54.021202Z",
+    "packagetype": "bdist_wheel"
+  },
+  "scope": "Selected registry facts only; project description omitted."
+}

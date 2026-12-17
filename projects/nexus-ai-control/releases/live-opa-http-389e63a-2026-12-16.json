@@ -1,0 +1,24 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "application_documentation_revision": "f5ba146a9bab1718b2377c6aea6fdee4534bf413",
+  "packet_revision": "c296dd3b3f87712ac21f02041a6b5f98949c2df4",
+  "packet_folder": "projects/nexus-ai-control/evidence/live-opa-http-389e63a-2026-12-16",
+  "packet_manifest_sha256": "4156b4449bee33a601a21ecb100592fa8c391780423e9f70c0a997144b9c92db",
+  "payload_entries": 22,
+  "application_docs_sha256_lf": {
+    "docs/acceptance/LIVE_OPA_HTTP_AND_SKIPS_2026_12_16.md": "224f4b20abb6c2bc853ee3150b43c5e4b0e6dcc4be3af481c1735b6a6dded63a",
+    "docs/RELEASE_CANDIDATE_2026_12_16.md": "a915134ed0462a6dc309e4d9aa537b135633b2168a058908e005713eda280e66",
+    "docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md": "c659e25f969b3296a46ca593157a481b70390821dbd0c1cb5ca9c677325fdd3b",
+    "docs/PRODUCTION_ACCEPTANCE.md": "f6c6c828a8e9564bd3da99e7e07c3a6cf159790df70b177d04464ce2cdf0f005",
+    "docs/companion-updates/testing-procurement-409cf90-draft.md": "ccd51225d5b39fbeab8c898500115a0eb73dfdecace55451b79c862fb7e2194d",
+    "docs/release/PROCUREMENT_RELEASE_GATES_2026_12_16.json": "55493b4612dd3cdb279f5f39d6dfb124fd2db8204516baf0451034ff69d3355a"
+  },
+  "runtime_subtrees_unchanged": 8,
+  "selected_inputs_unchanged": 12,
+  "gates_unaccepted": 14,
+  "hosted_skip_occurrences_preserved": 62,
+  "local_policy_http_passes": 3,
+  "production_acceptance": false,
+  "raw_cli_whitespace": "Exact upstream empty Build Hostname value preserved;all other staged paths passed whitespace checks.",
+  "scope": "Unsigned documentation assembly/static checks;not new runtime/CI/build/scan/model evidence. Prior core/supplements unchanged."
+}

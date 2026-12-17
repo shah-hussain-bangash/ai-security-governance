@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-12",
+  "review_timezone": "Asia/Dubai",
+  "application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "previous_vendor_packet_commit": "b0ef912fb56eb0c15344f29fe84a2358d935e426",
+  "previous_vendor_packet_path": "projects/nexus-ai-control/evidence/current-high-vendor-76255f2-2026-12-11/vendor-review.json",
+  "previous_vendor_packet_sha256": "1a71ea63a79ebc817b1d5550b734957bb26cd62fafc3e4a1b245a26314e56961",
+  "previous_application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "current_image_binding_security_commit": "5ef1909389b02c541eccab285a0818db7bacb962",
+  "identity_sets_equal": true,
+  "target_row_changes": [],
+  "target_policy_changes": [],
+  "raw_page_hashes_changed": [
+    "CVE-2026-146837",
+    "CVE-2026-146838",
+    "CVE-2026-148636"
+  ],
+  "source_families": [
+    {
+      "source_package_mapping": "acl",
+      "high_match_rows": 2,
+      "binary_packages": [
+        "libacl1"
+      ],
+      "advisories": [
+        "CVE-2026-54369",
+        "CVE-2026-54370"
+      ],
+      "explicit_source_version_rows": 2,
+      "exact_binary_string_fallback_rows": 0,
+      "fixed_target_release_rows_reported": 0,
+      "disposition": "OPEN; vendor policy/status does not determine runtime reachability, native applicability or risk acceptance."
+    },
+    {
+      "source_package_mapping": "gcc-14",
+      "high_match_rows": 6,
+      "binary_packages": [
+        "gcc-14-base",
+        "libgcc-s1",
+        "libstdc++6"
+      ],
+      "advisories": [
+        "CVE-2026-102010",
+        "CVE-2026-95619"
+      ],
+      "explicit_source_version_rows": 0,
+      "exact_binary_string_fallback_rows": 6,
+      "fixed_target_release_rows_reported": 0,
+      "disposition": "OPEN; vendor policy/status does not determine runtime reachability, native applicability or risk acceptance."
+    },
+    {
+      "source_package_mapping": "glibc",
+      "high_match_rows": 4,
+      "binary_packages": [
+        "libc-bin",
+        "libc6"
+      ],
+      "advisories": [
+        "CVE-2026-146837",
+        "CVE-2026-146838"
+      ],
+      "explicit_source_version_rows": 0,
+      "exact_binary_string_fallback_rows": 4,
+      "fixed_target_release_rows_reported": 0,
+      "disposition": "OPEN; vendor policy/status does not determine runtime reachability, native applicability or risk acceptance."
+    },
+    {
+      "source_package_mapping": "ncurses",
+      "high_match_rows": 4,
+      "binary_packages": [
+        "libncursesw6",
+        "libtinfo6",
+        "ncurses-base",
+        "ncurses-bin"
+      ],
+      "advisories": [
+        "CVE-2025-69720"
+      ],
+      "explicit_source_version_rows": 0,
+      "exact_binary_string_fallback_rows": 4,
+      "fixed_target_release_rows_reported": 0,
+      "disposition": "OPEN; vendor policy/status does not determine runtime reachability, native applicability or risk acceptance."
+    },
+    {
+      "source_package_mapping": "perl",
+      "high_match_rows": 3,
+      "binary_packages": [
+        "perl-base"
+      ],
+      "advisories": [
+        "CVE-2026-148636",
+        "CVE-2026-82560",
+        "CVE-2026-9538"
+      ],
+      "explicit_source_version_rows": 0,
+      "exact_binary_string_fallback_rows": 3,
+      "fixed_target_release_rows_reported": 0,
+      "disposition": "OPEN; vendor policy/status does not determine runtime reachability, native applicability or risk acceptance."
+    },
+    {
+      "source_package_mapping": "sqlite3",
+      "high_match_rows": 3,
+      "binary_packages": [
+        "libsqlite3-0"
+      ],
+      "advisories": [
+        "CVE-2026-119373",
+        "CVE-2026-119374",
+        "CVE-2026-119379"
+      ],
+      "explicit_source_version_rows": 0,
+      "exact_binary_string_fallback_rows": 3,
+      "fixed_target_release_rows_reported": 0,
+      "disposition": "OPEN; vendor policy/status does not determine runtime reachability, native applicability or risk acceptance."
+    },
+    {
+      "source_package_mapping": "util-linux",
+      "high_match_rows": 36,
+      "binary_packages": [
+        "bsdutils",
+        "libblkid1",
+        "liblastlog2-2",
+        "libmount1",
+        "libsmartcols1",
+        "libuuid1",
+        "login",
+        "mount",
+        "util-linux"
+      ],
+      "advisories": [
+        "CVE-2026-76642",
+        "CVE-2026-78408",
+        "CVE-2026-78409",
+        "CVE-2026-78410"
+      ],
+      "explicit_source_version_rows": 8,
+      "exact_binary_string_fallback_rows": 28,
+      "fixed_target_release_rows_reported": 0,
+      "disposition": "OPEN; vendor policy/status does not determine runtime reachability, native applicability or risk acceptance."
+    }
+  ],
+  "scope": "Fresh vendor observations over the unchanged 11 Dec source ce64528 default image scan/SBOM. Previous table input originates at 76255f2, explicitly bound to this image at 5ef1909. No old scan transferred, new scanner/database coverage, Debian version ordering, configured APT query, supported upgrade or runtime/native applicability acceptance."
+}

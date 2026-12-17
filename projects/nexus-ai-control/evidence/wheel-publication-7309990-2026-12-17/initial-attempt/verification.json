@@ -1,0 +1,63 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "checked_at_utc": "2026-12-17T08:04:09.707784+00:00",
+  "selected_filename": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+  "selected_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+  "cases": [
+    {
+      "name": "original",
+      "expected_exit_code": 0,
+      "actual_exit_code": 1,
+      "expectation_met": false,
+      "started_at_utc": "2026-12-17T08:04:08.788509+00:00",
+      "ended_at_utc": "2026-12-17T08:04:09.056493+00:00",
+      "artifact_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+      "repository_policy": "https://github.com/pyca/cryptography",
+      "log_sha256": "6acb9bf6377b3b5db2d20d19d2802060c0d3e866915cfd8c39b90573637978ad"
+    },
+    {
+      "name": "wrong-repository",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "expectation_met": true,
+      "started_at_utc": "2026-12-17T08:04:09.059740+00:00",
+      "ended_at_utc": "2026-12-17T08:04:09.328225+00:00",
+      "artifact_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+      "repository_policy": "https://github.com/pyca/cryptography-unexpected-control",
+      "log_sha256": "6acb9bf6377b3b5db2d20d19d2802060c0d3e866915cfd8c39b90573637978ad"
+    },
+    {
+      "name": "changed-wheel",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "expectation_met": true,
+      "started_at_utc": "2026-12-17T08:04:09.331453+00:00",
+      "ended_at_utc": "2026-12-17T08:04:09.610059+00:00",
+      "artifact_sha256": "baa56eb20fe0f8ed172085d4128a2abdeecf203784d7b3bec8ac21760ca248e5",
+      "repository_policy": "https://github.com/pyca/cryptography",
+      "log_sha256": "6acb9bf6377b3b5db2d20d19d2802060c0d3e866915cfd8c39b90573637978ad"
+    }
+  ],
+  "checks_completed": 3,
+  "unexpected_failures": 1,
+  "expected_rejections": 2,
+  "embedded_sigstore_roots": {
+    "sigstore/_store/https%3A%2F%2Ftuf-repo-cdn.sigstage.dev/trusted_root.json": {
+      "sha256": "44deb991d4bbf2150751ccee235d9810bce4434383c26d8898c1bcadbace6ed8",
+      "bytes": 12722
+    },
+    "sigstore/_store/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json": {
+      "sha256": "6494e21ea73fa7ee769f85f57d5a3e6a08725eae1e38c755fc3517c9e6bc0b66",
+      "bytes": 6787
+    }
+  },
+  "loaded_root_receipts": [],
+  "tool_versions": {
+    "pypi-attestations": "0.0.32",
+    "sigstore": "4.6.0"
+  },
+  "target_runtime_installed_artifact_binding": false,
+  "native_build_provenance_accepted": false,
+  "production_acceptance": false,
+  "scope": "Official CLI in isolated tool venv,offline with bundled production roots and socket guard;only platformdirs cache/data paths redirected and Python writes confined. Signature/identity/digest verification code unchanged. No fresh TUF update,independent trust-root/tool review,installed application-wheel binding,compiler/header/OpenSSL/SLSA build attestation or security acceptance."
+}

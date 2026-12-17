@@ -1,0 +1,20 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "application_documentation_revision": "66fdd2636ddf9a5985752420b7c738f62a43154b",
+  "packet_revision": "70026ad2090999e0d22b4bc6d8a70bc59c8fc903",
+  "packet_folder": "projects/nexus-ai-control/evidence/reconciliation-admission-389e63a-2026-12-16",
+  "packet_manifest_sha256": "53a65fbce71ff69616cc954dc14babd3e92eab52ddde42ccfb14fa69d74d1860",
+  "payload_entries": 15,
+  "application_docs_sha256_lf": {
+    "docs/acceptance/RECONCILIATION_ADMISSION_2026_12_16.md": "07a59203d62c583824ae0a1fce31680ff035e8f257bf7896ab83b92ad88f1a74",
+    "docs/RELEASE_CANDIDATE_2026_12_16.md": "0de08a8ef14b0b0620c146114c028fccf5d3cc1f32ca485d7566a043114ef0e5",
+    "docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md": "a8f8e798d35c510c7cd4392d0bcfa0faed33102831b0be2f394e6eab0be414d6",
+    "docs/PRODUCTION_ACCEPTANCE.md": "f110b8124f2f204a2c9f62902396fe777d90085e7cd02cf4daa670613b170f45",
+    "docs/release/PROCUREMENT_RELEASE_GATES_2026_12_16.json": "3069645525be4aa90ce7309bfc609f9e298187af417828ffdb818c44a6e1ed02"
+  },
+  "runtime_subtrees_unchanged": 8,
+  "selected_inputs_unchanged": 12,
+  "gates_unaccepted": 14,
+  "production_acceptance": false,
+  "scope": "Unsigned documentation assembly/static checks only;not another runtime campaign. Original 244-entry core stays unchanged."
+}

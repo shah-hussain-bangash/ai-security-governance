@@ -1,0 +1,10 @@
+{
+  "removed_task_owned_roots": [
+    "checkout",
+    "pip-cache",
+    "npm-cache"
+  ],
+  "count": 3,
+  "generated_checkout_credentials_and_databases_removed": true,
+  "primary_state_unchanged": true
+}

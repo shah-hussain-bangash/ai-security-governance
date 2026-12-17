@@ -1,0 +1,39 @@
+{
+  "source_revision": "7309990cb39bea01586ea3fa5651871504814d56",
+  "local_image_id": "sha256:93e1f2cfb9389244341a4957f06f6c4454fc05a6390b09b661f8bcb6b9da8d20",
+  "smoke_test": "passed",
+  "scan_policy": "fail on Critical; report High and below without risk acceptance",
+  "critical_gate_passed": true,
+  "packages": 123,
+  "matches_by_severity": {
+    "High": 59,
+    "Low": 14,
+    "Medium": 68,
+    "Negligible": 55,
+    "Unknown": 6
+  },
+  "sbom_sha256": "16aca9d990393fa6b1004c19b15aaba477ba80af8b363de337e441ef21a28488",
+  "scan_sha256": "fe6acce6767ba4465016d6a112dea1f35275cc44e8028c27ee6730d6fe96b2e7",
+  "inventory_tool": {
+    "name": "syft",
+    "version": "1.57.2"
+  },
+  "scanner": {
+    "name": "grype",
+    "version": "0.122.1"
+  },
+  "scanner_database": {
+    "schemaVersion": "v6.1.10",
+    "built": "2026-12-16T06:19:50Z",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+    "valid": true
+  },
+  "image_inventory_identity": {
+    "imageID": "sha256:7f3e0adc7469405f79f50540fbf045a88f7c1f1175fe7a21936598bb59a4533c",
+    "manifestDigest": "sha256:76597f5f8779bb8924b2b616ada902ee8358b0915ff1b47b621b6a251401b100",
+    "repoDigests": [
+      "nexus-pilot-smoke@sha256:93e1f2cfb9389244341a4957f06f6c4454fc05a6390b09b661f8bcb6b9da8d20"
+    ]
+  },
+  "runtime_applicability_sha256": "459e1bfbe589a9dd30f2f6e2337d8ae7be3a118dacc7458eae09f0328c1a019a"
+}

@@ -1,0 +1,126 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "assessed_tree": "dd1be9dd261075da40a6afb80a95bb00fbb5b287",
+  "application_preassembly_head": "92fdae642cc95493c791268fb5108392c421b2d4",
+  "security_preassembly_head": "3f58e8f72d568e97f7449595f43369d5d306da76",
+  "schema": 12,
+  "console": "0.16.2",
+  "runtime_subtrees": {
+    "backend": "2956f83644cbc87a73c48859c73ab73e2c1ae023",
+    "frontend": "c7c2ea844e43cb0eca105adc9e97da195d12e101",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64",
+    "contracts": "9761689f2f6fef5e2a3bc62d22b3c4d6d43fe1e5",
+    "policies": "4a39695e321e008da365e05f7fb5951ae95a20aa",
+    "sdk": "dd0f3814f54e5b1f846312722b6159ac6e1daa9a"
+  },
+  "root_input_sha256_lf": {
+    "frontend/src/clarity.css": "723a7fbcd21acb9885629d14625e1783237375e9800bdb9df1ee33212369ac3e",
+    "backend/browser_tests/test_runtime_focus_contrast.py": "5d86dbcb6608e6f36777c98401e2c1f621d5b6a861d1912650ebe23755b72c50",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+    "package.json": "fb68cc33f1480fb166a6f71391ae56fb1f7e193e49fe24a454b8d341af655906",
+    "Dockerfile": "41d68f500acb7d8c57a14f149b049dfb10f4f38c8416b91e8162bbc2a7385cf8",
+    ".dockerignore": "e0694071a163939c9c20dd4a67e29b08b545e602fded01eb9020c432ec89e5e1",
+    "compose.yaml": "56a9fbbea03b9c06e4f1b24121471a56eb4550900569e20324ec5815f0c4953a",
+    ".env.example": "8e2451632c4518e4ff36f7c58f380fc6c9869e4f1fc5c509751bf19c61dafb41"
+  },
+  "required_stack_ancestors": [
+    "c0dd93040204119af3904840230f1e43068b8dd3",
+    "4e42cadb8219655db92ef929a462491f11832a0f",
+    "624c4108751a5996d9b862e213bf625ebe1294a1"
+  ],
+  "pr119_regression": {
+    "original_commit": "d721c21f68a4d148bdca31da25226b69a7311c3b",
+    "path": "backend/tests/test_approval_dispatch_membership.py",
+    "canonical_sha256": "1fb9ffcfdf97aa5a5741e8dcb337c15deb3dccefb8e80481f228a5798769d34b"
+  },
+  "packets": [
+    {
+      "label": "procurement-ci-images",
+      "commit": "11e8e3875c1cb3d895ae618c0dcfe62dca492d7c",
+      "folder": "projects/nexus-ai-control/evidence/runtime-focus-b1446b7-2026-12-16",
+      "manifest_sha256": "2d6e319e5c2ac9940d24dff2d2838c29c92ad48ac9228668c100d8f5675098aa",
+      "payload_file_count": 171,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/11e8e3875c1cb3d895ae618c0dcfe62dca492d7c/projects/nexus-ai-control/evidence/runtime-focus-b1446b7-2026-12-16"
+    },
+    {
+      "label": "fixture-writer",
+      "commit": "56e2dfc84c81c5eca0cabea8db1abe99048014f3",
+      "folder": "projects/nexus-ai-control/evidence/durable-fixture-capture-b1446b7-2026-12-16",
+      "manifest_sha256": "72ca88dee392c0fdb48fb731d9352eccb6b835a8531ecd5c952fa23f2f9fe657",
+      "payload_file_count": 69,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/56e2dfc84c81c5eca0cabea8db1abe99048014f3/projects/nexus-ai-control/evidence/durable-fixture-capture-b1446b7-2026-12-16"
+    },
+    {
+      "label": "actual-model",
+      "commit": "309c4f231547b99d82d6c6175173a4d69742868e",
+      "folder": "projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16",
+      "manifest_sha256": "1a24cafaf080369e2c283e5d6866bea1afcd4537fcd120f36ade53b4a6d4ed45",
+      "payload_file_count": 130,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/309c4f231547b99d82d6c6175173a4d69742868e/projects/nexus-ai-control/evidence/durable-model-trace-b1446b7-2026-12-16"
+    },
+    {
+      "label": "dark-focus",
+      "commit": "3f58e8f72d568e97f7449595f43369d5d306da76",
+      "folder": "projects/nexus-ai-control/evidence/dark-focus-pixels-b1446b7-2026-12-16",
+      "manifest_sha256": "ae19bdcf3469bb68b4821dfdfd3c94002af7da54b92564fbbd9bb81eecda1402",
+      "payload_file_count": 41,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/3f58e8f72d568e97f7449595f43369d5d306da76/projects/nexus-ai-control/evidence/dark-focus-pixels-b1446b7-2026-12-16"
+    },
+    {
+      "label": "workspace-admission",
+      "commit": "fb449e69ec648ad11ae9c8b942483b84dd658734",
+      "folder": "projects/nexus-ai-control/evidence/workspace-admission-b1446b7-2026-12-16",
+      "manifest_sha256": "b946ea77c592e981099a15aa9260fcb35a87646482081f9942e103cd8c58ca3d",
+      "payload_file_count": 14,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/fb449e69ec648ad11ae9c8b942483b84dd658734/projects/nexus-ai-control/evidence/workspace-admission-b1446b7-2026-12-16"
+    },
+    {
+      "label": "tls-negative-lookup",
+      "commit": "904523bc06c636f7b21d290f19582e962f96fdd9",
+      "folder": "projects/nexus-ai-control/evidence/tls-negative-lookup-b1446b7-2026-12-16",
+      "manifest_sha256": "b1550122e131574daaa83b3f66b24db775125dc0f6926124258c471f74b28b4b",
+      "payload_file_count": 17,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/904523bc06c636f7b21d290f19582e962f96fdd9/projects/nexus-ai-control/evidence/tls-negative-lookup-b1446b7-2026-12-16"
+    },
+    {
+      "label": "unmatched-lookup-ui",
+      "commit": "9b1fed5eade52ad93a57a65df72fbb3a182a3ced",
+      "folder": "projects/nexus-ai-control/evidence/unmatched-lookup-ui-b1446b7-2026-12-16",
+      "manifest_sha256": "5b85328ba143dfb42014cb82ac6f16de6ecc3490c244fb2910546d70887b44a7",
+      "payload_file_count": 32,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/9b1fed5eade52ad93a57a65df72fbb3a182a3ced/projects/nexus-ai-control/evidence/unmatched-lookup-ui-b1446b7-2026-12-16"
+    },
+    {
+      "label": "signed-procurement",
+      "commit": "09e18c12d5ce240730545834ca0d65afd0b46b9e",
+      "folder": "projects/nexus-ai-control/evidence/signed-procurement-b1446b7-2026-12-16",
+      "manifest_sha256": "6a6f5dd1f39709fecaa58e5ec864dcd14f3d295e4463dabd26316c9443978c30",
+      "payload_file_count": 21,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/09e18c12d5ce240730545834ca0d65afd0b46b9e/projects/nexus-ai-control/evidence/signed-procurement-b1446b7-2026-12-16"
+    }
+  ],
+  "packet_payload_entries": 495,
+  "original_manifests": 8,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "independent_bilingual_review": "PENDING_BY_USER_DECISION",
+  "production_acceptance": false,
+  "scope": "Eight pinned current-product measured packet scopes;overlapping file entries are not tests. Signed procurement authenticates only bounded metadata against fixture key,not full receipts or organizational trust. Pending AI aid remains a separate derivative. Index assembly executes no new runtime/CI/build/scan/model/browser/crypto experiment.",
+  "review_aids": [
+    {
+      "label": "pending-ai-human-review-handoff",
+      "commit": "479a958f52a59911df7d18e082f1ad0253fbad3a",
+      "folder": "projects/nexus-ai-control/evidence/ai-review-handoff-b1446b7-2026-12-16",
+      "manifest_sha256": "c66f4de7e6717d8c1540bc1e1a731c010c8c2968081200c0740af9976dbdf877",
+      "payload_file_count": 10,
+      "url": "https://github.com/shah-hussain-bangash/ai-security-governance/tree/479a958f52a59911df7d18e082f1ad0253fbad3a/projects/nexus-ai-control/evidence/ai-review-handoff-b1446b7-2026-12-16",
+      "scope": "Derivative worksheet from six existing actual traces,zero new model/runtime calls;not included in474 experimental packet file entries."
+    }
+  ]
+}

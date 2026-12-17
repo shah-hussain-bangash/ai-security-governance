@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-10",
+  "checked_at_utc": "2026-12-10T12:01:16.239891+00:00",
+  "application_source": "a93b255b2129d9588d2557cfd59d932798e9e5b1",
+  "actual_ci_checkout": "0bd26925b437d4bdc0ff662972e78bfc49499b1b",
+  "source_tree": "270cf27e211ed0f539d6e8119b0c85cc3259c170",
+  "experimental_image": "sha256:a66a3e5fc261602ad6a3381c5572a42c35b83e1f47583dffc7a04acd0b942bac",
+  "current_ci_manifest_sha256": "a3bc0a432c5aed74bbaa41423f468310c213ff2b52a3858a7657a3a2507af3a0",
+  "tool_versions": {
+    "python": "3.14.8",
+    "pypi-attestations": "0.0.32",
+    "sigstore": "4.6.0",
+    "platformdirs": "4.14.10"
+  },
+  "predicate_types": {
+    "numpy": [
+      "https://docs.pypi.org/attestations/publish/v1"
+    ],
+    "pypdfium2": [
+      "https://docs.pypi.org/attestations/publish/v1"
+    ],
+    "cryptography": [
+      "https://docs.pypi.org/attestations/publish/v1"
+    ]
+  },
+  "measured_file_bindings_passed": 40,
+  "publisher_authenticated_file_bindings": 24,
+  "index_hash_only_file_bindings": 16,
+  "valid_signature_checks_passed": 3,
+  "wrong_publisher_controls_rejected": 3,
+  "changed_artifact_controls_rejected": 3,
+  "missing_provenance_packages": [
+    {
+      "package": "psycopg-binary",
+      "files": 16,
+      "http_status": 404
+    }
+  ],
+  "first_attempt": {
+    "cache_permission_failures": 3,
+    "controls_not_run": true,
+    "retained": true
+  },
+  "final_attempt_unexpected_failures": 0,
+  "cache_override": "Supported platformdirs WIN_PD_OVERRIDE_LOCAL_APPDATA / WIN_PD_OVERRIDE_APPDATA paths; default production Sigstore roots and online TUF refresh remain enabled. No trust/identity/transparency check disabled.",
+  "files": {
+    "numpy-registry.json": "047ca1f81f9f3fecccef4985bf4ec7f55d9114b62d49b8963a12a8da9c9ea74f",
+    "numpy-provenance.json": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136",
+    "pypdfium2-registry.json": "1f083337c392bc8f8a95da5c16390d628f0c01c5bf0af0848823788ae1aa1407",
+    "pypdfium2-provenance.json": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09",
+    "cryptography-registry.json": "765ff578e26d28bea17f80a773b4f8a995ff42d816ddc911fbbda2cc062f43d1",
+    "cryptography-provenance.json": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2",
+    "psycopg-binary-registry.json": "e7e8912e10a32448bcfbef69d2db20639eacec0346f73ac1b84399415ff2bd67",
+    "psycopg-binary-provenance.json": "93cfae9a7c656fe174a9917dc56db580d0ac849dbf05f20aec656b59f66f4a6a",
+    "numpy-valid.log": "5b74d8e2d2038fd202a92b47760391d72228694a5116778872d6eea6fb832bbc",
+    "numpy-wrong-publisher.log": "54c67b1c28daac3d18bc50da225110fa0457b03849ae144309005773e7644f69",
+    "numpy-changed-artifact.log": "187a68905c7aa60a7a63cfd0bc26f298fdc538bcff089797d7019ce68f6a09ae",
+    "pypdfium2-valid.log": "77f82d961303b0817912f6393d2f8c884238920c2790250cdb9d2c95a618f47c",
+    "pypdfium2-wrong-publisher.log": "52421e391ed22455b0333ea4f347c32454090ab6b17e9327382ce557d733335a",
+    "pypdfium2-changed-artifact.log": "16723296d60bf6ca3781bf67a83b39bd74c7b0670bcd22b1fdf9ed2509114f14",
+    "cryptography-valid.log": "ae1d458f66959fdf375b928c081504c25fb27326a22bc9741f4de90d2c67cee3",
+    "cryptography-wrong-publisher.log": "1edca2f851e9f33ec47a4285b578a1623ddf21ba7b33d3a207a1930117ae5459",
+    "cryptography-changed-artifact.log": "4c6636bddca6d3961030177b93a590a8c755fab84e5b09bb53dec345d1647e30",
+    "attempt1-cache-access/cryptography-valid.log": "f151b08cd569548b2b83c50d85a7f9eaef79414acc7e0557cdcf3ace0f1ef8c0",
+    "attempt1-cache-access/numpy-valid.log": "46275f42f413cc767a7364df32af38acd089397e4f5a0ad983c581013801cc50",
+    "attempt1-cache-access/publisher-verification.json": "c6173c2583200040f1454b9d0e167973517add2c7386837e4349623d08e80f15",
+    "attempt1-cache-access/pypdfium2-valid.log": "1e3b4ad411a33695588102a1782a93e16671baaf517a61c1a1f37751cb86e4fa",
+    "attempt1-cache-access/verifier-packages.txt": "5e71ee6737303ddd70e30aec6082d0057a8bbb31e6a1a70f6fb54be491a0809b",
+    "attempt1-cache-access/verify_publishers.py": "963efc510e1016f4bf077ced9043200ecba67d81ff4ea0bf2be6fa0b53f5220d",
+    "tool-install.json": "c79c80c1ae6229724299488e2a74566dccefa846701a944c23f177cc329e4dc6",
+    "verifier-packages.txt": "5e71ee6737303ddd70e30aec6082d0057a8bbb31e6a1a70f6fb54be491a0809b",
+    "tool-install.log": "5506d73327a47b0510a01d3b2f37491f0401f22f5ec13a21202046839437d214",
+    "resolved-verifier-cache.json": "1d95cd45774d6d79c259734741091057e9634f00a76cf1eb9a26ed027fa6ad97",
+    "fetch_current_wheels.py": "f1c363795a89fa6875ad8512a1deb4709b1493ea4e82f317407261419a38dbb7",
+    "install_verifier.py": "e6c7c313aa8dedfaeaec5bf8bbbbfcc4df35fa31b3834a82b0e27c552fdcaae3",
+    "verify_publishers.py": "bf1a510b03b7d8c2dd738378308c71f03a1d93188c677ca9e6638b9066af00e2",
+    "wheel-comparison.json": "260fb8fdb56d936fe22a8adb9ff1aba3e635443ac24adf8550c5a2c32b5dfd1e",
+    "publisher-verification.json": "d5f1cd870f34000c366d0cd619240340afe25c3d46998a37ad99c9d514dcbdfd"
+  },
+  "sanitized_files": [
+    {
+      "path": "attempt1-cache-access/cryptography-valid.log",
+      "raw_local_sha256": "ca594aedb2b309c20f94dbba2a4fe50b92a0e0e97fee92012b2c09a0111eb516",
+      "published_sha256": "f151b08cd569548b2b83c50d85a7f9eaef79414acc7e0557cdcf3ace0f1ef8c0",
+      "scope": "Local workspace/cache path labels only; verification outcome and exception text retained."
+    },
+    {
+      "path": "attempt1-cache-access/numpy-valid.log",
+      "raw_local_sha256": "c1a1a108c1a38fbbf0c2531d23d9c38d77f9dfddd7eba1a12d475e253410c181",
+      "published_sha256": "46275f42f413cc767a7364df32af38acd089397e4f5a0ad983c581013801cc50",
+      "scope": "Local workspace/cache path labels only; verification outcome and exception text retained."
+    },
+    {
+      "path": "attempt1-cache-access/pypdfium2-valid.log",
+      "raw_local_sha256": "95c975e1688967b0b1beaac566d7d37a46505e01fd0dea419fae952391d0dfd6",
+      "published_sha256": "1e3b4ad411a33695588102a1782a93e16671baaf517a61c1a1f37751cb86e4fa",
+      "scope": "Local workspace/cache path labels only; verification outcome and exception text retained."
+    },
+    {
+      "path": "resolved-verifier-cache.json",
+      "raw_local_sha256": "ea641b148a7d7f521e67eebb805f6d9bf684b35d9382d83d3a04b9275d75dffd",
+      "published_sha256": "1d95cd45774d6d79c259734741091057e9634f00a76cf1eb9a26ed027fa6ad97",
+      "scope": "Local workspace/cache path labels only; verification outcome and exception text retained."
+    }
+  ],
+  "scope": "Fresh registry/wheel/publisher verification against the existing current CI measured-file manifest. No fresh container measurement, image rebuild, scan or application test run. Experimental image only; no transfer to the default image. Only four selected distributions/40 files, excluding Pillow and OS libraries. Publish/v1 does not establish exact compiler/header/build inputs, complete native inventory, absence of CVEs or independent/customer/production acceptance.",
+  "policy_sources": {
+    "numpy": "https://numpy.org/doc/stable/dev/releasing.html",
+    "method": "https://docs.pypi.org/attestations/consuming-attestations/",
+    "others": "Current PyPI project source metadata; expected repositories were fixed before parsing provenance."
+  },
+  "technical_metadata_selections": [
+    {
+      "file": "numpy-registry.json",
+      "raw_sha256": "dc96580590c5f59a7c1486f46ec022d31340d8d6ae64870670d7e16d885f99fc",
+      "published_sha256": "047ca1f81f9f3fecccef4985bf4ec7f55d9114b62d49b8963a12a8da9c9ea74f"
+    },
+    {
+      "file": "pypdfium2-registry.json",
+      "raw_sha256": "3dac05a4e34a4f71c4251bb4f7c980cec14247d6d7f0b8813057ddb17e5ea475",
+      "published_sha256": "1f083337c392bc8f8a95da5c16390d628f0c01c5bf0af0848823788ae1aa1407"
+    },
+    {
+      "file": "cryptography-registry.json",
+      "raw_sha256": "53f651e6247078b4b1588591b02e090fb6c1155ddbfd29e8c128228af9cec30b",
+      "published_sha256": "765ff578e26d28bea17f80a773b4f8a995ff42d816ddc911fbbda2cc062f43d1"
+    },
+    {
+      "file": "psycopg-binary-registry.json",
+      "raw_sha256": "40ebec39421929f8ca01161cb90b9cc959c6b1c11f3b0ee82198f5ca387b3ac2",
+      "published_sha256": "e7e8912e10a32448bcfbef69d2db20639eacec0346f73ac1b84399415ff2bd67"
+    },
+    {
+      "file": "tool-install.json",
+      "raw_sha256": "14f3be40cd9ef782cb37a1bc49362d4ec8fd1d5367428987964a0d37658db1c5",
+      "published_sha256": "c79c80c1ae6229724299488e2a74566dccefa846701a944c23f177cc329e4dc6"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "default": {
+    "prior_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+    "current_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+    "prior_receipt": "sha256:38820e08a4a53c27c30e26657e80971f1398eb680a92a0b893d9686018e86416",
+    "current_receipt": "sha256:9e0113b476d24d5c80ece2a0054340062ee0509cded8d0ca1664d5ebefa3b5e7",
+    "prior_scan_sha256": "8643f8e12a1dadc51b106a06008c7951b8f106617843b434bca6130461f5e06c",
+    "current_scan_sha256": "6f8b838a8ff81aa5aa0c95e65b5654822899b5d3e1aa7b2269469a27d0db629e",
+    "prior_database": {
+      "schemaVersion": "v6.1.10",
+      "built": "2026-12-15T06:25:18Z",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-15T00:24:49Z_1797315918.tar.zst?checksum=sha256%3A12fa62a9471914b1380ed63adce1fa09f16b3d7fdbe176120aea25fa204e164f",
+      "valid": true
+    },
+    "current_database": {
+      "schemaVersion": "v6.1.10",
+      "built": "2026-12-16T06:19:50Z",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+      "valid": true
+    },
+    "added_records": [
+      {
+        "advisory": "CVE-2026-119586",
+        "namespace": "debian:distro:debian:13",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2",
+        "severity": "High",
+        "fix": {
+          "versions": [],
+          "state": "wont-fix"
+        }
+      },
+      {
+        "advisory": "CVE-2026-139841",
+        "namespace": "debian:distro:debian:13",
+        "package": "perl-base",
+        "version": "5.40.1-6+deb13u1",
+        "severity": "Unknown",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-139842",
+        "namespace": "debian:distro:debian:13",
+        "package": "perl-base",
+        "version": "5.40.1-6+deb13u1",
+        "severity": "Unknown",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-139843",
+        "namespace": "debian:distro:debian:13",
+        "package": "perl-base",
+        "version": "5.40.1-6+deb13u1",
+        "severity": "Unknown",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-139845",
+        "namespace": "debian:distro:debian:13",
+        "package": "perl-base",
+        "version": "5.40.1-6+deb13u1",
+        "severity": "Unknown",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      }
+    ],
+    "removed_records": [],
+    "severity_changed_records": [],
+    "adoption": "HOLD",
+    "all_findings": "OPEN",
+    "scope": "Different rebuilt image/source/scan/database identities. Set comparison key is advisory,namespace,binary package,version;not a package/advisory identity proof across ecosystems. Count changes are observations,not attributed to CSS,remediation or accepted applicability. No prior scan is proof for this source."
+  },
+  "experimental": {
+    "prior_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+    "current_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+    "prior_receipt": "sha256:9836ef689d3395a588cf2b41868645452d921218aeee74b2c53c256d803c10ac",
+    "current_receipt": "sha256:b9753a0da3f71893cbbf4ddbe49bf7f41567ac513fff9df939ce11bdbd380597",
+    "prior_scan_sha256": "9d363b3775783c8f45e1298ba73836646ee75bb12cbb172c8e6e535068079299",
+    "current_scan_sha256": "1c9d04b8f13fed9efe971d14b9fc041ca535a2bf5f69693fd6413078fbae7706",
+    "prior_database": {
+      "schemaVersion": "v6.1.10",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-15T00:24:49Z_1797315918.tar.zst?checksum=sha256%3A12fa62a9471914b1380ed63adce1fa09f16b3d7fdbe176120aea25fa204e164f",
+      "built": "2026-12-15T06:25:18Z",
+      "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+      "valid": true
+    },
+    "current_database": {
+      "schemaVersion": "v6.1.10",
+      "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+      "built": "2026-12-16T06:19:50Z",
+      "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+      "valid": true
+    },
+    "added_records": [
+      {
+        "advisory": "CVE-2026-147483",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "libpython3.14-minimal",
+        "version": "3.14.4-1ubuntu0.2",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-147483",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "libpython3.14-stdlib",
+        "version": "3.14.4-1ubuntu0.2",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-147483",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "python3.14",
+        "version": "3.14.4-1ubuntu0.2",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-147483",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "python3.14-minimal",
+        "version": "3.14.4-1ubuntu0.2",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-148716",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "libc-bin",
+        "version": "2.43-2ubuntu2.8",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-148716",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "libc-gconv-modules-extra",
+        "version": "2.43-2ubuntu2.8",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      },
+      {
+        "advisory": "CVE-2026-148716",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "libc6",
+        "version": "2.43-2ubuntu2.8",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      }
+    ],
+    "removed_records": [
+      {
+        "advisory": "CVE-2026-35370",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "rust-coreutils",
+        "version": "0.10.0-1ubuntu2~26.04.2",
+        "severity": "Medium",
+        "fix": {
+          "versions": [],
+          "state": "not-fixed"
+        }
+      }
+    ],
+    "severity_changed_records": [],
+    "adoption": "HOLD",
+    "all_findings": "OPEN",
+    "scope": "Different rebuilt image/source/scan/database identities. Set comparison key is advisory,namespace,binary package,version;not a package/advisory identity proof across ecosystems. Count changes are observations,not attributed to CSS,remediation or accepted applicability. No prior scan is proof for this source."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "documentation_checkout": "5f4deda910c5bb4d54aee754ee90641b3b1938c1",
+  "files_sha256": {
+    ".gitattributes": "50b8945a29c1090ea744b8f1b761eb4af6136f91203cf5850bc9a915270532eb",
+    "existing-release-binding.json": "0bbc86ddce8709a5c4cca74f27b8f11d34acf7d1cca8bc256c284279b3e0885c",
+    "initial-probe.py": "394300cf2ed82d87cba74de5440bd10cbca349dc68e46b0b4f7f47ed595997ad",
+    "initial_selector.xml": "5399bd6d77109bdfca2fe89b458aac2488cfef2161de134fb7960fae4c2b5866",
+    "observed-facts.json": "df26d17f05da911f2e8a076c94ad85b0254de3aa4e26530c5b0571958a0a8b8c",
+    "README.md": "02b82aeabdb2d4b9f84eb228d5bc014f8af56e9f99159f0522b20663487d3d58",
+    "selector-diagnostic.txt": "8f1074f526a2b6e2693461580cbcc97d61e2ef47d73888b187f3fe4e0032abf6",
+    "ui-review-notes.json": "628e3fa11a9123630e1f9915be0fc88899df88f884d2eed8d60d307ce0b305b0",
+    "validation.json": "b4fbd1243dba43eb4002a2f3dfa5a4478861b6f504e9cb66e60f60c43c64b3a0",
+    "verified-probe.py": "dc899ef5f4f9ee9bec22da1d57ab9f46b8fd103c77f39bd9cb68b56d4c432105",
+    "verified.xml": "d7cf3481beab76241b2fbb2718692d4ecedf65f2920ea10f9e81627c4b396ff9"
+  },
+  "scope": "Excludes manifest; additional local UI evidence only, not a new runtime/CI/image assessment."
+}

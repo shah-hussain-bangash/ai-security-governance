@@ -1,0 +1,13 @@
+{
+  "baseline_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "5418e13808b49875a353e55524acc26b46f36f9d",
+  "folder": "docs/evidence/forced-surface-regression-protocol-2026-12-17",
+  "files": [
+    "docs/evidence/forced-surface-regression-protocol-2026-12-17/.gitattributes",
+    "docs/evidence/forced-surface-regression-protocol-2026-12-17/conftest.py",
+    "docs/evidence/forced-surface-regression-protocol-2026-12-17/freeze-manifest.json",
+    "docs/evidence/forced-surface-regression-protocol-2026-12-17/protocol.json",
+    "docs/evidence/forced-surface-regression-protocol-2026-12-17/README.md",
+    "docs/evidence/forced-surface-regression-protocol-2026-12-17/test_runtime_forced_colors.py"
+  ]
+}

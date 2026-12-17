@@ -1,0 +1,38 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "source_tree": "58af09b5228540b5180465598ab1415ca08c9097",
+  "date": "2026-12-14",
+  "setup_stages_passed": 8,
+  "pip_check_passed": true,
+  "npm_reported_vulnerabilities": 0,
+  "npm_audit_scope": "Fresh locked frontend tree including build/dev dependencies; service snapshot, advisory database version not exposed, not security acceptance or final-image evidence.",
+  "fresh_assets_verified": 14,
+  "fresh_assets_equal_previous_local_build": true,
+  "fresh_local_source_copy": "New local clone from the existing repository, not a GitHub network clone; no ignored .env/data/dependencies copied.",
+  "actual_probe_scope": {
+    "passed": true,
+    "schema": 12,
+    "local_users": 3,
+    "anonymous_denied": true,
+    "production_index_and_svg_served": true,
+    "self_approval_denied": true,
+    "independent_review": true,
+    "stored_mock_dispatch_calls": 1,
+    "effect_measurement_scope": "One built-in MockBusiness calls-ledger row plus verified action/audit. No independent receiver purchase table directly asserted in this setup smoke.",
+    "dispatch_attempts": 1,
+    "audit_events": [
+      "policy.require_approval",
+      "approval.required",
+      "approval.approved",
+      "execution.started",
+      "execution.verified"
+    ],
+    "worker_scope": "in-process run_once, not OS-process restart or live customer dispatch",
+    "live_model_calls": 0
+  },
+  "source_runner_scope": "Expanded source of the executed wrapper; parent helper unchanged. Password handled only in memory. Setup raw stdout intentionally not retained or published because it contains generated demo credentials.",
+  "package_native_scope": "Installed distribution versions and pip metadata consistency only; no new wheel-publisher signature, effective compiler/header/source-to-binary provenance, native vulnerability reproduction or applicability verdict.",
+  "runtime_tests_not_rerun": "Earlier hosted82 browser/local16 full-UI and image records retain original environments. Byte-identical14 frontend assets do not mean full UI tests reran under this new backend installation.",
+  "no_new_image_or_model_run": true,
+  "holds": "Both images HOLD; independent bilingual/security/native/full accessibility/external/production acceptance pending."
+}

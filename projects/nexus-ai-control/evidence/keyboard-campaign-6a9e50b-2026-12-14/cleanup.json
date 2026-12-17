@@ -1,0 +1,12 @@
+{
+  "scope": "Exact keyboard-campaign fixture directories only;owned browsers/API/workers stopped by test teardown. No primary state/settings/credentials/services touched.",
+  "not_created": [
+    "guard_controls/fixtures"
+  ],
+  "removed_count": 3,
+  "removed_owned_fixture_trees": [
+    "operator/fixtures",
+    "operator_v2/fixtures",
+    "routes/fixtures"
+  ]
+}

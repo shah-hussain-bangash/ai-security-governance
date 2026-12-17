@@ -1,0 +1,81 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "checked_at_utc": "2026-12-17T08:05:42.989242+00:00",
+  "selected_filename": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+  "selected_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+  "cases": [
+    {
+      "name": "original",
+      "expected_exit_code": 0,
+      "actual_exit_code": 0,
+      "expectation_met": true,
+      "started_at_utc": "2026-12-17T08:05:41.745748+00:00",
+      "ended_at_utc": "2026-12-17T08:05:42.142466+00:00",
+      "artifact_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+      "repository_policy": "https://github.com/pyca/cryptography",
+      "log_sha256": "49776568703ae3d257959e97509b33097224b2a4782db3173914257f444e09b7",
+      "log_file": "original-v2.log"
+    },
+    {
+      "name": "wrong-repository",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "expectation_met": true,
+      "started_at_utc": "2026-12-17T08:05:42.145541+00:00",
+      "ended_at_utc": "2026-12-17T08:05:42.490804+00:00",
+      "artifact_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+      "repository_policy": "https://github.com/pyca/cryptography-unexpected-control",
+      "log_sha256": "4e648afba7eca6cf0111a2f0567fdf390cb92ced1493e786a1674c5498c2db0e",
+      "log_file": "wrong-repository-v2.log"
+    },
+    {
+      "name": "changed-wheel",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "expectation_met": true,
+      "started_at_utc": "2026-12-17T08:05:42.493962+00:00",
+      "ended_at_utc": "2026-12-17T08:05:42.884469+00:00",
+      "artifact_sha256": "baa56eb20fe0f8ed172085d4128a2abdeecf203784d7b3bec8ac21760ca248e5",
+      "repository_policy": "https://github.com/pyca/cryptography",
+      "log_sha256": "80e13915a70bf66dfbaf116241233c8a2a6201d75b3259caa366484b27726904",
+      "log_file": "changed-wheel-v2.log"
+    }
+  ],
+  "checks_completed": 3,
+  "unexpected_failures": 0,
+  "expected_rejections": 2,
+  "embedded_sigstore_roots": {
+    "sigstore/_store/https%3A%2F%2Ftuf-repo-cdn.sigstage.dev/trusted_root.json": {
+      "sha256": "44deb991d4bbf2150751ccee235d9810bce4434383c26d8898c1bcadbace6ed8",
+      "bytes": 12722
+    },
+    "sigstore/_store/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json": {
+      "sha256": "6494e21ea73fa7ee769f85f57d5a3e6a08725eae1e38c755fc3517c9e6bc0b66",
+      "bytes": 6787
+    }
+  },
+  "loaded_root_receipts": [
+    {
+      "file": "verification-state-v2/original/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json",
+      "sha256": "6494e21ea73fa7ee769f85f57d5a3e6a08725eae1e38c755fc3517c9e6bc0b66",
+      "matches_embedded_sigstore_files": [
+        "sigstore/_store/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json"
+      ]
+    },
+    {
+      "file": "verification-state-v2/changed-wheel/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json",
+      "sha256": "6494e21ea73fa7ee769f85f57d5a3e6a08725eae1e38c755fc3517c9e6bc0b66",
+      "matches_embedded_sigstore_files": [
+        "sigstore/_store/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json"
+      ]
+    }
+  ],
+  "tool_versions": {
+    "pypi-attestations": "0.0.32",
+    "sigstore": "4.6.0"
+  },
+  "target_runtime_installed_artifact_binding": false,
+  "native_build_provenance_accepted": false,
+  "production_acceptance": false,
+  "scope": "Official CLI in isolated tool venv,offline with bundled production roots and socket guard;only platformdirs cache/data paths redirected and Python writes confined. Signature/identity/digest verification code unchanged. No fresh TUF update,independent trust-root/tool review,installed application-wheel binding,compiler/header/OpenSSL/SLSA build attestation or security acceptance."
+}

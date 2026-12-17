@@ -1,0 +1,142 @@
+{
+  "application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "actual_ci_checkout": "081c8d89ff3374911e0c7f1cf5be3c84b3cde5ac",
+  "experimental_image": "sha256:ecf37a8d53d3d63ff87a328e38500d8a95c409cd5fe7dce0ac5502c7c632aef3",
+  "scan_sha256": "f87ff107c242111e4355987e48a124cd8ee2d927a6a940fea31380915558c923",
+  "sbom_sha256": "41839e9c2cfb471bedaaacc5be9f357c51fb511813bd2387e11e505c7f12e6a1",
+  "prior_context_commit": "5d44c15716dfa23848a285c042627f99d0fa3b85",
+  "prior_vendor_context_path": "projects/nexus-ai-control/evidence/procurement-reflow-7d9b010-2026-12-12/scanner-delta-vendor-review.json",
+  "prior_vendor_context_sha256": "57b8618033a1eac76744efd4e3a4d79304ff79bdff09c542ad83a714fd493f62",
+  "prior_gcc_context_path": "projects/nexus-ai-control/evidence/procurement-reflow-7d9b010-2026-12-12/gcc-discrepancy-current-binding.json",
+  "prior_gcc_context_sha256": "19244d01968808831c435c39f2fd39c27e171ba4960befdfd20d6f44304c3c5e",
+  "dated_vendor_rows_bound": [
+    {
+      "advisory": "CVE-2026-18477",
+      "original_vendor_url": "https://ubuntu.com/security/CVE-2026-18477",
+      "original_retrieved_at_utc": "2026-12-12T07:32:36.330421+00:00",
+      "original_response_sha256": "710ec63e520be42f02171318668030e6a04a4afaec910ee9cf028d27d51f62d8",
+      "prior_target_rows": [
+        {
+          "source_package": "tar",
+          "release": "26.04 LTS resolute",
+          "status_text": "Fixed in 1.35+dfsg-4ubuntu0.5"
+        }
+      ],
+      "vendor_cvss3_base_score": 4.4,
+      "current_binary": {
+        "package": "tar",
+        "version": "1.35+dfsg-4ubuntu0.5",
+        "sbom_artifact_id": "56718c8614b6bb4b",
+        "source_package": "tar",
+        "source_version": "1.35+dfsg-4ubuntu0.5"
+      },
+      "current_raw_matches": [],
+      "disposition": "OPEN; old vendor retrieval retained, no accepted applicability/risk or finding closure."
+    },
+    {
+      "advisory": "CVE-2026-18508",
+      "original_vendor_url": "https://ubuntu.com/security/CVE-2026-18508",
+      "original_retrieved_at_utc": "2026-12-12T07:32:36.331325+00:00",
+      "original_response_sha256": "dba39b5cc37af670fb6db9d821ba7cc70b8be675cc5347bb4210e61e2f741a0a",
+      "prior_target_rows": [
+        {
+          "source_package": "tar",
+          "release": "26.04 LTS resolute",
+          "status_text": "Fixed in 1.35+dfsg-4ubuntu0.5"
+        }
+      ],
+      "vendor_cvss3_base_score": 4.4,
+      "current_binary": {
+        "package": "tar",
+        "version": "1.35+dfsg-4ubuntu0.5",
+        "sbom_artifact_id": "56718c8614b6bb4b",
+        "source_package": "tar",
+        "source_version": "1.35+dfsg-4ubuntu0.5"
+      },
+      "current_raw_matches": [],
+      "disposition": "OPEN; old vendor retrieval retained, no accepted applicability/risk or finding closure."
+    },
+    {
+      "advisory": "CVE-2026-148636",
+      "original_vendor_url": "https://ubuntu.com/security/CVE-2026-148636",
+      "original_retrieved_at_utc": "2026-12-12T07:32:36.331756+00:00",
+      "original_response_sha256": "42a08dd22005e55fc012a24b1258c969dce3b8c16bd207b9a7b7dd25c22b2ff2",
+      "prior_target_rows": [
+        {
+          "source_package": "perl",
+          "release": "26.04 LTS resolute",
+          "status_text": "Vulnerable"
+        }
+      ],
+      "vendor_cvss3_base_score": 7.5,
+      "current_binary": {
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.5",
+        "sbom_artifact_id": "f862cf5a2a0ecd48",
+        "source_package": "perl",
+        "source_version": "5.40.1-7ubuntu0.5"
+      },
+      "current_raw_matches": [
+        {
+          "package": "perl-base",
+          "version": "5.40.1-7ubuntu0.5",
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          }
+        }
+      ],
+      "disposition": "OPEN; old vendor retrieval retained, no accepted applicability/risk or finding closure."
+    }
+  ],
+  "current_gcc_raw_matches": [
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "gcc-16-base",
+      "version": "16-20260322-1ubuntu1.1",
+      "current_sbom_id": "e637479ac2694694",
+      "scanner_severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "status": "OPEN; earlier discrepancy proposal unaccepted."
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "libgcc-s1",
+      "version": "16-20260322-1ubuntu1.1",
+      "current_sbom_id": "373987fada4f5286",
+      "scanner_severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "status": "OPEN; earlier discrepancy proposal unaccepted."
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "libstdc++6",
+      "version": "16-20260322-1ubuntu1.1",
+      "current_sbom_id": "644cd9736cdae11c",
+      "scanner_severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "status": "OPEN; earlier discrepancy proposal unaccepted."
+    }
+  ],
+  "prior_gcc_vendor_notice": {
+    "url": "https://ubuntu.com/security/notices/USN-9787-1",
+    "retrieved_at_utc": "2026-12-12T05:39:02.442423+00:00",
+    "response_sha256": "ab4febb190ce1743a5ea2b6adf07341339ac2cdbe0e05c2f41501f124ae0aa94",
+    "selected_release": "Ubuntu26.04 LTS resolute",
+    "selected_source_package": "gcc-16",
+    "fixed_version_reported": "16-20260322-1ubuntu1.1"
+  },
+  "new_vendor_fetches": 0,
+  "accepted_dispositions": 0,
+  "scope": "Fresh scan/package identity binding to explicitly dated tar/Perl/GCC vendor observations; original retrieval dates retained. Perl raw Medium/vendorCVSS7.5 and actual affected-path applicability remain unresolved; three GCC raw matches/discrepancies OPEN. No online re-query, native compiler/header build proof, waiver, suppression or accepted VEX/risk."
+}

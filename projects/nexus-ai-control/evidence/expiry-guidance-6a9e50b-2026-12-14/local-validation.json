@@ -1,0 +1,203 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "reports": {
+    "baseline": {
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_junit_sha256": "36afb64409c9457d6a9a98600d34654b294885dcc221bd1990b27e1d72ad5402",
+      "sanitized_junit_sha256": "bf3312bef1289f37f1537126a307b890df85fe8400ec1bd51c18e1dd1758fbc8",
+      "suite_seconds": 8.779,
+      "scope": "Previous production assets with new regression"
+    },
+    "fixed": {
+      "counts": {
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 12
+      },
+      "raw_private_junit_sha256": "d3e11b4744e2248b67a58a413aed3522edcd5dec4842e8cb9c1658427c7dba3e",
+      "sanitized_junit_sha256": "f1016891d54d9800f1eda5e4497ae5fdcb9ed7fa06344558656ad3bc7e82acd4",
+      "suite_seconds": 53.565,
+      "scope": "Intermediate broad-formatting source;not the final source/build"
+    },
+    "final": {
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "raw_private_junit_sha256": "82a1148b02d654f07aa6bd801f0190b51a6c27fc15f760552f5a90fb103875da",
+      "sanitized_junit_sha256": "eda1cdb5899d5510104138f4a4acb6cc70122215820d7f5d9c300c6d20833d52",
+      "suite_seconds": 15.898,
+      "scope": "Precommit exact final source bytes",
+      "contrast": {
+        "expired_review_contrast.expired-390-light": [
+          13.513406132304553,
+          11.377923457100026
+        ],
+        "expired_evidence_contrast.expired-390-light": [
+          12.159760585686636,
+          6.653344634681786
+        ],
+        "expired_review_contrast.expired-1440-light": [
+          13.513406132304553,
+          11.377923457100026
+        ],
+        "expired_evidence_contrast.expired-1440-light": [
+          12.159760585686636,
+          6.653344634681786
+        ],
+        "expired_review_contrast.expired-390-dark": [
+          13.513406132304553,
+          11.377923457100026
+        ],
+        "expired_evidence_contrast.expired-390-dark": [
+          17.553178793024138,
+          11.795907669778146
+        ],
+        "expired_review_contrast.expired-1440-dark": [
+          13.513406132304553,
+          11.377923457100026
+        ],
+        "expired_evidence_contrast.expired-1440-dark": [
+          17.553178793024138,
+          11.795907669778146
+        ]
+      }
+    },
+    "capture": {
+      "counts": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "raw_private_junit_sha256": "57ac7f7ee00be9d2840fb46cd707d41ac3cde7392bf402e2ec74d0bd150f4d0b",
+      "sanitized_junit_sha256": "2b9ba3fa06a42d753716f6d1e988339bed787eb8cfae8a6e482bc2a9af581f96",
+      "suite_seconds": 5.961,
+      "scope": "Clean committed final source;overlapping dark1440 capture repeat",
+      "contrast": {
+        "expired_review_contrast.expired-1440-dark": [
+          13.513406132304553,
+          11.377923457100026
+        ],
+        "expired_evidence_contrast.expired-1440-dark": [
+          17.553178793024138,
+          11.795907669778146
+        ]
+      }
+    }
+  },
+  "final_facts": [
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    }
+  ],
+  "environment": {
+    "system": "Windows",
+    "version": "10.0.26300",
+    "python": "3.14.8",
+    "sqlite": "3.50.4"
+  },
+  "final_source_bound_passes": 4,
+  "overlapping_capture_repeat_passes": 1,
+  "final_failures_errors_skips_warnings": 0,
+  "frontend_tests_observed": {
+    "passed": 219,
+    "failed": 0,
+    "skipped": 0,
+    "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+    "scope": "Clean committed final source rerun after removing unrelated formatting;retained local log and exact hosted summaries."
+  },
+  "production_build": "PASSED;existing >500kB chunk warning",
+  "probe_history": "Baseline test and intermediate formatted main hash recorded at run time;full intermediate source snapshots were not frozen. Final source snapshots and hashes retained;do not claim complete intermediate-source reproduction.",
+  "limits": "Forced fixture-only SQL expiry,owned OS worker replacement before dispatch,no external receiver,naturally elapsed expiry or stale-open modal test. Mouse/form/programmatic focus/Enter,not full keyboard/screen-reader/accessibility. Backend/runtime/dependencies unchanged;both image holds and independent/external gates remain. Intermittent desktop rendering/capture cause unresolved;750ms observation does not prove it fixed."
+}

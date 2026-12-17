@@ -1,0 +1,23 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "checked_at_utc": "2026-12-16T06:06:35.6174526Z",
+  "removed_owned_targets": [
+    "dispatch-cutoff-postgres-20261216/baseline-fixtures",
+    "dispatch-cutoff-postgres-fixed-20261216/fixed-fixtures",
+    "dispatch-cutoff-sqlite-fixed-20261216/fixtures",
+    "tls-procurement-803f7fd-20261216/fixtures",
+    "encrypted-recovery-803f7fd-20261216/fixtures",
+    "approved-burst-803f7fd-20261216/fixtures",
+    "service-restart-803f7fd-20261216/fixtures",
+    "dispatch-cutoff-ui-20261216/fixtures",
+    "dispatch-cutoff-ui-v2-20261216/fixtures",
+    "dispatch-cutoff-ui-v3-20261216/fixtures",
+    "fresh-setup-803f7fd-20261216/checkout",
+    "fresh-setup-803f7fd-20261216/pip-cache",
+    "fresh-setup-803f7fd-20261216/npm-cache"
+  ],
+  "all_listed_owned_targets_removed": true,
+  "existing_services_changed": false,
+  "primary_state_changed": false,
+  "scope": "Exact task fixture roots and fresh disposable checkout/cache roots removed after owned process/context/container teardown. Reports/protocols/probes/screenshots retained. AI helper separately removed its temporary synthetic state. No broad PID/name/port targeting,Docker prune,primary workspace/schema/database/settings/credentials/service change."
+}

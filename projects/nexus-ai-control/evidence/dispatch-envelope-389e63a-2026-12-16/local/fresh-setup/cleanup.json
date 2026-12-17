@@ -1,0 +1,25 @@
+{
+  "exact_task_roots": [
+    {
+      "name": "checkout",
+      "removed": true,
+      "files_removed": 13865,
+      "reparse_points": 0
+    },
+    {
+      "name": "pip-cache",
+      "removed": true,
+      "files_removed": 177,
+      "reparse_points": 0
+    },
+    {
+      "name": "npm-cache",
+      "removed": true,
+      "files_removed": 146,
+      "reparse_points": 0
+    }
+  ],
+  "primary_state_changed": false,
+  "generated_credentials_and_databases_removed": true,
+  "existing_global_configs_or_caches_changed": false
+}

@@ -1,0 +1,4 @@
+{
+  "collection_tooling": "Partial collector initially failed metadata path write after downloads;repaired without test rerun. Frontend collector corrected redirect handling and Node22 TAP/Node24 spec-summary parsing;earlier parsing failures assigned no counts. Initial cleanup identity permission denials retained separately. These are tooling observations,not CI/product failures.",
+  "product_failure_history": "Real old-source PostgreSQL baseline1pass1failure;initial UI8pass1HTTP409;private UI response-parser8pass1AttributeError;final14pass. No failure hidden or reclassified as skipped."
+}

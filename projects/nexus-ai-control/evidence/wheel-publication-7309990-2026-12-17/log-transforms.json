@@ -1,0 +1,32 @@
+{
+  "original-v2.log": {
+    "raw_private_sha256": "49776568703ae3d257959e97509b33097224b2a4782db3173914257f444e09b7",
+    "public_sha256": "49776568703ae3d257959e97509b33097224b2a4782db3173914257f444e09b7",
+    "changes": "Local workspace/home paths replaced;message/count/exception/verification meaning retained."
+  },
+  "wrong-repository-v2.log": {
+    "raw_private_sha256": "4e648afba7eca6cf0111a2f0567fdf390cb92ced1493e786a1674c5498c2db0e",
+    "public_sha256": "4e648afba7eca6cf0111a2f0567fdf390cb92ced1493e786a1674c5498c2db0e",
+    "changes": "Local workspace/home paths replaced;message/count/exception/verification meaning retained."
+  },
+  "changed-wheel-v2.log": {
+    "raw_private_sha256": "80e13915a70bf66dfbaf116241233c8a2a6201d75b3259caa366484b27726904",
+    "public_sha256": "80e13915a70bf66dfbaf116241233c8a2a6201d75b3259caa366484b27726904",
+    "changes": "Local workspace/home paths replaced;message/count/exception/verification meaning retained."
+  },
+  "initial-attempt/original.log": {
+    "raw_private_sha256": "6acb9bf6377b3b5db2d20d19d2802060c0d3e866915cfd8c39b90573637978ad",
+    "public_sha256": "a7a9f1442f72ec365fc4137a24be03e24528ba923a86e68bf2b0c7513c9ec4de",
+    "changes": "Local workspace/home paths replaced;message/count/exception/verification meaning retained."
+  },
+  "initial-attempt/wrong-repository.log": {
+    "raw_private_sha256": "6acb9bf6377b3b5db2d20d19d2802060c0d3e866915cfd8c39b90573637978ad",
+    "public_sha256": "a7a9f1442f72ec365fc4137a24be03e24528ba923a86e68bf2b0c7513c9ec4de",
+    "changes": "Local workspace/home paths replaced;message/count/exception/verification meaning retained."
+  },
+  "initial-attempt/changed-wheel.log": {
+    "raw_private_sha256": "6acb9bf6377b3b5db2d20d19d2802060c0d3e866915cfd8c39b90573637978ad",
+    "public_sha256": "a7a9f1442f72ec365fc4137a24be03e24528ba923a86e68bf2b0c7513c9ec4de",
+    "changes": "Local workspace/home paths replaced;message/count/exception/verification meaning retained."
+  }
+}

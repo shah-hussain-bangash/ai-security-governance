@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="26.943" timestamp="2026-12-11T17:11:55.101491+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="browser_tests.test_default_procurement_rejection" name="test_default_supervised_rejection[reject_purchase-390-light]" time="25.866"><failure message="AssertionError: Locator expected to be visible&#10;Actual value: None&#10;Error: element(s) not found &#10;Call log:&#10;  - Expect &quot;to_be_visible&quot; with timeout 5000ms&#10;  - waiting for locator(&quot;.live-detail&quot;).get_by_text(&quot;Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.&quot;, exact=True)&#10;&#10;Aria snapshot:&#10;- link &quot;Skip to workspace content&quot;:&#10;  - /url: &quot;#workspace-content&quot;&#10;- complementary:&#10;  - img&#10;  - text: NEXUS AI CONTROL N&#10;[+194 more lines; full report in element text]">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 390
+theme = 'light', outcome = 'reject_purchase'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x00000245CAE63B60&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[390,1440])
+    @pytest.mark.parametrize('outcome',['reject_workflow','reject_purchase'])
+    def test_default_supervised_rejection(workspace,width,theme,outcome,record_testsuite_property):
+        origin,password,ledger,_,_=workspace
+        prefix=f'{outcome}-{width}-{theme}'
+        purpose='Synthetic default procurement rejection acceptance'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':1000})
+            reviewer=browser.new_page(viewport={'width':width,'height':1000})
+            errors=[]
+            for page in [owner,reviewer]:
+                page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+                page.on('pageerror',lambda e:errors.append(str(e)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            navigate(owner,'Agent execution')
+            owner.get_by_role('button',name='Start durable run',exact=True).click()
+            form=owner.get_by_role('dialog',name='Start a persisted agent run',exact=True)
+            form.get_by_role('combobox',name='Workflow',exact=True).select_option('procurement')
+            form.get_by_role('combobox',name='Active requesting agent',exact=True).select_option(label='Procurement Atlas')
+            form.get_by_role('combobox',name='Supplier reference',exact=True).select_option(label='SUP-DEMO-104')
+            form.get_by_label('Amount USD',exact=True).fill('12500.00')
+            form.get_by_role('textbox',name='Purchase purpose',exact=True).fill(purpose)
+            expect(form).to_contain_text('Supplier lookup → independent workflow review')
+            capture_evidence(owner,prefix+'-create.png')
+            with owner.expect_response(lambda r:r.url==origin+'/v1/agent-runs' and r.request.method=='POST') as created:
+                form.get_by_role('button',name='Create and queue run',exact=True).click()
+            assert created.value.status==201
+            run=created.value.json();rid=run['id']
+            assert len(run['steps'])==5
+            assert [s['kind'] for s in run['steps']]==['checkpoint','governed_action','approval','governed_action','output']
+            detail=owner.locator('.live-detail')
+            expect(detail.locator('header .live-state')).to_have_text('waiting review',timeout=35000)
+            expect(detail.get_by_role('button',name='Approve checkpoint',exact=True)).to_have_count(0)
+            with workspace.factory() as db:
+                saved=db.get(DurableRun,rid);workflow_hash=saved.payload_hash;author=saved.author_id
+                actions=list(db.scalars(select(Action)))
+                assert len(actions)==1 and actions[0].envelope['action']=='supplier:read' and actions[0].status=='verified'
+            assert ledger.count()==1
+            capture_evidence(owner,prefix+'-workflow-wait.png')
+            sign_in(reviewer,origin,'reviewer@nexus.local',password)
+            navigate(reviewer,'Agent execution')
+            rdetail=reviewer.locator('.live-detail')
+            with workspace.factory() as db:
+                reviewer_id=db.scalar(select(User.id).where(User.email=='reviewer@nexus.local'))
+                assert reviewer_id!=author
+            workflow_decision='reject' if outcome=='reject_workflow' else 'approve'
+            decision_button='Reject checkpoint' if workflow_decision=='reject' else 'Approve checkpoint'
+            expect(rdetail.get_by_role('button',name=decision_button,exact=True)).to_be_enabled()
+            rdetail.get_by_role('button',name=decision_button,exact=True).click()
+            review=reviewer.get_by_role('dialog')
+            review.get_by_label('Operator / decision note',exact=True).fill('Independent workflow '+workflow_decision+' for synthetic rejection acceptance.')
+            capture_evidence(reviewer,prefix+'-workflow-review.png')
+            with reviewer.expect_response(lambda r:r.url==origin+'/v1/agent-runs/'+rid+'/decision') as decided:
+                review.get_by_role('button',name='Confirm '+workflow_decision,exact=True).click()
+            assert decided.value.status==200
+            aid=None
+            if outcome=='reject_purchase':
+                def pending_purchase(db):
+                    step=db.scalar(select(DurableStep).where(DurableStep.run_id==rid,DurableStep.position==3))
+                    action=db.get(Action,step.action_id) if step and step.action_id else None
+                    return action.id if action and action.status=='awaiting_approval' and step.result.get('status')=='awaiting_approval' else None
+                aid=wait_read(workspace.factory,pending_purchase)
+                navigate(reviewer,re.compile(r'^Human approvals'))
+                reviewer.get_by_role('button',name='Review request',exact=True).click()
+                expect(reviewer.get_by_text('Immutable SHA-256 fingerprint',exact=True)).to_be_visible()
+                reviewer.locator('textarea[name="comment"]').fill('Independent rejection of this exact synthetic USD purchase.')
+                capture_evidence(reviewer,prefix+'-business-review.png')
+                with reviewer.expect_response(lambda r:r.url.endswith('/decision') and '/approvals/' in r.url) as rejected:
+                    reviewer.get_by_role('button',name='Reject',exact=True).click()
+                assert rejected.value.status==200 and rejected.value.json()['status']=='rejected'
+            expected='rejected' if outcome=='reject_workflow' else 'failed'
+            expect(detail.locator('header .live-state')).to_have_text(expected,timeout=35000)
+            expect(detail).to_contain_text('rejected')
+            outcome_message=('Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.' if outcome=='reject_workflow' else 'Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.')
+&gt;           expect(detail.get_by_text(outcome_message,exact=True)).to_be_visible()
+E           AssertionError: Locator expected to be visible
+E           Actual value: None
+E           Error: element(s) not found 
+E           Call log:
+E             - Expect "to_be_visible" with timeout 5000ms
+E             - waiting for locator(".live-detail").get_by_text("Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.", exact=True)
+E           
+E           Aria snapshot:
+E           - link "Skip to workspace content":
+E             - /url: "#workspace-content"
+E           - complementary:
+E             - img
+E             - text: NEXUS AI CONTROL N
+E             - strong: Northstar Operations
+E             - text: Governance workspace
+E             - img
+E             - text: BUILD &amp; ORCHESTRATE
+E             - navigation:
+E               - link "AI command center":
+E                 - /url: "#overview"
+E                 - img
+E                 - text: AI command center
+E               - link "Product UI walkthrough":
+E                 - /url: "#product"
+E                 - img
+E                 - text: Product UI walkthrough
+E               - link "Platform function map":
+E                 - /url: "#scope"
+E                 - img
+E                 - text: Platform function map
+E               - link "Enterprise design studio":
+E                 - /url: "#studio"
+E                 - img
+E                 - text: Enterprise design studio
+E               - link "Agent registry":
+E                 - /url: "#agents"
+E                 - img
+E                 - text: Agent registry
+E               - link "Agent execution":
+E                 - /url: "#agentRuns"
+E                 - img
+E                 - text: Agent execution
+E               - link "Workflow Studio":
+E                 - /url: "#workflows"
+E                 - img
+E                 - text: Workflow Studio
+E               - link "Prompt registry":
+E                 - /url: "#prompts"
+E                 - img
+E                 - text: Prompt registry
+E               - link "Document library":
+E                 - /url: "#documents"
+E                 - img
+E                 - text: Document library
+E               - link "Knowledge &amp; RAG":
+E                 - /url: "#knowledge"
+E                 - img
+E                 - text: Knowledge &amp; RAG
+E               - link "Model gateway":
+E                 - /url: "#models"
+E                 - img
+E                 - text: Model gateway
+E               - link "Integration catalog":
+E                 - /url: "#connectors"
+E                 - img
+E                 - text: Integration catalog
+E               - text: GOVERN &amp; PROTECT
+E               - link "Tools &amp; grants":
+E                 - /url: "#tools"
+E                 - img
+E                 - text: Tools &amp; grants
+E               - link "Safety workbench":
+E                 - /url: "#guardrails"
+E                 - img
+E                 - text: Safety workbench
+E               - link "Policy engine":
+E                 - /url: "#policies"
+E                 - img
+E                 - text: Policy engine
+E               - link "Human approvals":
+E                 - /url: "#approvals"
+E                 - img
+E                 - text: Human approvals
+E               - text: OPERATE &amp; ASSURE
+E               - link "Execution ledger":
+E                 - /url: "#executions"
+E                 - img
+E                 - text: Execution ledger
+E               - link "Traces &amp; observability":
+E                 - /url: "#observability"
+E                 - img
+E                 - text: Traces &amp; observability
+E               - link "Evaluation lab":
+E                 - /url: "#evaluationlab"
+E                 - img
+E                 - text: Evaluation lab
+E               - link "Policy regression":
+E                 - /url: "#evaluations"
+E                 - img
+E                 - text: Policy regression
+E               - link "AI FinOps":
+E                 - /url: "#usage"
+E                 - img
+E                 - text: AI FinOps
+E               - link "Security center":
+E                 - /url: "#incidents"
+E                 - img
+E                 - text: Security center
+E               - link "Audit explorer":
+E                 - /url: "#audit"
+E                 - img
+E                 - text: Audit explorer
+E               - link "Release readiness":
+E                 - /url: "#operations"
+E                 - img
+E                 - text: Release readiness
+E               - link "Workspace settings":
+E                 - /url: "#settings"
+E                 - img
+E                 - text: Workspace settings
+E             - img
+E             - strong: Policy configuration
+E             - text: Reference policy engine AM
+E             - strong: Alex Morgan
+E             - text: Owner
+E             - button "Sign out":
+E               - img
+E           - banner:
+E             - button "Open navigation":
+E               - img
+E             - text: Workspace
+E             - img
+E             - strong: Agent execution
+E             - button "Aa"
+E             - button "Search workspace navigation":
+E               - img
+E             - button "Switch workspace appearance": Light theme
+E             - button "0 pending approvals":
+E               - img
+E             - text: AM
+E           - main:
+E             - text: NEXUS / CONTROL PLANE
+E             - heading "Agent execution" [level=1]
+E             - paragraph: Execute persisted workflows with independent review and recoverable checkpoints.
+E             - region "Durable execution workspace":
+E               - text: PERSISTENT EXECUTION / CONNECTED TO THE BACKEND
+E               - heading "Run. Review. Recover." [level=2]
+E               - paragraph: Database-backed checkpoints and governed actions. Business tools use the local synthetic connector. Autonomous model planning remains disabled.
+E               - button "Refresh runs":
+E                 - img
+E                 - text: Refresh runs
+E               - button "Start durable run":
+E                 - img
+E                 - text: Start durable run
+E               - status: Run saved and queued. The worker will advance each persisted checkpoint.
+E               - group: Review a saved model workflow proposal
+E               - checkbox "Needs attention only"
+E               - text: Needs attention only
+E               - region "Persisted runs":
+E                 - button "Supervised procurement run failed 3 / 5 checkpoints · version 9 12/11/2026, 5:12:00 PM":
+E                   - strong: Supervised procurement run
+E                   - text: failed 3 / 5 checkpoints · version 9 12/11/2026, 5:12:00 PM
+E               - article:
+E                 - text: RUN-6D79AFA8
+E                 - heading "Supervised procurement run" [level=3]
+E                 - text: failed
+E                 - button "Review run evidence"
+E                 - paragraph: Checkpoint 4 of 5 · lease recoveries 0
+E                 - paragraph: "Run stopped: AMOUNT_REQUIRES_APPROVAL. Inspect the affected step before retrying."
+E                 - list:
+E                   - listitem:
+E                     - img
+E                     - strong: Validate run inputs
+E                     - text: completed checkpoint
+E                   - listitem:
+E                     - img
+E                     - strong: Supplier directory lookup
+E                     - text: completed governed action
+E                     - paragraph: "Action: 6C20182D"
+E                     - button "Inspect governed action":
+E                       - text: Inspect governed action
+E                       - img
+E                     - paragraph: "Verified external reference: SUP-6C20182D"
+E                   - listitem:
+E                     - img
+E                     - strong: Independent workflow review
+E                     - text: completed approval
+E                     - paragraph: Independent workflow approve for synthetic rejection acceptance.
+E                   - listitem:
+E                     - text: "4"
+E                     - strong: Governed purchase request
+E                     - text: rejected governed action
+E                     - paragraph: "Action: 4DADE740"
+E                     - button "Inspect governed action":
+E                       - text: Inspect governed action
+E                       - img
+E                   - listitem:
+E                     - text: "5"
+E                     - strong: Collect verified outcome
+E                     - text: pending output
+E               - text: Page 1
+E               - button "Previous runs" [disabled]
+E               - button "Next runs" [disabled]
+E             - img
+E             - text: NEXUS AI Control · Governed actions. Verifiable outcomes. Overview snapshot
+E             - time: 12/11/2026, 5:12:19 PM
+E             - text: Console v0.16.2
+
+browser_tests\test_default_procurement_rejection.py:115: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,19 @@
+{
+  "package": "Pillow",
+  "version": "13.0.0",
+  "url": "https://pypi.org/pypi/Pillow/13.0.0/json",
+  "raw_response_sha256": "183d4151cbc909acf39d4d5d48469d6bc66d5516e7f506854241839d0611b69e",
+  "selected_asset": {
+    "filename": "pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/1d/f2/1371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "size": 7142574,
+    "digests": {
+      "blake2b_256": "1df21371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306",
+      "md5": "de6ac4385fb0a196de6df44ba3cd1aba",
+      "sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d"
+    },
+    "upload_time_iso_8601": "2026-10-16T22:16:39.172695Z",
+    "packagetype": "bdist_wheel"
+  },
+  "scope": "Selected registry facts only; project description omitted."
+}

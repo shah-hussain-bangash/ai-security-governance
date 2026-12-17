@@ -1,0 +1,2941 @@
+{
+  "date": "2026-12-11",
+  "checked_at_utc": "2026-12-11T10:22:44.346418+00:00",
+  "application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "actual_image_checkout": "6b50f3ac59e5eb6b5bcd83fbb36d052a35f1e754",
+  "default_image": "sha256:952f6feba90fb05ba52d7286f8a9f31c66e8859cde7d8d7bb01d091c122319db",
+  "original_scan_date": "2026-12-11",
+  "source_security_evidence_commit": "f3266d55aa380bd5d6375da1ddb73dfc1c922a1d",
+  "scan_sha256": "55b74acb4b86b52586870ba11e377aa6d08fad040d912be491aab55b11e615c2",
+  "sbom_sha256": "f523ba8dd57c5f09393daf181a82629f56856cf6670f9bf52b03e33c986c0081",
+  "scanner": {
+    "name": "grype",
+    "version": "0.122.1"
+  },
+  "scanner_database": {
+    "schemaVersion": "v6.1.10",
+    "built": "2026-12-11T06:24:32Z",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-11T00:23:50Z_1796970272.tar.zst?checksum=sha256%3A9a4ea755ebbc775633c45dd986d829701e37d1a52c34e83f472eec23e192a882",
+    "valid": true
+  },
+  "high_package_advisory_matches": 58,
+  "unique_advisories": 17,
+  "unique_binary_packages": 21,
+  "source_package_mappings": [
+    "acl",
+    "gcc-14",
+    "glibc",
+    "ncurses",
+    "perl",
+    "sqlite3",
+    "util-linux"
+  ],
+  "vendor_fetches_parsed": 17,
+  "vendor_fetches_blocked_or_unmapped": 0,
+  "vendor_version_bindings": {
+    "matching_version_string_listed_vulnerable": 58
+  },
+  "vendors": [
+    {
+      "cve": "CVE-2025-69720",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "checked_at_utc": "2026-12-11T10:22:38.232923+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "3542be519daaef8f60a0fd662f4a6129a238f59ef9b86155869d49cfd2b3af78",
+      "trixie_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "forky, sid",
+          "version": "6.6+20260608-2",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "ncurses",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "ncurses",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "6.6+20251231-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-102010",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "checked_at_utc": "2026-12-11T10:22:38.233867+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "5c24e4b8611e23b386962dee2fd06dc4d979bc3bac1eb23ff12343438c109d73",
+      "trixie_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "forky",
+          "version": "14.4.0-4",
+          "status": "fixed"
+        },
+        {
+          "source_package": "gcc-14",
+          "release": "sid",
+          "version": "14.4.0-6",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "gcc-14",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "gcc-14",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "14.4.0-3"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119373",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+      "checked_at_utc": "2026-12-11T10:22:38.234543+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "c36b18f0b8095c84a546a983264dd4fa8931446454f01e722538916f01598725",
+      "trixie_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "forky",
+          "version": "3.54.1-2",
+          "status": "fixed"
+        },
+        {
+          "source_package": "sqlite3",
+          "release": "sid",
+          "version": "3.55.0-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "sqlite3",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "sqlite3",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "3.54.1-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119374",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+      "checked_at_utc": "2026-12-11T10:22:39.553079+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "a03a0bd8fd5c839f8e4a630f9f3caf511346ab704bac0efc7566d4c3f479897b",
+      "trixie_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "bookworm",
+          "version": "3.40.1-2+deb12u2",
+          "status": "fixed"
+        },
+        {
+          "source_package": "sqlite3",
+          "release": "forky",
+          "version": "3.54.1-2",
+          "status": "fixed"
+        },
+        {
+          "source_package": "sqlite3",
+          "release": "sid",
+          "version": "3.55.0-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "sqlite3",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "sqlite3",
+          "type": "source",
+          "release": "bookworm",
+          "fixed_version_or_marker": "(not affected)"
+        },
+        {
+          "source_package": "sqlite3",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "3.54.1-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119379",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+      "checked_at_utc": "2026-12-11T10:22:39.577813+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "93731f5a93f4d17d9a7e9e1da2e0a78a1908e3f9f66886c2dc3781625967d1a9",
+      "trixie_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "forky",
+          "version": "3.54.1-2",
+          "status": "fixed"
+        },
+        {
+          "source_package": "sqlite3",
+          "release": "sid",
+          "version": "3.55.0-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "sqlite3",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "sqlite3",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "3.54.1-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146837",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-146837",
+      "checked_at_utc": "2026-12-11T10:22:39.784367+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "77be98708999849b80e010ab7d5e6283db66d8222123448922eb909c09698f50",
+      "trixie_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie",
+          "version": "2.41-12+deb13u5",
+          "status": "vulnerable"
+        },
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [],
+      "trixie_policy_codes": [
+        {
+          "source_package": "glibc",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "glibc",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "(unfixed)"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146838",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-146838",
+      "checked_at_utc": "2026-12-11T10:22:40.457097+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "cb1cb36179c794ebc9cd70899bbf337f513f06a16534f5699e2b11451cf8bd48",
+      "trixie_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie",
+          "version": "2.41-12+deb13u5",
+          "status": "vulnerable"
+        },
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [],
+      "trixie_policy_codes": [
+        {
+          "source_package": "glibc",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "glibc",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "(unfixed)"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-148636",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-148636",
+      "checked_at_utc": "2026-12-11T10:22:41.019141+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "0de695ddeff6bb262cfb5a0cf22ae4184ecf23b6b6d2e5aa3ecc0c3cd4c82fd5",
+      "trixie_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [],
+      "trixie_policy_codes": [],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "perl",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "(unfixed)"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-54369",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-54369",
+      "checked_at_utc": "2026-12-11T10:22:41.020926+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "4677cdb2b848eca7bc76f57dd54e5d01e309f438bba58d892550db432fbde5ca",
+      "trixie_rows": [
+        {
+          "source_package": "acl",
+          "release": "trixie",
+          "version": "2.3.2-2",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "acl",
+          "release": "forky, sid",
+          "version": "2.4.0-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "acl",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "acl",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "2.4.0-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-54370",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-54370",
+      "checked_at_utc": "2026-12-11T10:22:41.361571+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "36c932e9051decbe74a402bbe4df1e60f52a17c39cab2785b83901467b36758e",
+      "trixie_rows": [
+        {
+          "source_package": "acl",
+          "release": "trixie",
+          "version": "2.3.2-2",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "acl",
+          "release": "forky, sid",
+          "version": "2.4.0-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "acl",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "acl",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "2.4.0-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "checked_at_utc": "2026-12-11T10:22:41.821818+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "9eb4764db8095f6ac4d325dc29532add2b281f9684a6d216f5dd3c1d775f6659",
+      "trixie_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "bookworm",
+          "version": "2.38.1-5+deb12u3",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "bookworm (security)",
+          "version": "2.38.1-5+deb12u4",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "forky, sid",
+          "version": "2.42.4-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "util-linux",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "bookworm",
+          "fixed_version_or_marker": "(not affected)"
+        },
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "2.42.3-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "checked_at_utc": "2026-12-11T10:22:42.266951+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "a8d211d7bbf6b15e837ab9b49e18064bb2b8c8a41a788f9959c17e902ec33f1b",
+      "trixie_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "bookworm",
+          "version": "2.38.1-5+deb12u3",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "bookworm (security)",
+          "version": "2.38.1-5+deb12u4",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "forky, sid",
+          "version": "2.42.4-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "util-linux",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "bookworm",
+          "fixed_version_or_marker": "(not affected)"
+        },
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "2.42.4-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "checked_at_utc": "2026-12-11T10:22:42.436787+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "db7e7dab2222600f32f4427644476f3c68e34aa39a7916c765787f417e93bfa9",
+      "trixie_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "bookworm",
+          "version": "2.38.1-5+deb12u3",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "bookworm (security)",
+          "version": "2.38.1-5+deb12u4",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "forky, sid",
+          "version": "2.42.4-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "util-linux",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "bookworm",
+          "fixed_version_or_marker": "(not affected)"
+        },
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "2.42.3-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "checked_at_utc": "2026-12-11T10:22:42.517885+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "b78c07b86daf71d73fba81ef59215f35fbb8b0965cddd7445658549db83400e5",
+      "trixie_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "bookworm",
+          "version": "2.38.1-5+deb12u3",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "bookworm (security)",
+          "version": "2.38.1-5+deb12u4",
+          "status": "fixed"
+        },
+        {
+          "source_package": "util-linux",
+          "release": "forky, sid",
+          "version": "2.42.4-1",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "util-linux",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "bookworm",
+          "fixed_version_or_marker": "(not affected)"
+        },
+        {
+          "source_package": "util-linux",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "2.42.3-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-82560",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-82560",
+      "checked_at_utc": "2026-12-11T10:22:43.323329+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "5abda8037cb1bf00e3745da98d1c52def8f535cbd9bb494948c3763aec7a8bbb",
+      "trixie_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [],
+      "trixie_policy_codes": [
+        {
+          "source_package": "perl",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "perl",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "(unfixed)"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-9538",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-9538",
+      "checked_at_utc": "2026-12-11T10:22:43.426047+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "f9466371b6a5bd0094c5a53028d43144ca3115918fb37ca7ae0d48eb9dc350b1",
+      "trixie_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "perl",
+          "release": "forky, sid",
+          "version": "5.44.0-3",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "perl",
+          "code": "postponed"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "perl",
+          "type": "source",
+          "release": "experimental",
+          "fixed_version_or_marker": "5.44.0-1"
+        },
+        {
+          "source_package": "perl",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "5.42.3-1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "checked_at_utc": "2026-12-11T10:22:43.478115+00:00",
+      "http_status": 200,
+      "response_last_modified": null,
+      "response_etag": null,
+      "retrieved_html_sha256": "addfd5c5c8f25755193ec5b15000d5d48e9a01c0d4c0113ad2ef930a9e0802df",
+      "trixie_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "other_release_fixed_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "forky",
+          "version": "14.4.0-4",
+          "status": "fixed"
+        },
+        {
+          "source_package": "gcc-14",
+          "release": "sid",
+          "version": "14.4.0-6",
+          "status": "fixed"
+        }
+      ],
+      "trixie_policy_codes": [
+        {
+          "source_package": "gcc-14",
+          "code": "no-dsa"
+        }
+      ],
+      "status": "parsed",
+      "fixed_version_table_rows": [
+        {
+          "source_package": "gcc-14",
+          "type": "source",
+          "release": "(unstable)",
+          "fixed_version_or_marker": "14.4.0-3"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "cve": "CVE-2026-148636",
+      "package": "perl-base",
+      "binary_version": "5.40.1-6+deb13u1",
+      "sbom_artifact_id": "1ed310f43f3fc66d",
+      "source_package_mapping": "perl",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "5.40.1-6+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-148636",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "package": "gcc-14-base",
+      "binary_version": "14.2.0-19",
+      "sbom_artifact_id": "8a928cc6733b8d4c",
+      "source_package_mapping": "gcc-14",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "14.2.0-19",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "package": "libgcc-s1",
+      "binary_version": "14.2.0-19",
+      "sbom_artifact_id": "2338ed612a82adf3",
+      "source_package_mapping": "gcc-14",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "14.2.0-19",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "package": "libstdc++6",
+      "binary_version": "14.2.0-19",
+      "sbom_artifact_id": "7dc961cf921ecd08",
+      "source_package_mapping": "gcc-14",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "14.2.0-19",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2025-69720",
+      "package": "libncursesw6",
+      "binary_version": "6.5+20250216-2",
+      "sbom_artifact_id": "212a71fa16031fdf",
+      "source_package_mapping": "ncurses",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "6.5+20250216-2",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2025-69720",
+      "package": "libtinfo6",
+      "binary_version": "6.5+20250216-2",
+      "sbom_artifact_id": "7402a3d31bb024db",
+      "source_package_mapping": "ncurses",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "6.5+20250216-2",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2025-69720",
+      "package": "ncurses-base",
+      "binary_version": "6.5+20250216-2",
+      "sbom_artifact_id": "3f9378db54aaac9e",
+      "source_package_mapping": "ncurses",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "6.5+20250216-2",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2025-69720",
+      "package": "ncurses-bin",
+      "binary_version": "6.5+20250216-2",
+      "sbom_artifact_id": "e96cb50e09a471e0",
+      "source_package_mapping": "ncurses",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "6.5+20250216-2",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "ncurses",
+          "release": "trixie",
+          "version": "6.5+20250216-2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-82560",
+      "package": "perl-base",
+      "binary_version": "5.40.1-6+deb13u1",
+      "sbom_artifact_id": "1ed310f43f3fc66d",
+      "source_package_mapping": "perl",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "5.40.1-6+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-82560",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-9538",
+      "package": "perl-base",
+      "binary_version": "5.40.1-6+deb13u1",
+      "sbom_artifact_id": "1ed310f43f3fc66d",
+      "source_package_mapping": "perl",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "5.40.1-6+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-9538",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "perl",
+          "release": "trixie",
+          "version": "5.40.1-6+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-102010",
+      "package": "gcc-14-base",
+      "binary_version": "14.2.0-19",
+      "sbom_artifact_id": "8a928cc6733b8d4c",
+      "source_package_mapping": "gcc-14",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "14.2.0-19",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-102010",
+      "package": "libgcc-s1",
+      "binary_version": "14.2.0-19",
+      "sbom_artifact_id": "2338ed612a82adf3",
+      "source_package_mapping": "gcc-14",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "14.2.0-19",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-102010",
+      "package": "libstdc++6",
+      "binary_version": "14.2.0-19",
+      "sbom_artifact_id": "7dc961cf921ecd08",
+      "source_package_mapping": "gcc-14",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "14.2.0-19",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "gcc-14",
+          "release": "trixie",
+          "version": "14.2.0-19",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-146837",
+      "package": "libc-bin",
+      "binary_version": "2.41-12+deb13u6",
+      "sbom_artifact_id": "1e6424dca96aadb8",
+      "source_package_mapping": "glibc",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41-12+deb13u6",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-146837",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie",
+          "version": "2.41-12+deb13u5",
+          "status": "vulnerable"
+        },
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-146837",
+      "package": "libc6",
+      "binary_version": "2.41-12+deb13u6",
+      "sbom_artifact_id": "4a749484849dabab",
+      "source_package_mapping": "glibc",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41-12+deb13u6",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-146837",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie",
+          "version": "2.41-12+deb13u5",
+          "status": "vulnerable"
+        },
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-119373",
+      "package": "libsqlite3-0",
+      "binary_version": "3.46.1-7+deb13u2",
+      "sbom_artifact_id": "4bf5c63b07c21ab3",
+      "source_package_mapping": "sqlite3",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "3.46.1-7+deb13u2",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-119379",
+      "package": "libsqlite3-0",
+      "binary_version": "3.46.1-7+deb13u2",
+      "sbom_artifact_id": "4bf5c63b07c21ab3",
+      "source_package_mapping": "sqlite3",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "3.46.1-7+deb13u2",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "bsdutils",
+      "binary_version": "1:2.41.5-0+deb13u1",
+      "sbom_artifact_id": "f5152615a12aeb3d",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "libblkid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "5c8cb5d5c2e5df78",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "liblastlog2-2",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd4b70ba8c48d583",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "libmount1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "cfe9c78846143096",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "libsmartcols1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "a6e51e84db754048",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "libuuid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "faedc3139e685610",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "login",
+      "binary_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "sbom_artifact_id": "9db9d188fa9e89fc",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "mount",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd55752b0f187487",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78408",
+      "package": "util-linux",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "166978fa81223e72",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "binary name fallback; source mapping requires review",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-119374",
+      "package": "libsqlite3-0",
+      "binary_version": "3.46.1-7+deb13u2",
+      "sbom_artifact_id": "4bf5c63b07c21ab3",
+      "source_package_mapping": "sqlite3",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "3.46.1-7+deb13u2",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "sqlite3",
+          "release": "trixie",
+          "version": "3.46.1-7+deb13u2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "bsdutils",
+      "binary_version": "1:2.41.5-0+deb13u1",
+      "sbom_artifact_id": "f5152615a12aeb3d",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "libblkid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "5c8cb5d5c2e5df78",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "liblastlog2-2",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd4b70ba8c48d583",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "libmount1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "cfe9c78846143096",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "libsmartcols1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "a6e51e84db754048",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "libuuid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "faedc3139e685610",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "login",
+      "binary_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "sbom_artifact_id": "9db9d188fa9e89fc",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "mount",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd55752b0f187487",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-76642",
+      "package": "util-linux",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "166978fa81223e72",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "binary name fallback; source mapping requires review",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "bsdutils",
+      "binary_version": "1:2.41.5-0+deb13u1",
+      "sbom_artifact_id": "f5152615a12aeb3d",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "libblkid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "5c8cb5d5c2e5df78",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "liblastlog2-2",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd4b70ba8c48d583",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "libmount1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "cfe9c78846143096",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "libsmartcols1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "a6e51e84db754048",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "libuuid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "faedc3139e685610",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "login",
+      "binary_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "sbom_artifact_id": "9db9d188fa9e89fc",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "mount",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd55752b0f187487",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78409",
+      "package": "util-linux",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "166978fa81223e72",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "binary name fallback; source mapping requires review",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "bsdutils",
+      "binary_version": "1:2.41.5-0+deb13u1",
+      "sbom_artifact_id": "f5152615a12aeb3d",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "libblkid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "5c8cb5d5c2e5df78",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "liblastlog2-2",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd4b70ba8c48d583",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "libmount1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "cfe9c78846143096",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "libsmartcols1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "a6e51e84db754048",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "libuuid1",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "faedc3139e685610",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "login",
+      "binary_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "sbom_artifact_id": "9db9d188fa9e89fc",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.41.5-0+deb13u1",
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "mount",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "bd55752b0f187487",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-78410",
+      "package": "util-linux",
+      "binary_version": "2.41.5-0+deb13u1",
+      "sbom_artifact_id": "166978fa81223e72",
+      "source_package_mapping": "util-linux",
+      "source_package_mapping_basis": "binary name fallback; source mapping requires review",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41.5-0+deb13u1",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "util-linux",
+          "release": "trixie (security), trixie",
+          "version": "2.41.5-0+deb13u1",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-146838",
+      "package": "libc-bin",
+      "binary_version": "2.41-12+deb13u6",
+      "sbom_artifact_id": "1e6424dca96aadb8",
+      "source_package_mapping": "glibc",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41-12+deb13u6",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-146838",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie",
+          "version": "2.41-12+deb13u5",
+          "status": "vulnerable"
+        },
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-146838",
+      "package": "libc6",
+      "binary_version": "2.41-12+deb13u6",
+      "sbom_artifact_id": "4a749484849dabab",
+      "source_package_mapping": "glibc",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": null,
+      "version_string_used_for_table_match": "2.41-12+deb13u6",
+      "version_match_basis": "exact binary-version string comparison only; no independent source-build proof",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-146838",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "glibc",
+          "release": "trixie",
+          "version": "2.41-12+deb13u5",
+          "status": "vulnerable"
+        },
+        {
+          "source_package": "glibc",
+          "release": "trixie (security)",
+          "version": "2.41-12+deb13u6",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-54369",
+      "package": "libacl1",
+      "binary_version": "2.3.2-2+b1",
+      "sbom_artifact_id": "0af6f2d3417a318d",
+      "source_package_mapping": "acl",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.3.2-2",
+      "version_string_used_for_table_match": "2.3.2-2",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-54369",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "acl",
+          "release": "trixie",
+          "version": "2.3.2-2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "acl",
+          "release": "trixie",
+          "version": "2.3.2-2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-54370",
+      "package": "libacl1",
+      "binary_version": "2.3.2-2+b1",
+      "sbom_artifact_id": "0af6f2d3417a318d",
+      "source_package_mapping": "acl",
+      "source_package_mapping_basis": "SBOM Source metadata",
+      "source_version_explicit_in_sbom": "2.3.2-2",
+      "version_string_used_for_table_match": "2.3.2-2",
+      "version_match_basis": "explicit SBOM sourceVersion",
+      "scanner_severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-54370",
+      "exact_version_vendor_rows": [
+        {
+          "source_package": "acl",
+          "release": "trixie",
+          "version": "2.3.2-2",
+          "status": "vulnerable"
+        }
+      ],
+      "current_trixie_vendor_rows": [
+        {
+          "source_package": "acl",
+          "release": "trixie",
+          "version": "2.3.2-2",
+          "status": "vulnerable"
+        }
+      ],
+      "fixed_version_reported_for_target_release": false,
+      "vendor_binding": "matching_version_string_listed_vulnerable",
+      "disposition": "OPEN: scanner finding retained; independent applicability and acceptance pending. No suppression, downgrade or risk acceptance."
+    }
+  ],
+  "scope": "Fresh official vendor table review over an immutable 11 December default-image scan/SBOM. No image rebuild, scanner/database refresh, runtime probe, package installation or app/production acceptance. Exact strings are compared without Debian version ordering. SourceVersion gaps and mapping provenance are explicit. Other-distribution fixes are not installed Trixie updates; vendor no-dsa/postponed policy does not waive a scanner finding. Executable paths, capabilities, locale/input reachability and native compiler/header applicability remain unmeasured.",
+  "vendor_policy_counts_by_advisory": {
+    "no-dsa": 15,
+    "postponed": 1
+  },
+  "target_release_fixed_rows_reported": 0,
+  "repository_candidate_versions_queried": false,
+  "other_release_status_caution": "A vulnerable/fixed status table can label an older release fixed when the fixed-version table says not affected. Do not equate every fixed row with an installed patch or a supported Trixie update. Fixed-version markers and distribution scope are retained separately."
+}

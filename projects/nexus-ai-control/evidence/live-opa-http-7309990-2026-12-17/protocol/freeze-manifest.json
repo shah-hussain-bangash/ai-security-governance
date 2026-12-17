@@ -1,0 +1,8 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "files_sha256": {
+    "original_test_opa_integration.py": "13cae614ce69a656c5511abe61d64c0418701a99011563feed8b0361dfe142f7",
+    "protocol.json": "fd474d23bbddd4eca6cf46b8b043ec1f28178269f6b821710b7648083274ca19",
+    "test_live_opa_current.py": "aa9d66de72b795dad6784078f68f6ef9c6278790a55116e249814afcaa128e8e"
+  }
+}

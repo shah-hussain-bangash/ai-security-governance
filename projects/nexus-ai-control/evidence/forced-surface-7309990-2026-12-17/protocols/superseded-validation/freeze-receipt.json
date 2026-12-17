@@ -1,0 +1,11 @@
+{
+  "application_source": "c8f6421c4f2b6ab4fc6e60819e03c1459620c9cf",
+  "freeze_commit": "d6772636fbb45e8048632a2b776275354572048a",
+  "folder": "docs/evidence/forced-surface-validation-plan-2026-12-17",
+  "files": [
+    "docs/evidence/forced-surface-validation-plan-2026-12-17/.gitattributes",
+    "docs/evidence/forced-surface-validation-plan-2026-12-17/freeze-manifest.json",
+    "docs/evidence/forced-surface-validation-plan-2026-12-17/protocol.json",
+    "docs/evidence/forced-surface-validation-plan-2026-12-17/README.md"
+  ]
+}

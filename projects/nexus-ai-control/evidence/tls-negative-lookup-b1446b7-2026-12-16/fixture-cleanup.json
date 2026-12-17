@@ -1,0 +1,9 @@
+{
+  "exact_owned_fixture_removed": true,
+  "resolved_task_root_bound": true,
+  "reparse_points": 0,
+  "fixture_files_removed": 32,
+  "whole_databases_or_private_keys_published": false,
+  "primary_state_changed": false,
+  "listener_teardown": "Frozen fixture closes owned HTTPServer and joins owned thread; four tests completed."
+}

@@ -1,0 +1,170 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "date": "2026-12-12",
+  "review_timezone": "Asia/Dubai",
+  "changed_packages": [
+    [
+      "gcc-16-base",
+      "16-20260322-1ubuntu1.1",
+      "deb"
+    ],
+    [
+      "libgcc-s1",
+      "16-20260322-1ubuntu1.1",
+      "deb"
+    ],
+    [
+      "libstdc++6",
+      "16-20260322-1ubuntu1.1",
+      "deb"
+    ]
+  ],
+  "previous_packages": [
+    [
+      "gcc-16-base",
+      "16-20260322-1ubuntu1",
+      "deb"
+    ],
+    [
+      "libgcc-s1",
+      "16-20260322-1ubuntu1",
+      "deb"
+    ],
+    [
+      "libstdc++6",
+      "16-20260322-1ubuntu1",
+      "deb"
+    ]
+  ],
+  "new_version_match_rows": 18,
+  "old_version_match_rows": 18,
+  "vendor_pages": [
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-102010",
+      "advisory": "CVE-2026-102010",
+      "retrieved_at_utc": "2026-12-12T05:37:08.765404+00:00",
+      "http_status": 200,
+      "response_sha256": "9b0e40e5dc01cfabb78352c756ee498193a2bcaa1d85eca513c50c48904dd52b",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "gcc-16",
+          "release": "26.04 LTS resolute",
+          "status_text": "Fixed in 16-20260322-1ubuntu1.1",
+          "raw_cells": [
+            "26.04 LTS resolute",
+            "Fixed in 16-20260322-1ubuntu1.1"
+          ]
+        }
+      ],
+      "status": "parsed"
+    },
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-114690",
+      "advisory": "CVE-2026-114690",
+      "retrieved_at_utc": "2026-12-12T05:37:08.766092+00:00",
+      "http_status": 200,
+      "response_sha256": "29a508969b72636e3f6944ff98454bc49958fa435926a20564973ab61b5299d1",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "gcc-16",
+          "release": "26.04 LTS resolute",
+          "status_text": "Vulnerable",
+          "raw_cells": [
+            "26.04 LTS resolute",
+            "Vulnerable"
+          ]
+        }
+      ],
+      "status": "parsed"
+    },
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-114691",
+      "advisory": "CVE-2026-114691",
+      "retrieved_at_utc": "2026-12-12T05:37:08.766566+00:00",
+      "http_status": 200,
+      "response_sha256": "69e4808c585de611120c8104bc4396ad4b06a8e2af7fa4c8131c0c2ea7805bc4",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "gcc-16",
+          "release": "26.04 LTS resolute",
+          "status_text": "Vulnerable",
+          "raw_cells": [
+            "26.04 LTS resolute",
+            "Vulnerable"
+          ]
+        }
+      ],
+      "status": "parsed"
+    },
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-115455",
+      "advisory": "CVE-2026-115455",
+      "retrieved_at_utc": "2026-12-12T05:37:09.905789+00:00",
+      "http_status": 200,
+      "response_sha256": "d900408b5310830c8b906777e39589115e7e403c98d5458048d15424ec92b691",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "gcc-16",
+          "release": "26.04 LTS resolute",
+          "status_text": "Vulnerable",
+          "raw_cells": [
+            "26.04 LTS resolute",
+            "Vulnerable"
+          ]
+        }
+      ],
+      "status": "parsed"
+    },
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-115456",
+      "advisory": "CVE-2026-115456",
+      "retrieved_at_utc": "2026-12-12T05:37:10.196642+00:00",
+      "http_status": 200,
+      "response_sha256": "be38dbc7134c42527d1fa53a6eea252bf9f6d3b6fc5cab79d9db3966d2ef6464",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "gcc-16",
+          "release": "26.04 LTS resolute",
+          "status_text": "Vulnerable",
+          "raw_cells": [
+            "26.04 LTS resolute",
+            "Vulnerable"
+          ]
+        }
+      ],
+      "status": "parsed"
+    },
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-125709",
+      "advisory": "CVE-2026-125709",
+      "retrieved_at_utc": "2026-12-12T05:37:10.220897+00:00",
+      "http_status": 200,
+      "response_sha256": "8325b61fc3c61b1db4453b24fb51213e2ebc3b8737ebceaa24b770e1951a90b3",
+      "last_modified": null,
+      "etag": null,
+      "target_rows": [
+        {
+          "source_package": "gcc-16",
+          "release": "26.04 LTS resolute",
+          "status_text": "Vulnerable",
+          "raw_cells": [
+            "26.04 LTS resolute",
+            "Vulnerable"
+          ]
+        }
+      ],
+      "status": "parsed"
+    }
+  ],
+  "scope": "Fresh official Ubuntu gcc-16/26.04 table observations for the six advisory identities that persist across package-version drift. Not configured APT candidate/signed-package verification, native header/source-to-binary provenance, reachability, accepted discrepancy/VEX or finding closure. Raw page bytes retained privately in task directory; factual extracted rows, URLs/hashes/times published."
+}

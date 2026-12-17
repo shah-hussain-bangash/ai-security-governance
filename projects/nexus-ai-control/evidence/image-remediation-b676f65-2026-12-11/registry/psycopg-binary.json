@@ -1,0 +1,19 @@
+{
+  "package": "psycopg-binary",
+  "version": "3.3.9",
+  "url": "https://pypi.org/pypi/psycopg-binary/3.3.9/json",
+  "raw_response_sha256": "40ebec39421929f8ca01161cb90b9cc959c6b1c11f3b0ee82198f5ca387b3ac2",
+  "selected_asset": {
+    "filename": "psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/2a/d5/ba4839c38d9d35daa815cb18dfe462582f783ba83b9d932692bb903fba01/psycopg_binary-3.3.9-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "size": 3918359,
+    "digests": {
+      "blake2b_256": "2ad5ba4839c38d9d35daa815cb18dfe462582f783ba83b9d932692bb903fba01",
+      "md5": "4f1f1ebac09addcb4c1d5ca8747919fc",
+      "sha256": "4992acd5a7479013d52615b8c23fdce9bc22f3cacbfb1007fa474e6b5ebe94c7"
+    },
+    "upload_time_iso_8601": "2026-11-12T09:02:19.433804Z",
+    "packagetype": "bdist_wheel"
+  },
+  "scope": "Selected registry facts only; project description omitted."
+}

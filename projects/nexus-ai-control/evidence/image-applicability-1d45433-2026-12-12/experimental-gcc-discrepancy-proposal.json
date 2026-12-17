@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "actual_ci_checkout": "5190326a37d619beea8ed6592749cc75c21dd597",
+  "experimental_image": "sha256:152520b15f2a2a585676a8757c5ee4b772b6c0e418424936ecbb01d54ecc320c",
+  "sbom_sha256": "48fa1e906b1e2416c9bbdbbf64621cf6ddc2c7ebd59013327a1d0f6aef3fb670",
+  "scan_sha256": "3403efb685067253a02c184e3db9f28d3e8a797e444b2ba9e24f35f943c191ac",
+  "vendor_review_file": "experimental-gcc-vendor-review.json",
+  "vendor_review_sha256": "b5f5d097235e7de7ac60868daa2da63364c57bcd7eec55c020ca9c0aa9422c72",
+  "notice": {
+    "url": "https://ubuntu.com/security/notices/USN-9787-1",
+    "retrieved_at_utc": "2026-12-12T05:39:02.442423+00:00",
+    "response_sha256": "ab4febb190ce1743a5ea2b6adf07341339ac2cdbe0e05c2f41501f124ae0aa94",
+    "selected_release": "Ubuntu26.04 LTS resolute",
+    "selected_source_package": "gcc-16",
+    "fixed_version_reported": "16-20260322-1ubuntu1.1"
+  },
+  "proposals": [
+    {
+      "advisory": "CVE-2026-102010",
+      "current_sbom_id": "e637479ac2694694",
+      "binary_package": "gcc-16-base",
+      "binary_version": "16-20260322-1ubuntu1.1",
+      "scanner_severity": "Medium",
+      "scanner_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "vendor_status_text": "Fixed in 16-20260322-1ubuntu1.1",
+      "version_comparison": "exact binary-version string equals vendor source-package fixed string; no Debian ordering or authenticated build-input proof",
+      "proposed_action": "Independent review of scanner/vendor status discrepancy; no accepted VEX, suppression, downgrade or closure."
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "current_sbom_id": "373987fada4f5286",
+      "binary_package": "libgcc-s1",
+      "binary_version": "16-20260322-1ubuntu1.1",
+      "scanner_severity": "Medium",
+      "scanner_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "vendor_status_text": "Fixed in 16-20260322-1ubuntu1.1",
+      "version_comparison": "exact binary-version string equals vendor source-package fixed string; no Debian ordering or authenticated build-input proof",
+      "proposed_action": "Independent review of scanner/vendor status discrepancy; no accepted VEX, suppression, downgrade or closure."
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "current_sbom_id": "644cd9736cdae11c",
+      "binary_package": "libstdc++6",
+      "binary_version": "16-20260322-1ubuntu1.1",
+      "scanner_severity": "Medium",
+      "scanner_fix": {
+        "versions": [],
+        "state": "not-fixed"
+      },
+      "vendor_status_text": "Fixed in 16-20260322-1ubuntu1.1",
+      "version_comparison": "exact binary-version string equals vendor source-package fixed string; no Debian ordering or authenticated build-input proof",
+      "proposed_action": "Independent review of scanner/vendor status discrepancy; no accepted VEX, suppression, downgrade or closure."
+    }
+  ],
+  "other_five_advisories_vendor_status": "Vulnerable; scanner matches retained at updated package versions",
+  "scope": "Source/runtime version metadata and official vendor status support a bounded review proposal only. Updating runtime libraries does not recover effective compiler/header inputs for separately built wheels or prove instantiated code is fixed/reachable. Not a supported Debian/Trixie fix, default-image transfer, signed-archive verification, independent acceptance or reduction of the raw188 Medium/6 Low experimental scan."
+}

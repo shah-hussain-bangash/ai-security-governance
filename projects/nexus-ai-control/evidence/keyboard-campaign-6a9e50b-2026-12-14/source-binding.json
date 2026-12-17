@@ -1,0 +1,27 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "documentation_checkout": "856201d494881108c8bff124de7d0f3a2208a719",
+  "source_subtrees": {
+    "backend": "abb045be05b60dffe04ed41651463c43f1e09117",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "dependencies_sha256": {
+    "backend/browser_tests/test_governed_purchase.py": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/db.py": "2e83213a927489f48af23ba4e0971574a5c3875e9c692ea290b24dbe895c1b77",
+    "frontend/src/ActionHistory.tsx": "895ee0c341b78620ea62345e9233f46f2d44b0b232bf331d9b1966e90853dbcb",
+    "frontend/src/main.tsx": "43ecd01d1cf4f9ba1cab143c145fb51734efb9dfbbd3bf59ac8b7a5d139a99a0",
+    "frontend/package.json": "a6cc920b9bdebe7763c0e68470ad73f8c9013a00fa94c78e21300204647a5086",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+    "backend/requirements-browser.txt": "8943868bb4ace00a2e0deaa3cd77b16ead85524ed0c5207326b70881a9411a67"
+  },
+  "existing_ci_security_revision": "d469869f7f975146f469c1b2e088d323172a140e",
+  "existing_ci_path": "projects/nexus-ai-control/evidence/expiry-guidance-6a9e50b-2026-12-14/ci-completion.json",
+  "existing_ci_sha256": "52358adcc076b066afd62721631155f960f2918536fd759f4ab6a0d5ad4b3742",
+  "source_case_input_guard": "Static forbidden Python helper-call check plus conftest runtime guards. App focus effects,initial navigation and fresh-context theme localStorage initialization are allowed;readonly DOM/AX/SQL observations. Four null-instance controls validate guard activation without a live browser.",
+  "new_product_ci_build_image_scan_model_runs": 0
+}

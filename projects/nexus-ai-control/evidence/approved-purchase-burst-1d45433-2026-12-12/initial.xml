@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="1.441" timestamp="2026-12-12T10:55:21.401300+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="work.test_approved_purchase_burst" name="test_independently_approved_purchase_burst[8-2]" time="0.683"><failure message="AssertionError: assert 2 == 1&#10; +  where 2 = len([{'action_id': '13d93f1c-b192-4ee7-989f-39ce71c683b3', 'payload_hash': 'd4b672d3ba58a634009ea282c9b39acd2c5062b592ef61...df70e412c69ca8c94cf53856a3c9fc9471', 'policy_version': 1, 'requester_id': '7071f13f-411d-4a18-997f-8a528e525ad0', ...}])">tmp_path = WindowsPath('LOCAL_WORKSPACE/work/approved-purchase-burst-1d45433-20261212/fixtures/test_independently_approved_pu0')
+reference = (&lt;nexus.business_reference.ReferenceBusinessStore object at MEMORY_ADDRESS&gt;, &lt;starlette.testclient.TestClient object at MEMORY_ADDRESS&gt;, (ReferenceCredential(tenant_id='demo-tenant', organization_id='northstar'),))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at MEMORY_ADDRESS&gt;
+size = 8, workers = 2
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('size,workers',[(8,2),(16,4)])
+    def test_independently_approved_purchase_burst(tmp_path,reference,monkeypatch,size,workers,record_testsuite_property):
+        assert size&lt;=16 and workers&lt;=4
+        store,gateway,_=reference
+        config=Settings(database_url='sqlite:///'+(tmp_path/'control.db').as_posix(),mock_database=str(tmp_path/'unused-business.db'),secret='disposable-session-'+os.urandom(32).hex(),agent_secret='disposable-agent-'+os.urandom(32).hex(),frontend_dir=str(tmp_path/'no-ui'),mode='local',policy_mode='reference',business_connector='synthetic',live_inference=0)
+        app=create_app(config);factory=app.state.factory
+        try:
+            migrate(app.state.engine,factory);assert seed(factory,'Test-Only-Password-123!')
+            context={'app':app,'settings':config,'db':factory};settings,_,_=binding(context,gateway,monkeypatch,mode='normal')
+            actions={};calls=[];lock=threading.Lock();lost=[False]
+            def send(request):
+                assert request.url.scheme=='https' and request.url.host=='reference.customer.invalid'
+                operation=request.headers['Idempotency-Key'];assert operation in actions
+                start=time.monotonic();response=gateway.request(request.method,request.url.path,headers=dict(request.headers),content=request.content)
+                with lock:
+                    calls.append({'method':request.method,'case_index':actions[operation]['index'],'status':response.status_code,'gateway_request_ms':round((time.monotonic()-start)*1000,3)})
+                    lose=request.method=='POST' and actions[operation]['index']==0 and not lost[0]
+                    if lose:lost[0]=True
+                if request.method=='POST':assert response.status_code==201
+                if lose:raise httpx.ReadTimeout('Synthetic response lost after receiver committed purchase',request=request)
+                return httpx.Response(response.status_code,headers={'Content-Type':'application/json'},content=response.content)
+            connector=HTTPBusiness(settings,transport=httpx.MockTransport(send));app.state.connector=connector
+            admission_ms=[];review_ms=[]
+            with TestClient(app) as requester,TestClient(app) as reviewer:
+                rh=login(requester,'owner@nexus.local');vh=login(reviewer,'reviewer@nexus.local')
+                start=time.monotonic()
+                for i in range(size):
+                    payload=request_body(context);payload['request']['arguments']['purpose']='Synthetic bounded approved purchase '+str(i)
+                    t=time.monotonic();result=requester.post('/v1/console/actions',headers={**rh,'Idempotency-Key':'approved-burst-'+str(i)+'-0001'},json=payload);admission_ms.append((time.monotonic()-t)*1000)
+                    assert result.status_code==202 and result.json()['status']=='awaiting_approval';aid=result.json()['id'];actions[aid]={'index':i,'payload':payload}
+&gt;                   pending=reviewer.get('/v1/approvals').json();assert len(pending)==1;approval=pending[0]
+                                                                 ^^^^^^^^^^^^^^^^^^^^^^
+E                   AssertionError: assert 2 == 1
+E                    +  where 2 = len([{'action_id': '13d93f1c-b192-4ee7-989f-39ce71c683b3', 'payload_hash': 'd4b672d3ba58a634009ea282c9b39acd2c5062b592ef61...df70e412c69ca8c94cf53856a3c9fc9471', 'policy_version': 1, 'requester_id': '7071f13f-411d-4a18-997f-8a528e525ad0', ...}])
+
+..\..\..\work\test_approved_purchase_burst.py:56: AssertionError</failure></testcase></testsuite></testsuites>

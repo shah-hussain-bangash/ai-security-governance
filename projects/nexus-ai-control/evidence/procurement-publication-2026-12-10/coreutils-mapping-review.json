@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-10",
+  "nexus_head": "a93b255b2129d9588d2557cfd59d932798e9e5b1",
+  "actual_ci_checkout": "0bd26925b437d4bdc0ff662972e78bfc49499b1b",
+  "experimental_image": "sha256:a66a3e5fc261602ad6a3381c5572a42c35b83e1f47583dffc7a04acd0b942bac",
+  "sbom_sha256": "e0ba00a4843f02e20c6927390192967fea08bb7c14a2859f4a0f397a32781e12",
+  "observed_packages": [
+    {
+      "name": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "type": "deb",
+      "source_package": "coreutils-from",
+      "source_version": "0.0.0~ubuntu25",
+      "architecture": "all",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:c7a922ccf063f80d1dfb9a7538e245e44cde99455aa57cc6f15c72ba44c9da51",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/coreutils/copyright",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/usr/share/doc/coreutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/coreutils.md5sums",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/coreutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/coreutils.list",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/coreutils.list"
+        }
+      ]
+    },
+    {
+      "name": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "type": "deb",
+      "source_package": "coreutils-from",
+      "source_version": "",
+      "architecture": "all",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:c7a922ccf063f80d1dfb9a7538e245e44cde99455aa57cc6f15c72ba44c9da51",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/coreutils-from-uutils/copyright",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/usr/share/doc/coreutils-from-uutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/coreutils-from-uutils.md5sums",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/coreutils-from-uutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/coreutils-from-uutils.list",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/coreutils-from-uutils.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/coreutils-from-uutils.postinst",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/coreutils-from-uutils.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/coreutils-from-uutils.preinst",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/coreutils-from-uutils.preinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/coreutils-from-uutils.prerm",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/coreutils-from-uutils.prerm"
+        }
+      ]
+    },
+    {
+      "name": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "type": "deb",
+      "source_package": "coreutils",
+      "source_version": "",
+      "architecture": "amd64",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:c7a922ccf063f80d1dfb9a7538e245e44cde99455aa57cc6f15c72ba44c9da51",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/gnu-coreutils/copyright",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/usr/share/doc/gnu-coreutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/gnu-coreutils.md5sums",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/gnu-coreutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/gnu-coreutils.list",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/gnu-coreutils.list"
+        }
+      ]
+    },
+    {
+      "name": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "type": "deb",
+      "source_package": "",
+      "source_version": "",
+      "architecture": "amd64",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:c7a922ccf063f80d1dfb9a7538e245e44cde99455aa57cc6f15c72ba44c9da51",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/rust-coreutils/copyright",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/usr/share/doc/rust-coreutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/rust-coreutils.md5sums",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/rust-coreutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/rust-coreutils.list",
+          "layerID": "sha256:3c7800c452bd4c947dec045a278222202f8c9ab67626452146456aa02ca85676",
+          "accessPath": "/var/lib/dpkg/info/rust-coreutils.list"
+        }
+      ]
+    }
+  ],
+  "vendor_sources": [
+    "https://ubuntu.com/security/CVE-2025-5278",
+    "https://ubuntu.com/security/CVE-2026-56391",
+    "https://ubuntu.com/server/docs/reference/other-tools/sudo-rs/"
+  ],
+  "observation": "The scanner matches GNU source CVEs to a coreutils binary package whose source metadata is coreutils-from. The same SBOM records gnu-coreutils at vendor-fixed 9.7-3ubuntu2.1, coreutils-from-uutils provider and separate rust-coreutils. Probable source-package mapping mismatch; not proof of executable ownership/bytes or complete non-applicability. Findings retained without suppression/risk acceptance.",
+  "pending": [
+    "Exact sort/uniq command and alternate GNU executable ownership/version checks in this exact image",
+    "Independent review of the package/source matcher and applicability"
+  ],
+  "unavailable_check": "Direct packages.ubuntu.com package-detail page fetches were unavailable; Ubuntu provider documentation and CVE tables were accessible."
+}

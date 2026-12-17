@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="4" time="59.570" timestamp="2026-12-12T12:21:23.853464+04:00" hostname="LOCAL_TEST_HOST"><properties><property name="keyboard_stop.keyboard-stop-reject_workflow-320-light" value="{&quot;checkpoints&quot;: 5, &quot;independent_reviewer&quot;: true, &quot;interaction_scope&quot;: &quot;Local sign-in/navigation and all form/review/control input through page.keyboard only; app-managed focus included. Read-only DOM/SQL observations. No human/screen-reader/full accessibility acceptance.&quot;, &quot;outcome&quot;: &quot;reject_workflow&quot;, &quot;outcome_explanation&quot;: &quot;Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.&quot;, &quot;page_errors&quot;: [], &quot;purchase_actions&quot;: 0, &quot;purchase_approval_records&quot;: 0, &quot;purchase_attempts&quot;: 0, &quot;purchase_audit_events&quot;: [], &quot;purchase_results&quot;: 0, &quot;purchase_status&quot;: &quot;not_admitted&quot;, &quot;run_status&quot;: &quot;rejected&quot;, &quot;settled_message_frame&quot;: {&quot;bottom&quot;: 748.921875, &quot;height&quot;: 1000, &quot;scrollY&quot;: 1035, &quot;top&quot;: 614.171875}, &quot;step_statuses&quot;: [&quot;completed&quot;, &quot;completed&quot;, &quot;rejected&quot;, &quot;pending&quot;, &quot;pending&quot;], &quot;supplier_results&quot;: 1, &quot;theme&quot;: &quot;light&quot;, &quot;total_mock_calls&quot;: 1, &quot;width&quot;: 320, &quot;workflow_decision&quot;: &quot;reject&quot;, &quot;workflow_review_events&quot;: 1}" /><property name="keyboard_stop.keyboard-stop-reject_workflow-320-dark" value="{&quot;checkpoints&quot;: 5, &quot;independent_reviewer&quot;: true, &quot;interaction_scope&quot;: &quot;Local sign-in/navigation and all form/review/control input through page.keyboard only; app-managed focus included. Read-only DOM/SQL observations. No human/screen-reader/full accessibility acceptance.&quot;, &quot;outcome&quot;: &quot;reject_workflow&quot;, &quot;outcome_explanation&quot;: &quot;Workflow rejected by the reviewer. Later checkpoints will not run. Earlier completed steps remain recorded.&quot;, &quot;page_errors&quot;: [], &quot;purchase_actions&quot;: 0, &quot;purchase_approval_records&quot;: 0, &quot;purchase_attempts&quot;: 0, &quot;purchase_audit_events&quot;: [], &quot;purchase_results&quot;: 0, &quot;purchase_status&quot;: &quot;not_admitted&quot;, &quot;run_status&quot;: &quot;rejected&quot;, &quot;settled_message_frame&quot;: {&quot;bottom&quot;: 748.921875, &quot;height&quot;: 1000, &quot;scrollY&quot;: 1035, &quot;top&quot;: 614.171875}, &quot;step_statuses&quot;: [&quot;completed&quot;, &quot;completed&quot;, &quot;rejected&quot;, &quot;pending&quot;, &quot;pending&quot;], &quot;supplier_results&quot;: 1, &quot;theme&quot;: &quot;dark&quot;, &quot;total_mock_calls&quot;: 1, &quot;width&quot;: 320, &quot;workflow_decision&quot;: &quot;reject&quot;, &quot;workflow_review_events&quot;: 1}" /><property name="keyboard_stop.keyboard-stop-reject_purchase-320-light" value="{&quot;checkpoints&quot;: 5, &quot;independent_reviewer&quot;: true, &quot;interaction_scope&quot;: &quot;Local sign-in/navigation and all form/review/control input through page.keyboard only; app-managed focus included. Read-only DOM/SQL observations. No human/screen-reader/full accessibility acceptance.&quot;, &quot;outcome&quot;: &quot;reject_purchase&quot;, &quot;outcome_explanation&quot;: &quot;Business action rejected by the reviewer. That action was not sent. Earlier completed steps remain recorded. A new request needs a new review.&quot;, &quot;page_errors&quot;: [], &quot;purchase_actions&quot;: 1, &quot;purchase_approval_records&quot;: 1, &quot;purchase_attempts&quot;: 0, &quot;purchase_audit_events&quot;: [&quot;policy.require_approval&quot;, &quot;approval.required&quot;, &quot;approval.rejected&quot;], &quot;purchase_results&quot;: 0, &quot;purchase_status&quot;: &quot;rejected&quot;, &quot;run_status&quot;: &quot;failed&quot;, &quot;settled_message_frame&quot;: {&quot;bottom&quot;: 776.109375, &quot;height&quot;: 1000, &quot;scrollY&quot;: 1035, &quot;top&quot;: 614.171875}, &quot;step_statuses&quot;: [&quot;completed&quot;, &quot;completed&quot;, &quot;completed&quot;, &quot;rejected&quot;, &quot;pending&quot;], &quot;supplier_results&quot;: 1, &quot;theme&quot;: &quot;light&quot;, &quot;total_mock_calls&quot;: 1, &quot;width&quot;: 320, &quot;workflow_decision&quot;: &quot;approve&quot;, &quot;workflow_review_events&quot;: 1}" /></properties><testcase classname="work.test_keyboard_stop_procurement" name="test_keyboard_stop_procurement[reject_workflow-320-light]" time="15.748" /><testcase classname="work.test_keyboard_stop_procurement" name="test_keyboard_stop_procurement[reject_workflow-320-dark]" time="16.600" /><testcase classname="work.test_keyboard_stop_procurement" name="test_keyboard_stop_procurement[reject_purchase-320-light]" time="22.769" /><testcase classname="work.test_keyboard_stop_procurement" name="test_keyboard_stop_procurement[reject_purchase-320-dark]" time="3.690"><failure message="AssertionError: Native keyboard selection never reached Procurement Atlas: ['Select agent', 'Supplier Scout', 'Supplier Scout', 'Supplier Scout', 'Supplier Scout']">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 320
+theme = 'dark', outcome = 'reject_purchase'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[320])
+    @pytest.mark.parametrize('outcome',['reject_workflow','reject_purchase','cancel_pending'])
+    def test_keyboard_stop_procurement(workspace,width,theme,outcome,record_testsuite_property):
+        origin,password,ledger,_,_=workspace
+        prefix=f'keyboard-stop-{outcome}-{width}-{theme}'
+        purpose='Synthetic default procurement rejection acceptance'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':1000})
+            reviewer=browser.new_page(viewport={'width':width,'height':1000})
+            errors=[]
+            for page in [owner,reviewer]:
+                page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+                page.on('pageerror',lambda e:errors.append(str(e)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            navigate(owner,'Agent execution')
+            tab_to(owner,owner.get_by_role('button',name='Start durable run',exact=True));owner.keyboard.press('Enter')
+            form=owner.get_by_role('dialog',name='Start a persisted agent run',exact=True)
+            native_choice(owner,form.get_by_role('combobox',name='Workflow',exact=True),'Supervised procurement')
+&gt;           native_choice(owner,form.get_by_role('combobox',name='Active requesting agent',exact=True),'Procurement Atlas')
+
+..\..\..\work\test_keyboard_stop_procurement.py:101: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+page = &lt;Page url='http://127.0.0.1:52630/#agentRuns'&gt;
+target = &lt;Locator frame=&lt;Frame name= url='http://127.0.0.1:52630/#agentRuns'&gt; selector='internal:role=dialog[name="Start a persisted agent run"s] &gt;&gt; internal:role=combobox[name="Active requesting agent"s]'&gt;
+label = 'Procurement Atlas'
+
+    def native_choice(page,target,label):
+        expect(target.get_by_role("option",name=label,exact=True)).to_have_count(1)
+        tab_to(page,target)
+        trace=[]
+        page.keyboard.press('Home')
+        for _ in range(target.locator('option').count()+2):
+            current=target.locator('option:checked').inner_text();trace.append(current)
+            if current==label:break
+            page.keyboard.press('ArrowDown')
+&gt;       else:raise AssertionError(f'Native keyboard selection never reached {label}: {trace}')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Native keyboard selection never reached Procurement Atlas: ['Select agent', 'Supplier Scout', 'Supplier Scout', 'Supplier Scout', 'Supplier Scout']
+
+..\..\..\work\test_keyboard_stop_procurement.py:68: AssertionError</failure></testcase></testsuite></testsuites>

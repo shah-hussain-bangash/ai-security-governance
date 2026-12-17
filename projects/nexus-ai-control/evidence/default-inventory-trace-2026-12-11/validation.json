@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "deterministic_recollection_matches": true,
+  "source_blobs": 4,
+  "query_predicates_independently_recounted": 10,
+  "json_pointer_records_checked": 526,
+  "high_rows": 57,
+  "high_packages": 21,
+  "advisories": 16,
+  "embedded_identity_negative_controls_rejected": [
+    "wrong_digest",
+    "tampered_bytes",
+    "invalid_base64"
+  ],
+  "runtime_checks_skipped": [
+    "exact-image filesystem/module/capability checks: image not present locally",
+    "configured APT candidate query: exact image unavailable"
+  ],
+  "new_image_builds_scans_application_tests": 0,
+  "findings_closed": 0,
+  "artifact_sha256": {
+    "collect_inventory.py": "0da8767556d1fd7a7e4c1ffe529404f9be01c13e55cc0c3a76b39a1332410684",
+    "inventory-trace.json": "430555370bb7a304c26308ea8ba9ef1f2a491c45bc7a71aa0c0b6b240dd2f304"
+  }
+}

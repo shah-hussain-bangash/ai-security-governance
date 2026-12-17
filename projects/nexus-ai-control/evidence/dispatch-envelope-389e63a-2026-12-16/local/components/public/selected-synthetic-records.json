@@ -1,0 +1,128 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "action_id": "17c44882-1c2d-42da-9b28-86efa35fa973",
+  "request_fingerprint": "6b2987d3e2021e5f7783cb86e09127d20a819c058910c593722135962c38e8fc",
+  "receipt": {
+    "supplier_id": "SUP-DEMO-104",
+    "amount": "12500.00",
+    "currency": "USD",
+    "purpose": "Synthetic approved procurement request",
+    "external_ref": "PR-17C44882",
+    "state": "created"
+  },
+  "stored_receiver_rows": {
+    "results": [
+      [
+        "17c44882-1c2d-42da-9b28-86efa35fa973",
+        "{\"supplier_id\": \"SUP-DEMO-104\", \"amount\": \"12500.00\", \"currency\": \"USD\", \"purpose\": \"Synthetic approved procurement request\", \"external_ref\": \"PR-17C44882\", \"state\": \"created\"}"
+      ]
+    ],
+    "calls": [
+      [
+        1,
+        "17c44882-1c2d-42da-9b28-86efa35fa973"
+      ]
+    ]
+  },
+  "action_audit_records": [
+    {
+      "id": "e7a753ac-0878-4ddb-aa03-824a34c304c3",
+      "event": "policy.require_approval",
+      "actor": "human:e45caa89-6861-4527-ac4e-9c1447777c52",
+      "action_id": "17c44882-1c2d-42da-9b28-86efa35fa973",
+      "trace_id": "aca7b73a-620f-4f0f-9a22-a5a2f7d09a06",
+      "created_at_us": 1797421217721446
+    },
+    {
+      "id": "f4bd3176-708e-4caa-a590-232df9d5e34f",
+      "event": "approval.required",
+      "actor": "human:e45caa89-6861-4527-ac4e-9c1447777c52",
+      "action_id": "17c44882-1c2d-42da-9b28-86efa35fa973",
+      "trace_id": "aca7b73a-620f-4f0f-9a22-a5a2f7d09a06",
+      "created_at_us": 1797421217721452
+    },
+    {
+      "id": "48c17018-a34d-4bf9-b16a-ef001500dd49",
+      "event": "approval.approved",
+      "actor": "c3774d34-80da-422c-a20d-5cf0c4a31838",
+      "action_id": "17c44882-1c2d-42da-9b28-86efa35fa973",
+      "trace_id": "aca7b73a-620f-4f0f-9a22-a5a2f7d09a06",
+      "created_at_us": 1797421217825302
+    },
+    {
+      "id": "3e509a5a-5194-47bd-8590-466949bf661d",
+      "event": "execution.started",
+      "actor": "worker",
+      "action_id": "17c44882-1c2d-42da-9b28-86efa35fa973",
+      "trace_id": "aca7b73a-620f-4f0f-9a22-a5a2f7d09a06",
+      "created_at_us": 1797421217846858
+    },
+    {
+      "id": "564b9eb2-6fbd-4ffb-b834-ea2ae131c665",
+      "event": "execution.outcome_unknown",
+      "actor": "worker",
+      "action_id": "17c44882-1c2d-42da-9b28-86efa35fa973",
+      "trace_id": "aca7b73a-620f-4f0f-9a22-a5a2f7d09a06",
+      "created_at_us": 1797421217869459
+    },
+    {
+      "id": "06ce1a9c-7b2d-46af-811d-66a590a7759d",
+      "event": "execution.reconciled",
+      "actor": "e45caa89-6861-4527-ac4e-9c1447777c52",
+      "action_id": "17c44882-1c2d-42da-9b28-86efa35fa973",
+      "trace_id": "aca7b73a-620f-4f0f-9a22-a5a2f7d09a06",
+      "created_at_us": 1797421217889253
+    }
+  ],
+  "snapshot_receipt": {
+    "id": "a56045b1-9023-42d7-b2a4-e16621c4e646",
+    "status": "ready",
+    "created": 1797421217.9279912,
+    "expires": 1798026017.9249413,
+    "key_id": "7360e564fd728c0ce30c4524b97a05609bd74e16101f9e3214dd472c61d26385",
+    "records": 8,
+    "truncated": false,
+    "boundary": "A successful signature check authenticates this bounded audit-metadata snapshot against a separately trusted public key. It does not establish database completeness, pre-export immutability, independent timestamping, current state, retention or production readiness."
+  },
+  "cli_outcomes": [
+    {
+      "name": "valid",
+      "exit_code": 0,
+      "result": {
+        "authenticated_signature": true,
+        "key_id": "7360e564fd728c0ce30c4524b97a05609bd74e16101f9e3214dd472c61d26385",
+        "records": 8,
+        "truncated": false,
+        "workspace_id": "northstar",
+        "environment": "staging",
+        "snapshot_id": "a56045b1-9023-42d7-b2a4-e16621c4e646",
+        "boundary": "A successful signature check authenticates this bounded audit-metadata snapshot against a separately trusted public key. It does not establish database completeness, pre-export immutability, independent timestamping, current state, retention or production readiness."
+      }
+    },
+    {
+      "name": "tampered",
+      "exit_code": 1,
+      "result": {
+        "authenticated_signature": false,
+        "message": "Invalid file, signature, trusted key or expected scope."
+      }
+    },
+    {
+      "name": "wrong_key",
+      "exit_code": 1,
+      "result": {
+        "authenticated_signature": false,
+        "message": "Invalid file, signature, trusted key or expected scope."
+      }
+    },
+    {
+      "name": "wrong_scope",
+      "exit_code": 1,
+      "result": {
+        "authenticated_signature": false,
+        "message": "Invalid file, signature, trusted key or expected scope."
+      }
+    }
+  ],
+  "scope": "Synthetic unsigned join of receipt/fingerprint/rows to signed metadata action IDs;receipt contents and fingerprint are not authenticated by the snapshot signature."
+}

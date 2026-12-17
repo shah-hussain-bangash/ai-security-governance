@@ -1,0 +1,62 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "roots": [
+    {
+      "relative_root": "work/forced-motion-389e63a-20261217/fixtures",
+      "files": 8,
+      "bytes": 2342912.0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-baseline-20261217/fixtures",
+      "files": 8,
+      "bytes": 2342912.0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-fixed-20261217/fixtures",
+      "files": 8,
+      "bytes": 2342912.0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-final-20261217/components/fixtures",
+      "files": 61,
+      "bytes": 8508652.0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-final-20261217/keyboard/fixtures",
+      "files": 44,
+      "bytes": 13729728.0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-v2-fixed-20261217/fixtures",
+      "files": 8,
+      "bytes": 2342912.0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-v2-final-20261217/components/fixtures",
+      "files": 61,
+      "bytes": 8508652.0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-v2-final-20261217/keyboard/fixtures",
+      "files": 54,
+      "bytes": 17255728.0,
+      "reparse_points": 0,
+      "removed": true
+    }
+  ],
+  "scope": "Only eight exact owned fixture roots for these probes,including disposable keys/auth/state/databases;reports and raw screenshots retained. No primary or unrelated fixture state touched."
+}

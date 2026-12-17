@@ -1,0 +1,12 @@
+{
+  "count": 5,
+  "source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "scope": "Only five explicitly named task-owned fixture trees removed after pytest context teardown and no reported fixture errors. Baseline/intermediate contrast assertion failures retained. Existing processes, primary state and credentials unchanged.",
+  "removed_owned_fixture_trees": [
+    "operator-reconciliation-e15a012-20261214/fixtures",
+    "operator-contrast-baseline-20261214/fixtures",
+    "operator-contrast-fixed-20261214/fixtures",
+    "operator-contrast-verified-20261214/fixtures",
+    "operator-warning-regressions-20261214/fixtures"
+  ]
+}

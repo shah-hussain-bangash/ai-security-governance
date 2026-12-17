@@ -1,0 +1,21 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "selected_images": [
+    {
+      "file": "uncertain-390-light-preserved.png",
+      "sha256": "5d75f6491d7b97c1ccacffac553e55cd38d11f63662516eabc7d2aea639c90fd",
+      "observation": "Light narrow warning is readable, with unknown action and cancellation explanation; one mock result is preserved by test assertions."
+    },
+    {
+      "file": "uncertain-390-light-final.png",
+      "sha256": "9afe2e690f69e57ba089a7ff39e5ce6f8738ea9b26bb965761946908ba454498",
+      "observation": "Final narrow view shows cancelled run and completed purchase step after reconciliation. The transient reconciliation notice covers lower content; the external reference is asserted in the DOM, not fully shown in this viewport."
+    },
+    {
+      "file": "pending_approval-1440-dark-final.png",
+      "sha256": "fc84fa002cb02525a3468004377f973337ef1f931a7a3874237c750bca009df4",
+      "observation": "Dark desktop view shows cancelled purchase and output checkpoints plus cancellation boundary text."
+    }
+  ],
+  "scope": "Three final images visually inspected; not all 28 or actual screen-reader/device/RTL acceptance."
+}

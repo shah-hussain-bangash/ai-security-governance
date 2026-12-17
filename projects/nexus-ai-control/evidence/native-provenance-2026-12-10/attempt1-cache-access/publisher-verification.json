@@ -1,0 +1,77 @@
+{
+  "checked_at_utc": "2026-12-10T12:00:02.591833+00:00",
+  "tool": "pypi-attestations==0.0.32",
+  "packages": [
+    {
+      "package": "numpy",
+      "version": "2.3.5",
+      "native_file_count": 22,
+      "provenance_http_status": 200,
+      "expected_repository": "https://github.com/numpy/numpy-release",
+      "runs": [
+        {
+          "mode": "valid",
+          "exit_code": 1,
+          "elapsed_seconds": 0.395,
+          "expected_repository": "https://github.com/numpy/numpy-release",
+          "log": "numpy-valid.log",
+          "raw_log_sha256": "c1a1a108c1a38fbbf0c2531d23d9c38d77f9dfddd7eba1a12d475e253410c181",
+          "artifact_sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+          "provenance_sha256": "2ea298497514a5ad4f006b6bc685de78895205dca3c12c8b0b600d8eb6d37136"
+        }
+      ],
+      "status": "verification_failed"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.13.0",
+      "native_file_count": 1,
+      "provenance_http_status": 200,
+      "expected_repository": "https://github.com/pypdfium2-team/pypdfium2",
+      "runs": [
+        {
+          "mode": "valid",
+          "exit_code": 1,
+          "elapsed_seconds": 0.38,
+          "expected_repository": "https://github.com/pypdfium2-team/pypdfium2",
+          "log": "pypdfium2-valid.log",
+          "raw_log_sha256": "95c975e1688967b0b1beaac566d7d37a46505e01fd0dea419fae952391d0dfd6",
+          "artifact_sha256": "81df25c1ab4c13ff773102d3cbea1967511d079123b067fc077bd0c4d57d91d8",
+          "provenance_sha256": "8ccadffc0ef7d94aa255eecc5348c65d07a34ea574d8deb1f0cc1e70cada1f09"
+        }
+      ],
+      "status": "verification_failed"
+    },
+    {
+      "package": "cryptography",
+      "version": "51.0.1",
+      "native_file_count": 1,
+      "provenance_http_status": 200,
+      "expected_repository": "https://github.com/pyca/cryptography",
+      "runs": [
+        {
+          "mode": "valid",
+          "exit_code": 1,
+          "elapsed_seconds": 0.411,
+          "expected_repository": "https://github.com/pyca/cryptography",
+          "log": "cryptography-valid.log",
+          "raw_log_sha256": "ca594aedb2b309c20f94dbba2a4fe50b92a0e0e97fee92012b2c09a0111eb516",
+          "artifact_sha256": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54",
+          "provenance_sha256": "4f59b730a2c5852408eac730dabac79b94f1ad7ab1b08fd1497cd0f2d5819ee2"
+        }
+      ],
+      "status": "verification_failed"
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "native_file_count": 16,
+      "provenance_http_status": 404,
+      "expected_repository": "https://github.com/psycopg/psycopg",
+      "runs": [],
+      "status": "not_verified_missing_provenance"
+    }
+  ],
+  "security_settings": "Default production verification and online TUF refresh. No staging/offline/custom trust root; only cache paths redirected to the task workspace. Inspected Linux wheels are data, never imported or executed.",
+  "scope": "Publish attestations bind artifact subject and expected publisher repository; not complete compiler/header inputs, source security review or organization acceptance."
+}

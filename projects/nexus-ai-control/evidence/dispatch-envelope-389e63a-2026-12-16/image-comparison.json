@@ -1,0 +1,72 @@
+{
+  "current_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "images": [
+    {
+      "kind": "default",
+      "current_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+      "current_build_checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "current_receipt_digest": "sha256:7ca8abcd79c6d7b9cba810f29f420a8ffcebcec3acdc002823bccca1d684c9b7",
+      "current_scan_sha256": "903be45a92bd4c74ba1c0c4b9a1c817306e8d6c3a55d43c1d82c78d2f85093bb",
+      "current_sbom_sha256": "735740ae16df601e8a361a55107a5adff09ddfe4fc6b0037c4048b35aab7d19f",
+      "current_scan_timestamp": "2026-12-16T11:36:51.425197658Z",
+      "current_matches_by_severity": {
+        "High": 59,
+        "Low": 14,
+        "Medium": 68,
+        "Negligible": 55,
+        "Unknown": 6
+      },
+      "previous_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+      "same_selected_finding_tuple_multiset": true,
+      "added": [],
+      "removed": [],
+      "tuple_fields": [
+        "namespace",
+        "vulnerability_id",
+        "artifact_name",
+        "artifact_version",
+        "artifact_type",
+        "severity",
+        "reported_fix_state",
+        "reported_fix_versions"
+      ],
+      "adoption": "HOLD",
+      "finding_disposition": "OPEN",
+      "scope": "Fresh scan belongs only to current checkout/receipt/SBOM/tool/database/date. Tuple equality is not remediation,complete native provenance,full artifact equivalence or acceptance. Previous official vendor-page reviews remain dated historical observations;no new vendor HTTP lookup or newer installed-fix claim."
+    },
+    {
+      "kind": "experimental",
+      "current_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+      "current_build_checkout": "884b3dbebdeb04e1bdc944e72845c0a64cc05cc3",
+      "current_receipt_digest": "sha256:d12aadbcc075a41fa5ecbc6fb97b69aa80467f5eb63506bcb32b46f399c00108",
+      "current_scan_sha256": "906603456f778dfcf1a96234ae19fdedbd10f415a5a2df1a5e9b510673b29784",
+      "current_sbom_sha256": "ccdc64a2a43ecaea0f0f02891f3cba5b8a53b3e5d1c8a207eefb1e58f9850d30",
+      "current_scan_timestamp": "2026-12-16T11:37:39.947999403Z",
+      "current_matches_by_severity": {
+        "Low": 6,
+        "Medium": 190
+      },
+      "previous_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+      "same_selected_finding_tuple_multiset": true,
+      "added": [],
+      "removed": [],
+      "tuple_fields": [
+        "namespace",
+        "vulnerability_id",
+        "artifact_name",
+        "artifact_version",
+        "artifact_type",
+        "severity",
+        "reported_fix_state",
+        "reported_fix_versions"
+      ],
+      "adoption": "HOLD",
+      "finding_disposition": "OPEN",
+      "scope": "Fresh scan belongs only to current checkout/receipt/SBOM/tool/database/date. Tuple equality is not remediation,complete native provenance,full artifact equivalence or acceptance. Previous official vendor-page reviews remain dated historical observations;no new vendor HTTP lookup or newer installed-fix claim."
+    }
+  ],
+  "scanner_database_date_not_freshness_guarantee": true,
+  "native_provenance_limits": "Default runtime-applicability.json and experimental runtime-native-recovery.json retain their source/build/runtime hashes and explicit build/provenance limits. Artifact hashes do not establish independently trusted build inputs or native vendor applicability. Supported vendor remediation/qualified native assessment remain pending.",
+  "risk_acceptance": false,
+  "suppression_or_waiver": false
+}

@@ -1,0 +1,65 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "source_tree": "1f02bac1a0eac443b64001c49292604125cc77cc",
+  "documentation_checkout": "aab527cce3b9a69e27b5b1999d7b862c7b413092",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "initial": {
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_sha256": "4ae2d92527704e92a5cd02155fe655bbe64670d34fa3308f91394a8fa723230e",
+      "sanitized_sha256": "2011e166b4eaa37b26d943212ec69f6c98f0c950a22cd47f0f4fa4b2d2a6d4f9",
+      "probe_sha256": "f60ed85b0b05ed6dfed1971da03ef73874a825af4821163d4563f4790ef81ad7",
+      "runner_elapsed_seconds": 2.586,
+      "existing_starlette_httpx_deprecation_warning": true
+    },
+    "verified": {
+      "counts": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "raw_private_sha256": "affbe2bc4ae9c296741b3fee0308d0151dc0369f0b88ff3e21ff04d26bc2bc06",
+      "sanitized_sha256": "5ab303d8b49240bbf986a1897e0a2928b792ec835d50352dd92b4687f27b15ce",
+      "probe_sha256": "02359c33b95ba5b87b79dc383595116278cc5dff78c6c157b4aaf3c311b1d4f7",
+      "runner_elapsed_seconds": 7.534,
+      "existing_starlette_httpx_deprecation_warning": true
+    }
+  },
+  "source_dependencies_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/business_connector.py": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d",
+    "backend/nexus/business_reference.py": "307963e9fc303268082aa5ecf68e7fdffe764631f2ee2b42d25c1f0a1180953f",
+    "backend/nexus/runtime_operations.py": "6efc3f5cd37a19987cf50c7e6fa5cfbd18338d939881715d9ff276fd8e9efc2b",
+    "backend/tests/test_business_reference.py": "7430765329e665ff5097397de2eb0e67669d8ed5127bd6c65e576951a0c956d5",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "runtime_subtrees_equal_to_assessed_source": 5,
+  "fixture_cleanup_passed": true,
+  "preparation_failure": "Probe assumed approvals list contained only the new pending approval; it includes history. Exact action ID and pending status selection corrects the probe, not the product. Stopped during second admission before worker phase;16/4 combination unexecuted, not skipped. Initial report/probe retained.",
+  "metric_scope": "Single final observation per size on existing non-isolated host. Serial admission/review phase includes approval list fetches and one rejected self-review per case; submit/decision timers are their endpoint response times. Worker phase starts after all approvals and ends with one unknown; reconciliation is separately timed. No login/setup/human-think/network/TLS/UI/OS-worker/arrival-rate/soak/CPU-RSS or representative capacity measurement. Nearest-rank p95 equals observed maximum at8/16 samples.",
+  "existing_ci_run": 48935705744,
+  "scope": "No product/runtime/schema/dependency change, new install/build/CI/image/native/model or independent/production acceptance.",
+  "local_environment": {
+    "os": "Windows",
+    "python": "3.14.8",
+    "packages": {
+      "fastapi": "0.141.1",
+      "sqlalchemy": "2.0.57",
+      "pytest": "9.2.0",
+      "httpx": "0.28.1"
+    },
+    "scope": "Existing environment versions checked after the run; no fresh install, isolated hardware/resource observation or new image inventory."
+  }
+}

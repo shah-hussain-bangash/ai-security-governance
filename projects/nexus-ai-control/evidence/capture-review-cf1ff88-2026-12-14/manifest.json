@@ -1,0 +1,10 @@
+{
+  "application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "README.md": "43e3cd66063306a4895861aeee2cb2988bec95210b25a1085088b3f0a031393c",
+    "visual-review.json": "3c98cd53178fd65a00b10e2abd1f098372e93b7aa70da14541b3877fe65dc4e4"
+  },
+  "scope": "Supplementary static screenshot observations only; original artifacts unchanged."
+}

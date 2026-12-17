@@ -1,0 +1,398 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "cases": [
+    {
+      "case": "receipt",
+      "sqlite_journal_mode": "wal",
+      "actions": [
+        {
+          "id": "64dbb756-df18-4bf1-812e-790079d38198",
+          "org_id": "northstar",
+          "env": "staging",
+          "requester_id": "f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "idem_key": "contention-follower-0001",
+          "payload_hash": "a5a569b87a37d31e52eb86f29222a84c22f33e56c85d32f09f974addf20b87ad",
+          "envelope": {
+            "org_id": "northstar",
+            "env": "staging",
+            "agent_id": "72fa8ff7-b8db-487c-9900-35e480cd768e",
+            "tool_id": "29dc5e19-8bb5-4241-885f-beef04aee03f",
+            "tool_version": "1.0",
+            "schema_version": "1",
+            "destination": "http-business-v1:f91fc2b96f2447a187b651fb80cde80bdca85989228c568a24f8343ff92e68db",
+            "action": "purchase:create",
+            "resource": "purchase_requests",
+            "arguments": {
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "12500.00",
+              "currency": "USD",
+              "purpose": "Synthetic second request while reconciliation is held"
+            },
+            "policy_version": 1,
+            "simulation": "normal"
+          },
+          "status": "awaiting_approval",
+          "attempts": 0,
+          "external_ref": null,
+          "verification": {}
+        },
+        {
+          "id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "org_id": "northstar",
+          "env": "staging",
+          "requester_id": "f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "idem_key": "contention-initial-0001",
+          "payload_hash": "38a4298cf29b509caae8887e283f5f7d1ff4a9c54fff3b6ec14455f581ff46d7",
+          "envelope": {
+            "org_id": "northstar",
+            "env": "staging",
+            "agent_id": "72fa8ff7-b8db-487c-9900-35e480cd768e",
+            "tool_id": "29dc5e19-8bb5-4241-885f-beef04aee03f",
+            "tool_version": "1.0",
+            "schema_version": "1",
+            "destination": "http-business-v1:f91fc2b96f2447a187b651fb80cde80bdca85989228c568a24f8343ff92e68db",
+            "action": "purchase:create",
+            "resource": "purchase_requests",
+            "arguments": {
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "12500.00",
+              "currency": "USD",
+              "purpose": "Synthetic approved procurement request"
+            },
+            "policy_version": 1,
+            "simulation": "normal"
+          },
+          "status": "verified",
+          "attempts": 1,
+          "external_ref": "SYN-PR-f96ee34c8d9e53e3327cba45",
+          "verification": {
+            "matched": true,
+            "result": {
+              "external_ref": "SYN-PR-f96ee34c8d9e53e3327cba45",
+              "state": "created",
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "12500.00",
+              "currency": "USD",
+              "purpose": "Synthetic approved procurement request"
+            },
+            "reconciled": true
+          }
+        }
+      ],
+      "approvals": [
+        {
+          "action_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "requester_id": "f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "approver_id": "9ce18727-10a8-4c17-8ff7-09b09ce0754c",
+          "payload_hash": "38a4298cf29b509caae8887e283f5f7d1ff4a9c54fff3b6ec14455f581ff46d7",
+          "policy_version": 1,
+          "status": "approved"
+        },
+        {
+          "action_id": "64dbb756-df18-4bf1-812e-790079d38198",
+          "requester_id": "f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "approver_id": null,
+          "payload_hash": "a5a569b87a37d31e52eb86f29222a84c22f33e56c85d32f09f974addf20b87ad",
+          "policy_version": 1,
+          "status": "pending"
+        }
+      ],
+      "audits": [
+        {
+          "event": "policy.require_approval",
+          "actor": "human:f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "action_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "event": "approval.required",
+          "actor": "human:f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "action_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "detail": {}
+        },
+        {
+          "event": "approval.approved",
+          "actor": "9ce18727-10a8-4c17-8ff7-09b09ce0754c",
+          "action_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "detail": {
+            "comment": "Independently reviewed exact synthetic purchase"
+          }
+        },
+        {
+          "event": "execution.started",
+          "actor": "worker",
+          "action_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "detail": {
+            "attempt": 1
+          }
+        },
+        {
+          "event": "execution.outcome_unknown",
+          "actor": "worker",
+          "action_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "detail": {
+            "external_ref": null
+          }
+        },
+        {
+          "event": "execution.reconciled",
+          "actor": "f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "action_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "detail": {
+            "status": "verified"
+          }
+        },
+        {
+          "event": "policy.require_approval",
+          "actor": "human:f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "action_id": "64dbb756-df18-4bf1-812e-790079d38198",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "event": "approval.required",
+          "actor": "human:f170cf88-fac3-4a01-9709-fa7d9bf3ce7d",
+          "action_id": "64dbb756-df18-4bf1-812e-790079d38198",
+          "detail": {}
+        }
+      ],
+      "receiver_purchases": [
+        {
+          "tenant": "demo-tenant",
+          "organization": "northstar",
+          "operation": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "external_ref": "SYN-PR-f96ee34c8d9e53e3327cba45",
+          "arguments": {
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic approved procurement request",
+            "supplier_id": "SUP-DEMO-104"
+          }
+        }
+      ],
+      "receiver_operations": [
+        {
+          "tenant": "demo-tenant",
+          "organization": "northstar",
+          "operation": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+          "kind": "purchase:create",
+          "result": {
+            "operation_id": "505b3eff-2932-4e21-8cab-5e4700aa69a5",
+            "organization_id": "northstar",
+            "result": {
+              "amount": "12500.00",
+              "currency": "USD",
+              "external_ref": "SYN-PR-f96ee34c8d9e53e3327cba45",
+              "purpose": "Synthetic approved procurement request",
+              "state": "created",
+              "supplier_id": "SUP-DEMO-104"
+            },
+            "tenant_id": "demo-tenant"
+          }
+        }
+      ]
+    },
+    {
+      "case": "unavailable",
+      "sqlite_journal_mode": "wal",
+      "actions": [
+        {
+          "id": "15ffced0-fdb7-4110-b069-6ccc0b32844d",
+          "org_id": "northstar",
+          "env": "staging",
+          "requester_id": "3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "idem_key": "contention-follower-0001",
+          "payload_hash": "35b39f469af5b2e4fb2546afae4a5298abdb130d5d6dc0662885c50e8694f250",
+          "envelope": {
+            "org_id": "northstar",
+            "env": "staging",
+            "agent_id": "7f2fda19-91ec-4c02-bf5d-0161c4021094",
+            "tool_id": "b39ca7d7-994a-4b83-9b5f-55a921c9998f",
+            "tool_version": "1.0",
+            "schema_version": "1",
+            "destination": "http-business-v1:f91fc2b96f2447a187b651fb80cde80bdca85989228c568a24f8343ff92e68db",
+            "action": "purchase:create",
+            "resource": "purchase_requests",
+            "arguments": {
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "12500.00",
+              "currency": "USD",
+              "purpose": "Synthetic second request while reconciliation is held"
+            },
+            "policy_version": 1,
+            "simulation": "normal"
+          },
+          "status": "awaiting_approval",
+          "attempts": 0,
+          "external_ref": null,
+          "verification": {}
+        },
+        {
+          "id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "org_id": "northstar",
+          "env": "staging",
+          "requester_id": "3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "idem_key": "contention-initial-0001",
+          "payload_hash": "f20d8c4d6602df502d83b011552fa50188d4c112bcfa55f8c0eafbdf3ddc680f",
+          "envelope": {
+            "org_id": "northstar",
+            "env": "staging",
+            "agent_id": "7f2fda19-91ec-4c02-bf5d-0161c4021094",
+            "tool_id": "b39ca7d7-994a-4b83-9b5f-55a921c9998f",
+            "tool_version": "1.0",
+            "schema_version": "1",
+            "destination": "http-business-v1:f91fc2b96f2447a187b651fb80cde80bdca85989228c568a24f8343ff92e68db",
+            "action": "purchase:create",
+            "resource": "purchase_requests",
+            "arguments": {
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "12500.00",
+              "currency": "USD",
+              "purpose": "Synthetic approved procurement request"
+            },
+            "policy_version": 1,
+            "simulation": "normal"
+          },
+          "status": "verified",
+          "attempts": 1,
+          "external_ref": "SYN-PR-baa5844d3bd721eaa071190e",
+          "verification": {
+            "matched": true,
+            "result": {
+              "external_ref": "SYN-PR-baa5844d3bd721eaa071190e",
+              "state": "created",
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "12500.00",
+              "currency": "USD",
+              "purpose": "Synthetic approved procurement request"
+            },
+            "reconciled": true
+          }
+        }
+      ],
+      "approvals": [
+        {
+          "action_id": "15ffced0-fdb7-4110-b069-6ccc0b32844d",
+          "requester_id": "3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "approver_id": null,
+          "payload_hash": "35b39f469af5b2e4fb2546afae4a5298abdb130d5d6dc0662885c50e8694f250",
+          "policy_version": 1,
+          "status": "pending"
+        },
+        {
+          "action_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "requester_id": "3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "approver_id": "e249bfee-4634-46d5-aaed-9839b6dca70f",
+          "payload_hash": "f20d8c4d6602df502d83b011552fa50188d4c112bcfa55f8c0eafbdf3ddc680f",
+          "policy_version": 1,
+          "status": "approved"
+        }
+      ],
+      "audits": [
+        {
+          "event": "policy.require_approval",
+          "actor": "human:3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "action_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "event": "approval.required",
+          "actor": "human:3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "action_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "detail": {}
+        },
+        {
+          "event": "approval.approved",
+          "actor": "e249bfee-4634-46d5-aaed-9839b6dca70f",
+          "action_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "detail": {
+            "comment": "Independently reviewed exact synthetic purchase"
+          }
+        },
+        {
+          "event": "execution.started",
+          "actor": "worker",
+          "action_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "detail": {
+            "attempt": 1
+          }
+        },
+        {
+          "event": "execution.outcome_unknown",
+          "actor": "worker",
+          "action_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "detail": {
+            "external_ref": null
+          }
+        },
+        {
+          "event": "policy.require_approval",
+          "actor": "human:3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "action_id": "15ffced0-fdb7-4110-b069-6ccc0b32844d",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "event": "approval.required",
+          "actor": "human:3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "action_id": "15ffced0-fdb7-4110-b069-6ccc0b32844d",
+          "detail": {}
+        },
+        {
+          "event": "execution.reconciled",
+          "actor": "3fbafe68-71b7-482e-852c-ef9c7a90b506",
+          "action_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "detail": {
+            "status": "verified"
+          }
+        }
+      ],
+      "receiver_purchases": [
+        {
+          "tenant": "demo-tenant",
+          "organization": "northstar",
+          "operation": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "external_ref": "SYN-PR-baa5844d3bd721eaa071190e",
+          "arguments": {
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic approved procurement request",
+            "supplier_id": "SUP-DEMO-104"
+          }
+        }
+      ],
+      "receiver_operations": [
+        {
+          "tenant": "demo-tenant",
+          "organization": "northstar",
+          "operation": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+          "kind": "purchase:create",
+          "result": {
+            "operation_id": "fdeb5135-1874-45eb-82c2-b00ffbdd35f5",
+            "organization_id": "northstar",
+            "result": {
+              "amount": "12500.00",
+              "currency": "USD",
+              "external_ref": "SYN-PR-baa5844d3bd721eaa071190e",
+              "purpose": "Synthetic approved procurement request",
+              "state": "created",
+              "supplier_id": "SUP-DEMO-104"
+            },
+            "tenant_id": "demo-tenant"
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Read-only selected synthetic rows after the two checks; no sessions,user passwords,credentials or complete database files. Test assertions cover intermediate scheduling and states; final snapshots alone cannot prove intermediate order."
+}

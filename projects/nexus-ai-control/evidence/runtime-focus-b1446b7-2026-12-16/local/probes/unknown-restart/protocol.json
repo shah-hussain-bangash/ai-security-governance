@@ -1,0 +1,9 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "documentation_checkout": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "security_base": "107b11e2009350eed0a0218ca1614b1931a583e5",
+  "expected_cases": 1,
+  "probe_sha256": "d7a41d2097f3a98d47839744b3a35d27cec20cb7b355eb99d7f501094794c82f",
+  "scope": "Freeze one committed-unknown,graceful owned-launcher stop/start and authorized lookup-only recovery protocol. Persisted independent approval,effect/result/call/audit/receipt assertions before/after. No primary resources or in-flight crash claim.",
+  "prior_protocol_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be"
+}

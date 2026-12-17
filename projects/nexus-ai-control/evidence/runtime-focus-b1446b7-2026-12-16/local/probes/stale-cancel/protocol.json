@@ -1,0 +1,13 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "documentation_checkout": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "source_tree": "dd1be9dd261075da40a6afb80a95bb00fbb5b287",
+  "files_sha256": {
+    "conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330",
+    "test_stale_cancel.py": "f4aaf7a79ac4886836b8f42e35789e4c79c3682c44ac09d4f910b78f9ac57091"
+  },
+  "expected_cases": 4,
+  "scope": "Frozen private keyboard-only probe. Real separate owner session pauses via UI while requester cancel modal retains an earlier genuine authorized list snapshot. Read-only list responses deliberately replay that snapshot;underlying GET still fetches live state. Command bodies,authorization,database,clock,poll settings,worker and product source unchanged. Verify409STALE_VERSION,no cancel audit/no purchase effect,visible error,explicit keyboard close/refresh/review then200cancel. Four light/dark320/1440 cases;not natural network incidence,human/AT or production acceptance.",
+  "protocol_correction": "Initial2pass/1probe scroll-target failure/1unexecuted. Wide case message frame top727.09375,bottom781.46875 in1000px viewport was visible but inherited780px capture target was too strict. Corrected private capture traversal uses actual viewport height minus20px;authorization/version/state/effect/audit assertions unchanged. No product fix or hidden failure.",
+  "prior_protocol_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be"
+}

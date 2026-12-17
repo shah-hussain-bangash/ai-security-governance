@@ -1,0 +1,11 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "documentation_checkout": "e566dba7d4ef329ff0563bd3d589a0dfde5ae3c1",
+  "probe_sha256": "f3ca9e2b15a3af69a010582c5cdd281134d953a0b9fd379001f17c85f5e1dc02",
+  "postgres_image_config_id": "sha256:0cefaabd882e42bcb2a2f3dc56d3ce4770560ba62fd7f197f1a2e008fd5731ab",
+  "protocol_written_before_execution": true,
+  "scope": "Existing locally present PostgreSQL16-alpine config used in newly named/labelled owned container,tmpfs data and random loopback port,no pulls/primary settings/services/databases. Two cutoff schedules with independent approval and authenticated reviewer revocation.",
+  "exit_code": 1,
+  "elapsed_seconds": 4.2
+}

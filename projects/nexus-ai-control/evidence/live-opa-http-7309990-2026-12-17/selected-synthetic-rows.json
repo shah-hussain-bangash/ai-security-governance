@@ -1,0 +1,155 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "cases": [
+    {
+      "decision": "allow",
+      "actions": [
+        {
+          "id": "af2df555-a176-4329-861c-2e94f19f0b86",
+          "decision": "allow",
+          "status": "queued",
+          "attempts": 0,
+          "envelope": {
+            "org_id": "northstar",
+            "env": "staging",
+            "agent_id": "34eddc96-7d9c-4e85-96e4-f1190044efbc",
+            "tool_id": "38424643-5779-4e38-90db-1732d66142b5",
+            "tool_version": "1.0",
+            "schema_version": "1",
+            "destination": "mock-business-v1",
+            "action": "purchase:create",
+            "resource": "purchase_requests",
+            "arguments": {
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "5000.00",
+              "currency": "USD",
+              "purpose": "Synthetic test request"
+            },
+            "policy_version": 1,
+            "simulation": "normal"
+          },
+          "payload_hash": "12bcf99824f40239112788b2c0b7d011def057c741204f422c3ac76444a0c98b",
+          "policy_version": 1,
+          "verification": {}
+        }
+      ],
+      "approvals": [],
+      "audits": [
+        {
+          "event": "policy.allow",
+          "actor": "human:82262c5b-4148-4694-8ce3-57bf00e4dcf1",
+          "action_id": "af2df555-a176-4329-861c-2e94f19f0b86",
+          "detail": {
+            "reason": "WITHIN_GRANTED_LIMIT",
+            "policy_version": 1
+          }
+        }
+      ]
+    },
+    {
+      "decision": "require_approval",
+      "actions": [
+        {
+          "id": "727a3709-10ae-49c2-b451-4eba2934bf58",
+          "decision": "require_approval",
+          "status": "awaiting_approval",
+          "attempts": 0,
+          "envelope": {
+            "org_id": "northstar",
+            "env": "staging",
+            "agent_id": "e17010b1-f7a7-44e4-bf05-564febd4e1ec",
+            "tool_id": "7a4b9d7b-e4f1-40b6-8e18-30d5122f4d5b",
+            "tool_version": "1.0",
+            "schema_version": "1",
+            "destination": "mock-business-v1",
+            "action": "purchase:create",
+            "resource": "purchase_requests",
+            "arguments": {
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "12500.00",
+              "currency": "USD",
+              "purpose": "Synthetic test request"
+            },
+            "policy_version": 1,
+            "simulation": "normal"
+          },
+          "payload_hash": "c3f196c8c7e6d19d73f051e302677203897fd110960009a020035796ec074b3f",
+          "policy_version": 1,
+          "verification": {}
+        }
+      ],
+      "approvals": [
+        {
+          "action_id": "727a3709-10ae-49c2-b451-4eba2934bf58",
+          "status": "pending",
+          "payload_hash": "c3f196c8c7e6d19d73f051e302677203897fd110960009a020035796ec074b3f",
+          "approver_id": null,
+          "policy_version": 1
+        }
+      ],
+      "audits": [
+        {
+          "event": "policy.require_approval",
+          "actor": "human:9ed05154-91b7-4e66-992f-720276ab90ef",
+          "action_id": "727a3709-10ae-49c2-b451-4eba2934bf58",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "event": "approval.required",
+          "actor": "human:9ed05154-91b7-4e66-992f-720276ab90ef",
+          "action_id": "727a3709-10ae-49c2-b451-4eba2934bf58",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "decision": "deny",
+      "actions": [
+        {
+          "id": "21996f43-e6bc-4720-a4a7-ce1cfeb0be4e",
+          "decision": "deny",
+          "status": "denied",
+          "attempts": 0,
+          "envelope": {
+            "org_id": "northstar",
+            "env": "staging",
+            "agent_id": "d59dc79f-17a7-4f4f-b668-64a380512b7d",
+            "tool_id": "231a307b-6c3c-49ec-8fe6-ba6c86456cbc",
+            "tool_version": "1.0",
+            "schema_version": "1",
+            "destination": "mock-business-v1",
+            "action": "purchase:create",
+            "resource": "purchase_requests",
+            "arguments": {
+              "supplier_id": "SUP-DEMO-104",
+              "amount": "30000.00",
+              "currency": "USD",
+              "purpose": "Synthetic test request"
+            },
+            "policy_version": 1,
+            "simulation": "normal"
+          },
+          "payload_hash": "33ff8608fc3668927aaaf6b77101f76cc77de0414f4f597d18fd5f30e2f0cf13",
+          "policy_version": 1,
+          "verification": {}
+        }
+      ],
+      "approvals": [],
+      "audits": [
+        {
+          "event": "policy.deny",
+          "actor": "human:fd58278e-5d6c-4460-9e91-1ca3898c179d",
+          "action_id": "21996f43-e6bc-4720-a4a7-ce1cfeb0be4e",
+          "detail": {
+            "reason": "AMOUNT_EXCEEDS_MAXIMUM",
+            "policy_version": 1
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Read-only selected persisted synthetic intent/approval/audit rows after original optional policy HTTP tests;no full databases,sessions,passwords or credentials."
+}

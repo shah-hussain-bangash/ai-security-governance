@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="5.068" timestamp="2026-12-12T11:15:08.843771+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="work.test_condition_checkbox_layout" name="test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[320-light]" time="3.634"><failure message="AssertionError: {'clientWidth': 244, 'scrollWidth': 248, 'documentWidth': 320, 'viewport': 320}&#10;assert (248 &lt;= (244 + 1))">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 320
+theme = 'light'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[320,390])
+    def test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard(workspace,width,theme,record_testsuite_property):
+        origin,password,ledger,stop_worker,_=workspace;stop_worker()
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            page=browser.new_page(viewport={'width':width,'height':800});page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+            errors=[];admissions=[];page.on('pageerror',lambda e:errors.append(str(e)))
+            page.on('request',lambda request:admissions.append(request.url) if request.method=='POST' and request.url==origin+'/v1/agent-runs' else None)
+            sign_in(page,origin,'owner@nexus.local',password)
+            menu=page.get_by_role('button',name='Open navigation',exact=True)
+            if menu.is_visible():menu.click()
+            page.get_by_role('link',name='Agent execution',exact=True).click();expect(page.locator('#workspace-content')).to_be_focused()
+            trigger=page.get_by_role('button',name='Start durable run',exact=True);trigger.focus();page.keyboard.press('Enter')
+            dialog=page.get_by_role('dialog',name='Start a persisted agent run',exact=True);dialog.get_by_role('combobox',name='Workflow',exact=True).select_option('procurement')
+            checkbox=dialog.get_by_role('checkbox',name='Continue only for listed suppliers',exact=True);expect(checkbox).not_to_be_checked()
+            def reflow():
+                result=dialog.locator('form').evaluate("""el=&gt;({clientWidth:el.clientWidth,scrollWidth:el.scrollWidth,documentWidth:document.documentElement.scrollWidth,viewport:innerWidth})""")
+                assert result['scrollWidth']&lt;=result['clientWidth']+1 and result['documentWidth']&lt;=result['viewport']+1,result
+                return result
+&gt;           unchecked=reflow();checkbox.focus();page.keyboard.press('Space');expect(checkbox).to_be_checked()
+                      ^^^^^^^^
+
+..\..\..\work\test_condition_checkbox_layout.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def reflow():
+        result=dialog.locator('form').evaluate("""el=&gt;({clientWidth:el.clientWidth,scrollWidth:el.scrollWidth,documentWidth:document.documentElement.scrollWidth,viewport:innerWidth})""")
+&gt;       assert result['scrollWidth']&lt;=result['clientWidth']+1 and result['documentWidth']&lt;=result['viewport']+1,result
+E       AssertionError: {'clientWidth': 244, 'scrollWidth': 248, 'documentWidth': 320, 'viewport': 320}
+E       assert (248 &lt;= (244 + 1))
+
+..\..\..\work\test_condition_checkbox_layout.py:27: AssertionError</failure></testcase></testsuite></testsuites>

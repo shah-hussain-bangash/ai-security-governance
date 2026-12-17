@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-11",
+  "assessed_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "application_documentation_commit": "1ef22a81ad9f0508a8635dacc93346f87b46fb84",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "application-receipt.json": "78724bcaa83ecfcac4dfe8139b406a4d248abc772f5666cb03dd78cde48b4282",
+    "README.md": "75b636d4c4d5e8eb875ecac558b900d9a93aa620af51b99b27d6d08870f55b3a"
+  },
+  "scope": "Excludes manifest. Pin immutable security publication commit; documentation/capture reanalysis, not new runtime acceptance."
+}

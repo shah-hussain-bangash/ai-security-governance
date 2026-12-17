@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-12-15",
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "initial_host_interpreter_attempt": {
+    "exit_code": 1,
+    "observed_error": "ModuleNotFoundError: No module named 'sqlalchemy'",
+    "scope": "Dependency unavailable in bare host interpreter;not a product-test failure. Recorded from observed tool trace,no raw-log hash claimed."
+  },
+  "prepared_existing_environment_attempt": {
+    "exit_code": 0,
+    "stdout": "Current roadmap matches source definitions.",
+    "dependency_install_or_upgrade": false
+  },
+  "generated_files_sha256": {
+    "docs/PRODUCTION_ROADMAP.md": "f7190ee811f4362957b805f352ab33697a7427501f93a65506f0e2e829b1f626",
+    "docs/PRODUCTION_WORKSTREAMS.json": "418db0be9f69258b16a36047ec500ee96f8177dedcc443b3cd546abfe06ef31d"
+  },
+  "scope": "Read-only --check with existing prepared dependencies;no database connection/schema upgrade,product/runtime tests,code mutation or deployment acceptance."
+}

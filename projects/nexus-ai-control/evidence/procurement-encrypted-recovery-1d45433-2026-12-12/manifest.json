@@ -1,0 +1,18 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "documentation_checkout": "6ec9c7a53d8e6af180840f9e6b543ff8e914fd33",
+  "date": "2026-12-12",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "initial-probe.py": "34ad94a8bb160446be650c34b76c7cd61cdd62f1f79cb282229eddc3367f9d09",
+    "initial.xml": "3c040d0083f95e59d49d16f89840a63d75c7a3febc8d434b1ca32877a95b70c1",
+    "observed-facts.json": "b783f6feed2b24cfc073fad77a180a05cdab4a322960aa9246846728dcb581ff",
+    "README.md": "073fe32adec2819dc10bb7edf317c49b214cafa483572b954ff4dadfe03baae7",
+    "row_verified-probe.py": "82e067a1db727dd1ed06c0fad906c9e0d28d28b6432377601931c6c1f5844285",
+    "row_verified.xml": "4afdadac8b311c66da205c4d67d9136e33fdd771352b3d971eb558ab21c0e544",
+    "validation.json": "fa047524607d3d452bdbf353c9d590e173d13db4e84871975331e6b1df424502",
+    "verified-probe.py": "41cde572526334d0af5deb2467f3767f530d1184ad2959ad63e4fd86aa39c8b5",
+    "verified.xml": "76239d6aae90db99b95972a3ebc5be60f8afb6d91881ec1845219b1d1aa7265b"
+  },
+  "scope": "Local synthetic procurement encrypted-copy recovery, not independent attestation or production acceptance."
+}

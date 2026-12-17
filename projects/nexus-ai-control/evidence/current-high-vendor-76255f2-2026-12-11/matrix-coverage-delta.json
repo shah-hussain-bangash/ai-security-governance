@@ -1,0 +1,18 @@
+{
+  "baseline_source": "409cf909b45505c3028e57ade63c28e815c6a32c",
+  "baseline_scan_sha256": "8d0d6bf53abd05204c7a7eee4f581b73fd88e5829e9fe669d8438f7288e1b62b",
+  "current_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "current_scan_sha256": "55b74acb4b86b52586870ba11e377aa6d08fad040d912be491aab55b11e615c2",
+  "baseline_matches": 57,
+  "current_matches": 58,
+  "retained_match_identity_triples": 57,
+  "added_match_identity_triples": [
+    [
+      "CVE-2026-148636",
+      "perl-base",
+      "5.40.1-6+deb13u1"
+    ]
+  ],
+  "removed_match_identity_triples": [],
+  "scope": "Identity triples only against the older complete 16-advisory matrix. Not a statement that this advisory was absent from intervening scans or partial vendor follow-ups; no old vendor response is reused as current evidence."
+}

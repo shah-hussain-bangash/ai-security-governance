@@ -1,0 +1,97 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+_ test_malformed_envelope_blocks_and_next_purchase_progresses[missing_action] _
+..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py:37: in test_malformed_envelope_blocks_and_next_purchase_progresses
+    assert run_once(ctx['db'],ctx['settings'],ctx['connector'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+nexus\worker.py:56: in run_once
+    Grant.scope == candidate.envelope['action']))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'action'
+---------------------------- Captured stderr call -----------------------------
+{"event":"http.request","request_id":"b0ec651a548c4170ab0455d8c07f3538","method":"POST","route":"/auth/local/login","status":200,"duration_ms":47.902}
+{"event":"http.request","request_id":"96be07bb4f614c83b3836c7d2b2152c5","method":"GET","route":"/v1/me","status":200,"duration_ms":8.028}
+{"event":"http.request","request_id":"a4c627cf29564050b6f247609fb9eba8","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":18.296}
+{"event":"http.request","request_id":"191554d46a1646f98c6bcfc02145049f","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":9.488}
+{"event":"http.request","request_id":"47ec66a7105a441b88785fca1dacc08c","method":"GET","route":"/v1/approvals","status":200,"duration_ms":6.842}
+{"event":"http.request","request_id":"0004a66111514daf820c5450cee4eaf4","method":"POST","route":"/auth/local/login","status":200,"duration_ms":42.687}
+{"event":"http.request","request_id":"eef7ba7821b84ae2967669c3d5cccff9","method":"GET","route":"/v1/me","status":200,"duration_ms":6.854}
+{"event":"http.request","request_id":"48fe3aff0ead4d9699688037dcc08201","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":13.998}
+{"event":"http.request","request_id":"dd05a8a8d42546448ade2c6ba19ae678","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":10.03}
+------------------------------ Captured log call ------------------------------
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"b0ec651a548c4170ab0455d8c07f3538","method":"POST","route":"/auth/local/login","status":200,"duration_ms":47.902}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"96be07bb4f614c83b3836c7d2b2152c5","method":"GET","route":"/v1/me","status":200,"duration_ms":8.028}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"a4c627cf29564050b6f247609fb9eba8","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":18.296}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"191554d46a1646f98c6bcfc02145049f","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":9.488}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"47ec66a7105a441b88785fca1dacc08c","method":"GET","route":"/v1/approvals","status":200,"duration_ms":6.842}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"0004a66111514daf820c5450cee4eaf4","method":"POST","route":"/auth/local/login","status":200,"duration_ms":42.687}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"eef7ba7821b84ae2967669c3d5cccff9","method":"GET","route":"/v1/me","status":200,"duration_ms":6.854}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"48fe3aff0ead4d9699688037dcc08201","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":13.998}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"dd05a8a8d42546448ade2c6ba19ae678","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":10.03}
+_____ test_malformed_envelope_blocks_and_next_purchase_progresses[array] ______
+..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py:37: in test_malformed_envelope_blocks_and_next_purchase_progresses
+    assert run_once(ctx['db'],ctx['settings'],ctx['connector'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+nexus\worker.py:56: in run_once
+    Grant.scope == candidate.envelope['action']))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: list indices must be integers or slices, not str
+---------------------------- Captured stderr call -----------------------------
+{"event":"http.request","request_id":"e7dd6b8296ac4beea77d4e7e197f96f3","method":"POST","route":"/auth/local/login","status":200,"duration_ms":53.042}
+{"event":"http.request","request_id":"2962e4406af045d2ab84d3c48705d6cf","method":"GET","route":"/v1/me","status":200,"duration_ms":10.953}
+{"event":"http.request","request_id":"2c6e2745e0c14834bfdb8ee21877d875","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":18.773}
+{"event":"http.request","request_id":"30879656afe444199eb6992fdc620229","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":13.426}
+{"event":"http.request","request_id":"6d5a45be24764e0e8b0da57cd088497f","method":"GET","route":"/v1/approvals","status":200,"duration_ms":13.982}
+{"event":"http.request","request_id":"cc6a9b4a421e44c69407cd8d19464a28","method":"POST","route":"/auth/local/login","status":200,"duration_ms":47.813}
+{"event":"http.request","request_id":"5edfa78bd67c4b36acb20c3d4e42e231","method":"GET","route":"/v1/me","status":200,"duration_ms":5.311}
+{"event":"http.request","request_id":"8f0ba4cda6924361ad4436a4352b5008","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":19.727}
+{"event":"http.request","request_id":"0ffdb764a7094ec7b6816d56fbeb0b6d","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":11.272}
+------------------------------ Captured log call ------------------------------
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"e7dd6b8296ac4beea77d4e7e197f96f3","method":"POST","route":"/auth/local/login","status":200,"duration_ms":53.042}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"2962e4406af045d2ab84d3c48705d6cf","method":"GET","route":"/v1/me","status":200,"duration_ms":10.953}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"2c6e2745e0c14834bfdb8ee21877d875","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":18.773}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"30879656afe444199eb6992fdc620229","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":13.426}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"6d5a45be24764e0e8b0da57cd088497f","method":"GET","route":"/v1/approvals","status":200,"duration_ms":13.982}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"cc6a9b4a421e44c69407cd8d19464a28","method":"POST","route":"/auth/local/login","status":200,"duration_ms":47.813}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"5edfa78bd67c4b36acb20c3d4e42e231","method":"GET","route":"/v1/me","status":200,"duration_ms":5.311}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"8f0ba4cda6924361ad4436a4352b5008","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":19.727}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"0ffdb764a7094ec7b6816d56fbeb0b6d","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":11.272}
+______ test_malformed_envelope_blocks_and_next_purchase_progresses[null] ______
+..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py:37: in test_malformed_envelope_blocks_and_next_purchase_progresses
+    assert run_once(ctx['db'],ctx['settings'],ctx['connector'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+nexus\worker.py:56: in run_once
+    Grant.scope == candidate.envelope['action']))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not subscriptable
+---------------------------- Captured stderr call -----------------------------
+{"event":"http.request","request_id":"74f60fb0e8aa49c99ac0711b6ad117da","method":"POST","route":"/auth/local/login","status":200,"duration_ms":45.715}
+{"event":"http.request","request_id":"cb29888c76ad4ed0843a80000f7929ca","method":"GET","route":"/v1/me","status":200,"duration_ms":6.119}
+{"event":"http.request","request_id":"3dba40ae49ee4720ae2ec83601ae3c60","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":12.909}
+{"event":"http.request","request_id":"f4a0e71763504cca9d39670fc631d3fc","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":8.269}
+{"event":"http.request","request_id":"f3f0e813294348489a30617a21d2ffeb","method":"GET","route":"/v1/approvals","status":200,"duration_ms":5.378}
+{"event":"http.request","request_id":"656650407e3043a3944e9c228feaf2cc","method":"POST","route":"/auth/local/login","status":200,"duration_ms":40.744}
+{"event":"http.request","request_id":"285c02f1f5fd4d03a8e7e63a4e3f5ee8","method":"GET","route":"/v1/me","status":200,"duration_ms":3.535}
+{"event":"http.request","request_id":"349ac55ac6e345beb6f81ef1fde38268","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":10.069}
+{"event":"http.request","request_id":"af27a983055f49ba8e9a2dbac14a79e5","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":8.706}
+------------------------------ Captured log call ------------------------------
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"74f60fb0e8aa49c99ac0711b6ad117da","method":"POST","route":"/auth/local/login","status":200,"duration_ms":45.715}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"cb29888c76ad4ed0843a80000f7929ca","method":"GET","route":"/v1/me","status":200,"duration_ms":6.119}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"3dba40ae49ee4720ae2ec83601ae3c60","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":12.909}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"f4a0e71763504cca9d39670fc631d3fc","method":"POST","route":"/v1/console/actions","status":202,"duration_ms":8.269}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"f3f0e813294348489a30617a21d2ffeb","method":"GET","route":"/v1/approvals","status":200,"duration_ms":5.378}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"656650407e3043a3944e9c228feaf2cc","method":"POST","route":"/auth/local/login","status":200,"duration_ms":40.744}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"285c02f1f5fd4d03a8e7e63a4e3f5ee8","method":"GET","route":"/v1/me","status":200,"duration_ms":3.535}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"349ac55ac6e345beb6f81ef1fde38268","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":10.069}
+INFO     nexus.http:http_controls.py:20 {"event":"http.request","request_id":"af27a983055f49ba8e9a2dbac14a79e5","method":"POST","route":"/v1/approvals/{id}/decision","status":200,"duration_ms":8.706}
+============================== warnings summary ===============================
+..\..\..\..\..\2026-11-18\gi\work\nexus-flagship-evidence-20261207\browser-venv\Lib\site-packages\fastapi\testclient.py:1
+  LOCAL_WORKSPACE\Documents\Codex\2026-11-18\gi\work\nexus-flagship-evidence-20261207\browser-venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED ..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py::test_malformed_envelope_blocks_and_next_purchase_progresses[missing_action]
+FAILED ..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py::test_malformed_envelope_blocks_and_next_purchase_progresses[array]
+FAILED ..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py::test_malformed_envelope_blocks_and_next_purchase_progresses[null]
+3 failed, 1 warning in 2.26s

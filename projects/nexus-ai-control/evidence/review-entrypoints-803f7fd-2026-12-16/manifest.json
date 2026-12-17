@@ -1,0 +1,14 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "date": "2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "ci-status-recheck.json": "45e7c8e4d4c27e4e88da0505ed37e319ad0b1668548fd7449d6fc9dd28ab729e",
+    "inventory.json": "6deb89b519bccaf6520975b625290874e48799f8049145ae1bf68098037f8968",
+    "pr119-regression-original.py": "1fb9ffcfdf97aa5a5741e8dcb337c15deb3dccefb8e80481f228a5798769d34b",
+    "preassembly-remote-review.json": "239e729abd3c98e835a3230c64fe601622f5544cb1aac837ba376f025f2e284c",
+    "README.md": "3c1ff7dd754b465f3268beee80e1f5ed4bb474255e5e4f4e381b070e581b8ad9",
+    "verify.py": "6a8b405ec9b6ac9d5086d89d2b6caf3bd13d919bba1a84f2d067499535fbc3d0"
+  },
+  "scope": "Unsigned source/hash review navigation only;no new runtime/CI/image/model run or independent/production acceptance."
+}

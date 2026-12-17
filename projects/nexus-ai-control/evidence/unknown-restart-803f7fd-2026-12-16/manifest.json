@@ -1,0 +1,17 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "date": "2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "1a84ad993763b56cffca9b59aeea6280f34cd010ea12a7074b3b0bc24b1fdf31",
+    "protocol.json": "8d8662cd9b230c26546d2aea32a3260698c082c9c954490019272e8d77c0338f",
+    "README.md": "b8f75d486c33a617c6aa2d0e93c345884662ecc08d6417324bfdc5a11b4fd5c9",
+    "results.xml": "536d20f90652d2933d42a30f2e19eeb1efcabd3532dcb6dc013c79f545588ca0",
+    "run.json": "b1bc53a5322052f8908a796be7631f61ce35e941c62faf75b14cd4664cc99575",
+    "stored-state.json": "8a097ffd4088dd0087ca765a2195f12dde0eb7c252adb6b0e21c3e6bcda3f04a",
+    "test_unknown_restart.py": "d7a41d2097f3a98d47839744b3a35d27cec20cb7b355eb99d7f501094794c82f",
+    "validation.json": "7134eba1a5bd84e7354c83f675a0cc3cd487155ade4c64100e6c416f1b5dbb84",
+    "verify.py": "e6510fee349c249575f8d38ac6491e9300aa00afa7ab33cbe8bde29dcb0ce94a"
+  },
+  "scope": "Unsigned consistency evidence for one recorded committed-unknown graceful restart/lookup recovery. No product change,abrupt/in-flight crash,independent or production acceptance."
+}

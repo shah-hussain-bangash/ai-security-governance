@@ -1,0 +1,11 @@
+{
+  "count": 3,
+  "removed_task_owned_roots": [
+    "checkout",
+    "pip-cache",
+    "npm-cache"
+  ],
+  "generated_checkout_credentials_and_databases_removed": true,
+  "free_bytes_after": 65254838272,
+  "scope": "Only the three resolved directories inside work/fresh-setup-6a9e50b-20261215 were removed. New local clone,new venv/node_modules,generated .env/password/databases and task-owned caches removed. No primary checkout,credentials,settings,database or existing service changed. Reports and frozen runners retained without generated secret values."
+}

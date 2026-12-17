@@ -1,0 +1,9 @@
+{
+  "relative_root": "work/service-restart-7309990-20261217/fixtures",
+  "files": 16,
+  "bytes": 1190454,
+  "reparse_points": 0,
+  "retained_survivors": 0,
+  "owned_fixture_tree_removed": true,
+  "scope": "All owned launcher/API/worker/console handles exited; exact task-owned fixtures only. No primary/other process was signalled or killed."
+}

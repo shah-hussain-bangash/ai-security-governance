@@ -1,0 +1,2912 @@
+{
+  "date": "2026-12-10",
+  "application_source": "a93b255b2129d9588d2557cfd59d932798e9e5b1",
+  "actual_ci_checkout": "0bd26925b437d4bdc0ff662972e78bfc49499b1b",
+  "default_image": "sha256:7d2a7d95b839611e0a15b789081a1a0e80073582d1821db75a82fae394b254b1",
+  "scan_sha256": "c645fa6ab1102061a3f79159f426fc72eda6bd40fb863c8782fee3269ac604e9",
+  "sbom_sha256": "cae4f1232540aec8bd983f91cd630823193a0032e0d71f53417676d8189477e8",
+  "scanner": {
+    "name": "grype",
+    "version": "0.122.1"
+  },
+  "database": {
+    "schemaVersion": "v6.1.10",
+    "built": "2026-12-10T06:26:23Z",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+    "valid": true
+  },
+  "high_package_advisory_matches": 57,
+  "unique_high_advisory_ids": 16,
+  "unique_high_packages": 21,
+  "scanner_fix_state_counts": {
+    "wont-fix": 57
+  },
+  "groups": {
+    "gcc": {
+      "matches": 6,
+      "packages": [
+        "gcc-14-base",
+        "libgcc-s1",
+        "libstdc++6"
+      ],
+      "advisories": [
+        "CVE-2026-102010",
+        "CVE-2026-95619"
+      ]
+    },
+    "ncurses": {
+      "matches": 4,
+      "packages": [
+        "libncursesw6",
+        "libtinfo6",
+        "ncurses-base",
+        "ncurses-bin"
+      ],
+      "advisories": [
+        "CVE-2025-69720"
+      ]
+    },
+    "perl": {
+      "matches": 2,
+      "packages": [
+        "perl-base"
+      ],
+      "advisories": [
+        "CVE-2026-82560",
+        "CVE-2026-9538"
+      ]
+    },
+    "glibc": {
+      "matches": 4,
+      "packages": [
+        "libc-bin",
+        "libc6"
+      ],
+      "advisories": [
+        "CVE-2026-146837",
+        "CVE-2026-146838"
+      ]
+    },
+    "sqlite": {
+      "matches": 3,
+      "packages": [
+        "libsqlite3-0"
+      ],
+      "advisories": [
+        "CVE-2026-119373",
+        "CVE-2026-119374",
+        "CVE-2026-119379"
+      ]
+    },
+    "util-linux": {
+      "matches": 36,
+      "packages": [
+        "bsdutils",
+        "libblkid1",
+        "liblastlog2-2",
+        "libmount1",
+        "libsmartcols1",
+        "libuuid1",
+        "login",
+        "mount",
+        "util-linux"
+      ],
+      "advisories": [
+        "CVE-2026-76642",
+        "CVE-2026-78408",
+        "CVE-2026-78409",
+        "CVE-2026-78410"
+      ]
+    },
+    "acl": {
+      "matches": 2,
+      "packages": [
+        "libacl1"
+      ],
+      "advisories": [
+        "CVE-2026-54369",
+        "CVE-2026-54370"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "advisory": "CVE-2026-95619",
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-19",
+      "artifact_id": "8a928cc6733b8d4c",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/gcc-14-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/gcc-14-base/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/gcc-14-base:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/gcc-14-base:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-95619",
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-19",
+      "artifact_id": "2338ed612a82adf3",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/gcc-14-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libgcc-s1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libgcc-s1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libgcc-s1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-95619",
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-19",
+      "artifact_id": "7dc961cf921ecd08",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/gcc-14-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libstdc++6/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libstdc++6:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libstdc++6:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2025-69720",
+      "package": "libncursesw6",
+      "installed_version": "6.5+20250216-2",
+      "artifact_id": "212a71fa16031fdf",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libtinfo6/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libncursesw6/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libncursesw6:amd64.md5sums",
+          "layerID": "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+          "accessPath": "/var/lib/dpkg/info/libncursesw6:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2025-69720",
+      "package": "libtinfo6",
+      "installed_version": "6.5+20250216-2",
+      "artifact_id": "7402a3d31bb024db",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libtinfo6/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libtinfo6/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libtinfo6:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libtinfo6:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2025-69720",
+      "package": "ncurses-base",
+      "installed_version": "6.5+20250216-2",
+      "artifact_id": "3f9378db54aaac9e",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/ncurses-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/ncurses-base/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/ncurses-base.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/ncurses-base.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/ncurses-base.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/ncurses-base.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/ncurses-base.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/ncurses-base.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2025-69720",
+      "package": "ncurses-bin",
+      "installed_version": "6.5+20250216-2",
+      "artifact_id": "e96cb50e09a471e0",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/ncurses-bin/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/ncurses-bin/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/ncurses-bin.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/ncurses-bin.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/ncurses-bin.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/ncurses-bin.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-82560",
+      "package": "perl-base",
+      "installed_version": "5.40.1-6+deb13u1",
+      "artifact_id": "1ed310f43f3fc66d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-82560",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/perl-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/perl-base/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/perl-base.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/perl-base.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/perl-base.list",
+          "layerID": "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+          "accessPath": "/var/lib/dpkg/info/perl-base.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-9538",
+      "package": "perl-base",
+      "installed_version": "5.40.1-6+deb13u1",
+      "artifact_id": "1ed310f43f3fc66d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-9538",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/perl-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/perl-base/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/perl-base.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/perl-base.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/perl-base.list",
+          "layerID": "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+          "accessPath": "/var/lib/dpkg/info/perl-base.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-19",
+      "artifact_id": "8a928cc6733b8d4c",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/gcc-14-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/gcc-14-base/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/gcc-14-base:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/gcc-14-base:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-19",
+      "artifact_id": "2338ed612a82adf3",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/gcc-14-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libgcc-s1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libgcc-s1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libgcc-s1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-102010",
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-19",
+      "artifact_id": "7dc961cf921ecd08",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/gcc-14-base/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libstdc++6/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libstdc++6:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libstdc++6:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-146837",
+      "package": "libc-bin",
+      "installed_version": "2.41-12+deb13u6",
+      "artifact_id": "1e6424dca96aadb8",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-146837",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libc-bin/copyright",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/usr/share/doc/libc-bin/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.list",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.postinst",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.triggers",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.triggers"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-146837",
+      "package": "libc6",
+      "installed_version": "2.41-12+deb13u6",
+      "artifact_id": "4a749484849dabab",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-146837",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libc6/copyright",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/usr/share/doc/libc6/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc6:amd64.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc6:amd64.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc6:amd64.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc6:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-119373",
+      "package": "libsqlite3-0",
+      "installed_version": "3.46.1-7+deb13u2",
+      "artifact_id": "4bf5c63b07c21ab3",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libsqlite3-0/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libsqlite3-0/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libsqlite3-0:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libsqlite3-0:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-119379",
+      "package": "libsqlite3-0",
+      "installed_version": "3.46.1-7+deb13u2",
+      "artifact_id": "4bf5c63b07c21ab3",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libsqlite3-0/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libsqlite3-0/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libsqlite3-0:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libsqlite3-0:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "bsdutils",
+      "installed_version": "1:2.41.5-0+deb13u1",
+      "artifact_id": "f5152615a12aeb3d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/bsdutils/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/bsdutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "libblkid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "5c8cb5d5c2e5df78",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libblkid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libblkid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "liblastlog2-2",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd4b70ba8c48d583",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/liblastlog2-2/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/liblastlog2-2/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "libmount1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "cfe9c78846143096",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libmount1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libmount1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "libsmartcols1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "a6e51e84db754048",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libsmartcols1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libsmartcols1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "libuuid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "faedc3139e685610",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libuuid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libuuid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "login",
+      "installed_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "artifact_id": "9db9d188fa9e89fc",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/login/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/login/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.preinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.preinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.prerm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.conffiles"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.list",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.md5sums"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.postinst",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.postinst"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "mount",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd55752b0f187487",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/mount/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/mount/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78408",
+      "package": "util-linux",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "166978fa81223e72",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78408",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/util-linux/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/util-linux/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.prerm"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-119374",
+      "package": "libsqlite3-0",
+      "installed_version": "3.46.1-7+deb13u2",
+      "artifact_id": "4bf5c63b07c21ab3",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libsqlite3-0/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libsqlite3-0/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libsqlite3-0:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libsqlite3-0:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "bsdutils",
+      "installed_version": "1:2.41.5-0+deb13u1",
+      "artifact_id": "f5152615a12aeb3d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/bsdutils/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/bsdutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "libblkid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "5c8cb5d5c2e5df78",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libblkid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libblkid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "liblastlog2-2",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd4b70ba8c48d583",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/liblastlog2-2/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/liblastlog2-2/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "libmount1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "cfe9c78846143096",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libmount1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libmount1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "libsmartcols1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "a6e51e84db754048",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libsmartcols1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libsmartcols1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "libuuid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "faedc3139e685610",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libuuid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libuuid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "login",
+      "installed_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "artifact_id": "9db9d188fa9e89fc",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/login/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/login/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.preinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.preinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.prerm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.conffiles"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.list",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.md5sums"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.postinst",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.postinst"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "mount",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd55752b0f187487",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/mount/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/mount/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-76642",
+      "package": "util-linux",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "166978fa81223e72",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-76642",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/util-linux/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/util-linux/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.prerm"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "bsdutils",
+      "installed_version": "1:2.41.5-0+deb13u1",
+      "artifact_id": "f5152615a12aeb3d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/bsdutils/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/bsdutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "libblkid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "5c8cb5d5c2e5df78",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libblkid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libblkid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "liblastlog2-2",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd4b70ba8c48d583",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/liblastlog2-2/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/liblastlog2-2/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "libmount1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "cfe9c78846143096",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libmount1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libmount1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "libsmartcols1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "a6e51e84db754048",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libsmartcols1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libsmartcols1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "libuuid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "faedc3139e685610",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libuuid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libuuid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "login",
+      "installed_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "artifact_id": "9db9d188fa9e89fc",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/login/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/login/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.preinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.preinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.prerm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.conffiles"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.list",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.md5sums"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.postinst",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.postinst"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "mount",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd55752b0f187487",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/mount/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/mount/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78409",
+      "package": "util-linux",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "166978fa81223e72",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78409",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/util-linux/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/util-linux/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.prerm"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "bsdutils",
+      "installed_version": "1:2.41.5-0+deb13u1",
+      "artifact_id": "f5152615a12aeb3d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/bsdutils/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/bsdutils/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/bsdutils.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/bsdutils.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "libblkid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "5c8cb5d5c2e5df78",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libblkid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libblkid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libblkid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "liblastlog2-2",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd4b70ba8c48d583",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/liblastlog2-2/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/liblastlog2-2/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/liblastlog2-2:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "libmount1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "cfe9c78846143096",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libmount1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libmount1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libmount1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "libsmartcols1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "a6e51e84db754048",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libsmartcols1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libsmartcols1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libsmartcols1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "libuuid1",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "faedc3139e685610",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libuuid1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libuuid1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libuuid1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "login",
+      "installed_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "artifact_id": "9db9d188fa9e89fc",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/login/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/login/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.preinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.preinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/login.prerm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.conffiles"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.list",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.md5sums"
+        },
+        {
+          "path": "/var/lib/dpkg/info/login.defs.postinst",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/login.defs.postinst"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "mount",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "bd55752b0f187487",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/mount/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/mount/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/mount.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/mount.list"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-78410",
+      "package": "util-linux",
+      "installed_version": "2.41.5-0+deb13u1",
+      "artifact_id": "166978fa81223e72",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-78410",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/util-linux/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/util-linux/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.conffiles",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.list",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postinst",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.postrm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.postrm"
+        },
+        {
+          "path": "/var/lib/dpkg/info/util-linux.prerm",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/util-linux.prerm"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-146838",
+      "package": "libc-bin",
+      "installed_version": "2.41-12+deb13u6",
+      "artifact_id": "1e6424dca96aadb8",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-146838",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libc-bin/copyright",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/usr/share/doc/libc-bin/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.list",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.list"
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.postinst",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.postinst"
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc-bin.triggers",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc-bin.triggers"
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-146838",
+      "package": "libc6",
+      "installed_version": "2.41-12+deb13u6",
+      "artifact_id": "4a749484849dabab",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-146838",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libc6/copyright",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/usr/share/doc/libc6/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc6:amd64.conffiles",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc6:amd64.conffiles",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libc6:amd64.md5sums",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/info/libc6:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-54369",
+      "package": "libacl1",
+      "installed_version": "2.3.2-2+b1",
+      "artifact_id": "0af6f2d3417a318d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-54369",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libacl1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libacl1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libacl1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libacl1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    },
+    {
+      "advisory": "CVE-2026-54370",
+      "package": "libacl1",
+      "installed_version": "2.3.2-2+b1",
+      "artifact_id": "0af6f2d3417a318d",
+      "artifact_type": "deb",
+      "namespace": "debian:distro:debian:13",
+      "severity": "High",
+      "scanner_fix": {
+        "versions": [],
+        "state": "wont-fix"
+      },
+      "vendor_source": "https://security-tracker.debian.org/tracker/CVE-2026-54370",
+      "locations": [
+        {
+          "path": "/var/lib/dpkg/status",
+          "layerID": "sha256:f26b3a6e78bfa82a3355201c76ee269f57bc37b2172bfa0cba253446c1b62d42",
+          "accessPath": "/var/lib/dpkg/status",
+          "annotations": {
+            "evidence": "primary"
+          }
+        },
+        {
+          "path": "/usr/share/doc/libacl1/copyright",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/usr/share/doc/libacl1/copyright",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        },
+        {
+          "path": "/var/lib/dpkg/info/libacl1:amd64.md5sums",
+          "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+          "accessPath": "/var/lib/dpkg/info/libacl1:amd64.md5sums",
+          "annotations": {
+            "evidence": "supporting"
+          }
+        }
+      ],
+      "disposition": "Open for current-image technical/independent review; no suppression or risk acceptance"
+    }
+  ],
+  "vendor_pages_rechecked": [
+    "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+    "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+    "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+    "https://security-tracker.debian.org/tracker/CVE-2026-102010"
+  ],
+  "scope": "Current feed mapping and four targeted live vendor checks. Not a completed independent per-finding applicability review. Scanner wont-fix labels are not organization risk acceptance. No older-image dispositions, missing-file assertions, native compile flags or build inputs are transferred to this image."
+}

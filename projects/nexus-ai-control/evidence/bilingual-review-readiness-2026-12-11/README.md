@@ -1,0 +1,11 @@
+# Bilingual review readiness — 11 December 2026
+
+[Four-actual-output packet and review protocol](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/f09713a78977512a399c5cc0ad44165efc7c3102/docs/evidence/bilingual-review-packet-2026-12-11/README.md) · [Hash/blob binding](review-readiness.json) · [Offline validation](packet-validation.json).
+
+The application evidence commit `f09713a78977512a399c5cc0ad44165efc7c3102` prepares separate reference contexts and actual candidate answers, with blank reference/candidate worksheets bound to exact query/context/answer hashes. All eight committed packet artifacts were re-read from Git blobs and checked against local bytes. The six-file packet manifest, four row bindings, null judgments/attestations and 65 Markdown links passed offline integrity checks. No application/model test or scanner was run for this evidence-only change.
+
+The outputs are the historical four English/Arabic maintenance-policy calls at `1b8ea07`; the assessed procurement release remains `409cf90`. They are distinct from the eight canned fixture cases. No developer answer key or automated-positive judgment was exported into the reviewer contexts/answers. Qualified reviewers, validated reference labels, candidate judgments and adjudication remain pending; unsigned pseudonyms or separate accounts would not authenticate independent people. No quality/refusal metric or approval was generated.
+
+Source context is reconstructed from frozen uploaded text with historical exact-source assertions. Original citation envelopes/document IDs/versions and full provider wire prompts were not retained in that report. Content entailment review cannot prove current source authorization or citation freshness. Missing/deleted-source withholding is a server gate, not an observed model refusal. The public cases are not a protected/blinded benchmark; file separation only organizes review chronology.
+
+Current image findings, native provenance gaps and independent/customer/production gates remain HOLD. Existing 409cf90 scans/CI retain their 10 December source/date scopes; no new assessment is claimed. Testing stays archived with a proposed NEXUS-only update in application PR 120. Cloud/MLOps and System Design drafts stay local. No merge, primary upgrade, deployment or paid resource.

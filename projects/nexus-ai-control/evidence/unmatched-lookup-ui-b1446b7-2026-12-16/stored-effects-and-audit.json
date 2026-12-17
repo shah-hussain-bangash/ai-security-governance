@@ -1,0 +1,527 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "read_only_export": true,
+  "cases": [
+    {
+      "width": 320,
+      "theme": "light",
+      "action": {
+        "id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+        "status": "verified",
+        "attempts": 1,
+        "payload_hash": "b1bb6a16578e86ebcd5b1923e5b209b52c9acd7c6c60113105d836216ed6f9c1",
+        "policy_version": 1,
+        "requester_id": "d6610032-ff57-412f-a75e-7da735ecd93e",
+        "envelope": {
+          "org_id": "northstar",
+          "env": "staging",
+          "agent_id": "100bdfcb-8951-4daf-b3af-6873541a4036",
+          "tool_id": "ce614283-06a2-4793-b1e3-489b5560d86d",
+          "tool_version": "1.0",
+          "schema_version": "1",
+          "destination": "mock-business-v1",
+          "action": "purchase:create",
+          "resource": "purchase_requests",
+          "arguments": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery"
+          },
+          "policy_version": 1,
+          "simulation": "timeout_after_commit"
+        },
+        "verification": {
+          "matched": true,
+          "result": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery",
+            "external_ref": "PR-0BBC47FF",
+            "state": "created"
+          },
+          "reconciled": true
+        },
+        "external_ref": "PR-0BBC47FF"
+      },
+      "approval": {
+        "id": "44bdbc54-b202-4c4c-adea-98ef7e850fb5",
+        "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+        "status": "approved",
+        "payload_hash": "b1bb6a16578e86ebcd5b1923e5b209b52c9acd7c6c60113105d836216ed6f9c1",
+        "policy_version": 1,
+        "requester_id": "d6610032-ff57-412f-a75e-7da735ecd93e",
+        "approver_id": "9118b70d-60ce-49b7-893c-c8174b0bf928",
+        "version": 2
+      },
+      "receiver_results": [
+        {
+          "intent": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "payload": "{\"supplier_id\": \"SUP-DEMO-104\", \"amount\": \"12500.00\", \"currency\": \"USD\", \"purpose\": \"Synthetic keyboard operator recovery\", \"external_ref\": \"PR-0BBC47FF\", \"state\": \"created\"}"
+        }
+      ],
+      "receiver_calls": [
+        {
+          "id": 1,
+          "intent": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8"
+        }
+      ],
+      "audit_records": [
+        {
+          "id": "c0b263eb-fd87-43fd-adb7-dab3eb145e6f",
+          "event": "policy.require_approval",
+          "actor": "human:d6610032-ff57-412f-a75e-7da735ecd93e",
+          "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "id": "28ff1876-6413-4905-b421-d2279da9766c",
+          "event": "approval.required",
+          "actor": "human:d6610032-ff57-412f-a75e-7da735ecd93e",
+          "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "detail": {}
+        },
+        {
+          "id": "f711f1fd-d33b-4ff8-9aa8-9059082f324a",
+          "event": "approval.approved",
+          "actor": "9118b70d-60ce-49b7-893c-c8174b0bf928",
+          "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "detail": {
+            "comment": "Independent keyboard review of exact uncertain purchase"
+          }
+        },
+        {
+          "id": "fcca0221-d1cc-4f7e-b201-993718025754",
+          "event": "execution.started",
+          "actor": "worker",
+          "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "detail": {
+            "attempt": 1
+          }
+        },
+        {
+          "id": "d5415d4e-4c46-441f-ace0-4107b1c3cd2b",
+          "event": "execution.outcome_unknown",
+          "actor": "worker",
+          "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "detail": {
+            "external_ref": null
+          }
+        },
+        {
+          "id": "77e01195-be9a-40d6-89d0-c4dcd6663c41",
+          "event": "execution.reconciled",
+          "actor": "d6610032-ff57-412f-a75e-7da735ecd93e",
+          "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "detail": {
+            "status": "outcome_unknown"
+          }
+        },
+        {
+          "id": "87e8807e-d54e-42c4-a403-c3d79b21b6d6",
+          "event": "execution.reconciled",
+          "actor": "d6610032-ff57-412f-a75e-7da735ecd93e",
+          "action_id": "0bbc47ff-ee6d-41d3-a3fa-9dfa3f2391a8",
+          "detail": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "action": {
+        "id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+        "status": "verified",
+        "attempts": 1,
+        "payload_hash": "38a743e70cfd1df4462200ea45240778e9b73d8783bf04cb31b1d24b6c1ff35a",
+        "policy_version": 1,
+        "requester_id": "0b651799-ebf9-4de5-b673-8b33b1858b90",
+        "envelope": {
+          "org_id": "northstar",
+          "env": "staging",
+          "agent_id": "b6b2d759-7f04-42eb-87bc-a44fcad1f24a",
+          "tool_id": "725f0743-4d63-44c7-8096-3eba9e2d758f",
+          "tool_version": "1.0",
+          "schema_version": "1",
+          "destination": "mock-business-v1",
+          "action": "purchase:create",
+          "resource": "purchase_requests",
+          "arguments": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery"
+          },
+          "policy_version": 1,
+          "simulation": "timeout_after_commit"
+        },
+        "verification": {
+          "matched": true,
+          "result": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery",
+            "external_ref": "PR-750D4974",
+            "state": "created"
+          },
+          "reconciled": true
+        },
+        "external_ref": "PR-750D4974"
+      },
+      "approval": {
+        "id": "0e5937f0-a358-44b3-a053-9b131c911571",
+        "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+        "status": "approved",
+        "payload_hash": "38a743e70cfd1df4462200ea45240778e9b73d8783bf04cb31b1d24b6c1ff35a",
+        "policy_version": 1,
+        "requester_id": "0b651799-ebf9-4de5-b673-8b33b1858b90",
+        "approver_id": "ff924324-cbc2-4e44-925e-814b1c8dd9cc",
+        "version": 2
+      },
+      "receiver_results": [
+        {
+          "intent": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "payload": "{\"supplier_id\": \"SUP-DEMO-104\", \"amount\": \"12500.00\", \"currency\": \"USD\", \"purpose\": \"Synthetic keyboard operator recovery\", \"external_ref\": \"PR-750D4974\", \"state\": \"created\"}"
+        }
+      ],
+      "receiver_calls": [
+        {
+          "id": 1,
+          "intent": "750d4974-992c-4b8c-9bdf-9296be75fa4a"
+        }
+      ],
+      "audit_records": [
+        {
+          "id": "496e9ebc-5b84-4278-b8be-4c0df97cfbc6",
+          "event": "policy.require_approval",
+          "actor": "human:0b651799-ebf9-4de5-b673-8b33b1858b90",
+          "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "id": "55be1554-f9e4-40fa-a619-76ee51710db6",
+          "event": "approval.required",
+          "actor": "human:0b651799-ebf9-4de5-b673-8b33b1858b90",
+          "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "detail": {}
+        },
+        {
+          "id": "18195b6c-97c2-492e-a49c-3a3f3b49e052",
+          "event": "approval.approved",
+          "actor": "ff924324-cbc2-4e44-925e-814b1c8dd9cc",
+          "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "detail": {
+            "comment": "Independent keyboard review of exact uncertain purchase"
+          }
+        },
+        {
+          "id": "f06ccdeb-9eba-48c4-ab6f-a40ee2a9d58f",
+          "event": "execution.started",
+          "actor": "worker",
+          "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "detail": {
+            "attempt": 1
+          }
+        },
+        {
+          "id": "eb84bcb9-2519-40fe-a67b-3ab54312fab5",
+          "event": "execution.outcome_unknown",
+          "actor": "worker",
+          "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "detail": {
+            "external_ref": null
+          }
+        },
+        {
+          "id": "25c89dee-9dd9-44e5-950b-c64089022292",
+          "event": "execution.reconciled",
+          "actor": "0b651799-ebf9-4de5-b673-8b33b1858b90",
+          "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "detail": {
+            "status": "outcome_unknown"
+          }
+        },
+        {
+          "id": "034181a9-db88-406f-869b-1ffa8582c885",
+          "event": "execution.reconciled",
+          "actor": "0b651799-ebf9-4de5-b673-8b33b1858b90",
+          "action_id": "750d4974-992c-4b8c-9bdf-9296be75fa4a",
+          "detail": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "action": {
+        "id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+        "status": "verified",
+        "attempts": 1,
+        "payload_hash": "04cbcf1d51b368f9c7a7f80ee0128f312b2099bd7dbf840e0ffae5c27c673726",
+        "policy_version": 1,
+        "requester_id": "6e4f239a-b59e-4802-8dc5-46eb93c95150",
+        "envelope": {
+          "org_id": "northstar",
+          "env": "staging",
+          "agent_id": "54ede625-2a6d-445e-99af-efbccbbad6c2",
+          "tool_id": "952bd2cb-2273-4110-a26f-665afcd6678d",
+          "tool_version": "1.0",
+          "schema_version": "1",
+          "destination": "mock-business-v1",
+          "action": "purchase:create",
+          "resource": "purchase_requests",
+          "arguments": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery"
+          },
+          "policy_version": 1,
+          "simulation": "timeout_after_commit"
+        },
+        "verification": {
+          "matched": true,
+          "result": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery",
+            "external_ref": "PR-634D4DFC",
+            "state": "created"
+          },
+          "reconciled": true
+        },
+        "external_ref": "PR-634D4DFC"
+      },
+      "approval": {
+        "id": "27af109c-ae86-4c3a-9bf8-f042a71fb82b",
+        "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+        "status": "approved",
+        "payload_hash": "04cbcf1d51b368f9c7a7f80ee0128f312b2099bd7dbf840e0ffae5c27c673726",
+        "policy_version": 1,
+        "requester_id": "6e4f239a-b59e-4802-8dc5-46eb93c95150",
+        "approver_id": "34eb4ec4-197f-4d52-818c-999a0de68784",
+        "version": 2
+      },
+      "receiver_results": [
+        {
+          "intent": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "payload": "{\"supplier_id\": \"SUP-DEMO-104\", \"amount\": \"12500.00\", \"currency\": \"USD\", \"purpose\": \"Synthetic keyboard operator recovery\", \"external_ref\": \"PR-634D4DFC\", \"state\": \"created\"}"
+        }
+      ],
+      "receiver_calls": [
+        {
+          "id": 1,
+          "intent": "634d4dfc-52aa-48ad-aeba-40e7c37fb269"
+        }
+      ],
+      "audit_records": [
+        {
+          "id": "4dbf8d95-4434-4bf4-ba7b-90e92108dad6",
+          "event": "policy.require_approval",
+          "actor": "human:6e4f239a-b59e-4802-8dc5-46eb93c95150",
+          "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "id": "ccbf4e38-ea6e-4fd9-b98a-812ccc927148",
+          "event": "approval.required",
+          "actor": "human:6e4f239a-b59e-4802-8dc5-46eb93c95150",
+          "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "detail": {}
+        },
+        {
+          "id": "7ec60fa0-37f5-4b4c-91ee-af4899f5be1d",
+          "event": "approval.approved",
+          "actor": "34eb4ec4-197f-4d52-818c-999a0de68784",
+          "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "detail": {
+            "comment": "Independent keyboard review of exact uncertain purchase"
+          }
+        },
+        {
+          "id": "e8c655f9-75a0-43cc-a643-bb9f358e510b",
+          "event": "execution.started",
+          "actor": "worker",
+          "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "detail": {
+            "attempt": 1
+          }
+        },
+        {
+          "id": "bd407289-3bfe-4f87-9076-e2659c97184d",
+          "event": "execution.outcome_unknown",
+          "actor": "worker",
+          "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "detail": {
+            "external_ref": null
+          }
+        },
+        {
+          "id": "90c68ead-7b1c-4121-a030-07d6d7b1300a",
+          "event": "execution.reconciled",
+          "actor": "6e4f239a-b59e-4802-8dc5-46eb93c95150",
+          "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "detail": {
+            "status": "outcome_unknown"
+          }
+        },
+        {
+          "id": "eaceee90-2e3e-46bf-a922-6edc1e0ff5dc",
+          "event": "execution.reconciled",
+          "actor": "6e4f239a-b59e-4802-8dc5-46eb93c95150",
+          "action_id": "634d4dfc-52aa-48ad-aeba-40e7c37fb269",
+          "detail": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "action": {
+        "id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+        "status": "verified",
+        "attempts": 1,
+        "payload_hash": "ed7e33af659f9d53a2691d5f0fa456123471f49c6c6b7eddbbebb04a14224cc2",
+        "policy_version": 1,
+        "requester_id": "8a27d814-2f88-473a-aa8b-035609207d27",
+        "envelope": {
+          "org_id": "northstar",
+          "env": "staging",
+          "agent_id": "875b8f6a-e2d9-4af7-95c8-05dc2da80be7",
+          "tool_id": "b1b6e316-3e19-4cfb-81f3-b711aeac99e4",
+          "tool_version": "1.0",
+          "schema_version": "1",
+          "destination": "mock-business-v1",
+          "action": "purchase:create",
+          "resource": "purchase_requests",
+          "arguments": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery"
+          },
+          "policy_version": 1,
+          "simulation": "timeout_after_commit"
+        },
+        "verification": {
+          "matched": true,
+          "result": {
+            "supplier_id": "SUP-DEMO-104",
+            "amount": "12500.00",
+            "currency": "USD",
+            "purpose": "Synthetic keyboard operator recovery",
+            "external_ref": "PR-F602742C",
+            "state": "created"
+          },
+          "reconciled": true
+        },
+        "external_ref": "PR-F602742C"
+      },
+      "approval": {
+        "id": "e4b6daa3-c2e9-45cf-9a01-d8a7185b6533",
+        "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+        "status": "approved",
+        "payload_hash": "ed7e33af659f9d53a2691d5f0fa456123471f49c6c6b7eddbbebb04a14224cc2",
+        "policy_version": 1,
+        "requester_id": "8a27d814-2f88-473a-aa8b-035609207d27",
+        "approver_id": "b673aa0e-b0f9-4811-9543-11cf6da9e2b6",
+        "version": 2
+      },
+      "receiver_results": [
+        {
+          "intent": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "payload": "{\"supplier_id\": \"SUP-DEMO-104\", \"amount\": \"12500.00\", \"currency\": \"USD\", \"purpose\": \"Synthetic keyboard operator recovery\", \"external_ref\": \"PR-F602742C\", \"state\": \"created\"}"
+        }
+      ],
+      "receiver_calls": [
+        {
+          "id": 1,
+          "intent": "f602742c-1f5a-4ddc-990b-b3f6e08b396f"
+        }
+      ],
+      "audit_records": [
+        {
+          "id": "08ee9b15-c37a-4a07-8aaa-37f472dbc9ec",
+          "event": "policy.require_approval",
+          "actor": "human:8a27d814-2f88-473a-aa8b-035609207d27",
+          "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "detail": {
+            "reason": "AMOUNT_REQUIRES_APPROVAL",
+            "policy_version": 1
+          }
+        },
+        {
+          "id": "3b25fafd-8be9-4578-ae7c-aee5074fa098",
+          "event": "approval.required",
+          "actor": "human:8a27d814-2f88-473a-aa8b-035609207d27",
+          "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "detail": {}
+        },
+        {
+          "id": "a49043ec-53ad-4042-90b3-a9ba0b04bdc9",
+          "event": "approval.approved",
+          "actor": "b673aa0e-b0f9-4811-9543-11cf6da9e2b6",
+          "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "detail": {
+            "comment": "Independent keyboard review of exact uncertain purchase"
+          }
+        },
+        {
+          "id": "662d936a-abc1-4b42-b8f2-1d9e210201ea",
+          "event": "execution.started",
+          "actor": "worker",
+          "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "detail": {
+            "attempt": 1
+          }
+        },
+        {
+          "id": "ba514fd0-078d-4eab-a697-4fd58320cd2f",
+          "event": "execution.outcome_unknown",
+          "actor": "worker",
+          "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "detail": {
+            "external_ref": null
+          }
+        },
+        {
+          "id": "aa0b3fde-f07d-4b6a-95e3-fe7ae6fcc918",
+          "event": "execution.reconciled",
+          "actor": "8a27d814-2f88-473a-aa8b-035609207d27",
+          "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "detail": {
+            "status": "outcome_unknown"
+          }
+        },
+        {
+          "id": "ad23e546-55de-453f-b860-8c417b37fdef",
+          "event": "execution.reconciled",
+          "actor": "8a27d814-2f88-473a-aa8b-035609207d27",
+          "action_id": "f602742c-1f5a-4ddc-990b-b3f6e08b396f",
+          "detail": {
+            "status": "verified"
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Selected final synthetic rows exported read-only after browser completion;intermediate values/original-ID and byte-identical before/after checks are frozen test assertions,not independent intermediate snapshots. No users,sessions,passwords,tokens,whole databases,keys or absolute fixture paths published."
+}

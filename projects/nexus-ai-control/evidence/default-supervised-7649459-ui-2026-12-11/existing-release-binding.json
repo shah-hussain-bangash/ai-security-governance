@@ -1,0 +1,12 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "source_security_evidence_commit": "5d12c0a9a7cdd538f514919053a0359c89f62710",
+  "source_ci_receipt_path": "projects/nexus-ai-control/evidence/durable-cancellation-7649459-2026-12-11/ci-completion.json",
+  "source_ci_receipt_sha256": "6c3498b59f8e2a679e92bf3372a8ce9dc13c5ad7f8841ce57e75771b33423373",
+  "run_id": 48773652230,
+  "existing_hosted_browser_cases": 60,
+  "new_local_ui_cases": 8,
+  "new_image_builds_or_scans": 0,
+  "runtime_source_changed": false,
+  "scope": "Existing exact-source CI/images remain their original source/time. This additional local UI packet changes no runtime files and does not claim 68 hosted cases or a new CI/image assessment."
+}

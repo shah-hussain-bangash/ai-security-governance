@@ -1,0 +1,25 @@
+{
+  "final_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "retained_run": 49985034481,
+  "retained_event": "push",
+  "actions": [
+    {
+      "run_id": 49985042004,
+      "source": "7309990cb39bea01586ea3fa5651871504814d56",
+      "previous_status": "queued",
+      "previous_conclusion": null,
+      "action": "cancel_requested",
+      "reason": "Duplicate final-source PR run;retained push run is already exercising all11jobs."
+    },
+    {
+      "run_id": 49983447713,
+      "source": "c8f6421c4f2b6ab4fc6e60819e03c1459620c9cf",
+      "previous_status": "in_progress",
+      "previous_conclusion": null,
+      "action": "cancel_requested",
+      "reason": "Superseded source with four retained failed browser tests;new source corrects test browser selection and will repeat all checks/images."
+    }
+  ],
+  "checked_at_utc": "2026-12-17T05:38:04.868809+00:00",
+  "scope": "No failure erased or counted as pass. Four earlier browser failures and completed superseded image records retained separately. No merge/deployment."
+}

@@ -1,0 +1,45 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "checked_at_utc": "2026-12-17T06:40:21.279304+00:00",
+  "roots": [
+    {
+      "relative_root": "work/forced-surface-fresh-setup-7309990-20261217/checkout",
+      "files": 13942,
+      "bytes": 531777665,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-fresh-setup-7309990-20261217/pip-cache",
+      "files": 177,
+      "bytes": 44055973,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-fresh-setup-7309990-20261217/npm-cache",
+      "files": 147,
+      "bytes": 22394482,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-fresh-setup-7309990-20261217/npm-user.rc",
+      "files": 1,
+      "bytes": 0,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/forced-surface-fresh-setup-7309990-20261217/npm-global.rc",
+      "files": 1,
+      "bytes": 0,
+      "reparse_points": 0,
+      "removed": true
+    }
+  ],
+  "removed": true,
+  "reparse_points": 0,
+  "processes_started": "Only synchronous clone/install/build/in-process smoke child commands, all returned; no server/OS worker started by this drill. No process termination performed.",
+  "scope": "Only five exact task-owned roots; original repositories, primary credentials/settings/services/databases and earlier task state untouched."
+}

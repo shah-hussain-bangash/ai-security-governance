@@ -1,0 +1,13 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "files_sha256": {
+    "keyboard_current_complete_narrow.py": "7c9a67a54eb5274e1937a831a2023da1d05465238944476032695c6ef0845bcc",
+    "keyboard_current_complete_wide.py": "f778c77d7d4de21fa5f999dfe9060e6633352e0fe6b7568e3f7e3a93240ebbd5",
+    "keyboard_current_stop.py": "5e96bae5fa44ac5cadfd324f7d389aff43a0b912c78024a9cc5c21be5bcbf10f",
+    "test_current_keyboard_operator.py": "57638bcaa14471be3b8b68ee06cf5674a5a5b7960d2da8c2b4e51293fcb65b51",
+    "conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330"
+  },
+  "expected_routes": 10,
+  "expected_operator_cases": 4,
+  "source": "Three unchanged previously used keyboard probes plus one new direct-action operator probe. Immutable frozen bytes before execution;AST check and runtime guards prohibit listed non-keyboard helpers. No human/AT/full accessibility acceptance."
+}

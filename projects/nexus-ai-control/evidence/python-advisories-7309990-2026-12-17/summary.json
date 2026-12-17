@@ -1,0 +1,659 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "input_sha256": "f16ad4d2ae225a663b775a5d32cd08d42f3118972697175b21ccfc573ae736c7",
+  "completed_at_utc": "2026-12-17T07:47:19.601153+00:00",
+  "status": "COMPLETE",
+  "coordinates_queried": 30,
+  "direct": 10,
+  "transitive": 19,
+  "installer": 1,
+  "installed_coordinates_with_matches": 0,
+  "installed_match_records": 0,
+  "installed_unique_ids": [],
+  "separate_positive_control_detected": true,
+  "rows": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "installed_name_version": "annotated-doc==0.0.7",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "installed_name_version": "annotated-types==0.8.0",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "installed_name_version": "anyio==4.16.0",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "installed_name_version": "certifi==2026.11.20",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "installed_name_version": "cffi==2.1.1",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "installed_name_version": "click==8.5.1",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "cryptography",
+      "version": "51.0.1",
+      "installed_name_version": "cryptography==51.0.1",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.141.1",
+      "installed_name_version": "fastapi==0.141.1",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.6",
+      "installed_name_version": "greenlet==3.5.6",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "installed_name_version": "h11==0.16.0",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "installed_name_version": "httpcore==1.0.9",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "installed_name_version": "httpx==0.28.1",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "installed_name_version": "idna==3.22",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5",
+      "installed_name_version": "numpy==2.3.5",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "installed_name_version": "pillow==13.0.0",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pip",
+      "version": "26.2.1",
+      "installed_name_version": "pip==26.2.1",
+      "role": "installer",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.9",
+      "installed_name_version": "psycopg==3.3.9",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "psycopg-binary",
+      "version": "3.3.9",
+      "installed_name_version": "psycopg-binary==3.3.9",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "installed_name_version": "pycparser==3.12",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.13.4",
+      "installed_name_version": "pydantic==2.13.4",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.46.4",
+      "installed_name_version": "pydantic_core==2.46.4",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.15.0",
+      "installed_name_version": "PyJWT==2.15.0",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pypdfium2",
+      "version": "5.13.0",
+      "installed_name_version": "pypdfium2==5.13.0",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "socksio",
+      "version": "1.0.0",
+      "installed_name_version": "socksio==1.0.0",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.0.57",
+      "installed_name_version": "SQLAlchemy==2.0.57",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "installed_name_version": "starlette==1.10.0",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "installed_name_version": "typing-inspection==0.4.5",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "installed_name_version": "typing_extensions==4.16.0",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "installed_name_version": "tzdata==2026.6",
+      "role": "transitive",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.52.1",
+      "installed_name_version": "uvicorn==0.52.1",
+      "role": "direct",
+      "installed": true,
+      "osv_ids": [],
+      "matches": [],
+      "advisory_aliases": {},
+      "disposition": "No OSV IDs returned in this query scope;not proof of security or complete coverage"
+    },
+    {
+      "name": "pip",
+      "version": "25.0.1",
+      "role": "positive-control",
+      "installed": false,
+      "expected_advisory": "GHSA-4xh5-x5gv-qwph",
+      "purpose": "Known affected package coordinate from a published advisory;not installed by this task and not attributed to the fresh Windows runtime.",
+      "osv_ids": [
+        "GHSA-4xh5-x5gv-qwph",
+        "GHSA-58qw-9mgm-455v",
+        "GHSA-6vgw-5pg2-w6jp",
+        "GHSA-jp4c-xjxw-mgf9",
+        "GHSA-qwm4-qh6w-59xr",
+        "GHSA-wf93-45jw-7689",
+        "PYSEC-2026-1795",
+        "PYSEC-2026-1796",
+        "PYSEC-2026-196",
+        "PYSEC-2026-2875",
+        "PYSEC-2026-2876",
+        "PYSEC-2026-3721"
+      ],
+      "matches": [
+        {
+          "id": "GHSA-4xh5-x5gv-qwph",
+          "modified": "2026-09-10T03:50:27.949321Z"
+        },
+        {
+          "id": "GHSA-58qw-9mgm-455v",
+          "modified": "2026-09-10T03:50:42.838011Z"
+        },
+        {
+          "id": "GHSA-6vgw-5pg2-w6jp",
+          "modified": "2026-09-10T03:50:34.266257Z"
+        },
+        {
+          "id": "GHSA-jp4c-xjxw-mgf9",
+          "modified": "2026-09-10T03:50:44.656580Z"
+        },
+        {
+          "id": "GHSA-qwm4-qh6w-59xr",
+          "modified": "2026-09-10T03:50:52.923367Z"
+        },
+        {
+          "id": "GHSA-wf93-45jw-7689",
+          "modified": "2026-09-10T03:51:09.636289Z"
+        },
+        {
+          "id": "PYSEC-2026-1795",
+          "modified": "2026-07-07T17:48:06.199964Z"
+        },
+        {
+          "id": "PYSEC-2026-1796",
+          "modified": "2026-07-07T17:48:06.240646Z"
+        },
+        {
+          "id": "PYSEC-2026-196",
+          "modified": "2026-07-13T16:45:04.859457Z"
+        },
+        {
+          "id": "PYSEC-2026-2875",
+          "modified": "2026-07-13T16:31:33.455648Z"
+        },
+        {
+          "id": "PYSEC-2026-2876",
+          "modified": "2026-07-13T16:32:57.447552Z"
+        },
+        {
+          "id": "PYSEC-2026-3721",
+          "modified": "2026-09-10T11:15:08.939447Z"
+        }
+      ],
+      "advisory_aliases": {
+        "GHSA-4xh5-x5gv-qwph": [
+          "CVE-2025-8869",
+          "PYSEC-2026-1795"
+        ],
+        "GHSA-58qw-9mgm-455v": [
+          "CVE-2026-3219",
+          "PYSEC-2026-2875"
+        ],
+        "GHSA-6vgw-5pg2-w6jp": [
+          "CVE-2026-1703",
+          "PYSEC-2026-1796"
+        ],
+        "GHSA-jp4c-xjxw-mgf9": [
+          "CVE-2026-6357",
+          "PYSEC-2026-2876"
+        ],
+        "GHSA-qwm4-qh6w-59xr": [
+          "CVE-2026-13346",
+          "PYSEC-2026-3721"
+        ],
+        "GHSA-wf93-45jw-7689": [
+          "CVE-2026-8643",
+          "PYSEC-2026-196"
+        ],
+        "PYSEC-2026-1795": [
+          "CVE-2025-8869",
+          "GHSA-4xh5-x5gv-qwph"
+        ],
+        "PYSEC-2026-1796": [
+          "CVE-2026-1703",
+          "GHSA-6vgw-5pg2-w6jp"
+        ],
+        "PYSEC-2026-196": [
+          "CVE-2026-8643",
+          "GHSA-wf93-45jw-7689"
+        ],
+        "PYSEC-2026-2875": [
+          "CVE-2026-3219",
+          "GHSA-58qw-9mgm-455v"
+        ],
+        "PYSEC-2026-2876": [
+          "CVE-2026-6357",
+          "GHSA-jp4c-xjxw-mgf9"
+        ],
+        "PYSEC-2026-3721": [
+          "CVE-2026-13346",
+          "GHSA-qwm4-qh6w-59xr"
+        ]
+      },
+      "disposition": "OPEN; no suppression or risk acceptance"
+    }
+  ],
+  "receipts": [
+    {
+      "label": "batch-0",
+      "url": "https://api.osv.dev/v1/querybatch",
+      "method": "POST",
+      "started_at_utc": "2026-12-17T07:47:09.936821+00:00",
+      "request_sha256": "dd7718f654869358e6eec2af738c6dc662a9456faac0b563897b064ef4fb90b0",
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:10 GMT",
+      "etag": null,
+      "response_sha256": "8150b64200331d3a9419360693b1651552d671337db5b40b09072f9ec1ea0a62",
+      "response_bytes": 930,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:10.857665+00:00"
+    },
+    {
+      "label": "advisory-0",
+      "url": "https://api.osv.dev/v1/vulns/GHSA-4xh5-x5gv-qwph",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:10.857821+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:10 GMT",
+      "etag": null,
+      "response_sha256": "c82fed6e12b08e8d6edf9ba670b23adb801b34b18c2ed589a23ba8061b365c0a",
+      "response_bytes": 3743,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:11.293966+00:00"
+    },
+    {
+      "label": "advisory-1",
+      "url": "https://api.osv.dev/v1/vulns/GHSA-58qw-9mgm-455v",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:11.294016+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:12 GMT",
+      "etag": null,
+      "response_sha256": "827db47ed668375624b5c3203b76ad51806ca5f0fac36c3221de928a27d00d24",
+      "response_bytes": 3076,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:12.319164+00:00"
+    },
+    {
+      "label": "advisory-2",
+      "url": "https://api.osv.dev/v1/vulns/GHSA-6vgw-5pg2-w6jp",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:12.319229+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:12 GMT",
+      "etag": null,
+      "response_sha256": "702bc08d395ce541210967598c3ea072ae4d1616cd5abf5fcb08086bc8677be6",
+      "response_bytes": 2792,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:12.877373+00:00"
+    },
+    {
+      "label": "advisory-3",
+      "url": "https://api.osv.dev/v1/vulns/GHSA-jp4c-xjxw-mgf9",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:12.877422+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:13 GMT",
+      "etag": null,
+      "response_sha256": "d6959251ffaab1f04b1b654863841ac9d6fe7f932d5bcef915718acb6524272a",
+      "response_bytes": 3116,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:13.409672+00:00"
+    },
+    {
+      "label": "advisory-4",
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qwm4-qh6w-59xr",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:13.409729+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:14 GMT",
+      "etag": null,
+      "response_sha256": "833f87013642088935a7de219b1a9c4c8b16f2a128bf401775aa26dc527eca05",
+      "response_bytes": 3366,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:14.431888+00:00"
+    },
+    {
+      "label": "advisory-5",
+      "url": "https://api.osv.dev/v1/vulns/GHSA-wf93-45jw-7689",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:14.431944+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:15 GMT",
+      "etag": null,
+      "response_sha256": "14f311889fa2b4d7cc4fb53df260cca536f1aaafff764e13e4b235c84a0a45af",
+      "response_bytes": 5221,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:15.443419+00:00"
+    },
+    {
+      "label": "advisory-6",
+      "url": "https://api.osv.dev/v1/vulns/PYSEC-2026-1795",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:15.443457+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:15 GMT",
+      "etag": null,
+      "response_sha256": "652bdeb2ae4f2459f50c9500fc221f8363e963ed1d9bb4d859a929b2b82d678c",
+      "response_bytes": 3608,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:16.051938+00:00"
+    },
+    {
+      "label": "advisory-7",
+      "url": "https://api.osv.dev/v1/vulns/PYSEC-2026-1796",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:16.051972+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:16 GMT",
+      "etag": null,
+      "response_sha256": "1271b7823b9cc9b3921e0a95092cd6846875b7a73aff0191e4e7af12fbc28680",
+      "response_bytes": 2713,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:16.661631+00:00"
+    },
+    {
+      "label": "advisory-8",
+      "url": "https://api.osv.dev/v1/vulns/PYSEC-2026-196",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:16.661665+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:16 GMT",
+      "etag": null,
+      "response_sha256": "77646b2de8685ab9f3af4ed07ecc912fa8762afe4f75e759a1d1653251667127",
+      "response_bytes": 2453,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:17.109767+00:00"
+    },
+    {
+      "label": "advisory-9",
+      "url": "https://api.osv.dev/v1/vulns/PYSEC-2026-2875",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:17.109814+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:17 GMT",
+      "etag": null,
+      "response_sha256": "56174867fb3d81ac4053b7f000dd7c86b3200df31ff3842ab163677a0bfe0e88",
+      "response_bytes": 2938,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:17.553281+00:00"
+    },
+    {
+      "label": "advisory-10",
+      "url": "https://api.osv.dev/v1/vulns/PYSEC-2026-2876",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:17.553311+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:18 GMT",
+      "etag": null,
+      "response_sha256": "6066dae17217d75b6e9b7a7a8e63ad29502c0beb0910b6aa175fde0ed1c55a0f",
+      "response_bytes": 3031,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:18.553365+00:00"
+    },
+    {
+      "label": "advisory-11",
+      "url": "https://api.osv.dev/v1/vulns/PYSEC-2026-3721",
+      "method": "GET",
+      "started_at_utc": "2026-12-17T07:47:18.553404+00:00",
+      "request_sha256": null,
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 07:47:19 GMT",
+      "etag": null,
+      "response_sha256": "6c753633e85fa7b357e9ecafca983995237ca54dd99f37420fb4ef8566284c7b",
+      "response_bytes": 2825,
+      "status": "received",
+      "ended_at_utc": "2026-12-17T07:47:19.600837+00:00"
+    }
+  ],
+  "osv_database_global_version": "Not exposed by querybatch API;raw response hashes/date and each advisory modified field retained.",
+  "no_package_installed_or_upgraded": true,
+  "images": "HOLD/HOLD",
+  "finding_disposition": "OPEN",
+  "production_acceptance": false,
+  "scope": "Public package name/version queries only,from actual fresh Windows runtime inventory. Not a new install,pip consistency check,image/runtime/native library scan,exploitability,OS/CPython/wheel provenance or accepted risk. Dev dependencies outside this measured environment are excluded. Batch results are OSV version-coordinate matches,not a qualified installed vulnerability or reachability/native applicability verdict. No matched IDs is limited to the recorded query/service coverage. Positive control is a query only,never installed."
+}

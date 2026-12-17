@@ -1,0 +1,53 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "freeze_commit": "b27db438b09e444c1c9eb01f3400bbfd11a32ca7",
+  "folder": "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16",
+  "files": [
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/.gitattributes",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/protocol.json",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/README.md",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/components/test_burst.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/components/test_encrypted.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/components/test_negative_tls.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/components/test_signed.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/components/test_tls.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/inflight/test_inflight.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/keyboard/conftest.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/keyboard/keyboard_current_complete_narrow.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/keyboard/keyboard_current_complete_wide.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/keyboard/keyboard_current_stop.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/keyboard/test_current_keyboard_operator.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/model/artifact_store.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/model/capture_run.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/model/cases.json",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/model/protocol.json",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/model/test_artifact_store.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/native/test_restart.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/native/test_unknown_restart.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/stale/conftest.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/stale/test_stale.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/unmatched/conftest.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/unmatched/keyboard_helpers.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/unmatched/test_unmatched_operator.py",
+    "docs/evidence/envelope-candidate-389e63a-protocol-2026-12-16/freeze-manifest.json"
+  ],
+  "phases": [
+    {
+      "phase": "storage-faults",
+      "exit_code": 0,
+      "elapsed_seconds": 0.904
+    },
+    {
+      "phase": "fixture",
+      "exit_code": 0,
+      "elapsed_seconds": 2.903
+    },
+    {
+      "phase": "local",
+      "exit_code": 0,
+      "elapsed_seconds": 7.443
+    }
+  ],
+  "actual_call_scope": "At most6 calls in separate local phase;read report/artifact state for measured count,no retries.",
+  "scope": "Separately frozen storage/canned-fixture/local-model campaign. At most six actual calls;all results retained,no retries or service/settings/weights changes."
+}

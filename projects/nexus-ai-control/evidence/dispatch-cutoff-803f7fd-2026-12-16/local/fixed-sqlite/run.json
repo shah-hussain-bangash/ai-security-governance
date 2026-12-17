@@ -1,0 +1,10 @@
+{
+  "base_product_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_files_sha256": {
+    "backend/nexus/worker.py": "a7d6f23e9b8a3437fe4a1c5a02a050f6a7787410ec106b7fb146f45a34b6b5b0",
+    "backend/tests/test_dispatch_cutoff_atomicity.py": "50657833b5a0a5be85e3b416d58a44b9acf533e8a4954b00270a180c911b1eae"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 19.079,
+  "scope": "Fixed working source,SQLite cutoff/dispatch eligibility/stale completion/flagship component checks;commit identity assigned only after exact bytes committed."
+}

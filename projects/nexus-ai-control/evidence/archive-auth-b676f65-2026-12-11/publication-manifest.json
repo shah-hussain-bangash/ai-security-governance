@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "assessed_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "experimental_image": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "archive-correlation.json": "7d457cc99fe9a680ac4d038fa2847e08f438b64b4f2b0d4964058fbf005d1422",
+    "archive-key.asc": "85309b698b7bdac6f21de64aa1eaa998470bbd9c8c853ea274d0c27a95013210",
+    "archive-key.gpg": "aff7b0bd431039349cfd2b8e97e722f360f61dd02f1c2087f911d80c5bd57614",
+    "expected-archives.json": "0ec070fe5aef7cb1abfec938eb050dc5baef82903088c943410bedc088f5ce33",
+    "index-retrieval.json": "a68f8f8788a9e8c8c1dcf0481cdde2ce47650af2f44b7954e2c419f46167342b",
+    "indexes/resolute-Packages.xz": "ed9ac41cb263efaecc5a06a0742dc56570e2fb5ff94c4f2e4b2fbdcddd73cf24",
+    "indexes/resolute-security-Packages.xz": "9d853ee3f983e0766087044f4aaf848373cd203a5571bec10aa7f9f446229260",
+    "indexes/resolute-security-Sources.xz": "5d764353066408cd4eed81d6512effab4141291d84e43edc0d4857e13182789d",
+    "indexes/resolute-Sources.xz": "dce0fc8e2a473b26f729b1204fd4c12ae068428f743f96761392a059ab7bbfcd",
+    "indexes/resolute-updates-Packages.xz": "d60b4593a807599c2b9af66ff3f7903fdcf048328f396f1ff6c5e678c13a4c3b",
+    "indexes/resolute-updates-Sources.xz": "627c5ffa85a1f61c867f182f6e7960cca6b3c0b5fabe4efd22e1be1b943626d6",
+    "initial-restricted-retrieval.json": "6cdd1884ba385237b7f7a15e4c081693edd210829a96309600fb3a6521700e1e",
+    "portable-verification.json": "2de545d6174e44721e4d44f1725eea2a324b67018d0802a7748c9bc2e838414b",
+    "README.md": "bce4afa8cd742b3d19cedcd5cf576d40bb4df05231821f90088115105decf957",
+    "release-verification.json": "8c9fc03b01176bdb793e363d4ec78bcfa60b2dab7d85c299fc7f5e04312dc6f3",
+    "resolute-security.InRelease": "974ff04c41a7f5d48615a4b5c9b6c4655cc508f994cf110e747be16f7a4dfd15",
+    "resolute-updates.InRelease": "9b00bae96bec59244c0252eb85f274ba9b94a1c8ff32e85ca89ad66f71f6fb7c",
+    "resolute.InRelease": "45f95ce276cdba3e41870516a130e03c58b8b7a79e9546b0efe9e526d255740c",
+    "retrieval.json": "8fab9235a75e57b27542f5edadabbdfa2419cbdfad57152b57fafc06d37d051e",
+    "trust-anchor-and-limits.json": "aa34522695210cd4db1b40267b0f588e8ebbe8b311e667be2174de60aaa93748",
+    "verification-controls.json": "bf602095abe58e3b6035b1e1eb84eeaa9fa2cec42a894fa503196d5a454e8ec1",
+    "verify_archive_chain.py": "b39ec9b0316d2b58dc82b8033f946c348236cf05dc147196ca4dcb3db6fcb0ae"
+  },
+  "scope": "Excludes this manifest. Signed archive/index proof only; pin immutable publication commit. No finding disposition or new image assessment."
+}

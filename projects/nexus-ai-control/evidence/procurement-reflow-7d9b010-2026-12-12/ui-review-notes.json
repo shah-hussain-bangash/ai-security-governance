@@ -1,0 +1,58 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "selected_current_visual_reviews": [
+    {
+      "capture": "docs/evidence/procurement-reflow-7d9b010-narrow-captures-2026-12-12/narrow-320-light-create.png",
+      "capture_sha256": "cab5c9a820c7b77bc9cc1d0c6f667f76d4713e9bb61dcabd04f729a55896d6e8",
+      "receipt_sha256": "23d5c1c38e88aee416b5496e6b26301142d0093a3e292cb59c50990ef3339359",
+      "observed": "Native supplier-condition checkbox is compact and stays inside the form. Supplier, amount and purpose are visible; header/footer and remaining copy extend beyond this scrolled viewport."
+    },
+    {
+      "capture": "docs/evidence/procurement-reflow-7d9b010-narrow-captures-2026-12-12/narrow-320-dark-business-review.png",
+      "capture_sha256": "604f834cc357641972b45eb2a21a2a2fd6e47b3cf9e7179564921ed42b706a32",
+      "receipt_sha256": "23d5c1c38e88aee416b5496e6b26301142d0093a3e292cb59c50990ef3339359",
+      "observed": "Independent-review explanation, decision note and separate wrapped Reject/Approve controls fit horizontally inside the320px dialog. Upper request details lie above this viewport."
+    },
+    {
+      "capture": "docs/evidence/procurement-reflow-7d9b010-narrow-captures-2026-12-12/narrow-320-light-native-slot-2.png",
+      "capture_sha256": "2462251d17795dc9e0ca8a861e7b9bcf7029f49dfa1fc98a73c395de3dcccf7d",
+      "receipt_sha256": "23d5c1c38e88aee416b5496e6b26301142d0093a3e292cb59c50990ef3339359",
+      "observed": "Year subfield has a blue selection highlight and surrounding cyan focus styling. This one sampled native-field state is visible; no complete native focus/contrast or assistive-technology acceptance inferred."
+    },
+    {
+      "capture": "docs/evidence/procurement-reflow-7d9b010-completion-captures-2026-12-12/complete-1440-dark-final.png",
+      "capture_sha256": "13f2602f1aab06c46eb1bdeda08e6b4675eaccba323b7c0443e5862f1db339cf",
+      "receipt_sha256": "592cec6e0929773a03e2369531019ed6a09f49c56883568864527d0470f61086",
+      "observed": "Succeeded,5/5 checkpoints and cursor5 visible with the first completed step; lower steps lie below viewport. Saved-and-queued notice records the earlier creation event."
+    },
+    {
+      "capture": "docs/evidence/procurement-reflow-7d9b010-rejection-captures-2026-12-12/reject_purchase-320-dark-final.png",
+      "capture_sha256": "1d428426ac81fc3910b0524e0e91b96462d36359c95b2a61e484c9d3d219f1ee",
+      "receipt_sha256": "91fa1562219e7443ba1ece93a3e8cff7a6a8156877b23e5fc8050f1a20407c3b",
+      "observed": "Failed action,3/5 checkpoints and explicit rejected/not-sent/new-review explanation fit within narrow content. Earlier supplier completion remains visible; lower steps extend below viewport."
+    },
+    {
+      "capture": "docs/evidence/procurement-reflow-7d9b010-checkbox-captures-2026-12-12/condition-checkbox-320-light.png",
+      "capture_sha256": "511c3f9e84b91b46cbe1e76d7f483012c7a8bc0afd92b95fa8e84ea765678a92",
+      "receipt_sha256": "f22749517210323495dcfe1cfffe7e3927faa1f5d4a88480a8c851586c4b2a37",
+      "observed": "Compact unchecked condition control shows a focus outline after keyboard toggling; its explanatory label, supplier, amount and purpose visible. Footer is outside current viewport."
+    }
+  ],
+  "selected_historical_reviews": {
+    "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+    "folder": "docs/evidence/procurement-reflow-before-captures-2026-12-12",
+    "rows": [
+      {
+        "capture": "checkbox-before-320-light.png",
+        "observed": "Oversized native checkbox appears within the original form; layout diagnosis separately identifies its244px host width plus4px margin against244px form.",
+        "capture_sha256": "af3f391ac6fcf77865b58eaa06f05f02b6eb65168d925497f3a2d5e6f22f35c2"
+      },
+      {
+        "capture": "native-focus-before-320-light.png",
+        "observed": "Year highlight/cyan focus styling visible in this selected old-source native field sample; not a native focus failure or complete acceptance.",
+        "capture_sha256": "8915949b10ddbc60b82d25b94b1c3a21585253a8db86788869ea73e26dad9875"
+      }
+    ]
+  },
+  "scope": "Six selected final captures and two selected historical captures actually viewed; not manual review of all58, actual zoom/device/screen-reader or full visual/focus/contrast acceptance. Native focus styles were not changed."
+}

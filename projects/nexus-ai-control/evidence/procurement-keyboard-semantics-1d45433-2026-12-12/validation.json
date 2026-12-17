@@ -1,0 +1,65 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "source_tree": "1f02bac1a0eac443b64001c49292604125cc77cc",
+  "documentation_checkout": "1209246276c6a19923c2a50da8ab33e257c543c7",
+  "schema": 12,
+  "console": "0.16.2",
+  "probe_sha256": "774404ac8da7adffffc1d403929ca36f74238e9924c4edff5e90cf6910d8dbf6",
+  "production_assets_sha256": {
+    "index.html": "c4513e2e402935703b5235e380d7efaf37bba04378ed36f5287840ce8c738200",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-CXJuEDSf.js": "0977a630038904bbdb9a3a729460720f485cd029766f7094306de39f5efda831",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-D_ZuacLd.js": "1be7f1473a1b8c7efb367457c0e8f5a18bca41ac47b96d4b33db370b971de564",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-CWYlvv8X.js": "09c4f27984e50776de96d60995c02d676cc6f42747cb2e281abc4eda18ba0782",
+    "assets/IntakeQueue-B3inHSyn.js": "739780c309de00971e28e82fdb0b7f24a2d81168e0e56e075b1e0069a630aca3",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CthBMqLR.js": "aee6163deb625f464e437f8a867ac36d81b8f2af651d52a8b20e000d12e4ade7",
+    "assets/RetrievalQuality-CPGhbDkh.js": "b3543d59a0acf6b773247c21412ae969ccc7769a721bd5a53346ba570a46f0db",
+    "assets/RuntimeOperations-DkzH0Tfw.js": "b133597fcace3bf6f1e2ba7c9fa5a1c707db291a0c63d9d76150575646524c84"
+  },
+  "elapsed_seconds": 81.007,
+  "exit_code": 0,
+  "build_scope": "Existing 1d45433 production build and dependencies reused,14 assets match its current completion receipt. No new build/install/hosted CI/image scan. Five runtime subtrees equal the assessed source.",
+  "scope": "Four bounded current-source local cases, production-built UI and separate natural OS worker, with helper sign-in/navigation and programmatic initial trigger focus. Keyboard input/submission and focus checks in creation/workflow/business dialogs plus selected Chromium AX semantics. Not an entirely keyboard-only journey, actual screen-reader, full keyboard/focus/contrast/device/RTL, external receiver or production acceptance.",
+  "report": {
+    "counts": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 4
+    },
+    "raw_private_sha256": "ea8a8951d31e0e1d65ff90895ac73529bc53e287483f9d065c0535dd36069801",
+    "sanitized_sha256": "369bcb89ac2d58f6918617ae6a1ef32d590137a4fa70bbf7c4f75b6ba227ca80"
+  },
+  "dialogs_checked": 12,
+  "tab_observations": 576,
+  "selected_ax_role_name_matches": 56,
+  "required_state_observations": 16,
+  "runtime_subtrees_equal_to_assessed_source": 5,
+  "worker_fixture_path": "backend/browser_tests/test_governed_purchase.py",
+  "worker_fixture_source_sha256": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88",
+  "fixture_cleanup_passed": true,
+  "existing_ci": {
+    "run_id": 48935705744,
+    "publication": "d28f2a432c3aeedcb430fe8c536a8928fefe50b2",
+    "receipt_path": "projects/nexus-ai-control/evidence/image-applicability-1d45433-2026-12-12/ci-completion.json",
+    "receipt_sha256": "48631174b86a88d7317d1ecb3cedc1b7f37968b4034d43106441173c2d69f4c8",
+    "scope": "Existing 11 successful hosted jobs at source1d45433, with68 browser cases; these4 local cases are not added to hosted counts. No new CI/build/image scan/native/model/load/backup acceptance."
+  },
+  "local_environment": {
+    "python": "3.14.8",
+    "packages": {
+      "playwright": "1.62.0",
+      "fastapi": "0.141.1",
+      "sqlalchemy": "2.0.57",
+      "pytest": "9.2.0"
+    },
+    "configured_chrome_executable_file_version": "158.0.8127.108",
+    "scope": "Existing installed package versions and configured Chrome executable file metadata checked immediately after the four cases. This is not a clean install, browser-reported speech output or image dependency inventory."
+  }
+}

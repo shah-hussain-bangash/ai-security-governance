@@ -1,0 +1,11 @@
+{
+  "prepared_at_utc": "2026-12-17T08:05:41.739451+00:00",
+  "protocol_sha256": "613515caed4164d6c485d4ec62e86c24bef791413354a3a6dcf5041f170f1c62",
+  "bootstrap_sha256": "209bfe92e9ea3684ba582064b7fb7508aaea9f4a98aa7c55a3ffa25b60fc7832",
+  "original_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+  "tampered_sha256": "baa56eb20fe0f8ed172085d4128a2abdeecf203784d7b3bec8ac21760ca248e5",
+  "tamper": "Append exactly one LF byte, preserving the same wheel filename in a separate directory.",
+  "directory_routing_only": true,
+  "network_forbidden_during_verification": true,
+  "frozen_before_verifier_execution": true
+}

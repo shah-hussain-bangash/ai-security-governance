@@ -1,0 +1,32 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "capture-receipt.json": "9dc2c6ee34c518b24a51f80f26952777cbfdc7cf9902403502a5b01eb66738bd",
+    "confirmation.json": "eaa7dd9918f5c5bea6b8a73730a7e04ae62a0708ccbedd8610e6aa43e09e1610",
+    "confirmation.log": "423b1d0e014eb1eab96f4420f7b344c2615be505dd574b756ac884826ca74f2d",
+    "confirmation.xml": "fecdea99af392d07044662f9b4d8b4f8f5d2f79d7da7001f33f7b35e2bb3c6b6",
+    "README.md": "e4f28d93914c83dd3bf7786c5eded21df8801793583e466844a1e0a8681910c6",
+    "run.json": "4ec4222dfeb624158b2af9d4830dc565e2e01180df2472c477297cc0b13f1f45",
+    "run.log": "c4b808d34f4db00b333696dec1f3a43a2887d8bfe0cb7af07a3cb98ff43a7830",
+    "validation.json": "67d6cffeb5fbb4bd556c5e747c84f2bbb3db0e1ebac07eca8878ba9583ba9ed5",
+    "verified.xml": "32c07837345dee0289e29994074368016fcb49b6f41b1f10fda6239b8541beb4",
+    "verify.py": "459a048d0136001a92fe4b16f27dd0b4135a2b3429c829c7b19b4f838f74dbcc",
+    "confirmation-captures/expired-1440-dark-evidence.png": "6ff0567ab6392b1b015fe20cba22adf3a858ad6fb40ac3f0aad9a892f634a2a5",
+    "confirmation-captures/expired-1440-dark-review.png": "6005dad1068ba4142c0cad363de688ac3499d1013f00cbfda595f58d8edcd623",
+    "initial-captures/expired-1440-dark-evidence.png": "322de468cc4dd9188e285b16ce16453a58a73f52a034efc7c218d34d6b9c5251",
+    "initial-captures/expired-1440-dark-review.png": "29a9a5c4669368e4f9108368de0809749e201eff097ba214fcafd5268250a08b",
+    "initial-captures/expired-1440-light-evidence.png": "ebd1cd85ff366737671259a76552b56366601fa4097dfdf2081e955a049b6772",
+    "initial-captures/expired-1440-light-review.png": "0f5f583749f6876b61eb7d1c84003207ddbef61f8dec1aa27d789f3d127734f0",
+    "initial-captures/expired-390-dark-evidence.png": "dec7643dfeaa942cb50edb82f1e4f283e609182b4d8cd20fa29ebb02ff21150c",
+    "initial-captures/expired-390-dark-review.png": "3ab229cf5d4d8cf6f59c8a608e33d3a2ac789e44841d2fe336156d4cc1f221df",
+    "initial-captures/expired-390-light-evidence.png": "e5aca6ffac5e08eed49f2b1fdb2a21ba82c235a26c220fa81258f3d379955314",
+    "initial-captures/expired-390-light-review.png": "9e89e9835cfb360fc238fa15d9b3cd79170143d395808c5c2bc36132958f5a5b",
+    "protocol/expiry_capture_ready.py": "7a07e4f92f2109770c35de7ac2e45e06996540410ff64fe61274aac3f637eed2",
+    "protocol/run_e283_expiry_capture_confirmation.py": "9cd3d63a77714a03d04c038b780a41081c2789fe30845fdf9bbd7a9f9a278264",
+    "protocol/run_e283_expiry_ui.py": "b250db02dae3fcb7fa865037b9631c74941717162dc3f6d2ac2233b3dad1d34e",
+    "source/test_governed_purchase.py": "5ec0edaa8c3d3c5a3db6b53e5c4459cea5c0110f55a2bc4561907dc83046dc02",
+    "source/test_purchase_controls.py": "aa8857964e3edd84ed5d9653fe3942644a588de2b7426da898463970e967fa7b"
+  },
+  "scope": "Local synthetic forced expiry; functional controls pass,usability follow-up OPEN."
+}

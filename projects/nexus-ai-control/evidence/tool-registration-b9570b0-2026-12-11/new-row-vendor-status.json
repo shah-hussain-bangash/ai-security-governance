@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "records": [
+    {
+      "cve": "CVE-2026-148636",
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-148636",
+      "retrieved_at_utc": "2026-12-11T08:32:22.514612+00:00",
+      "http_status": 200,
+      "sha256": "0de695ddeff6bb262cfb5a0cf22ae4184ecf23b6b6d2e5aa3ecc0c3cd4c82fd5",
+      "bytes": 5415,
+      "final_url": "https://security-tracker.debian.org/tracker/CVE-2026-148636",
+      "selected_release_rows": [
+        {
+          "cells": [
+            "",
+            "trixie",
+            "5.40.1-6+deb13u1",
+            "vulnerable"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145112",
+      "url": "https://ubuntu.com/security/CVE-2026-145112",
+      "retrieved_at_utc": "2026-12-11T08:32:22.515268+00:00",
+      "http_status": 200,
+      "sha256": "4900945da8aad5aed2694ddd083feb317236726fc3a9c92f8902e3a821abd5ae",
+      "bytes": 88325,
+      "final_url": "https://ubuntu.com/security/CVE-2026-145112",
+      "selected_release_rows": [
+        {
+          "package_context": "glibc",
+          "cells": [
+            "26.04 LTS resolute",
+            "Needs evaluation"
+          ]
+        },
+        {
+          "package_context": "eglibc",
+          "cells": [
+            "26.04 LTS resolute",
+            "Not in release"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146837",
+      "url": "https://ubuntu.com/security/CVE-2026-146837",
+      "retrieved_at_utc": "2026-12-11T08:32:22.515684+00:00",
+      "http_status": 200,
+      "sha256": "142560da8f9a7acb9a843ccd9392b1c199ce493780fa68f06dbeba1603938146",
+      "bytes": 88331,
+      "final_url": "https://ubuntu.com/security/CVE-2026-146837",
+      "selected_release_rows": [
+        {
+          "package_context": "glibc",
+          "cells": [
+            "26.04 LTS resolute",
+            "Needs evaluation"
+          ]
+        },
+        {
+          "package_context": "eglibc",
+          "cells": [
+            "26.04 LTS resolute",
+            "Not in release"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146838",
+      "url": "https://ubuntu.com/security/CVE-2026-146838",
+      "retrieved_at_utc": "2026-12-11T08:32:22.516069+00:00",
+      "http_status": 200,
+      "sha256": "d133da029527d35dae279ead5bacd4374a6cfccaba2c546c1e875366ca6002ed",
+      "bytes": 88344,
+      "final_url": "https://ubuntu.com/security/CVE-2026-146838",
+      "selected_release_rows": [
+        {
+          "package_context": "glibc",
+          "cells": [
+            "26.04 LTS resolute",
+            "Needs evaluation"
+          ]
+        },
+        {
+          "package_context": "eglibc",
+          "cells": [
+            "26.04 LTS resolute",
+            "Not in release"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-35371",
+      "url": "https://ubuntu.com/security/CVE-2026-35371",
+      "retrieved_at_utc": "2026-12-11T08:32:22.681770+00:00",
+      "http_status": 200,
+      "sha256": "b35ebf7ddf6102b8af3dc7c708ef3275d5670b3a6dbcdfe96b26d558f9f29f43",
+      "bytes": 83908,
+      "final_url": "https://ubuntu.com/security/CVE-2026-35371",
+      "selected_release_rows": [
+        {
+          "package_context": "rust-coreutils",
+          "cells": [
+            "26.04 LTS resolute",
+            "Not affected"
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Selected official vendor rows and source hashes, not independent runtime applicability, supported upgrade verification or risk acceptance. Raw scan severities retained."
+}

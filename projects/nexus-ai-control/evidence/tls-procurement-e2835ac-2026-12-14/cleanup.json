@@ -1,0 +1,6 @@
+{
+  "scope": "Removed only this named disposable fixture root,including ephemeral TLS certificates/private keys/control and receiver SQLite after successful test teardown. No trust store,hosts file,primary state,credentials or existing service changed. Certificates,private keys and tokens were not published.",
+  "owned_fixture_tree_removed": true,
+  "target": "work/tls-procurement-e2835ac-20261214/fixtures",
+  "cases": 8
+}

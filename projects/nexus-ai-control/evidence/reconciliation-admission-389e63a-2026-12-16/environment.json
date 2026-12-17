@@ -1,0 +1,15 @@
+{
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sqlite": "3.50.4",
+  "packages": {
+    "fastapi": "0.141.1",
+    "starlette": "1.10.0",
+    "SQLAlchemy": "2.0.57",
+    "httpx": "0.28.1",
+    "pytest": "9.2.0"
+  },
+  "collected_at_utc": "2026-12-16T12:41:41.585615+00:00",
+  "runtime_subtrees": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "scope": "Existing prepared runtime,unchanged packages;no new environment or dependency upgrade."
+}

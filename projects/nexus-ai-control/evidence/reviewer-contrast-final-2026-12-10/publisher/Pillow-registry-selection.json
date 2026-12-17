@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "pillow",
+    "version": "13.0.0",
+    "project_urls": {
+      "Changelog": "https://github.com/python-pillow/Pillow/releases",
+      "Documentation": "https://pillow.readthedocs.io",
+      "Funding": "https://tidelift.com/lifter/search/pypi/pillow",
+      "Homepage": "https://python-pillow.org",
+      "Mastodon": "https://fosstodon.org/@pillow",
+      "Release notes": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+      "Security": "https://pillow.readthedocs.io/en/stable/handbook/security.html",
+      "Source": "https://github.com/python-pillow/Pillow"
+    }
+  },
+  "selected_asset": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511"
+    },
+    "digests": {
+      "blake2b_256": "1df21371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306",
+      "md5": "de6ac4385fb0a196de6df44ba3cd1aba",
+      "sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d"
+    },
+    "downloads": -1,
+    "filename": "pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "de6ac4385fb0a196de6df44ba3cd1aba",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 7142574,
+    "upload_time": "2026-10-16T22:16:39",
+    "upload_time_iso_8601": "2026-10-16T22:16:39.172695Z",
+    "url": "https://files.pythonhosted.org/packages/1d/f2/1371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "raw_metadata_sha256": "183d4151cbc909acf39d4d5d48469d6bc66d5516e7f506854241839d0611b69e",
+  "scope": "Selected technical registry fields; long descriptions and contact fields omitted."
+}

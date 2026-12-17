@@ -1,0 +1,195 @@
+{
+  "api_scope": "Seven artifacts returned by the connector for this specific retained source run; not a search of all runs,registries or other contexts.",
+  "date": "2026-12-16",
+  "run_id": 49277467252,
+  "artifacts": [
+    {
+      "id": 16750715416,
+      "name": "postgresql-tests",
+      "size_in_bytes": 55501,
+      "digest": "sha256:d46c6cc3f308b9101c2668c955744bbd5ebd8321e572e5ca7ec9269f09b210f9",
+      "expired": false,
+      "created_at": "2026-12-14T12:13:08Z",
+      "expires_at": "2027-03-14T11:38:01Z",
+      "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "cache_archive_filename": "16750715416.zip",
+      "members": [
+        {
+          "path": "postgresql-ci-results.xml",
+          "size_bytes": 397199,
+          "sha256": "52a02857f0e647d51a2ec3d58aaa160eeb8bda21423bc88fd9b0e4e39d977704"
+        },
+        {
+          "path": "postgresql-recovery-ci-results.xml",
+          "size_bytes": 3857,
+          "sha256": "71fa8d0c193d2fb096ff262eae301740c81dd693beabeeb343b8a910c2a6c9a7"
+        }
+      ],
+      "image_archive_or_layer_indicators": []
+    },
+    {
+      "id": 16748205345,
+      "name": "candidate-image-evidence",
+      "size_in_bytes": 1033161,
+      "digest": "sha256:e6e06e9099ed67ee5fb70f0cb22ab1bac2d14bea897ea64ff669048f09255cbc",
+      "expired": false,
+      "created_at": "2026-12-14T11:40:34Z",
+      "expires_at": "2027-03-14T11:38:01Z",
+      "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "cache_archive_filename": "16748205345.zip",
+      "members": [
+        {
+          "path": "candidate-build-evidence.json",
+          "size_bytes": 2496,
+          "sha256": "74c57dc1bb02bb226f0f7d4a49338f56077620a74900f358f2b22ae163a46d47"
+        },
+        {
+          "path": "runtime-native-recovery.json",
+          "size_bytes": 28636,
+          "sha256": "d2a86f54b848d756bac31e1528b69bf26d87cd26d3d00e79d8c4a0f94e86a40f"
+        },
+        {
+          "path": "governed-image-acceptance.json",
+          "size_bytes": 2036,
+          "sha256": "8c204116da4f2ec5d06f1bb832880f880131f93b2e410c5351da600a2da5e673"
+        },
+        {
+          "path": "sbom.syft.json",
+          "size_bytes": 6229389,
+          "sha256": "c76d94cd68596a1ecc6ad1d6a32d91e6ddb9db6cea68caaebbe6c78d228ea52c"
+        },
+        {
+          "path": "scan-config.json",
+          "size_bytes": 3,
+          "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        },
+        {
+          "path": "vulnerabilities.json",
+          "size_bytes": 875557,
+          "sha256": "382cb03cc015ac7f9172ffb6516cddfe5a8f373603d7c4e2b3abc4ed3fe474a3"
+        }
+      ],
+      "image_archive_or_layer_indicators": []
+    },
+    {
+      "id": 16748172309,
+      "name": "backend-tests-3.14",
+      "size_in_bytes": 54121,
+      "digest": "sha256:be53cbb6567c10653042ad7142525ad96e61f97beb4f36ea77c22a38179cfe59",
+      "expired": false,
+      "created_at": "2026-12-14T11:52:52Z",
+      "expires_at": "2027-03-14T11:38:01Z",
+      "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "cache_archive_filename": "16748172309.zip",
+      "members": [
+        {
+          "path": "test-results.xml",
+          "size_bytes": 402488,
+          "sha256": "2b2f59cad702a903b87a0eaab3408486f75c7418e49b569332dc6b8c9913af39"
+        }
+      ],
+      "image_archive_or_layer_indicators": []
+    },
+    {
+      "id": 16748055089,
+      "name": "windows-local-tests",
+      "size_in_bytes": 1426,
+      "digest": "sha256:bb2737e006e552e9aa9bedaa5151b01967096e7fbdbc20bd5cdbb342898331e0",
+      "expired": false,
+      "created_at": "2026-12-14T11:39:00Z",
+      "expires_at": "2027-03-14T11:38:01Z",
+      "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "cache_archive_filename": "16748055089.zip",
+      "members": [
+        {
+          "path": "windows-local-results.xml",
+          "size_bytes": 5404,
+          "sha256": "b12658c0e387a4279b5da996169cde5988a7598f561c98de46cb5626cb1603ff"
+        }
+      ],
+      "image_archive_or_layer_indicators": []
+    },
+    {
+      "id": 16747956850,
+      "name": "browser-tests",
+      "size_in_bytes": 6675,
+      "digest": "sha256:01b7f28cf6a8287675cd9959ee742b0dd2bdccaabf94a677ecfa83dcec7c464e",
+      "expired": false,
+      "created_at": "2026-12-14T11:46:00Z",
+      "expires_at": "2027-03-14T11:38:01Z",
+      "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "cache_archive_filename": "16747956850.zip",
+      "members": [
+        {
+          "path": "browser-results.xml",
+          "size_bytes": 74424,
+          "sha256": "e094d6d5f0d6114c20322e7d8c1b6e4609036f2861b58773f035d38dcede3e9f"
+        }
+      ],
+      "image_archive_or_layer_indicators": []
+    },
+    {
+      "id": 16746593308,
+      "name": "backend-tests-3.12",
+      "size_in_bytes": 54207,
+      "digest": "sha256:64fa594f2d8f9f4327fa96a2f46340892c0ce275d42f5335b1d375dcb93d1701",
+      "expired": false,
+      "created_at": "2026-12-14T11:52:46Z",
+      "expires_at": "2027-03-14T11:38:01Z",
+      "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "cache_archive_filename": "16746593308.zip",
+      "members": [
+        {
+          "path": "test-results.xml",
+          "size_bytes": 402486,
+          "sha256": "df15a77c14c0ad4f8b0ae98ab28b1570d0f4afcbc61bf03a7d503bf2ceeb9875"
+        }
+      ],
+      "image_archive_or_layer_indicators": []
+    },
+    {
+      "id": 16746161939,
+      "name": "pilot-image-evidence",
+      "size_in_bytes": 1057811,
+      "digest": "sha256:cea7b9f2d2c619c68563ef3baef4a6931db90de9cde82f2edfc0ce80ca19018e",
+      "expired": false,
+      "created_at": "2026-12-14T11:40:22Z",
+      "expires_at": "2027-03-14T11:38:01Z",
+      "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "cache_archive_filename": "16746161939.zip",
+      "members": [
+        {
+          "path": "governed-image-acceptance.json",
+          "size_bytes": 2037,
+          "sha256": "49cf65be551bfaab08057ea59fa270b44d48fb9240df1c27e6ae88177b8b1521"
+        },
+        {
+          "path": "build-evidence.json",
+          "size_bytes": 1501,
+          "sha256": "75b6a834b0b27f0245377c0e1eda6b5184e2d723754274d0b496fa5d39e08cd0"
+        },
+        {
+          "path": "runtime-applicability.json",
+          "size_bytes": 158186,
+          "sha256": "ec83f5951b2880bf116c32eaabaca116139f2e4775c9b1cf44c9e65dea13f99d"
+        },
+        {
+          "path": "sbom.spdx.json",
+          "size_bytes": 2550949,
+          "sha256": "4fc718c6399dc1f3a480b1ae8969c6a85eafdfa09962dd828be18fa46a1e79a0"
+        },
+        {
+          "path": "sbom.syft.json",
+          "size_bytes": 3527846,
+          "sha256": "88727208c6bcb0545d4a519c39ea702e96de777bf5c5fcd942b9b29ad5f12f4d"
+        },
+        {
+          "path": "vulnerabilities.json",
+          "size_bytes": 916590,
+          "sha256": "9635b45c9bfde618cfe8fd27d16a87e4230cc5137fbfe55ed0b0881770e69873"
+        }
+      ],
+      "image_archive_or_layer_indicators": []
+    }
+  ]
+}

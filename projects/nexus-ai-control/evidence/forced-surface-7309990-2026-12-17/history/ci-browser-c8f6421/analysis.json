@@ -1,0 +1,36 @@
+{
+  "run_id": 49983447713,
+  "source": "c8f6421c4f2b6ab4fc6e60819e03c1459620c9cf",
+  "artifact": {
+    "id": 17084675903,
+    "name": "browser-tests",
+    "digest": "sha256:9c78c0ffc7ba8ab317a2cc5a78af66f988ca0ee14965f8bcde61f98a08875741"
+  },
+  "counts": {
+    "tests": 92,
+    "failures": 4,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "test": "browser_tests.test_runtime_forced_colors.test_runtime_forced_colors_opaque_surface_and_keyboard[320-light]",
+      "message": "KeyError: 'NEXUS_TEST_CHROMIUM'"
+    },
+    {
+      "test": "browser_tests.test_runtime_forced_colors.test_runtime_forced_colors_opaque_surface_and_keyboard[320-dark]",
+      "message": "KeyError: 'NEXUS_TEST_CHROMIUM'"
+    },
+    {
+      "test": "browser_tests.test_runtime_forced_colors.test_runtime_forced_colors_opaque_surface_and_keyboard[1440-light]",
+      "message": "KeyError: 'NEXUS_TEST_CHROMIUM'"
+    },
+    {
+      "test": "browser_tests.test_runtime_forced_colors.test_runtime_forced_colors_opaque_surface_and_keyboard[1440-dark]",
+      "message": "KeyError: 'NEXUS_TEST_CHROMIUM'"
+    }
+  ],
+  "raw_xml_sha256": "f1f07ab1d877985dc0a66a46cac116a7d2584e7d2e5714ff51d6baf9ad6b9a79",
+  "public_xml_sha256": "40a8b601af90dd780c29350ddbc484f56cc46e863d0bbf556515996c00e2e641",
+  "sanitization": "Only four environment repr snippets removed,XML reserialized;all four failed case names/messages/counts retained. Original artifact digest binds unchanged private raw XML. Not repaired or counted as pass."
+}

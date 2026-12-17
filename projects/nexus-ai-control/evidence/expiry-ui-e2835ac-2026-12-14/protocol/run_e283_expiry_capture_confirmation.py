@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,os,subprocess,time,hashlib
+r=Path(__file__).resolve().parents[1];app=r/'outputs/nexus-procurement-candidate';run=r/'work/expiry-ui-e283-20261214';cap=run/'confirmation';cap.mkdir(exist_ok=False)
+env={k:v for k,v in os.environ.items() if not k.startswith('NEXUS_') and k not in ['PYTHONPATH','PYTHONHOME']}
+env.update(PYTHONDONTWRITEBYTECODE='1',PYTHONUTF8='1',PYTHONIOENCODING='utf-8',PYTEST_DISABLE_PLUGIN_AUTOLOAD='1',PYTHONPATH=os.pathsep.join([str(r/'work'),str(app/'backend'),str(app/'backend/browser_tests')]),NEXUS_TEST_CHROMIUM='C:/Program Files/Google/Chrome/Application/chrome.exe',NEXUS_BROWSER_EVIDENCE_DIR=str(cap))
+python='C:/Users/Gaming PC i9 3080/Documents/Codex/2026-11-18/gi/work/nexus-flagship-evidence-20261207/browser-venv/Scripts/python.exe';t=time.monotonic()
+q=subprocess.run([python,'-B','-m','pytest','browser_tests/test_purchase_controls.py::test_negative_purchase_outcome[dark-expired-1440]','-q','-p','no:cacheprovider','-p','expiry_capture_ready','--basetemp='+str(run/'confirmation-fixtures'),'--junitxml='+str(run/'confirmation.xml')],cwd=app/'backend',env=env,capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=120)
+(run/'confirmation.log').write_bytes((q.stdout+q.stderr).encode());(run/'confirmation.json').write_bytes((json.dumps(dict(exit_code=q.returncode,runner_seconds=round(time.monotonic()-t,3),plugin_sha256=hashlib.sha256((r/'work/expiry_capture_ready.py').read_bytes()).hexdigest(),scope='Repeated dark1440 case only; test-only font/double-animation-frame screenshot readiness. Functional overlap with original four,not a fifth scenario; no product modifications.'),indent=2)+'\n').encode());print(q.stdout[-2000:]);raise SystemExit(q.returncode)

@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-12-11T11:34:41.979606+00:00",
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "results": [
+    {
+      "image_path": "pilot-image-evidence",
+      "identifier_kind": "recorded_build_identifier",
+      "identifier": "sha256:5e4e4bc4e91c4177851c245685ebd0ea61b1d5bb4c21904b5516573a3d8398ed",
+      "exit_code": 1,
+      "result": "not_found_for_identifier",
+      "returned_id": null
+    },
+    {
+      "image_path": "pilot-image-evidence",
+      "identifier_kind": "sbom_config_image_id",
+      "identifier": "sha256:45fcd1b257c87340bc386eeb77f0f8c4464e4e51e8cd4b56501440748aef3632",
+      "exit_code": 1,
+      "result": "not_found_for_identifier",
+      "returned_id": null
+    },
+    {
+      "image_path": "pilot-image-evidence",
+      "identifier_kind": "sbom_manifest_digest",
+      "identifier": "sha256:d7b1d0859f55b8be35b34bd6a18eef173c5b81e56a86f96964d0ca103f1d6a8a",
+      "exit_code": 1,
+      "result": "not_found_for_identifier",
+      "returned_id": null
+    },
+    {
+      "image_path": "candidate-image-evidence",
+      "identifier_kind": "recorded_build_identifier",
+      "identifier": "sha256:1483e86ba880e2af2b7d20776b40d566abb426ecdb0d56320997f8db21dd650f",
+      "exit_code": 1,
+      "result": "not_found_for_identifier",
+      "returned_id": null
+    },
+    {
+      "image_path": "candidate-image-evidence",
+      "identifier_kind": "sbom_config_image_id",
+      "identifier": "sha256:c3cd9424b34c800761d9c6dc055043035b7b5cb6d408c0d6684654d0bc46af9a",
+      "exit_code": 1,
+      "result": "not_found_for_identifier",
+      "returned_id": null
+    },
+    {
+      "image_path": "candidate-image-evidence",
+      "identifier_kind": "sbom_manifest_digest",
+      "identifier": "sha256:5b215800de0884daaae48f5517873bdefa47415b48922bbf1fc9cef32a45ee98",
+      "exit_code": 1,
+      "result": "not_found_for_identifier",
+      "returned_id": null
+    }
+  ],
+  "successful_lookups": 0,
+  "scope": "Read-only identifier lookups using a new empty task Docker configuration. Build receipt, SBOM config and manifest are distinct identifiers; failed lookups are not filesystem absence or vulnerability applicability evidence. No pull, build, container, service, credential or settings change. Earlier two build-identifier probes retain their narrower scope."
+}

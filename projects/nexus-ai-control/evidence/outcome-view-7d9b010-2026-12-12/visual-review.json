@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-12",
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "reviewer": "Codex visual inspection, not qualified independent acceptance",
+  "selected_views_reviewed": 6,
+  "immediate_both": "Large blank upper area reproduced; lower content is clipped. Preceding hit tests find ordinary DOM content at those locations. Capture/geometry taken while scrolling remains active.",
+  "settled_original_both": "Blank area absent; page rests at bottom with final header out of view. Shows purchase/output steps, footer and pagination; not final header proof.",
+  "settled_final_both": "Succeeded, Review run evidence, Checkpoint5of5 and initial completed steps visible without blank upper region. Header rect164.42\u2013320.80 CSS px, scrollY1208 before/after screenshot. Top edge clips an earlier run-list summary; lower steps remain below viewport.",
+  "scope": "Manual visual inspection of these six selected images only; do not relabel prior screenshots, claim full accessibility or infer a general browser root cause."
+}

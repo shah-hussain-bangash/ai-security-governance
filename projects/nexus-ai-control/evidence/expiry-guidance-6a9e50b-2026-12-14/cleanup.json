@@ -1,0 +1,10 @@
+{
+  "count": 4,
+  "scope": "Four exact disposable UI fixture trees only;owned processes stopped by test teardown. No primary state or unrelated files affected.",
+  "removed_owned_fixture_trees": [
+    "expiry-guidance-baseline-20261214/fixtures",
+    "expiry-guidance-fixed-20261214/fixtures",
+    "expiry-guidance-final-20261214/fixtures",
+    "expiry-guidance-capture-20261214/fixtures"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "78fb1cc1c6a17d3f415e74d4de7f0c292c8fd16361ea7a2017705a841cce8b3c",
+    "dependency-check-runner.py": "5f82228aa931e0bf477afb7d4a7457fa21cf88104a76f5fbaf3a7e8524fae3be",
+    "dependency-checks.json": "a24d6f1ac619826e573b3fd1a2603ab4dbce1cd7a4d5280c70c57562b8da36f0",
+    "npm-audit.json": "2207183731d18b137e5b63d3d7d31ec2893887170f7a5f835d455c1a33353776",
+    "README.md": "a0dedfa2c532a94bdb5206bfee41bb236793dd570d2acfe87054f78e13f06282",
+    "setup-report.json": "2f632e2f2a3f4f076c8ce226f6074d07a6895e90c7d3199bcc2a8910cd8c15a5",
+    "setup-runner.py": "38afd68ab6b6167aa951d59405c4add67d03e5b58d1fa89cd7107cd312d7d1d9",
+    "validation.json": "ac0c7466f880f1142cdfb2f3bb42812c753e1e5f357f1d330af6ae34b293fd51"
+  },
+  "scope": "Fresh local install/build/init and in-process synthetic governance smoke only. No independent or production acceptance."
+}

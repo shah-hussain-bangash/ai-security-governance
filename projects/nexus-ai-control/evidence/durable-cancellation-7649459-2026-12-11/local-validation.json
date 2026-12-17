@@ -1,0 +1,79 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "tree": "48827df713590ec6e738fc9545c48f24f37e7300",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "initial_functional": {
+      "report": "local-initial_functional.xml",
+      "counts": {
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 6
+      },
+      "raw_private_sha256": "14a97350ad73d670c567594c84c39abf1b7f02830d0b2e05c30f418908c9c2fd",
+      "published_sanitized_sha256": "fcc324c615bb70182f2d1f6e44d28275fffff4679d80745029a290d774c3275c"
+    },
+    "contrast_before": {
+      "report": "local-contrast_before.xml",
+      "counts": {
+        "tests": 4,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "raw_private_sha256": "408ed7071ae4e3c441626dcfdc5081f9d6c4f40daec1753f23ea14f6fda87dbf",
+      "published_sanitized_sha256": "dc0ce348193f062b4088eb05a1863b3e95a5a148b250a367cb2b42f72b2d29c2"
+    },
+    "committed": {
+      "report": "local-committed.xml",
+      "counts": {
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 12
+      },
+      "raw_private_sha256": "4a72cb8afd9dc256d8fe3dd3d5acceea4c0ff005ff4f64a0b6cbada8f423a34d",
+      "published_sanitized_sha256": "fd5d60aa350010439ed23429da28d3d6237dc9be9d54947b0198088bd70118a8"
+    }
+  },
+  "source_sha256": {
+    "frontend/src/clarity.css": "c794b87e5e1b31c1eb2358a8cab910b10a95b83e405e5e8b23189d455e6b4741",
+    "backend/browser_tests/test_durable_cancellation.py": "6dab4d56efd911fd94b11161bd38ed5334025233f5fd6100ae1e5c34160d9572",
+    "backend/browser_tests/test_governed_purchase.py": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88"
+  },
+  "baseline_source": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "baseline_documentation_head": "46e2be63b87c25226c8e2bf245ad02ad0bf7caa1",
+  "fix": "Scoped foreground/background/border on durable permission/recovery paragraph. No backend or navigation behavior change.",
+  "probe_correction": "Initial final narrow screenshot was captured during navigation closing transition. Final probe waits for sidebar to leave viewport and scrolls run header into view.",
+  "before_scope": "Initial six functional cases pass without contrast assertion. Four uncertain cases then measure contrast: two light failures, two dark passes; eight other cases deselected, not skipped. Failing contrast cases stop before reconciliation; final twelve cases assert full stored-effect/audit outcomes.",
+  "backend_runtime_unchanged_from": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "production_assets_sha256": {
+    "index.html": "5098f1a50e85ba56abc1b81444f51ca1a165b9acde43224a6dc1a0031996b186",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-qmEQ8jzT.js": "bb233a587432b18becbc406011de07632dd320a06616c9bf3e65b5156c1fccf4",
+    "assets/EnvironmentSetupPanel-D59ggQl6.js": "fdbb17f35328da1767f7028082c86578dcbcb31b79872e47ce9c59bb13773741",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-DkyeYFAv.js": "c340b141629debfebbf6b152f110aaa9c713ea32f889e0870a816f8ff0df1073",
+    "assets/IntakeQueue-BQQRuF_M.js": "231ff0805717b99d44cf54ad8f638b373d0b590ac50206bc6aecf807cf9644e2",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-DdAjBzEi.js": "00b83cd73b9290ce10320059f727d8ea32f501f7209092236c6e3e41085571d4",
+    "assets/RetrievalQuality-Kv2wo7aO.js": "52b11fe21de5f4d317ebaccf8b7b31878b9a0d0bf042aca7c28fd3bf992c2211",
+    "assets/RuntimeOperations-CQh_SwiX.js": "2c365b6beb8a11973a010e0db003d88de584882b8f02c38260f744d4b557362a"
+  },
+  "dependencies": "Fresh production build with reused local dependencies. No new clean installation, backup/load/model run here; earlier records retain source/date.",
+  "hosted_ci": {
+    "id": 48773652230,
+    "status_at_local_packaging": "in_progress"
+  },
+  "scope": "Bounded synthetic browser evidence; independent security/native/bilingual/accessibility and customer/production gates remain open. Both images HOLD.",
+  "fixture_cleanup_passed": true,
+  "fixture_cleanup_scope": "Only four task-owned local fixture directories and generated synthetic state; reports/screenshots retained. Existing credentials/data/settings/services untouched."
+}

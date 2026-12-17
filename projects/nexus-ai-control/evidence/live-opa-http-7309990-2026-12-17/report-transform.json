@@ -1,0 +1,7 @@
+{
+  "raw_private_sha256": "912836337ce8bf92bb32529c88f9fa243c7faacf8003aa1baeae3771fe541185",
+  "public_sha256": "c23cc37c43b2eed068cf3335e07ef6a2a3d1ac2fd6d742021d3130461666ba46",
+  "transformation": "Suite hostname/local-path replacement and XML reserialization;test names/counts/properties unchanged.",
+  "warnings": 1,
+  "warning_scope": "One existing Starlette/httpx TestClient warning reported in local pytest summary."
+}

@@ -1,0 +1,7 @@
+{
+  "owned_fixture_tree_removed": true,
+  "target": "work/approved-burst-6a9e50b-20261215/fixtures",
+  "cases": 2,
+  "synthetic_purchases": 24,
+  "scope": "Only the named task-owned fixture tree removed after TestClient contexts closed,ThreadPoolExecutor joined and app engines disposed. Synthetic control/receiver SQLite removed; no primary state,settings,credentials or existing service changed. No receiver database contents,keys,cookies,headers or auth tokens exported."
+}

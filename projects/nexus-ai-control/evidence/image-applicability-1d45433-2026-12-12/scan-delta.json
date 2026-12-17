@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-12",
+  "previous_application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "current_application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "previous_security_evidence_commit": "5ef1909389b02c541eccab285a0818db7bacb962",
+  "images": {
+    "pilot-image-evidence": {
+      "previous_scan_sha256": "90ac7916d6781844b3a3091c4a24568ff7dbeeadb6b39796ae111fe39fb5853c",
+      "current_scan_sha256": "91e12b2205fc94670861ae6ba602939559e194e32595a087d3137124b116d772",
+      "previous_sbom_sha256": "195d84409fa0af2d1264816ab43896a45f41f001843917942271cab6b26ddd82",
+      "current_sbom_sha256": "154dbb67e4e0dfd3d740399b654b230a2f984e1831b50187dd63443bab85198e",
+      "previous_counts": {
+        "High": 58,
+        "Medium": 68,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "current_counts": {
+        "High": 58,
+        "Medium": 68,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "catalog_package_identities_added": [],
+      "catalog_package_identities_removed": [],
+      "added_rows": [],
+      "removed_rows": [],
+      "changed_rows": []
+    },
+    "candidate-image-evidence": {
+      "previous_scan_sha256": "50252a4e12e73af25d8b96cb16a72bb2a911cacd8b04e18398bd019dbe03b392",
+      "current_scan_sha256": "3403efb685067253a02c184e3db9f28d3e8a797e444b2ba9e24f35f943c191ac",
+      "previous_sbom_sha256": "bb4400aa7b6af146f277826fd5cbf1507d3c88c8e1a67a40fec2cfac213c3c6e",
+      "current_sbom_sha256": "48fa1e906b1e2416c9bbdbbf64621cf6ddc2c7ebd59013327a1d0f6aef3fb670",
+      "previous_counts": {
+        "Medium": 188,
+        "Low": 6
+      },
+      "current_counts": {
+        "Medium": 188,
+        "Low": 6
+      },
+      "catalog_package_identities_added": [
+        [
+          "gcc-16-base",
+          "16-20260322-1ubuntu1.1",
+          "deb"
+        ],
+        [
+          "libgcc-s1",
+          "16-20260322-1ubuntu1.1",
+          "deb"
+        ],
+        [
+          "libstdc++6",
+          "16-20260322-1ubuntu1.1",
+          "deb"
+        ]
+      ],
+      "catalog_package_identities_removed": [
+        [
+          "gcc-16-base",
+          "16-20260322-1ubuntu1",
+          "deb"
+        ],
+        [
+          "libgcc-s1",
+          "16-20260322-1ubuntu1",
+          "deb"
+        ],
+        [
+          "libstdc++6",
+          "16-20260322-1ubuntu1",
+          "deb"
+        ]
+      ],
+      "added_rows": [
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-102010",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-102010"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-114690",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114690"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-114691",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114691"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-115455",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115455"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-115456",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115456"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-125709",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-125709"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-102010",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-102010"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-114690",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114690"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-114691",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114691"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-115455",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115455"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-115456",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115456"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-125709",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-125709"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-102010",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-102010"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-114690",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114690"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-114691",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114691"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-115455",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115455"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-115456",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115456"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1.1",
+            "deb",
+            "CVE-2026-125709",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-125709"
+        }
+      ],
+      "removed_rows": [
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-102010",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-102010"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-114690",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114690"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-114691",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114691"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-115455",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115455"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-115456",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115456"
+        },
+        {
+          "identity": [
+            "gcc-16-base",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-125709",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-125709"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-102010",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-102010"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-114690",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114690"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-114691",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114691"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-115455",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115455"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-115456",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115456"
+        },
+        {
+          "identity": [
+            "libgcc-s1",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-125709",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-125709"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-102010",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-102010"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-114690",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114690"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-114691",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-114691"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-115455",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115455"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-115456",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-115456"
+        },
+        {
+          "identity": [
+            "libstdc++6",
+            "16-20260322-1ubuntu1",
+            "deb",
+            "CVE-2026-125709",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-125709"
+        }
+      ],
+      "changed_rows": []
+    }
+  },
+  "scope": "New-source images rebuilt/scanned and hashes retained; no old result relabelled. Compare raw namespace/package/version/type match records, not whole-image equivalence or independent applicability. No project finding closure, suppression, waiver or accepted disposition."
+}

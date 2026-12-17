@@ -1,0 +1,19 @@
+{
+  "id": "UI-KEYBOARD-AGENT-HOME-001",
+  "status": "OPEN",
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "observation": "Rapid Home/Arrow native agent selection stayed Supplier Scout although required Procurement Atlas option presence had already been asserted. Failed before dark purchase-rejection run admission.",
+  "initial_trace": [
+    "Select agent",
+    "Supplier Scout",
+    "Supplier Scout",
+    "Supplier Scout",
+    "Supplier Scout"
+  ],
+  "current_evidence": "initial.xml and initial-probe.py",
+  "prior_related_record": "complete-keyboard-route-7d9b010-2026-12-12 at31889fa68279e1eefeee882f10d999f28ce1ac8d retained the same trace without option-presence wait.",
+  "consequence": "An option-readiness wait alone did not prevent recurrence. Earlier readiness-corrected passes are observations, not proof the Home/Arrow issue was resolved.",
+  "current_method": "Final probe uses native type-ahead with60ms inter-key input delay followed by Tab, asserts the exact selected option, and passes six bounded routes.",
+  "limits": "No product root cause, fix or independent native-control acceptance is claimed. Type-ahead passing does not close Home/Arrow behavior or full keyboard acceptance.",
+  "required_followup": "Reproduce/diagnose native Home/Arrow events and app-managed selection with selected value/focus/event evidence; retain qualified manual/native-control review pending."
+}

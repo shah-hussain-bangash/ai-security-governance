@@ -1,0 +1,57 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "checked_at_utc": "2026-12-16T05:58:47.337855+00:00",
+  "docker_server_version": "29.8.2",
+  "server_platform": "linux/x86_64",
+  "records": [
+    {
+      "image_path": "default",
+      "identity_kind": "build-receipt",
+      "identity": "sha256:38820e08a4a53c27c30e26657e80971f1398eb680a92a0b893d9686018e86416",
+      "exit_code": 1,
+      "result": "NOT_FOUND_IN_ACTIVE_CONTEXT",
+      "returned_id": null
+    },
+    {
+      "image_path": "default",
+      "identity_kind": "sbom-config",
+      "identity": "sha256:13084ba8954ea307a4c91edf10a6a52a4cec4fe520fdbeedf1ca365a97f016ec",
+      "exit_code": 1,
+      "result": "NOT_FOUND_IN_ACTIVE_CONTEXT",
+      "returned_id": null
+    },
+    {
+      "image_path": "default",
+      "identity_kind": "sbom-manifest",
+      "identity": "sha256:e30e168385cc940634850edbf87745310defcc0e32ac815005a50e08f8ea89bb",
+      "exit_code": 1,
+      "result": "NOT_FOUND_IN_ACTIVE_CONTEXT",
+      "returned_id": null
+    },
+    {
+      "image_path": "experimental",
+      "identity_kind": "build-receipt",
+      "identity": "sha256:9836ef689d3395a588cf2b41868645452d921218aeee74b2c53c256d803c10ac",
+      "exit_code": 1,
+      "result": "NOT_FOUND_IN_ACTIVE_CONTEXT",
+      "returned_id": null
+    },
+    {
+      "image_path": "experimental",
+      "identity_kind": "sbom-config",
+      "identity": "sha256:13d72cf15d1701c56a23cfa08ac9f40d022cc1dd41d977a747d2b7938949e648",
+      "exit_code": 1,
+      "result": "NOT_FOUND_IN_ACTIVE_CONTEXT",
+      "returned_id": null
+    },
+    {
+      "image_path": "experimental",
+      "identity_kind": "sbom-manifest",
+      "identity": "sha256:754e215c6d8c477eafb5e0b9c2c2d945f19779f1aac88968067b2d78d055bfe5",
+      "exit_code": 1,
+      "result": "NOT_FOUND_IN_ACTIVE_CONTEXT",
+      "returned_id": null
+    }
+  ],
+  "scope": "Read-only named-identity lookup in active Docker context;not global absence or exploitability. No pull/build/container/APT/runtime test or settings/credential/service change. CI archives retain reports,not runnable OCI layers;this does not enable archive retention or spend. Both image adoption HOLD."
+}

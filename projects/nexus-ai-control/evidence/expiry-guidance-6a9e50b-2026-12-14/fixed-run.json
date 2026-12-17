@@ -1,0 +1,26 @@
+{
+  "mode": "fixed",
+  "exit_code": 0,
+  "runner_seconds": 55.542,
+  "source_files_sha256": {
+    "frontend/src/main.tsx": "be04d254ed279d05e03791705a0e971ccbc8a722609c0d3a0879353f99ffef21",
+    "backend/browser_tests/test_purchase_controls.py": "050a61b4b42f45e5b8bfa2cf477cd47ba8ea4e25974a78d76f28921dc046502b"
+  },
+  "production_assets_sha256": {
+    "index.html": "21e24a14e5bfb32b0cdf89509a801594238705e24f9dbf0aa840fcb759256e0f",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-Boi0hK-C.js": "b246ee5813728bf7b3daa7be125cbdbb9c5b0f05c771041abd711f61f3137afa",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-DyVdwRSX.js": "5a1bf0d85e2554110a504c02424b766cce4ab560cd3798e4d62de81bbec18544",
+    "assets/index-BfsKZEjm.css": "a2daf3756b2497d0cae948d08ff25edb18b2bd3c10e46cb177a7f780e114c39c",
+    "assets/index-ifXmDNQj.js": "49204172ec9510024a4bc501f076759a5fa24dab55a2efa92056a59e406781d5",
+    "assets/IntakeQueue-CMw8O0vr.js": "a1906a83f8d0a2478f8e1ffcb78110909294e74d5e28f506fbd75171c4f57917",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-Bt21eSE0.js": "54b3fd40782ef58eeb086fc3d90c771ed886f22b350a43a7f93a00e7c3fecaf7",
+    "assets/RetrievalQuality-BkHHFoic.js": "3298059a60d7c74db24087f354401f1269b2a3efb3052165ee3fd3e692433241",
+    "assets/RuntimeOperations-CXRulvY6.js": "873223f5f239f63d65492153ef81ce761e29443f9aa037876a5114ea4282c792"
+  },
+  "scope": "Disposable forced-SQL-expiry production-built browser checks; screenshot readiness plugin only,no elapsed deadline/full accessibility/external acceptance."
+}

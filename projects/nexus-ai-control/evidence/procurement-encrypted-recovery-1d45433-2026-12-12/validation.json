@@ -1,0 +1,79 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "source_tree": "1f02bac1a0eac443b64001c49292604125cc77cc",
+  "documentation_checkout": "6ec9c7a53d8e6af180840f9e6b543ff8e914fd33",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "initial": {
+      "counts": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 3
+      },
+      "raw_private_sha256": "c5b35d56bbae53fe1d0652bde11f822e46f43f763c1ef244588a86da8a3099b6",
+      "sanitized_sha256": "3c040d0083f95e59d49d16f89840a63d75c7a3febc8d434b1ca32877a95b70c1",
+      "probe_sha256": "34ad94a8bb160446be650c34b76c7cd61cdd62f1f79cb282229eddc3367f9d09",
+      "runner_elapsed_seconds": 4.621,
+      "existing_deprecation_warning": true
+    },
+    "row_verified": {
+      "counts": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 3
+      },
+      "raw_private_sha256": "6f654d6a1a5fc1c7a05937c08f506fd04690ad6dc265867ea3fe0076ee65cae8",
+      "sanitized_sha256": "4afdadac8b311c66da205c4d67d9136e33fdd771352b3d971eb558ab21c0e544",
+      "probe_sha256": "82e067a1db727dd1ed06c0fad906c9e0d28d28b6432377601931c6c1f5844285",
+      "runner_elapsed_seconds": 5.426,
+      "existing_deprecation_warning": true
+    },
+    "verified": {
+      "counts": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 3
+      },
+      "raw_private_sha256": "4cbcdc9771b5883fe718b4fb608bc8a34bf35aab965ebb2f4ed2460cd0528142",
+      "sanitized_sha256": "76239d6aae90db99b95972a3ebc5be60f8afb6d91881ec1845219b1d1aa7265b",
+      "probe_sha256": "41cde572526334d0af5deb2467f3767f530d1184ad2959ad63e4fd86aa39c8b5",
+      "runner_elapsed_seconds": 4.901,
+      "existing_deprecation_warning": true
+    }
+  },
+  "dependencies_sha256": {
+    "backend/nexus/encrypted_backup.py": "9d5f3d2e634938f7104d4eab72af651a2a4a771962a9faa3426ab1deb3c6a07c",
+    "backend/nexus/backup.py": "d205e13d18b2be8a2dad2c4922068bb8f11c64cc621f5304ef8a5d1663fc1b34",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/backup_drill.py": "1df3cf34536cbb6003281d43868d188caea8f4bbfada33c8e161678052aaff8a",
+    "backend/tests/test_business_reference.py": "7430765329e665ff5097397de2eb0e67669d8ed5127bd6c65e576951a0c956d5",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "environment": {
+    "python": "3.14.8",
+    "packages": {
+      "fastapi": "0.141.1",
+      "sqlalchemy": "2.0.57",
+      "pytest": "9.2.0",
+      "cryptography": "51.0.1",
+      "httpx": "0.28.1"
+    },
+    "scope": "Existing local test environment, versions checked after the run; not new dependency installation, image inventory or native compiler/header provenance."
+  },
+  "fixture_cleanup_passed": true,
+  "runtime_subtrees_equal_to_assessed_source": 5,
+  "existing_ci_run": 48935705744,
+  "existing_ci_jobs": 11,
+  "existing_hosted_browser_cases": 68,
+  "scope": "No runtime/schema/dependency change, new build/CI/image/native/model/load/backup-custody/accessibility or production acceptance. This is fresh purchase-specific encrypted-copy recovery; earlier generic recovery and other measurements retain original scopes."
+}

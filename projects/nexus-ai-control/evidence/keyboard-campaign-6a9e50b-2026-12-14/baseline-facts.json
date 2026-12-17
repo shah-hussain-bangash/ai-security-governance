@@ -1,0 +1,29 @@
+{
+  "source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "read_only_fixture_states": [
+    {
+      "fixture": "test_keyboard_operator_reconci0",
+      "action_states": [
+        [
+          "verified",
+          1
+        ]
+      ]
+    },
+    {
+      "fixture": "test_keyboard_operator_reconci1",
+      "action_states": [
+        [
+          "outcome_unknown",
+          1
+        ]
+      ]
+    }
+  ],
+  "cause": "Probe waited for automatic ActionHistory refresh. Source ActionHistory polls approvals only;explicit Latest requests is required for this saved action-history page. The failed wide case showed Executing while persisted outcome was outcome_unknown,attempt1. Probe revision adds keyboard refresh,not a product change.",
+  "initial_passed": 1,
+  "initial_failed": 1,
+  "errors": 0,
+  "skips": 0,
+  "unexecuted_parameter_combinations": 2
+}

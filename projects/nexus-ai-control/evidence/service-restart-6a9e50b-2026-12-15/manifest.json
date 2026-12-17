@@ -1,0 +1,21 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "71fac07a63cfe86d728b1f0707448dfd159deeb4adc56577c968baf16ed1bebd",
+    "probe.py": "6a443043e9d041b1a121d8bc0f12b38f6c0ee383ba7f51fcd322e4ad81af937b",
+    "protocol.json": "8e9bba3958e30f62ef0da0292b6589b914f158651d29970cac163dc90d5e72b1",
+    "README.md": "44d28f3484b61b342e4a0354ed8ef1d79adba3383360bd3b944bce7c04a18c2d",
+    "validation.json": "251907a3d50637b4e5a5723e99437b9e6cf991bbc1c48252ac4d90ef734328bc",
+    "verified.xml": "b6d028d565aadb8c51996049aa975bce717957c61acad9f03d1a1160948d9cb0",
+    "verify.py": "6b7b4597cd212b57b550e8c6c793180a8f4eccfa26b092b457ffce6baf62a91f"
+  },
+  "production_acceptance": false,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "risk_acceptance": null,
+  "scope": "Two owned Windows same-state local launcher stop-start cases; not abrupt/in-flight crash,independent receiver,failover or production acceptance."
+}

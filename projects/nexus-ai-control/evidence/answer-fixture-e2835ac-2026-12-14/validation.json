@@ -1,0 +1,86 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "source_tree": "cb643b5871c9ed2a53bc13d821db45776c39bace",
+  "protocol_freeze_commit": "5391304821e901de65dcbcb0179f55e73230fd26",
+  "protocol_folder": "docs/evidence/answer-fixture-e2835ac-protocol-2026-12-14",
+  "date": "2026-12-14",
+  "frozen_files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "capture_run.py": "941544705247e9b5de05ff18b5465a134de3712f65d3edb777c0aac56a649173",
+    "cases.json": "3f0edce828e05cd6fed798fb4292e89a42eb4cd2ce43d198e269caa72639521c",
+    "protocol.json": "52893dd740fa656791f54c5c400ba8476964674e1afebb80ff50235247a1fddc",
+    "README.md": "a5711a4a2b2b70fb37d75233ada8d988ac472f7275c6fbb1c350c5d5d3e1ab45",
+    "freeze-manifest.json": "791cb699737bfd575e3c68758df8b0c4f2a52295d6678d4a5a3c254519516760"
+  },
+  "cases_sha256": "3f0edce828e05cd6fed798fb4292e89a42eb4cd2ce43d198e269caa72639521c",
+  "pipeline_controls": 36,
+  "passed_controls": 36,
+  "failed_controls": 0,
+  "fixture_dispatches": 6,
+  "actual_model_calls": 0,
+  "real_transport_attempts": 0,
+  "trace_integrity": {
+    "trace_bindings_checked": 6,
+    "negative_binding_controls_rejected": [
+      "tampered_request_bytes",
+      "wrong_case_prompt",
+      "changed_answer"
+    ],
+    "credential_bearing_json_field_names_absent": true,
+    "actual_model_calls": 0,
+    "real_transport_attempts": 0,
+    "scope": "Hash/body/metadata agreement and synthetic network guard,not semantic quality or independent review."
+  },
+  "source_dependencies_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/answer_drill.py": "33f478217fbe3c7f04f4ae601130bb8246af77581fd9e68b17fcb2d58cdae0ea",
+    "backend/nexus/documents.py": "897088ed70b0a4b167f7cd8d2a3d02287ec287fa41fa1f9275db9fb501a72a79",
+    "backend/nexus/inference.py": "654e4d8ce7b9580159ec0f0b7a64becc33dd5a9a3c19d58b3e868d79a0f3af1e",
+    "backend/nexus/ollama.py": "1d89c21bf619b66fa9da29c436c7471e170b50d73704799574878e94526e3296",
+    "backend/nexus/provider_json.py": "cd3b77564fb02dfe194207d25829ac65ee69029091ecc610690d2a4d8ae8aade",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/nexus/db.py": "2e83213a927489f48af23ba4e0971574a5c3875e9c692ea290b24dbe895c1b77",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752"
+  },
+  "environment": {
+    "system": "Windows",
+    "version": "10.0.26300",
+    "python": "3.14.8",
+    "sqlite": "3.50.4",
+    "packages": {
+      "fastapi": "0.141.1",
+      "starlette": "1.10.0",
+      "httpx": "0.28.1",
+      "sqlalchemy": "2.0.57",
+      "pydantic": "2.13.4"
+    }
+  },
+  "existing_warning": "One installed Starlette/httpx TestClient deprecation warning retained.",
+  "fixture_reported_prompt_tokens": 600,
+  "fixture_reported_output_tokens": 72,
+  "actual_model_usage": null,
+  "actual_model_latency": null,
+  "grounding_score": null,
+  "citation_correctness_score": null,
+  "model_refusal_rate": null,
+  "language_quality_score": null,
+  "independent_review": "PENDING",
+  "quality_accepted": false,
+  "metric_scope": "Six predetermined fixture answers and synthetic100/12 token reports per call,not model usage/reasoning/quality/refusal/entailment/language evidence. Raw MockTransport/API durations retained only as fixture diagnostics; no actual-model timing,representative latency or performance comparison.",
+  "runner": {
+    "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+    "protocol_freeze_commit": "5391304821e901de65dcbcb0179f55e73230fd26",
+    "mode": "fixture",
+    "exit_code": 0,
+    "elapsed_seconds": 2.423,
+    "scope": "One frozen fixture-only execution; no actual model calls,weights,service changes,product/CI/image changes or production acceptance."
+  },
+  "scope": "One current-source fixture-only replay and offline trace/blank-review checks; no new product,CI,image/model,customer or production acceptance. Historical actual-model results remain at1d45433.",
+  "runtime_subtrees": {
+    "backend": "3a4a0d8e922aee05bca68a5aeb5f8cc3b9ad26f4",
+    "frontend": "2f88368033f52e70a1d47ae89cee7819f6a4922e",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  }
+}

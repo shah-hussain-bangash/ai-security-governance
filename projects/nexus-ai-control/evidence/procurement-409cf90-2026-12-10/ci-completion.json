@@ -1,0 +1,805 @@
+{
+  "date": "2026-12-10",
+  "assessed_application_source": "409cf909b45505c3028e57ade63c28e815c6a32c",
+  "actual_checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+  "tree": "fce31db6167a306ee01e591927ba5c735f70657b",
+  "tree_equal_to_review_head": true,
+  "run": {
+    "id": 48555190492,
+    "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48555190492",
+    "created_at": "2026-12-10T13:20:33Z",
+    "updated_at": "2026-12-10T13:55:01Z",
+    "run_started_at": "2026-12-10T13:20:33Z",
+    "run_number": 390
+  },
+  "jobs": [
+    {
+      "id": 149182404897,
+      "name": "opa",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": []
+    },
+    {
+      "id": 149182405274,
+      "name": "pilot-image",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:21:07.2765693Z #16 15.98 \u2713 built in 3.70s"
+      ]
+    },
+    {
+      "id": 149182405275,
+      "name": "windows-local",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:21:35.9059453Z 22 passed, 1 skipped, 1 warning in 14.24s\r"
+      ]
+    },
+    {
+      "id": 149182405378,
+      "name": "backend (3.12)",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:36:58.3665925Z 2735 passed, 22 skipped, 1 warning in 955.24s (0:15:55)"
+      ]
+    },
+    {
+      "id": 149182405396,
+      "name": "candidate-image",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": []
+    },
+    {
+      "id": 149182405405,
+      "name": "postgresql",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:21:33.7062851Z 24 passed, 1 warning in 3.91s",
+        "2026-12-10T13:54:47.0575899Z 2716 passed, 17 skipped, 1 warning in 1988.97s (0:33:08)"
+      ]
+    },
+    {
+      "id": 149182405452,
+      "name": "backend (3.14)",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:34:16.4396349Z 2735 passed, 22 skipped, 1 warning in 790.88s (0:13:10)"
+      ]
+    },
+    {
+      "id": 149182405502,
+      "name": "frontend (24)",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:20:51.3426419Z \u2139 tests 219",
+        "2026-12-10T13:20:51.3427586Z \u2139 pass 219",
+        "2026-12-10T13:21:01.6836157Z \u2713 built in 2.79s"
+      ]
+    },
+    {
+      "id": 149182405622,
+      "name": "frontend (22)",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:20:51.8730078Z # tests 219",
+        "2026-12-10T13:20:51.8730507Z # pass 219",
+        "2026-12-10T13:21:02.9156782Z \u2713 built in 2.86s"
+      ]
+    },
+    {
+      "id": 149182405676,
+      "name": "browser",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": [
+        "2026-12-10T13:21:29.9097292Z \u2713 built in 2.40s",
+        "2026-12-10T13:24:08.1166873Z 27 passed in 109.54s (0:01:49)"
+      ]
+    },
+    {
+      "id": 149182405795,
+      "name": "pilot-compose",
+      "conclusion": "success",
+      "verified_source": {
+        "checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+        "tree": "fce31db6167a306ee01e591927ba5c735f70657b"
+      },
+      "observed_summaries": []
+    }
+  ],
+  "archives": [
+    {
+      "id": 16412362513,
+      "node_id": "MDg6QXJ0aWZhY3QxNjQxMjM2MjUxMw==",
+      "name": "postgresql-tests",
+      "size_in_bytes": 54911,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16412362513/zip",
+      "expired": false,
+      "digest": "sha256:869f9bc006a4a4b50814fb632fcf9474f879be683625ebceaed52b5f602d064b",
+      "created_at": "2026-12-10T13:54:56Z",
+      "updated_at": "2026-12-10T13:54:56Z",
+      "expires_at": "2027-03-10T13:20:33Z",
+      "workflow_run": {
+        "id": 48555190492,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16411620653,
+      "node_id": "MDg6QXJ0aWZhY3QxNjQxMTYyMDY1Mw==",
+      "name": "backend-tests-3.12",
+      "size_in_bytes": 54113,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16411620653/zip",
+      "expired": false,
+      "digest": "sha256:3c88630b4141c3a26dd2422e21b5ec69a0b77e6a3bba59d4bb6520013b3c5d01",
+      "created_at": "2026-12-10T13:37:04Z",
+      "updated_at": "2026-12-10T13:37:04Z",
+      "expires_at": "2027-03-10T13:20:33Z",
+      "workflow_run": {
+        "id": 48555190492,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16410721824,
+      "node_id": "MDg6QXJ0aWZhY3QxNjQxMDcyMTgyNA==",
+      "name": "browser-tests",
+      "size_in_bytes": 2323,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16410721824/zip",
+      "expired": false,
+      "digest": "sha256:3b5ac373392d82f53348461393542249643058f12f0685665af97b034cde195d",
+      "created_at": "2026-12-10T13:24:11Z",
+      "updated_at": "2026-12-10T13:24:11Z",
+      "expires_at": "2027-03-10T13:20:33Z",
+      "workflow_run": {
+        "id": 48555190492,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16410567164,
+      "node_id": "MDg6QXJ0aWZhY3QxNjQxMDU2NzE2NA==",
+      "name": "candidate-image-evidence",
+      "size_in_bytes": 1030593,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16410567164/zip",
+      "expired": false,
+      "digest": "sha256:4dfae4c3a690d0b9039e8f9f78a9f9189e48e6a93d7befd4d04b6b6155ce0191",
+      "created_at": "2026-12-10T13:23:39Z",
+      "updated_at": "2026-12-10T13:23:39Z",
+      "expires_at": "2027-03-10T13:20:33Z",
+      "workflow_run": {
+        "id": 48555190492,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16410436799,
+      "node_id": "MDg6QXJ0aWZhY3QxNjQxMDQzNjc5OQ==",
+      "name": "pilot-image-evidence",
+      "size_in_bytes": 1033572,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16410436799/zip",
+      "expired": false,
+      "digest": "sha256:f278977dd49e710b5c31e47df9aa06778095f686054333b3c5dca8ec87d3ade6",
+      "created_at": "2026-12-10T13:22:39Z",
+      "updated_at": "2026-12-10T13:22:39Z",
+      "expires_at": "2027-03-10T13:20:33Z",
+      "workflow_run": {
+        "id": 48555190492,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16409932119,
+      "node_id": "MDg6QXJ0aWZhY3QxNjQwOTkzMjExOQ==",
+      "name": "windows-local-tests",
+      "size_in_bytes": 1418,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16409932119/zip",
+      "expired": false,
+      "digest": "sha256:75571a927810bc48e05d4747489b8eee05f98cfcbeaa025c4574e4d86fcdd9ed",
+      "created_at": "2026-12-10T13:21:37Z",
+      "updated_at": "2026-12-10T13:21:37Z",
+      "expires_at": "2027-03-10T13:20:33Z",
+      "workflow_run": {
+        "id": 48555190492,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+      },
+      "archive_hash_verified": true
+    },
+    {
+      "id": 16409739014,
+      "node_id": "MDg6QXJ0aWZhY3QxNjQwOTczOTAxNA==",
+      "name": "backend-tests-3.14",
+      "size_in_bytes": 53919,
+      "archive_download_url": "https://api.github.com/repos/shah-hussain-bangash/nexus-ai-control/actions/artifacts/16409739014/zip",
+      "expired": false,
+      "digest": "sha256:234c1278f0ba1d174e36d08160b34e4b628e339ec46a3179df8ae58535473bc3",
+      "created_at": "2026-12-10T13:34:22Z",
+      "updated_at": "2026-12-10T13:34:22Z",
+      "expires_at": "2027-03-10T13:20:33Z",
+      "workflow_run": {
+        "id": 48555190492,
+        "repository_id": 1462469625,
+        "head_repository_id": 1462469625,
+        "head_branch": "codex/nexus-procurement-candidate-20261210",
+        "head_sha": "409cf909b45505c3028e57ade63c28e815c6a32c"
+      },
+      "archive_hash_verified": true
+    }
+  ],
+  "archive_hashes_recomputed": true,
+  "reports": {
+    "ci-results/backend-tests-3.12/test-results.xml": {
+      "counts": {
+        "tests": 2757,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 22,
+        "passed": 2735
+      },
+      "skips": [
+        {
+          "class": "tests.test_ci_postgresql_recovery",
+          "name": "test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "type": "pytest.skip",
+          "message": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ci_postgresql_recovery.py:249: Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "type": "pytest.skip",
+          "message": "Tesseract binary required for real OCR acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "type": "pytest.skip",
+          "message": "Real Windows CPython virtual environment required",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_workers_have_one_external_effect",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:19: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_registration_has_one_winner",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:27: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:43: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_policy_changes_have_one_winner",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:66: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_same_key_resolves_same_action",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:82: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_revocation_lock_prevents_later_dispatch",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:100: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_cross_tenant_foreign_key_rejected",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:112: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_schema_upgrade_preserves_data",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:119: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "type": "pytest.skip",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "type": "pytest.skip",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ]
+    },
+    "ci-results/backend-tests-3.14/test-results.xml": {
+      "counts": {
+        "tests": 2757,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 22,
+        "passed": 2735
+      },
+      "skips": [
+        {
+          "class": "tests.test_ci_postgresql_recovery",
+          "name": "test_ci_encrypted_postgresql_recovery_and_failed_restore_rollback",
+          "type": "pytest.skip",
+          "message": "Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ci_postgresql_recovery.py:249: Requires the disposable Linux GitHub PostgreSQL service; never selects local operator data."
+        },
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "type": "pytest.skip",
+          "message": "Tesseract binary required for real OCR acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "type": "pytest.skip",
+          "message": "Real Windows CPython virtual environment required",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_workers_have_one_external_effect",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:19: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_registration_has_one_winner",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:27: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_environment_membership_changes_share_a_reviewed_version",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:43: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_policy_changes_have_one_winner",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:66: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_same_key_resolves_same_action",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:82: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_revocation_lock_prevents_later_dispatch",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:100: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_cross_tenant_foreign_key_rejected",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:112: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_postgresql_concurrency",
+          "name": "test_parallel_schema_upgrade_preserves_data",
+          "type": "pytest.skip",
+          "message": "PostgreSQL row-lock evidence requires a live PostgreSQL server.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_postgresql_concurrency.py:119: PostgreSQL row-lock evidence requires a live PostgreSQL server."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "type": "pytest.skip",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "type": "pytest.skip",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ]
+    },
+    "ci-results/postgresql-tests/postgresql-ci-results.xml": {
+      "counts": {
+        "tests": 2733,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 17,
+        "passed": 2716
+      },
+      "skips": [
+        {
+          "class": "tests.test_ingestion",
+          "name": "test_real_image_ocr_and_scanned_pdf",
+          "type": "pytest.skip",
+          "message": "Tesseract binary required for real OCR acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_ingestion.py:146: Tesseract binary required for real OCR acceptance"
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_real_authorization_code_login",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:163: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_unprovisioned_verified_email_has_no_access",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:172: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_revoked_membership_has_no_access",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:180: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_totp_is_required_and_verified",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:187: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_untrusted_tls_certificate_is_rejected",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:203: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_keycloak_integration",
+          "name": "test_keycloak_rejects_wrong_pkce_verifier",
+          "type": "pytest.skip",
+          "message": "Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_keycloak_integration.py:209: Set NEXUS_KEYCLOAK_HOME to run real Keycloak protocol tests."
+        },
+        {
+          "class": "tests.test_local_runtime",
+          "name": "test_local_launcher_runs_api_worker_and_verified_action",
+          "type": "pytest.skip",
+          "message": "Local launcher smoke uses the disposable SQLite fixture",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_runtime.py:67: Local launcher smoke uses the disposable SQLite fixture"
+        },
+        {
+          "class": "tests.test_local_worker_identity",
+          "name": "test_real_venv_interpreter_is_the_owned_process_and_keeps_packages",
+          "type": "pytest.skip",
+          "message": "Real Windows CPython virtual environment required",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_local_worker_identity.py:39: Real Windows CPython virtual environment required"
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[5000.00-allow]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[12500.00-require_approval]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_opa_integration",
+          "name": "test_real_opa_governs_http_action[30000.00-deny]",
+          "type": "pytest.skip",
+          "message": "Set OPA_BIN to run the real OPA HTTP integration.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_opa_integration.py:32: Set OPA_BIN to run the real OPA HTTP integration."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_sqlite_rebuild_preserves_operator_index_trigger_and_does_not_replay_them",
+          "type": "pytest.skip",
+          "message": "SQLite table rebuild contract.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:136: SQLite table rebuild contract."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_custom_sqlite_layout_is_rejected_without_changing_existing_data",
+          "type": "pytest.skip",
+          "message": "SQLite custom layout preflight.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:156: SQLite custom layout preflight."
+        },
+        {
+          "class": "tests.test_request_key_migration",
+          "name": "test_custom_old_unique_index_cannot_leave_a_partially_upgraded_namespace",
+          "type": "pytest.skip",
+          "message": "SQLite explicit custom index verification.",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_request_key_migration.py:165: SQLite explicit custom index verification."
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[False]",
+          "type": "pytest.skip",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        },
+        {
+          "class": "tests.test_windows_local_shutdown",
+          "name": "test_windows_ctrl_c_stops_api_and_worker_after_verified_action[True]",
+          "type": "pytest.skip",
+          "message": "Native Windows console acceptance",
+          "text": "/home/runner/work/nexus-ai-control/nexus-ai-control/backend/tests/test_windows_local_shutdown.py:130: Native Windows console acceptance"
+        }
+      ]
+    },
+    "ci-results/postgresql-tests/postgresql-recovery-ci-results.xml": {
+      "counts": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 24
+      },
+      "skips": []
+    },
+    "ci-results/windows-local-tests/windows-local-results.xml": {
+      "counts": {
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "passed": 22
+      },
+      "skips": [
+        {
+          "class": "tests.test_local_runtime",
+          "name": "test_local_launcher_runs_api_worker_and_verified_action",
+          "type": "pytest.skip",
+          "message": "POSIX process shutdown assertion; Windows wrapper needs native smoke testing",
+          "text": "D:\\a\\nexus-ai-control\\nexus-ai-control\\backend\\tests\\test_local_runtime.py:64: POSIX process shutdown assertion; Windows wrapper needs native smoke testing"
+        }
+      ]
+    },
+    "ci-results/browser-tests/browser-results.xml": {
+      "counts": {
+        "tests": 27,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 27
+      },
+      "skips": []
+    }
+  },
+  "files": {
+    "ci-results/backend-tests-3.12/test-results.xml": "b229e6542219101d04acf6c10cc0c0f1a89c28bc95277d477bde17feac0b088a",
+    "ci-results/backend-tests-3.14/test-results.xml": "4970f7131c9896e712f9d0e6d4e7108804039700737f460a1fabcad4b8199691",
+    "ci-results/postgresql-tests/postgresql-ci-results.xml": "3c7188cacef2c2ed54cba5b1caf122fe12f17a90e434bfbbbdccde188e19ef7f",
+    "ci-results/postgresql-tests/postgresql-recovery-ci-results.xml": "ac79b91dc260b45a3b413c5d017cfccdb0fcc4c9bbfc7516621ddcf3dcbd7cad",
+    "ci-results/windows-local-tests/windows-local-results.xml": "cce73d4df8a437cf7185cf0cfb4d9be3fb98564c6ea4ef8159751b43da9c3118",
+    "ci-results/browser-tests/browser-results.xml": "70eb05b276cec0a33e521545c27a5a772746bc3e835297ed40b548674767c05a"
+  },
+  "scope": "All 11 hosted jobs completed on the same current source tree. Platform suites overlap; skips remain unverified in their own scopes. New source-specific scans/native proof remain bounded to their measured images. Earlier cache failures/browser fixture failure and earlier source scans remain retained separately. Synthetic acceptance is not production acceptance; adoption HOLD, independent and external gates pending."
+}

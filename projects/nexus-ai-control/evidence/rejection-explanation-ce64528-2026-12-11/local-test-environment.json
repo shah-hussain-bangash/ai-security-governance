@@ -1,0 +1,11 @@
+{
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "playwright": "1.62.0",
+    "fastapi": "0.141.1",
+    "sqlalchemy": "2.0.57",
+    "pytest": "9.2.0"
+  },
+  "application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "scope": "Existing local browser-test environment versions observed read-only after these runs. Reused environment, not a clean install or image inventory; hosted/image environments have separate current-source records."
+}

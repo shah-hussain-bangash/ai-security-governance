@@ -1,0 +1,16 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "freeze_commit": "a00efdb1da4738b85cacd7ddfaba5afdf12a3e96",
+  "folder": "docs/evidence/dark-focus-pixels-b1446b7-protocol-2026-12-16",
+  "files": [
+    "docs/evidence/dark-focus-pixels-b1446b7-protocol-2026-12-16/.gitattributes",
+    "docs/evidence/dark-focus-pixels-b1446b7-protocol-2026-12-16/conftest.py",
+    "docs/evidence/dark-focus-pixels-b1446b7-protocol-2026-12-16/protocol.json",
+    "docs/evidence/dark-focus-pixels-b1446b7-protocol-2026-12-16/README.md",
+    "docs/evidence/dark-focus-pixels-b1446b7-protocol-2026-12-16/test_dark_focus_pixels.py",
+    "docs/evidence/dark-focus-pixels-b1446b7-protocol-2026-12-16/freeze-manifest.json"
+  ],
+  "exit_code": 1,
+  "runner_seconds": 8.406,
+  "protocol_sha256": "a462bfc11079debfd32ac5b9a8d986f615dba36f6e8042fecd27fbb73fed4cbe"
+}

@@ -1,0 +1,56 @@
+{
+  "packets": [
+    {
+      "kind": "hosted_ci_images",
+      "security_revision": "5ef478acb4c624f7747272bdf9f829e1fdf5c301",
+      "path": "projects/nexus-ai-control/evidence/expiry-guidance-6a9e50b-2026-12-14",
+      "manifest_sha256": "22ad8d878b8e516c6197f17d12374e237c09f5b884ce8bff73a352566eada19a",
+      "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "matches_current_product_source": true,
+      "verified_file_hashes": 52,
+      "scope": "Existing immutable packet checksum audit;no campaign rerun or independent attestation."
+    },
+    {
+      "kind": "keyboard_campaign",
+      "security_revision": "5ef478acb4c624f7747272bdf9f829e1fdf5c301",
+      "path": "projects/nexus-ai-control/evidence/keyboard-campaign-6a9e50b-2026-12-14",
+      "manifest_sha256": "21143196a7d0cdccfe3602196bf326e0382d5abd100ee23741f842266e4c4c8c",
+      "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "matches_current_product_source": true,
+      "verified_file_hashes": 46,
+      "scope": "Existing immutable packet checksum audit;no campaign rerun or independent attestation."
+    },
+    {
+      "kind": "pixel_correction",
+      "security_revision": "5ef478acb4c624f7747272bdf9f829e1fdf5c301",
+      "path": "projects/nexus-ai-control/evidence/review-panel-paint-6a9e50b-2026-12-14",
+      "manifest_sha256": "307afac73a0443edc4cb7eb677291d7c61aabcc415d0c6f14b52b0b925b779f8",
+      "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "matches_current_product_source": true,
+      "verified_file_hashes": 50,
+      "scope": "Existing immutable packet checksum audit;no campaign rerun or independent attestation."
+    },
+    {
+      "kind": "vendor_refresh",
+      "security_revision": "5ef478acb4c624f7747272bdf9f829e1fdf5c301",
+      "path": "projects/nexus-ai-control/evidence/vendor-review-6a9e50b-2026-12-15",
+      "manifest_sha256": "c21d4cd90f0c96476cca014b9afa4afb602293f2f8a079dbda32db61ef25b7f6",
+      "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+      "matches_current_product_source": true,
+      "verified_file_hashes": 8,
+      "scope": "Existing immutable packet checksum audit;no campaign rerun or independent attestation."
+    },
+    {
+      "kind": "historical_handoff",
+      "security_revision": "5ef478acb4c624f7747272bdf9f829e1fdf5c301",
+      "path": "projects/nexus-ai-control/evidence/release-review-e2835ac-2026-12-14",
+      "manifest_sha256": "3a6a56a262bc0a3063316009d3b8811022147759fbaf31a53f9c1b2ac88edb5c",
+      "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+      "matches_current_product_source": false,
+      "verified_file_hashes": 13,
+      "scope": "Existing immutable packet checksum audit;no campaign rerun or independent attestation."
+    }
+  ],
+  "retained_file_hashes_verified": 169,
+  "scope": "Four current-source packets plus historical e2835ac handoff;their scopes/counts remain separate. Historical AI/TLS/operations below are references,not reruns or current-source reassignment."
+}

@@ -1,0 +1,225 @@
+{
+  "application_source": "45cd82fb84bc89be106fe7d50cce985b7876d763",
+  "cases": [
+    {
+      "action_status": "rejected",
+      "approval_status": "rejected",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "browser_errors": [],
+      "fixture_change": "none; UI reviewer rejection",
+      "mock_dispatch_calls": 0,
+      "scenario": "rejected",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_status": "rejected",
+      "approval_status": "rejected",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "browser_errors": [],
+      "fixture_change": "none; UI reviewer rejection",
+      "mock_dispatch_calls": 0,
+      "scenario": "rejected",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_status": "blocked",
+      "approval_status": "approved",
+      "attempts": 1,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.blocked"
+      ],
+      "browser_errors": [],
+      "fixture_change": "User.active=0 after approval and before worker restart",
+      "mock_dispatch_calls": 0,
+      "scenario": "reviewer_revoked",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_status": "blocked",
+      "approval_status": "approved",
+      "attempts": 1,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.blocked"
+      ],
+      "browser_errors": [],
+      "fixture_change": "User.active=0 after approval and before worker restart",
+      "mock_dispatch_calls": 0,
+      "scenario": "reviewer_revoked",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_status": "rejected",
+      "approval_status": "rejected",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "browser_errors": [],
+      "fixture_change": "none; UI reviewer rejection",
+      "mock_dispatch_calls": 0,
+      "scenario": "rejected",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_status": "rejected",
+      "approval_status": "rejected",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.rejected"
+      ],
+      "browser_errors": [],
+      "fixture_change": "none; UI reviewer rejection",
+      "mock_dispatch_calls": 0,
+      "scenario": "rejected",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "action_status": "blocked",
+      "approval_status": "approved",
+      "attempts": 1,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.blocked"
+      ],
+      "browser_errors": [],
+      "fixture_change": "User.active=0 after approval and before worker restart",
+      "mock_dispatch_calls": 0,
+      "scenario": "reviewer_revoked",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_status": "blocked",
+      "approval_status": "approved",
+      "attempts": 1,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.blocked"
+      ],
+      "browser_errors": [],
+      "fixture_change": "User.active=0 after approval and before worker restart",
+      "mock_dispatch_calls": 0,
+      "scenario": "reviewer_revoked",
+      "theme": "dark",
+      "width": 1440
+    }
+  ],
+  "blocked_explanation_contrast_ratios": {
+    "blocked_explanation_contrast.reviewer_revoked-390-light": [
+      12.159760585686636,
+      6.653344634681786,
+      9.946083220568921
+    ],
+    "blocked_explanation_contrast.reviewer_revoked-1440-light": [
+      12.159760585686636,
+      6.653344634681786,
+      9.946083220568921
+    ],
+    "blocked_explanation_contrast.reviewer_revoked-390-dark": [
+      17.553178793024138,
+      11.795907669778146,
+      16.097573850421334
+    ],
+    "blocked_explanation_contrast.reviewer_revoked-1440-dark": [
+      17.553178793024138,
+      11.795907669778146,
+      16.097573850421334
+    ]
+  },
+  "minimum_measured_text_contrast": 6.653344634681786,
+  "scope": "Actual synthetic action/approval/audit plus mock calls-ledger assertions, not an independent receiver, real IdP or natural deadline wait. Fixture-local Approval.expires/User.active changes only. Controlled different-PID worker replacement before dispatch; no abrupt-crash claim."
+}

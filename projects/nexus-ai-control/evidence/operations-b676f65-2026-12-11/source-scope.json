@@ -1,0 +1,28 @@
+{
+  "assessed_application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "source_sha256": {
+    ".github/workflows/ci.yml": "0d3b22433f35f36e43324227d290347cfdf28386235ad49f1661be53320066c8",
+    "backend/browser_tests/test_governed_purchase.py": "836b5daf897966eda0c3b8157d9c25e51a7ff31b203d6b85c28c133bde6c1d36",
+    "backend/tests/test_backup_destination.py": "c3cfce0f9ce015e5ad8cc2ebd0e6c2edfb96a6b75d784ebe96a5f53ecbb4deef",
+    "backend/tests/test_backup_drill.py": "8a5595a7b59643d893b29094f02098fb032c3fd2dbad3f30eb25e3bb498e6c5d",
+    "backend/tests/test_backup_manifest.py": "ff8f4b03795017c03f262d479bb3ab1ff23a36aa111908fabe8371a3742bd737",
+    "backend/tests/test_backup_manifest_bounds.py": "27965ea720825f6b2ef03fc459d6d1ec0949afb158604409d37b863101d06197",
+    "backend/tests/test_backup_publication.py": "a34bebd0242efab0feea154b94cddf8e130acf65e904515a928738218dc41692",
+    "backend/tests/test_backup_relationships.py": "ec769cfd15c92ca6817dc40b2d32830776db34516b6f78e37870f5a3d1fc9b76",
+    "backend/tests/test_backup_source_access.py": "60bb965d18d6cad39de84fd18822d9864554cbb5339c86e9d120700d822f56f8",
+    "backend/tests/test_backup_streaming_checksums.py": "1d598b7cd87f8bf46dfeaf6eb3d42a6fd9eaa00f6cf3374f6b012f656394b827",
+    "backend/tests/test_ci_postgresql_recovery.py": "bddfd22f1c144f3e8706649a04731027c18c0827597d1616bcac9e9e192675e2",
+    "backend/tests/test_docker_recovery_tooling.py": "d206b04780f304677b4d1c9e362c88d1744a701d01d70332276f7ddf60fcb5ca",
+    "backend/tests/test_encrypted_backup.py": "ca9d3f6a094ebf630da5aa36f606fe607e5f3a5a94bdc61d69f3dfd6249aaa22",
+    "backend/tests/test_isolated_recovery_copy.py": "17fd6cd57f507f57ac9229f223f3dc2f3390712f3d93339cce55e1bd42872204",
+    "backend/tests/test_offline_backup_inspection.py": "b20d1d8cb78d4efc1a56d84cdbdd2ff193001477618eaaf9eed24d5e7f61e9c9",
+    "backend/tests/test_recovery_drill.py": "0ba8f1e08d2574e1b52459128ab9345aca253680655252eb6d24156e9b4636da",
+    "backend/tests/test_recovery_evidence_verifier.py": "3ad1ab35dc681d110db907606b7362b07245601ee6760ebc1f055c2a6aa2e376",
+    "backend/tests/test_windows_local_shutdown.py": "cb6de3f18f38d6f5dc714f33ff4481d67b152959172b684f1ee4f458302d5c5b"
+  },
+  "analysis_date": "2026-12-11",
+  "retained_evidence_commit": "2cedc31693a5eec79373b82572e087b105db063c",
+  "new_application_runs": 0,
+  "new_backup_restore_or_restart_operations": 0,
+  "scope": "Read-only report/source audit. Count groups include parameterized negative controls and verifier fixtures; not separate restore or purchase executions."
+}

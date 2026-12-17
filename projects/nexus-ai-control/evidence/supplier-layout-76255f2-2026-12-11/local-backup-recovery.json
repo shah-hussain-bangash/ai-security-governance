@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "counts": {
+    "tests": 53,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 52
+  },
+  "skips": [
+    {
+      "class": "tests.test_isolated_recovery_copy",
+      "name": "test_dangling_destination_link_is_not_followed",
+      "reason": "Creating symlinks requires Windows privileges on this host."
+    }
+  ],
+  "canonical_test_sha256": {
+    "backend/tests/test_backup_drill.py": "8a5595a7b59643d893b29094f02098fb032c3fd2dbad3f30eb25e3bb498e6c5d",
+    "backend/tests/test_encrypted_backup.py": "ca9d3f6a094ebf630da5aa36f606fe607e5f3a5a94bdc61d69f3dfd6249aaa22",
+    "backend/tests/test_recovery_drill.py": "0ba8f1e08d2574e1b52459128ab9345aca253680655252eb6d24156e9b4636da",
+    "backend/tests/test_isolated_recovery_copy.py": "17fd6cd57f507f57ac9229f223f3dc2f3390712f3d93339cce55e1bd42872204"
+  },
+  "report": "local-backup-recovery.xml",
+  "raw_private_sha256": "db6e6be5d446613c1f91d2e792ba1cdbde0cf52a2cbf92378bd986e148248c85",
+  "published_sanitized_sha256": "baefcda634190ee951890cc2b756f891829b293c04197afb54cc989f1376303e",
+  "scope": "Four existing backup/encryption/recovered-API/isolated-copy modules on disposable local Windows SQLite state, existing Python dependencies. Includes negative/control cases; not one restore per test, PostgreSQL restore, OS-process crash, customer cutover, key custody or measured RPO/RTO. Overlaps hosted suites. Symlink case skipped for missing Windows privileges; no privilege or host-setting change attempted. No operator settings/data/keys loaded or changed."
+}

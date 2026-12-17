@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-10",
+  "nexus_pr": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/120",
+  "head": "a93b255b2129d9588d2557cfd59d932798e9e5b1",
+  "actual_ci_checkout": "0bd26925b437d4bdc0ff662972e78bfc49499b1b",
+  "tree": "270cf27e211ed0f539d6e8119b0c85cc3259c170",
+  "tree_equal_to_review_head": true,
+  "run": 48531402656,
+  "browser": {
+    "local": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "hosted": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "archive_hashes_recomputed": true,
+  "archives": {
+    "candidate": {
+      "id": 16398776427,
+      "sha256": "7187307c1c1a8702e970d56e2940fd1c4dda565aeb76e1d0b5a7cc769fe77ddc"
+    },
+    "default": {
+      "id": 16398711702,
+      "sha256": "bfa41c10cf1ce971c37661bc3b420caaa185c24a3130747453b264ddec575386"
+    },
+    "browser": {
+      "id": 16399591954,
+      "sha256": "948286bab29234217519b65fda964b191f1785505fa79ec5a3066046f3e502ba"
+    }
+  },
+  "files": {
+    "candidate/candidate-build-evidence.json": "f97524f2cfb64181aca8851863f780de5a94863647d6f52b2d98c493a865e263",
+    "candidate/governed-image-acceptance.json": "cfadfd9ccff4407d4624ed21bc0f9b52425e6b84aee9152b1997c7b176577175",
+    "candidate/runtime-native-recovery.json": "a3bc0a432c5aed74bbaa41423f468310c213ff2b52a3858a7657a3a2507af3a0",
+    "candidate/sbom.syft.json": "e0ba00a4843f02e20c6927390192967fea08bb7c14a2859f4a0f397a32781e12",
+    "candidate/scan-config.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "candidate/vulnerabilities.json": "64241f69292a01a1274d827b78f401353bbeeb9bec0ce3342b6cd6fa74c9ad5f",
+    "default/build-evidence.json": "07e234a7717aa85b9728b1b361e9e60a214303ce353928c1514bcefcdc2be5e6",
+    "default/governed-image-acceptance.json": "6c74b599efcc2f9dff070d6da88bebae19a4834329f288d238af4d302725beee",
+    "default/sbom.spdx.json": "c7a2592c1339602c287d0d0f30c2db459b38a5b51d29bb5bacfbc06feeafa311",
+    "default/sbom.syft.json": "cae4f1232540aec8bd983f91cd630823193a0032e0d71f53417676d8189477e8",
+    "default/vulnerabilities.json": "c645fa6ab1102061a3f79159f426fc72eda6bd40fb863c8782fee3269ac604e9",
+    "browser/browser-results.xml": "e46c5a40fe2ee4b71fe63f608054b1ee2b0e29fd40aed94873dac2d03f0bd744",
+    "local-browser.xml": "20acdd4f7ea97437f21d760a0d339aa0fead11b1e18d3cc19445c0938a6b3870",
+    "local-browser.log": "c8449235c8a6867d8d866783083f0fe8325d6beda3c4ba698c4a58f1685a866f",
+    "job-snapshot.json": "96f02db010bc6e07b47e9abde6f5f64918b024a41f186dba572eb57c29ed0f66"
+  },
+  "image_summaries": {
+    "candidate": {
+      "local_image_id": "sha256:a66a3e5fc261602ad6a3381c5572a42c35b83e1f47583dffc7a04acd0b942bac",
+      "findings": {
+        "Low": 6,
+        "Medium": 180
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "built": "2026-12-10T06:26:23Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      }
+    },
+    "default": {
+      "local_image_id": "sha256:7d2a7d95b839611e0a15b789081a1a0e80073582d1821db75a82fae394b254b1",
+      "findings": {
+        "High": 57,
+        "Low": 12,
+        "Medium": 68,
+        "Negligible": 55
+      },
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-10T06:26:23Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "valid": true
+      }
+    }
+  },
+  "scope": "New scans from a93b255 actual test-merge checkout, not carried forward from b076a15. Separate default and experimental identities retained. Local full browser passed with one cache-write warning. Backend/PostgreSQL pending at preparation; see latest PR metadata. Fail-on-Critical policy is not risk acceptance. No production acceptance."
+}

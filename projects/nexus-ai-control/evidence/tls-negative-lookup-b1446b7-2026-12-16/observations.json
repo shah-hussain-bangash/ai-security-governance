@@ -1,0 +1,197 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "03b7dbf5336055147e979775d6346d3116f3f340",
+  "cases": [
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled",
+        "execution.reconciled"
+      ],
+      "authenticated_independent_approval": true,
+      "empty_worker_polls": 9,
+      "execution_claims": 1,
+      "final_original_receipt_matches": true,
+      "final_reconcile_status": 200,
+      "final_status": "verified",
+      "first_error_code": null,
+      "first_matched": false,
+      "first_reconcile_status": 200,
+      "intermediate_reconciliation_audit_count": 1,
+      "intermediate_status": "outcome_unknown",
+      "mode": "missing",
+      "original_approval_and_fingerprint_preserved": true,
+      "original_audit_ids_preserved": true,
+      "receiver_get_count": 2,
+      "receiver_get_http_statuses": [
+        404,
+        200
+      ],
+      "receiver_http_methods": [
+        "POST",
+        "GET",
+        "GET"
+      ],
+      "receiver_post_count": 1,
+      "reconciled_audit_statuses": [
+        "outcome_unknown",
+        "verified"
+      ],
+      "repeated_verified_reconcile_status": 409,
+      "scope": "In-process authenticated API/worker,real loopback HTTPS and generated private CA. Receiver fixture changes only first GET wire response;committed separate SQLite rows remain unchanged. Original POST commits then closes socket. No browser,OS restart,external receiver,real identity provider,model,load or production acceptance.",
+      "self_approval_status": 403,
+      "stored_call_rows": 1,
+      "stored_receiver_sha256_after": "40d9c7a9d60cbaa5adc2019ca413df92fa67930b180ec30ab78c99dcf639c37f",
+      "stored_receiver_sha256_before": "40d9c7a9d60cbaa5adc2019ca413df92fa67930b180ec30ab78c99dcf639c37f",
+      "stored_result_rows": 1
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled",
+        "execution.reconciled"
+      ],
+      "authenticated_independent_approval": true,
+      "empty_worker_polls": 9,
+      "execution_claims": 1,
+      "final_original_receipt_matches": true,
+      "final_reconcile_status": 200,
+      "final_status": "verified",
+      "first_error_code": null,
+      "first_matched": false,
+      "first_reconcile_status": 200,
+      "intermediate_reconciliation_audit_count": 1,
+      "intermediate_status": "outcome_unknown",
+      "mode": "mismatched_receipt",
+      "original_approval_and_fingerprint_preserved": true,
+      "original_audit_ids_preserved": true,
+      "receiver_get_count": 2,
+      "receiver_get_http_statuses": [
+        200,
+        200
+      ],
+      "receiver_http_methods": [
+        "POST",
+        "GET",
+        "GET"
+      ],
+      "receiver_post_count": 1,
+      "reconciled_audit_statuses": [
+        "outcome_unknown",
+        "verified"
+      ],
+      "repeated_verified_reconcile_status": 409,
+      "scope": "In-process authenticated API/worker,real loopback HTTPS and generated private CA. Receiver fixture changes only first GET wire response;committed separate SQLite rows remain unchanged. Original POST commits then closes socket. No browser,OS restart,external receiver,real identity provider,model,load or production acceptance.",
+      "self_approval_status": 403,
+      "stored_call_rows": 1,
+      "stored_receiver_sha256_after": "81b5a5c7d4d628de77c6784cfedb9a608b9db8be19eba6613bbc3773349231fc",
+      "stored_receiver_sha256_before": "81b5a5c7d4d628de77c6784cfedb9a608b9db8be19eba6613bbc3773349231fc",
+      "stored_result_rows": 1
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "authenticated_independent_approval": true,
+      "empty_worker_polls": 9,
+      "execution_claims": 1,
+      "final_original_receipt_matches": true,
+      "final_reconcile_status": 200,
+      "final_status": "verified",
+      "first_error_code": "RECONCILIATION_UNAVAILABLE",
+      "first_matched": null,
+      "first_reconcile_status": 503,
+      "intermediate_reconciliation_audit_count": 0,
+      "intermediate_status": "outcome_unknown",
+      "mode": "unavailable",
+      "original_approval_and_fingerprint_preserved": true,
+      "original_audit_ids_preserved": true,
+      "receiver_get_count": 2,
+      "receiver_get_http_statuses": [
+        503,
+        200
+      ],
+      "receiver_http_methods": [
+        "POST",
+        "GET",
+        "GET"
+      ],
+      "receiver_post_count": 1,
+      "reconciled_audit_statuses": [
+        "verified"
+      ],
+      "repeated_verified_reconcile_status": 409,
+      "scope": "In-process authenticated API/worker,real loopback HTTPS and generated private CA. Receiver fixture changes only first GET wire response;committed separate SQLite rows remain unchanged. Original POST commits then closes socket. No browser,OS restart,external receiver,real identity provider,model,load or production acceptance.",
+      "self_approval_status": 403,
+      "stored_call_rows": 1,
+      "stored_receiver_sha256_after": "3d2116544cb26c588a85c9ecf712fea1359aa499e45983f9cb392b8a1a4fc488",
+      "stored_receiver_sha256_before": "3d2116544cb26c588a85c9ecf712fea1359aa499e45983f9cb392b8a1a4fc488",
+      "stored_result_rows": 1
+    },
+    {
+      "action_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.outcome_unknown",
+        "execution.reconciled"
+      ],
+      "authenticated_independent_approval": true,
+      "empty_worker_polls": 9,
+      "execution_claims": 1,
+      "final_original_receipt_matches": true,
+      "final_reconcile_status": 200,
+      "final_status": "verified",
+      "first_error_code": "RECONCILIATION_UNAVAILABLE",
+      "first_matched": null,
+      "first_reconcile_status": 503,
+      "intermediate_reconciliation_audit_count": 0,
+      "intermediate_status": "outcome_unknown",
+      "mode": "wrong_tenant",
+      "original_approval_and_fingerprint_preserved": true,
+      "original_audit_ids_preserved": true,
+      "receiver_get_count": 2,
+      "receiver_get_http_statuses": [
+        200,
+        200
+      ],
+      "receiver_http_methods": [
+        "POST",
+        "GET",
+        "GET"
+      ],
+      "receiver_post_count": 1,
+      "reconciled_audit_statuses": [
+        "verified"
+      ],
+      "repeated_verified_reconcile_status": 409,
+      "scope": "In-process authenticated API/worker,real loopback HTTPS and generated private CA. Receiver fixture changes only first GET wire response;committed separate SQLite rows remain unchanged. Original POST commits then closes socket. No browser,OS restart,external receiver,real identity provider,model,load or production acceptance.",
+      "self_approval_status": 403,
+      "stored_call_rows": 1,
+      "stored_receiver_sha256_after": "0b57509120c2a70f5247009cedf19fb6a6d4b88c45a8f0d80d10e795529cf619",
+      "stored_receiver_sha256_before": "0b57509120c2a70f5247009cedf19fb6a6d4b88c45a8f0d80d10e795529cf619",
+      "stored_result_rows": 1
+    }
+  ],
+  "suite_seconds": 6.172,
+  "warnings": [
+    "One existing installed TestClient/httpx deprecation warning."
+  ],
+  "universal_exactly_once_accepted": false,
+  "production_acceptance": false,
+  "measurement_scope": "Four sequential synthetic failure-then-recovery schedules. Suite/wall times include fixture/certificates/login/socket shutdown and are not capacity/load/latency/SLO/RTO measurements."
+}

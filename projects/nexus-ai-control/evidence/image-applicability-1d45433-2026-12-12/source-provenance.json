@@ -1,0 +1,20 @@
+{
+  "application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "source_tree": "1f02bac1a0eac443b64001c49292604125cc77cc",
+  "source_files_sha256": {
+    "scripts/collect_image_applicability.py": "c934991389bc8f2590711495ac99538b472871f18b251a8f6c97710a6076c847",
+    "scripts/smoke_pilot_image.sh": "6418e88165a0b71e0587adc75614d56f74a3e23b071afa594178221be73978da",
+    "backend/tests/test_image_applicability_collection.py": "5c9a1b5be8f519a2a0dd1581c7de327102990de4b21005d7bd82d9f98cdaa3a3",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708"
+  },
+  "local_environment": {
+    "python": "3.14.8",
+    "playwright": "1.62.0",
+    "fastapi": "0.141.1",
+    "sqlalchemy": "2.0.57",
+    "pytest": "9.2.0",
+    "scope": "Existing local browser/test environment; not a fresh dependency install or the image runtime dependency list."
+  },
+  "scope": "Source bytes at assessed revision; exact image dependencies/scanners/databases are separately recorded in ci-completion.json and raw artifacts."
+}

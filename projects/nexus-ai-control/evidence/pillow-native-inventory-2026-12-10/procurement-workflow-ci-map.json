@@ -1,0 +1,210 @@
+{
+  "application_source": "9c9477b8356fc07cf4da5a589ecca4cbb272c1c5",
+  "actual_checkout": "6fd26b529f9fc706887d0f7931508819b6b327d6",
+  "tree": "d78c5843f0094f8cddc464e2bcbee2a3cf2412b6",
+  "run": 48546889226,
+  "groups": {
+    "authenticated_requester_authorized_retrieval_independent_approval_and_reopened_reconciliation": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_purchase_authorized_evidence_review_and_reopened_reconciliation",
+        "time_seconds": 0.616
+      }
+    ],
+    "dispatch_payload_policy_grant_expiry_current_reviewer_revalidation": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[expiry]",
+        "time_seconds": 1.195
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[payload]",
+        "time_seconds": 0.309
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[policy]",
+        "time_seconds": 0.301
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[grant]",
+        "time_seconds": 0.313
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_inactive]",
+        "time_seconds": 0.315
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_permission]",
+        "time_seconds": 0.335
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_membership]",
+        "time_seconds": 0.334
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_missing]",
+        "time_seconds": 1.189
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[self_review]",
+        "time_seconds": 0.296
+      }
+    ],
+    "uncertain_connection_no_blind_replay": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_connection_loss_never_automatically_retries_or_fabricates_success",
+        "time_seconds": 0.315
+      }
+    ],
+    "real_loopback_tls_commit_then_lost_response": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_sandbox",
+        "name": "test_governed_purchase_recovers_lost_https_response_without_duplicate",
+        "time_seconds": 0.888
+      }
+    ],
+    "receiver_durable_replay_changed_payload_and_read_only_lookup": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_reference",
+        "name": "test_atomic_purchase_replay_changed_body_and_read_only_reconciliation",
+        "time_seconds": 0.019
+      }
+    ],
+    "receiver_concurrent_duplicate_effect_count": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_reference",
+        "name": "test_concurrent_duplicate_requests_create_one_synthetic_purchase",
+        "time_seconds": 0.037
+      }
+    ],
+    "receiver_receipts_survive_component_restart": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_reference",
+        "name": "test_receipts_survive_store_reopen_and_app_recreation",
+        "time_seconds": 0.021
+      }
+    ],
+    "approval_rejection_no_execution": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_control_plane",
+        "name": "test_rejection_has_no_execution",
+        "time_seconds": 0.248
+      }
+    ],
+    "queued_cancellation_no_effect": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_durable",
+        "name": "test_cancel_queued_action_cancels_pending_approval_without_effect",
+        "time_seconds": 0.229
+      }
+    ],
+    "cancellation_preserves_uncertain_effect_until_reconciliation": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_durable",
+        "name": "test_cancel_unknown_preserves_effect_until_reconciliation",
+        "time_seconds": 0.371
+      }
+    ],
+    "stale_worker_completion_cannot_erase_reconciliation": [
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-success]",
+        "time_seconds": 0.217
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-timeout]",
+        "time_seconds": 1.082
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-rejection]",
+        "time_seconds": 0.214
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-success]",
+        "time_seconds": 0.287
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-timeout]",
+        "time_seconds": 0.233
+      },
+      {
+        "report": "ci-results/backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-rejection]",
+        "time_seconds": 0.225
+      }
+    ],
+    "postgresql_competing_workers_one_observed_effect": [
+      {
+        "report": "ci-results/postgresql-tests/postgresql-ci-results.xml",
+        "class": "tests.test_postgresql_concurrency",
+        "name": "test_parallel_workers_have_one_external_effect",
+        "time_seconds": 0.826
+      }
+    ],
+    "postgresql_same_key_competition": [
+      {
+        "report": "ci-results/postgresql-tests/postgresql-ci-results.xml",
+        "class": "tests.test_postgresql_concurrency",
+        "name": "test_parallel_same_key_resolves_same_action",
+        "time_seconds": 0.846
+      }
+    ],
+    "postgresql_revocation_lock_before_dispatch": [
+      {
+        "report": "ci-results/postgresql-tests/postgresql-ci-results.xml",
+        "class": "tests.test_postgresql_concurrency",
+        "name": "test_revocation_lock_prevents_later_dispatch",
+        "time_seconds": 0.801
+      }
+    ]
+  },
+  "observed_flagship_properties": {
+    "flagship.reference_effect_count": "1",
+    "flagship.dispatch_attempts": "1",
+    "flagship.reference_transport_methods": "POST,GET",
+    "flagship.audit_events": "policy.require_approval,approval.required,approval.approved,execution.started,execution.outcome_unknown,execution.reconciled",
+    "flagship.scope": "synthetic reference; component reopen; no external network"
+  },
+  "source_reports_sha256": {
+    "ci-results/backend-tests-3.12/test-results.xml": "ff02c7f27d9052a513a642a8ca36adcbd22ffefbe976a37e3d2abe3e471063dd",
+    "ci-results/postgresql-tests/postgresql-ci-results.xml": "33674bdbe3626954e883dc124fb9d8738680b3ce08dea4fecfcdcdd2ae6f274e"
+  },
+  "scope": "Observed passing JUnit entries mapped to reviewed source assertions. Full flagship flow uses an in-process synthetic reference with stored-effect/audit assertions and component recreation, separate from real loopback TLS and PostgreSQL competition. Neither universal exactly-once execution nor OS-process crash/customer/production acceptance. Cases overlap; counts are not unique coverage."
+}

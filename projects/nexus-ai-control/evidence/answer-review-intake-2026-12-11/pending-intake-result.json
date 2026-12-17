@@ -1,0 +1,15 @@
+{
+  "status": "pending_labels",
+  "reference_rows_structurally_filled": 0,
+  "answer_rows_structurally_filled": 0,
+  "uncertain_or_not_observable_judgments": 0,
+  "packet_commit": "133598f22d282058e478d4f81e0a9be163bf5816",
+  "authenticated_reviewer_qualification_verified": false,
+  "independent_review_accepted": false,
+  "quality_accepted": false,
+  "grounding_score": null,
+  "citation_correctness_score": null,
+  "model_refusal_rate": null,
+  "release_gate": "pending_external_owner_verification_and_review_acceptance",
+  "scope": "Structure, frozen identity and quote matching only. Self-reported reviewer/owner references are not authenticated. Complete files may contain unsupported/uncertain judgments; no score, favorable verdict, reviewer agreement or release approval is inferred."
+}

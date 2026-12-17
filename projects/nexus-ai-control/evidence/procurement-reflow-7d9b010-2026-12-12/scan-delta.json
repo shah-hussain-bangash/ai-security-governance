@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-12",
+  "previous_application_source": "1d4543386d4da6818c2dd55799a99fab01c95cd4",
+  "current_application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "previous_security_evidence_commit": "d28f2a432c3aeedcb430fe8c536a8928fefe50b2",
+  "images": {
+    "pilot-image-evidence": {
+      "previous_scan_sha256": "91e12b2205fc94670861ae6ba602939559e194e32595a087d3137124b116d772",
+      "current_scan_sha256": "986d08c0b3dab5788d9115578460a7bca1c92547eedcc7f4ab43c7db842951f7",
+      "previous_sbom_sha256": "154dbb67e4e0dfd3d740399b654b230a2f984e1831b50187dd63443bab85198e",
+      "current_sbom_sha256": "81507f384375a0e249fe1d3b8c28464095d99ad4bc58b1a1db89a3d38b2dad5a",
+      "previous_counts": {
+        "High": 58,
+        "Medium": 68,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "current_counts": {
+        "High": 58,
+        "Medium": 68,
+        "Negligible": 55,
+        "Low": 12
+      },
+      "catalog_package_identities_added": [],
+      "catalog_package_identities_removed": [],
+      "added_rows": [],
+      "removed_rows": [],
+      "changed_rows": []
+    },
+    "candidate-image-evidence": {
+      "previous_scan_sha256": "3403efb685067253a02c184e3db9f28d3e8a797e444b2ba9e24f35f943c191ac",
+      "current_scan_sha256": "afd9fd91b06108b3078e0cbd1e9121f0e0e92f3a86f705d163eabbc731fb0da4",
+      "previous_sbom_sha256": "48fa1e906b1e2416c9bbdbbf64621cf6ddc2c7ebd59013327a1d0f6aef3fb670",
+      "current_sbom_sha256": "21f4e75dd675eef4b64000f72061be8d0330fb755b87a9aab33874d3160e71c4",
+      "previous_counts": {
+        "Medium": 188,
+        "Low": 6
+      },
+      "current_counts": {
+        "Medium": 187,
+        "Low": 6
+      },
+      "catalog_package_identities_added": [],
+      "catalog_package_identities_removed": [],
+      "added_rows": [
+        {
+          "identity": [
+            "perl-base",
+            "5.40.1-7ubuntu0.5",
+            "deb",
+            "CVE-2026-148636",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-148636"
+        }
+      ],
+      "removed_rows": [
+        {
+          "identity": [
+            "tar",
+            "1.35+dfsg-4ubuntu0.5",
+            "deb",
+            "CVE-2026-18477",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-18477"
+        },
+        {
+          "identity": [
+            "tar",
+            "1.35+dfsg-4ubuntu0.5",
+            "deb",
+            "CVE-2026-18508",
+            "ubuntu:distro:ubuntu:26.04"
+          ],
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "data_source": "https://ubuntu.com/security/CVE-2026-18508"
+        }
+      ],
+      "changed_rows": []
+    }
+  },
+  "scope": "New-source images rebuilt/scanned and hashes retained; no old result relabelled. Compare raw namespace/package/version/type match records, not whole-image equivalence or independent applicability. No project finding closure, suppression, waiver or accepted disposition."
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "checked_at_utc": "2026-12-11T09:44:24.708017+00:00",
+  "application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "probe": "Read-only exact build-identifier Docker image inspect with task-owned empty Docker config. No existing account credentials/settings read or changed.",
+  "results": [
+    {
+      "image": "sha256:952f6feba90fb05ba52d7286f8a9f31c66e8859cde7d8d7bb01d091c122319db",
+      "exit_code": 1,
+      "daemon_result": "No such image"
+    },
+    {
+      "image": "sha256:24d20d16b8e209371492284f73a1735c3152dc85bad84a395733aef58eb53295",
+      "exit_code": 1,
+      "daemon_result": "No such image"
+    }
+  ],
+  "exact_ci_images_available_locally": false,
+  "fresh_local_filesystem_module_alternatives_applicability_checks": "skipped_exact_images_unavailable",
+  "new_image_pulls_builds_containers_service_changes": 0,
+  "scope": "Local availability only, no substitute image or inferred module/path absence; CI source-specific measured files remain separate."
+}

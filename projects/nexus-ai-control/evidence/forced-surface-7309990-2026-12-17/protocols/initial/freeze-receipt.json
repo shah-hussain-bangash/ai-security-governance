@@ -1,0 +1,15 @@
+{
+  "application_source": "389e63ae15800f92ec19ced5c36a725ebc5514cb",
+  "application_base": "0c5957b6375d1fab1bb70e7bf7d1a571c893349d",
+  "security_base": "ff72f1465c965ac69ded548280d2bd7c0e1e48da",
+  "freeze_commit": "85cfb3c31756bfbf38f101f644075682d5143d23",
+  "folder": "docs/evidence/forced-motion-protocol-2026-12-17",
+  "files": [
+    "docs/evidence/forced-motion-protocol-2026-12-17/.gitattributes",
+    "docs/evidence/forced-motion-protocol-2026-12-17/conftest.py",
+    "docs/evidence/forced-motion-protocol-2026-12-17/freeze-manifest.json",
+    "docs/evidence/forced-motion-protocol-2026-12-17/protocol.json",
+    "docs/evidence/forced-motion-protocol-2026-12-17/README.md",
+    "docs/evidence/forced-motion-protocol-2026-12-17/test_forced_colors_motion_current.py"
+  ]
+}

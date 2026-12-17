@@ -1,0 +1,490 @@
+{
+  "application_source": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+  "source_tree": "cb643b5871c9ed2a53bc13d821db45776c39bace",
+  "application_review_snapshot": "425e98e9aa98b50e7da739e7b00ebe6f4bbb5b43",
+  "main_at_review": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+  "shallow_clone": false,
+  "pr_matrix": [
+    {
+      "number": 115,
+      "title": "Fence recovered execution and harden image/operational evidence",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/115",
+      "head": "c0dd93040204119af3904840230f1e43068b8dd3",
+      "base": "main",
+      "base_sha": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "head_is_product_ancestor": true,
+      "changed_files": 24,
+      "files": [
+        {
+          "status": "M",
+          "path": ".github/workflows/ci.yml"
+        },
+        {
+          "status": "M",
+          "path": "Dockerfile"
+        },
+        {
+          "status": "M",
+          "path": "README.md"
+        },
+        {
+          "status": "M",
+          "path": "backend/nexus/mock_connector.py"
+        },
+        {
+          "status": "M",
+          "path": "backend/nexus/runtime_operations.py"
+        },
+        {
+          "status": "M",
+          "path": "backend/nexus/worker.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_execution_completion_fence.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_execution_operational_evidence.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_governed_image_cleanup.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_mock_connector_resources.py"
+        },
+        {
+          "status": "A",
+          "path": "contracts/nawa-reviewed-evidence-v0.1.schema.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/case-study/security-execution-2026-12-04.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/case-study/security-execution-demo.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/connectors/nawa-evidence-contract-v0.1.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/connectors/reference-purchase-contract.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/focused-2026-12-04/IMAGE_TRIAGE.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/focused-2026-12-04/finding-triage.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/focused-2026-12-04/receipt.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/pr115-review-2026-12-04/README.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/pr115-review-2026-12-04/dispositions.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/operations/governed-execution-incident-runbook.md"
+        },
+        {
+          "status": "A",
+          "path": "scripts/measure_governed_workload.py"
+        },
+        {
+          "status": "M",
+          "path": "scripts/smoke_pilot_image.sh"
+        },
+        {
+          "status": "A",
+          "path": "scripts/verify_governed_image.py"
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "title": "Harden authentication and XML boundaries; verify the minimal runtime",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/116",
+      "head": "4e42cadb8219655db92ef929a462491f11832a0f",
+      "base": "codex/security-execution-evidence-20261204",
+      "base_sha": "c0dd93040204119af3904840230f1e43068b8dd3",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_is_product_ancestor": true,
+      "changed_files": 24,
+      "files": [
+        {
+          "status": "M",
+          "path": ".github/workflows/ci.yml"
+        },
+        {
+          "status": "M",
+          "path": "backend/nexus/extract_worker.py"
+        },
+        {
+          "status": "M",
+          "path": "backend/requirements.txt"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_candidate_image_gate.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_docx_xml_boundary.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_native_artifact_evidence.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_pyjwt_security_regressions.py"
+        },
+        {
+          "status": "M",
+          "path": "backend/tests/test_recovery_evidence_verifier.py"
+        },
+        {
+          "status": "A",
+          "path": "docs/CANDIDATE_IMAGE_CI.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/DOCX_XML_BOUNDARY.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/medium-review-2026-12-04/README.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/medium-review-2026-12-04/dispositions.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/medium-review-2026-12-04/verification.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/minimal-runtime-2026-12-04/README.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/minimal-runtime-2026-12-04/dispositions.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/minimal-runtime-2026-12-04/verification.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/runtime-candidate-2026-12-04/README.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/runtime-candidate-2026-12-04/assessment.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/runtime-candidate-2026-12-04/gcc-recovery-follow-up.json"
+        },
+        {
+          "status": "A",
+          "path": "infra/candidates/build-tools.txt"
+        },
+        {
+          "status": "A",
+          "path": "infra/candidates/ubuntu2604.Dockerfile"
+        },
+        {
+          "status": "A",
+          "path": "scripts/native_artifacts.py"
+        },
+        {
+          "status": "A",
+          "path": "scripts/verify_candidate_image.py"
+        },
+        {
+          "status": "M",
+          "path": "scripts/verify_recovery_evidence.py"
+        }
+      ]
+    },
+    {
+      "number": 118,
+      "title": "Demonstrate governed procurement with effect, recovery and browser evidence",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/118",
+      "head": "624c4108751a5996d9b862e213bf625ebe1294a1",
+      "base": "codex/runtime-assessment-20261204",
+      "base_sha": "4e42cadb8219655db92ef929a462491f11832a0f",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_is_product_ancestor": true,
+      "changed_files": 14,
+      "files": [
+        {
+          "status": "M",
+          "path": "CURSOR_QUICKSTART.md"
+        },
+        {
+          "status": "M",
+          "path": "README.md"
+        },
+        {
+          "status": "M",
+          "path": "backend/browser_tests/test_governed_purchase.py"
+        },
+        {
+          "status": "A",
+          "path": "backend/tests/test_flagship_purchase_workflow.py"
+        },
+        {
+          "status": "M",
+          "path": "docs/ENTERPRISE_ARCHITECTURE.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/FLAGSHIP_PURCHASE_WORKFLOW.md"
+        },
+        {
+          "status": "M",
+          "path": "docs/README.md"
+        },
+        {
+          "status": "M",
+          "path": "docs/acceptance/IMAGE_VULNERABILITY_TRIAGE.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/flagship-purchase-2026-12-07/README.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/flagship-purchase-2026-12-07/independent-review.png"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/flagship-purchase-2026-12-07/local-receipt.json"
+        },
+        {
+          "status": "A",
+          "path": "docs/evidence/flagship-purchase-2026-12-07/verified-action.png"
+        },
+        {
+          "status": "M",
+          "path": "docs/operations/governed-execution-incident-runbook.md"
+        },
+        {
+          "status": "M",
+          "path": "frontend/src/styles.css"
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "title": "Block procurement dispatch when the reviewer loses eligibility",
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/pull/119",
+      "head": "d721c21f68a4d148bdca31da25226b69a7311c3b",
+      "base": "main",
+      "base_sha": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_is_product_ancestor": false,
+      "changed_files": 2,
+      "files": [
+        {
+          "path": "backend/nexus/worker.py",
+          "status": "modified"
+        },
+        {
+          "path": "backend/tests/test_approval_dispatch_membership.py",
+          "status": "added"
+        }
+      ]
+    }
+  ],
+  "overlaps": [
+    {
+      "pulls": [
+        115,
+        116
+      ],
+      "paths": [
+        ".github/workflows/ci.yml"
+      ],
+      "count": 1
+    },
+    {
+      "pulls": [
+        115,
+        118
+      ],
+      "paths": [
+        "README.md",
+        "docs/operations/governed-execution-incident-runbook.md"
+      ],
+      "count": 2
+    },
+    {
+      "pulls": [
+        115,
+        119
+      ],
+      "paths": [
+        "backend/nexus/worker.py"
+      ],
+      "count": 1
+    },
+    {
+      "pulls": [
+        116,
+        118
+      ],
+      "paths": [],
+      "count": 0
+    },
+    {
+      "pulls": [
+        116,
+        119
+      ],
+      "paths": [],
+      "count": 0
+    },
+    {
+      "pulls": [
+        118,
+        119
+      ],
+      "paths": [],
+      "count": 0
+    }
+  ],
+  "pr119_port": {
+    "original_revision": "d721c21f68a4d148bdca31da25226b69a7311c3b",
+    "original_worker_blob": "b9a274aa80330fd223759eeb45f25dffceba3a1b",
+    "canonical_guard_ast_sha256": "fb22b001c7c4ece031ca3e29c38794b88881bd707a2805d3ad42ff4946a1c8b3",
+    "guard_matches_original": true,
+    "original_test_blob": "0317d559776de8542601e20ac216e7a12686feb3",
+    "canonical_test_sha256": "1fb9ffcfdf97aa5a5741e8dcb337c15deb3dccefb8e80481f228a5798769d34b",
+    "test_matches_original": true,
+    "current_python314_report_cases": [
+      "test_approved_request_blocks_if_reviewer_loses_eligibility[deactivate]",
+      "test_approved_request_blocks_if_reviewer_loses_eligibility[remove_permission]"
+    ],
+    "new_test_path_absent_at_pr118": true
+  },
+  "original_stack_text_compatibility": {
+    "method": "git merge-file -p --diff3 against three task-owned source snapshots; stdout only,no Git branch/index/ref or repository file mutated",
+    "base_revision": "1497dbc58aa9e571400b753679ba149e14e9ec54",
+    "stack_revision": "624c4108751a5996d9b862e213bf625ebe1294a1",
+    "separate_pr_revision": "d721c21f68a4d148bdca31da25226b69a7311c3b",
+    "source_file": "backend/nexus/worker.py",
+    "input_sha256": {
+      "base.py": "82b955706b300c942dd2181b3271a73f06f2a1b6f471d2dd6172ce94b3fcd6f6",
+      "stack118.py": "03e0ec5fb625ec9616a48deaec5b41d6058d89897111623d12b5a89c7764ed19",
+      "pr119.py": "edd3e94f9a6f19e08df4f11271fdf785331339a409d6797fbea238c8538391ec"
+    },
+    "exit_code": 0,
+    "conflict_regions": 0,
+    "automatic_text_merge_clean": true,
+    "output_sha256": "5320173a69d53168387b8c74a77cc43755c98a6ef5e808ac62c49ce34ea53d31",
+    "scope": "Original PR118 worker versus main-based PR119 worker only; text merge is not full-stack/runtime/CI/image acceptance. Current candidate was already integrated; its canonical guard/test equality is checked independently."
+  },
+  "pr118_pending_ci_wording_corrected": true,
+  "pr118_historical_source_tree": "be3d21310e5e4f5ceac9f9eede16bac04881c849",
+  "observations": "Stack ancestry and canonical PR119 guard/test preservation are verified. These facts and existing source-bound CI support review,not blanket semantic equivalence of all later changes,merge authorization,image adoption or production acceptance.",
+  "new_product_tests": 0,
+  "new_ci_image_model_runs": 0,
+  "current_source_existing_report_case_bindings": {
+    "original_pr119": [
+      {
+        "name": "test_approved_request_blocks_if_reviewer_loses_eligibility[deactivate]",
+        "classname": "tests.test_approval_dispatch_membership",
+        "passed": true
+      },
+      {
+        "name": "test_approved_request_blocks_if_reviewer_loses_eligibility[remove_permission]",
+        "classname": "tests.test_approval_dispatch_membership",
+        "passed": true
+      }
+    ],
+    "extended_current_revalidation": [
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[expiry]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[payload]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[policy]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[grant]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_status]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_version]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_inactive]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_permission]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_membership]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_missing]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      },
+      {
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[self_review]",
+        "classname": "tests.test_flagship_purchase_workflow",
+        "passed": true
+      }
+    ]
+  },
+  "case_binding_scope": "Names/status from existing current-source Python3.14 JUnit only; overlapping original and extended tests are not new runs,unique operations or independent acceptance."
+}

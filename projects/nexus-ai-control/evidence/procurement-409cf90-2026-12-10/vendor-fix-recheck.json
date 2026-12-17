@@ -1,0 +1,243 @@
+{
+  "application_source": "409cf909b45505c3028e57ade63c28e815c6a32c",
+  "date": "2026-12-10",
+  "vendor_rechecks": [
+    {
+      "cve": "CVE-2026-119373",
+      "source_package": "sqlite3",
+      "installed_in_current_image": "3.46.1-7+deb13u2",
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-119373",
+      "checked_at_utc": "2026-12-10T13:27:01.203088+00:00",
+      "retrieved_html_sha256": "c36b18f0b8095c84a546a983264dd4fa8931446454f01e722538916f01598725",
+      "selected_vendor_table_row": [
+        "",
+        "trixie",
+        "3.46.1-7+deb13u2",
+        "vulnerable"
+      ],
+      "supported_installed_release_fix_shown": false,
+      "disposition": "Open; vendor still lists the installed release vulnerable. Fixes for other releases/upstream are not an available supported installed-release update. Exact native flags/reachability and independent review pending; no suppression or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-119379",
+      "source_package": "sqlite3",
+      "installed_in_current_image": "3.46.1-7+deb13u2",
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-119379",
+      "checked_at_utc": "2026-12-10T13:27:01.244309+00:00",
+      "retrieved_html_sha256": "93731f5a93f4d17d9a7e9e1da2e0a78a1908e3f9f66886c2dc3781625967d1a9",
+      "selected_vendor_table_row": [
+        "",
+        "trixie",
+        "3.46.1-7+deb13u2",
+        "vulnerable"
+      ],
+      "supported_installed_release_fix_shown": false,
+      "disposition": "Open; vendor still lists the installed release vulnerable. Fixes for other releases/upstream are not an available supported installed-release update. Exact native flags/reachability and independent review pending; no suppression or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-119374",
+      "source_package": "sqlite3",
+      "installed_in_current_image": "3.46.1-7+deb13u2",
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-119374",
+      "checked_at_utc": "2026-12-10T13:27:01.284785+00:00",
+      "retrieved_html_sha256": "ea5e7cfb8b4e4e633b2bc3e9d89770f5bc6cbd642143fcf274e6b6d1bc84270c",
+      "selected_vendor_table_row": [
+        "",
+        "trixie",
+        "3.46.1-7+deb13u2",
+        "vulnerable"
+      ],
+      "supported_installed_release_fix_shown": false,
+      "disposition": "Open; vendor still lists the installed release vulnerable. Fixes for other releases/upstream are not an available supported installed-release update. Exact native flags/reachability and independent review pending; no suppression or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-102010",
+      "source_package": "gcc-14",
+      "installed_in_current_image": "14.2.0-19",
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "checked_at_utc": "2026-12-10T13:27:01.330363+00:00",
+      "retrieved_html_sha256": "50d07d04e2a061e25a56e53ae832d9c485ea2cc34091176e88eeb7c3dd2e721b",
+      "selected_vendor_table_row": [
+        "gcc-14 (PTS)",
+        "trixie",
+        "14.2.0-19",
+        "vulnerable"
+      ],
+      "supported_installed_release_fix_shown": false,
+      "disposition": "Open; vendor still lists the installed release vulnerable. Fixes for other releases/upstream are not an available supported installed-release update. Exact native flags/reachability and independent review pending; no suppression or risk acceptance."
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "source_package": "gcc-14",
+      "installed_in_current_image": "14.2.0-19",
+      "vendor_url": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "checked_at_utc": "2026-12-10T13:27:01.394492+00:00",
+      "retrieved_html_sha256": "92bf8cbf433ebbb41aceb6946c042e9698008cb312a2a5a2e7e64576fdb7a766",
+      "selected_vendor_table_row": [
+        "gcc-14 (PTS)",
+        "trixie",
+        "14.2.0-19",
+        "vulnerable"
+      ],
+      "supported_installed_release_fix_shown": false,
+      "disposition": "Open; vendor still lists the installed release vulnerable. Fixes for other releases/upstream are not an available supported installed-release update. Exact native flags/reachability and independent review pending; no suppression or risk acceptance."
+    },
+    {
+      "cve": "CVE-2025-66382",
+      "source_package": "expat",
+      "installed_in_current_image": "2.7.4-1ubuntu0.5",
+      "vendor_url": "https://ubuntu.com/security/CVE-2025-66382",
+      "checked_at_utc": "2026-12-10T13:27:10.357553+00:00",
+      "retrieved_html_sha256": "f04f2c3a14a828c8dcbde836919da64389851c2a15dbd75a36264ffab13d149c",
+      "selected_vendor_table_row": [
+        "26.04 LTS resolute",
+        "Vulnerable, fix deferred"
+      ],
+      "supported_installed_release_fix_shown": false,
+      "disposition": "Open; vendor still lists the installed release vulnerable. Fixes for other releases/upstream are not an available supported installed-release update. Exact native flags/reachability and independent review pending; no suppression or risk acceptance."
+    }
+  ],
+  "current_scans": {
+    "pilot-image-evidence": {
+      "scan_sha256": "8d0d6bf53abd05204c7a7eee4f581b73fd88e5829e9fe669d8438f7288e1b62b",
+      "relevant_current_matches": [
+        {
+          "cve": "CVE-2026-95619",
+          "package": "gcc-14-base",
+          "installed": "14.2.0-19",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-95619",
+          "package": "libgcc-s1",
+          "installed": "14.2.0-19",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-95619",
+          "package": "libstdc++6",
+          "installed": "14.2.0-19",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-102010",
+          "package": "gcc-14-base",
+          "installed": "14.2.0-19",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-102010",
+          "package": "libgcc-s1",
+          "installed": "14.2.0-19",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-102010",
+          "package": "libstdc++6",
+          "installed": "14.2.0-19",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-119373",
+          "package": "libsqlite3-0",
+          "installed": "3.46.1-7+deb13u2",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-119379",
+          "package": "libsqlite3-0",
+          "installed": "3.46.1-7+deb13u2",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        },
+        {
+          "cve": "CVE-2026-119374",
+          "package": "libsqlite3-0",
+          "installed": "3.46.1-7+deb13u2",
+          "severity": "High",
+          "fix": {
+            "versions": [],
+            "state": "wont-fix"
+          }
+        }
+      ]
+    },
+    "candidate-image-evidence": {
+      "scan_sha256": "53f6f55a867bf67332e6a4f6209a7dce092fbdfd7037cc47ea9706f79f96efbe",
+      "relevant_current_matches": [
+        {
+          "cve": "CVE-2026-102010",
+          "package": "gcc-16-base",
+          "installed": "16-20260322-1ubuntu1",
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          }
+        },
+        {
+          "cve": "CVE-2026-102010",
+          "package": "libgcc-s1",
+          "installed": "16-20260322-1ubuntu1",
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          }
+        },
+        {
+          "cve": "CVE-2026-102010",
+          "package": "libstdc++6",
+          "installed": "16-20260322-1ubuntu1",
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          }
+        },
+        {
+          "cve": "CVE-2025-66382",
+          "package": "libexpat1",
+          "installed": "2.7.4-1ubuntu0.5",
+          "severity": "Medium",
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          }
+        }
+      ]
+    }
+  },
+  "scope": "Fresh official vendor checks for selected unresolved SQLite/GCC/Expat findings on the newly rebuilt images only. Not a review of every finding, native build provenance, exploitation verdict or risk acceptance."
+}

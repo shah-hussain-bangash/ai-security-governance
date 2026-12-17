@@ -1,0 +1,217 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "source_tree": "58af09b5228540b5180465598ab1415ca08c9097",
+  "documentation_checkout": "6cac1607d13797873336523d524d4c8ab61dfaed",
+  "probe_sha256": "6a443043e9d041b1a121d8bc0f12b38f6c0ee383ba7f51fcd322e4ad81af937b",
+  "exit_code": 0,
+  "elapsed_seconds": 21.711,
+  "scope": "Two owned Windows same-state local API/worker launcher stop/start cases, HTTP purchase plus independent approval, stub frontend, no primary service changes, code/image/model or production acceptance.",
+  "date": "2026-12-14",
+  "schema": 12,
+  "console": "0.16.2",
+  "counts": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 2
+  },
+  "raw_private_junit_sha256": "851a663499a1080c7085f4702d44c1339b6673f2db5ce15f33d6f1c05beb4619",
+  "sanitized_junit_sha256": "8456cce7dfb97b7444aae88685f38ca9ed60d4f0065e9c0db3271f8b6b673157",
+  "source_dependencies_sha256": {
+    "backend/nexus/local.py": "852cf017870c8623fe31ce700a9beeca6fc042e1d581e8e127319d6c31ac14f6",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/tests/test_windows_local_shutdown.py": "cb6de3f18f38d6f5dc714f33ff4481d67b152959172b684f1ee4f458302d5c5b",
+    "backend/tests/windows_process_scope.py": "53e2e25a16fd346d87fc900adc771851156aa2c8c053c1eaa046304e0a289cbd",
+    "backend/tests/test_local_runtime.py": "a8e452a9f104b154a1f7d2ad476dfed1ee84274c6020c39c97aa355d9f7ffb8e",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510"
+  },
+  "environment": {
+    "python": "3.14.8",
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "sqlite": "3.50.4"
+  },
+  "cases": [
+    {
+      "attempts_before_stop": 1,
+      "checkpoint": "verified_purchase",
+      "completed_action_not_redispatched": true,
+      "cycles": [
+        {
+          "exit_code": 130,
+          "number": 1,
+          "owned": [
+            {
+              "created": 134417084298767687,
+              "image": "python.exe",
+              "pid": 52736
+            },
+            {
+              "created": 134417084298847216,
+              "image": "conhost.exe",
+              "pid": 52948
+            },
+            {
+              "created": 134417084299064711,
+              "image": "python.exe",
+              "pid": 22788
+            },
+            {
+              "created": 134417084305539075,
+              "image": "python.exe",
+              "pid": 57832
+            }
+          ],
+          "port_closed": true,
+          "startup_observation_seconds": 1.269,
+          "stop_observation_seconds": 2.377,
+          "survivors": []
+        },
+        {
+          "exit_code": 130,
+          "number": 2,
+          "owned": [
+            {
+              "created": 134417084346638715,
+              "image": "python.exe",
+              "pid": 52512
+            },
+            {
+              "created": 134417084346763921,
+              "image": "conhost.exe",
+              "pid": 53488
+            },
+            {
+              "created": 134417084346981285,
+              "image": "python.exe",
+              "pid": 57280
+            },
+            {
+              "created": 134417084353178629,
+              "image": "python.exe",
+              "pid": 10336
+            }
+          ],
+          "port_closed": true,
+          "startup_observation_seconds": 1.24,
+          "stop_observation_seconds": 2.47,
+          "survivors": []
+        }
+      ],
+      "final_attempts": 1,
+      "final_mock_calls": 1,
+      "final_status": "verified",
+      "independent_approver_verified": true,
+      "mock_calls_before_stop": 1,
+      "original_action_approval_ids_and_hash_retained": true,
+      "original_audit_ids_preserved": true,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "schema": 12,
+      "scope": "Real unmodified nexus.local launcher main called through isolated bootstrap in hidden owned consoles, same disposable SQLite/config across starts. Stub frontend and HTTP API purchase, no browser/five-step durable UI, database backup/restore/migration surgery, in-flight/uncertain write, independent external receiver, failover or production acceptance. Existing test dependencies reused.",
+      "self_approval_denied_before_dispatch": true,
+      "state_before_stop": "verified",
+      "total_case_seconds": 9.842,
+      "verified_result_unchanged": true
+    },
+    {
+      "attempts_before_stop": 0,
+      "checkpoint": "pending_approval",
+      "completed_action_not_redispatched": false,
+      "cycles": [
+        {
+          "exit_code": 130,
+          "number": 1,
+          "owned": [
+            {
+              "created": 134417084399772351,
+              "image": "python.exe",
+              "pid": 49884
+            },
+            {
+              "created": 134417084399834454,
+              "image": "conhost.exe",
+              "pid": 10348
+            },
+            {
+              "created": 134417084400056975,
+              "image": "python.exe",
+              "pid": 13528
+            },
+            {
+              "created": 134417084406700363,
+              "image": "python.exe",
+              "pid": 56948
+            }
+          ],
+          "port_closed": true,
+          "startup_observation_seconds": 1.247,
+          "stop_observation_seconds": 2.382,
+          "survivors": []
+        },
+        {
+          "exit_code": 130,
+          "number": 2,
+          "owned": [
+            {
+              "created": 134417084437701832,
+              "image": "python.exe",
+              "pid": 53732
+            },
+            {
+              "created": 134417084437767248,
+              "image": "conhost.exe",
+              "pid": 48964
+            },
+            {
+              "created": 134417084438007357,
+              "image": "python.exe",
+              "pid": 10164
+            },
+            {
+              "created": 134417084443921321,
+              "image": "python.exe",
+              "pid": 56880
+            }
+          ],
+          "port_closed": true,
+          "startup_observation_seconds": 1.256,
+          "stop_observation_seconds": 2.391,
+          "survivors": []
+        }
+      ],
+      "final_attempts": 1,
+      "final_mock_calls": 1,
+      "final_status": "verified",
+      "independent_approver_verified": true,
+      "mock_calls_before_stop": 0,
+      "original_action_approval_ids_and_hash_retained": true,
+      "original_audit_ids_preserved": true,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "schema": 12,
+      "scope": "Real unmodified nexus.local launcher main called through isolated bootstrap in hidden owned consoles, same disposable SQLite/config across starts. Stub frontend and HTTP API purchase, no browser/five-step durable UI, database backup/restore/migration surgery, in-flight/uncertain write, independent external receiver, failover or production acceptance. Existing test dependencies reused.",
+      "self_approval_denied_before_dispatch": true,
+      "state_before_stop": "awaiting_approval",
+      "total_case_seconds": 9.757,
+      "verified_result_unchanged": false
+    }
+  ],
+  "junit_suite_seconds": 20.942,
+  "existing_warning": "One existing Starlette/httpx TestClient deprecation warning retained.",
+  "instrumentation_scope": "Isolated bootstrap invokes unmodified nexus.local.main, no Popen wrapper or supervisor behavior patch. Hidden owned consoles, held process ancestry and birth identities verified before Ctrl+C. Read-only SQL assertions, HTTP approval and natural worker polling.",
+  "measurement_scope": "Startup/stop observation includes process/port/log/SQL checks on a shared host; not pure service latency, downtime or representative RTO/RPO/SLO.",
+  "limits": "Same disposable SQLite/settings across two launcher lifetimes per case, stub frontend and API purchase. No browser/five-step durable UI, independent external receiver, in-flight/uncertain write, backup restore, older-snapshot replay, database surgery, failover or production acceptance. Existing test dependencies reused. No product/CI/image/model change; both images HOLD and independent gates pending."
+}

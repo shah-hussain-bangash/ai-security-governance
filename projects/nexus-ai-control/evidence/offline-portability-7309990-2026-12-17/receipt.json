@@ -1,0 +1,79 @@
+{
+  "checked_at_utc": "2026-12-17T06:21:12.752236+00:00",
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "packet_commit": "c459de06b157a643bfe34fbfb2856dee0285f9cb",
+  "packet_folder": "projects/nexus-ai-control/evidence/forced-surface-7309990-2026-12-17",
+  "manifest_sha256": "e07ca28ad9f4d78d2d2b38df5ee9db50137f6ee38ac51bf55b635f317e12f38f",
+  "driver_sha256": "540c11709d94cc3be4c26024cfb5158d71f1bcf3fead8525dc8a8e84437d5212",
+  "python": "3.14.8",
+  "checks": [
+    {
+      "name": "export-only consistency",
+      "exit_code": 0,
+      "application_binding_requested": false,
+      "summary": {
+        "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+        "payload_hashes": 128,
+        "source_binding_checked": false,
+        "ci_jobs": 11,
+        "artifact_zip_hashes": 7,
+        "hosted_browser_passes": 92,
+        "explicit_baseline_failures": 2,
+        "local_fixed_passes": 4,
+        "local_component_passes": 9,
+        "local_keyboard_passes": 14,
+        "final_inspected_captures": 20,
+        "images": "HOLD/HOLD",
+        "independent_bilingual_review": "PENDING BY USER DECISION",
+        "production_acceptance": false
+      }
+    },
+    {
+      "name": "export plus existing application Git source binding",
+      "exit_code": 0,
+      "application_binding_requested": true,
+      "summary": {
+        "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+        "payload_hashes": 128,
+        "source_binding_checked": true,
+        "ci_jobs": 11,
+        "artifact_zip_hashes": 7,
+        "hosted_browser_passes": 92,
+        "explicit_baseline_failures": 2,
+        "local_fixed_passes": 4,
+        "local_component_passes": 9,
+        "local_keyboard_passes": 14,
+        "final_inspected_captures": 20,
+        "images": "HOLD/HOLD",
+        "independent_bilingual_review": "PENDING BY USER DECISION",
+        "production_acceptance": false
+      }
+    },
+    {
+      "name": "changed payload",
+      "exit_code": 1,
+      "application_binding_requested": false,
+      "expected_rejection": true,
+      "error": "AssertionError: ci-completion.json"
+    },
+    {
+      "name": "missing capture",
+      "exit_code": 1,
+      "application_binding_requested": false,
+      "expected_rejection": true,
+      "error": "FileNotFoundError"
+    }
+  ],
+  "check_count": 4,
+  "unexpected_failures": 0,
+  "expected_rejections": 2,
+  "export_has_git_metadata": false,
+  "existing_application_checkout_used_for_source_binding": true,
+  "fresh_application_install_or_runtime_test": false,
+  "scratch_removed": true,
+  "source_packet_unchanged": true,
+  "production_acceptance": false,
+  "images": "HOLD/HOLD",
+  "independent_bilingual_review": "PENDING BY USER DECISION",
+  "limits": "Local pinned export consistency and two corruption probes; not a remote download, clean application install, application execution, independent provenance, acceptance or arbitrary-code isolation."
+}

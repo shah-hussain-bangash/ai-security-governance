@@ -1,0 +1,30 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "protocol_freeze_commit": "c6ae3bd0ec1c48348d8f6eb5a7d1ec875c918e8e",
+  "protocol_folder": "docs/evidence/signed-procurement-b1446b7-protocol-2026-12-16",
+  "runtime_subtrees": {
+    "backend": "2956f83644cbc87a73c48859c73ab73e2c1ae023",
+    "frontend": "c7c2ea844e43cb0eca105adc9e97da195d12e101",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64",
+    "contracts": "9761689f2f6fef5e2a3bc62d22b3c4d6d43fe1e5",
+    "policies": "4a39695e321e008da365e05f7fb5951ae95a20aa",
+    "sdk": "dd0f3814f54e5b1f846312722b6159ac6e1daa9a"
+  },
+  "root_input_sha256_lf": {
+    "frontend/src/clarity.css": "723a7fbcd21acb9885629d14625e1783237375e9800bdb9df1ee33212369ac3e",
+    "backend/browser_tests/test_runtime_focus_contrast.py": "5d86dbcb6608e6f36777c98401e2c1f621d5b6a861d1912650ebe23755b72c50",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+    "package.json": "fb68cc33f1480fb166a6f71391ae56fb1f7e193e49fe24a454b8d341af655906",
+    "Dockerfile": "41d68f500acb7d8c57a14f149b049dfb10f4f38c8416b91e8162bbc2a7385cf8",
+    ".dockerignore": "e0694071a163939c9c20dd4a67e29b08b545e602fded01eb9020c432ec89e5e1",
+    "compose.yaml": "56a9fbbea03b9c06e4f1b24121471a56eb4550900569e20324ec5815f0c4953a",
+    ".env.example": "8e2451632c4518e4ff36f7c58f380fc6c9869e4f1fc5c509751bf19c61dafb41"
+  },
+  "private_original_junit_sha256": "2140a9bbfc51b63e9aaf11c0393accca2c53a17e54e8bc297eacef3d66db75c3",
+  "sanitized_public_junit_sha256": "19806f16b0363d15e40df4305267681004fdc7ddb5b8a6f69b7e04a40ca71b3e",
+  "scope": "New frozen documentation-hosted one-case protocol on unchanged eight product subtrees/root inputs;no source patch,dependency/schema upgrade,new full hostedCI,image/model/browser run."
+}

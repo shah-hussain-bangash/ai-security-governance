@@ -1,0 +1,110 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "cases": [
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "controlled_worker_replacement",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "queued_before_replacement": true,
+      "queued_purchase_attempts": 0,
+      "replacement_to_observed_final_seconds": 2.46,
+      "run_status": "succeeded",
+      "stopped_observation_seconds": 2.721,
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 2,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "controlled_worker_replacement",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "queued_before_replacement": true,
+      "queued_purchase_attempts": 0,
+      "replacement_to_observed_final_seconds": 5.068,
+      "run_status": "succeeded",
+      "stopped_observation_seconds": 2.779,
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 2,
+      "width": 390,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "controlled_worker_replacement",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "queued_before_replacement": true,
+      "queued_purchase_attempts": 0,
+      "replacement_to_observed_final_seconds": 3.53,
+      "run_status": "succeeded",
+      "stopped_observation_seconds": 1.738,
+      "supplier_results": 1,
+      "theme": "light",
+      "total_mock_calls": 2,
+      "width": 1440,
+      "workflow_review_events": 1
+    },
+    {
+      "business_status": "verified",
+      "checkpoints": 5,
+      "independent_reviewer": true,
+      "outcome": "controlled_worker_replacement",
+      "page_errors": [],
+      "purchase_attempts": 1,
+      "purchase_audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.approved",
+        "execution.started",
+        "execution.verified"
+      ],
+      "purchase_results": 1,
+      "queued_before_replacement": true,
+      "queued_purchase_attempts": 0,
+      "replacement_to_observed_final_seconds": 4.118,
+      "run_status": "succeeded",
+      "stopped_observation_seconds": 1.803,
+      "supplier_results": 1,
+      "theme": "dark",
+      "total_mock_calls": 2,
+      "width": 1440,
+      "workflow_review_events": 1
+    }
+  ],
+  "scope": "Additional local default five-step procurement through production UI, independent workflow/business approval, controlled worker termination before business approval and distinct replacement after approved queue observation. Actual stored MockBusiness supplier/purchase effects and audit, not external customer purchases. Read-only SQL observation; no API fixture admission, direct worker calls, forced poll/clock writes or abrupt in-flight crash. No uncertain-effect/reconciliation or production acceptance claim."
+}

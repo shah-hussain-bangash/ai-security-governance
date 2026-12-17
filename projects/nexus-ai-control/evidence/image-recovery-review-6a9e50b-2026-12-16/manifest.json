@@ -1,0 +1,12 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-16",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "artifact-inventory.json": "b5b707d560b5291fe58ea4b283735289a6d7d5c8feb7c0a0e7cc240875dd283a",
+    "README.md": "a9d9e28ba3e03e2d5c00454cb3231cfe69a1455ca29a739732bb9195da4af8b4",
+    "recovery-review.json": "24dbf004883ef7f25816a59e0bf8843cb524c58dfb7c677f50ee5e1f933dfedc",
+    "verify.py": "85f25544c200880fbd1ab90c2c5e2fbe98ee887f2b6ec77a8cd4a694009cee5c"
+  },
+  "scope": "Source/artifact checksum and availability-scope review;image retention proposal documented only,no runtime/build/scan or production acceptance."
+}

@@ -1,0 +1,2600 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "application_base": "6df86a08a7fcf5b42f356a6577985d49057caf19",
+  "security_base": "2174a7d205e8a1e2a6d36fabd35467a2657d7eb4",
+  "functional_counts": {
+    "passed": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 60
+  },
+  "warnings_scope": "60 probe-local Pillow getdata DeprecationWarnings from24fixture checks and36heading pixel counts;not suppressed. Original frozen probe retained;offline verifier uses get_flattened_data. No product warning fix or dependency change.",
+  "cases": [
+    {
+      "case": "light-390-0",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "light-390-0-immediate.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.148516,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-390-0-two_frames.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.222473,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-390-0-delay_750ms.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.027476,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "light-390-1",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "light-390-1-immediate.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.081906,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-390-1-two_frames.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.144569,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-390-1-delay_750ms.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.951961,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "light-390-2",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "light-390-2-immediate.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.084749,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-390-2-two_frames.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.145311,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-390-2-delay_750ms.png",
+          "heading_bright_pixels": 534,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.948938,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "light-1440-0",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "light-1440-0-immediate.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.138017,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-1440-0-two_frames.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.230386,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-1440-0-delay_750ms.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.071486,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "light-1440-1",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "light-1440-1-immediate.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.128092,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-1440-1-two_frames.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.236723,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-1440-1-delay_750ms.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.078566,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "light-1440-2",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "light-1440-2-immediate.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.152572,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-1440-2-two_frames.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.28198,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "light-1440-2-delay_750ms.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.139943,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "dark-390-0",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "dark-390-0-immediate.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.100436,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-390-0-two_frames.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.202596,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-390-0-delay_750ms.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.010025,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "dark-390-1",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "dark-390-1-immediate.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.102368,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-390-1-two_frames.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.182418,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-390-1-delay_750ms.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.003743,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "dark-390-2",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "dark-390-2-immediate.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.105739,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-390-2-two_frames.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.200391,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-390-2-delay_750ms.png",
+          "heading_bright_pixels": 643,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 266,
+              "x": 62,
+              "y": 561.9375
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 390
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.011161,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "dark-1440-0",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "dark-1440-0-immediate.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.168628,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-1440-0-two_frames.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.289998,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-1440-0-delay_750ms.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.164891,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "dark-1440-1",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "dark-1440-1-immediate.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.161495,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-1440-1-two_frames.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.276468,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-1440-1-delay_750ms.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.15229,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    },
+    {
+      "case": "dark-1440-2",
+      "classifier_fixture_controls_passed": 2,
+      "observations": [
+        {
+          "file": "dark-1440-2-immediate.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.146614,
+          "stage": "immediate",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-1440-2-two_frames.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 0.269499,
+          "stage": "two_frames",
+          "threshold_pixels": 20
+        },
+        {
+          "file": "dark-1440-2-delay_750ms.png",
+          "heading_bright_pixels": 612,
+          "heading_paint_observed": true,
+          "post_capture_dom": {
+            "color": "rgb(238, 247, 255)",
+            "control_nodes": [
+              {
+                "disabled": false,
+                "opacity": "1",
+                "tag": "P",
+                "text": "This approval has expired and can no longer be decided. If the purchase is still needed, the requester must submit a new governed request for independent review.",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "1",
+                "tag": "TEXTAREA",
+                "text": "",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Reject",
+                "visibility": "visible"
+              },
+              {
+                "disabled": true,
+                "opacity": "0.7",
+                "tag": "BUTTON",
+                "text": "Approve action",
+                "visibility": "visible"
+              }
+            ],
+            "display": "block",
+            "dpr": 1,
+            "font": "700 15px / 25.5px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+            "font_status": "loaded",
+            "opacity": "1",
+            "panel_background": "rgb(12, 41, 75)",
+            "rect": {
+              "height": 25.5,
+              "width": 344.578125,
+              "x": 774.421875,
+              "y": 323.765625
+            },
+            "text": "Approval expired",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "viewport": {
+              "height": 1000,
+              "width": 1440
+            },
+            "visibility": "visible"
+          },
+          "seconds_after_capture_hook_entered": 1.150807,
+          "stage": "delay_750ms",
+          "threshold_pixels": 20
+        }
+      ],
+      "scope": "Simple bright-pixel heading presence with post-capture DOM;not OCR,full panel/text correctness,root cause,representative failure rate,screen reader or production acceptance. Sequential screenshots/evaluation can perturb rendering."
+    }
+  ],
+  "original_case_facts": [
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "action_status": "expired",
+      "approval_status": "expired",
+      "attempts": 0,
+      "audit_events": [
+        "policy.require_approval",
+        "approval.required",
+        "approval.expired"
+      ],
+      "browser_errors": [],
+      "fixture_change": "Approval.expires set before current time after submission",
+      "mock_dispatch_calls": 0,
+      "scenario": "expired",
+      "theme": "dark",
+      "width": 1440
+    }
+  ],
+  "heading_observations": 36,
+  "heading_observations_with_paint": 36,
+  "stage_pixel_counts": {
+    "immediate": [
+      534,
+      534,
+      534,
+      612,
+      612,
+      612,
+      643,
+      643,
+      643,
+      612,
+      612,
+      612
+    ],
+    "two_frames": [
+      534,
+      534,
+      534,
+      612,
+      612,
+      612,
+      643,
+      643,
+      643,
+      612,
+      612,
+      612
+    ],
+    "delay_750ms": [
+      534,
+      534,
+      534,
+      612,
+      612,
+      612,
+      643,
+      643,
+      643,
+      612,
+      612,
+      612
+    ]
+  },
+  "classifier_fixture_controls_passed": 24,
+  "published_review_images_sha256": {
+    "light-390-0-immediate.png": "203622d7b1d394df325e8c6b0be0a4c7f48eb56a02aacf55b9c7f3268a63432a",
+    "light-390-0-two_frames.png": "203622d7b1d394df325e8c6b0be0a4c7f48eb56a02aacf55b9c7f3268a63432a",
+    "light-390-0-delay_750ms.png": "203622d7b1d394df325e8c6b0be0a4c7f48eb56a02aacf55b9c7f3268a63432a",
+    "light-390-1-immediate.png": "d46574aebd205a600c5d69b247bc03f1efc3a08014834438e10d814c58664ce0",
+    "light-390-1-two_frames.png": "d46574aebd205a600c5d69b247bc03f1efc3a08014834438e10d814c58664ce0",
+    "light-390-1-delay_750ms.png": "d46574aebd205a600c5d69b247bc03f1efc3a08014834438e10d814c58664ce0",
+    "light-390-2-immediate.png": "5f8b171ba73764eeba220d78f33c7491322430e428aae2f9489f1936261b3332",
+    "light-390-2-two_frames.png": "5f8b171ba73764eeba220d78f33c7491322430e428aae2f9489f1936261b3332",
+    "light-390-2-delay_750ms.png": "5f8b171ba73764eeba220d78f33c7491322430e428aae2f9489f1936261b3332",
+    "light-1440-0-immediate.png": "49099004ee3fb3d219785fb0409307e8223ea88817edfaf85eb160812393c3eb",
+    "light-1440-0-two_frames.png": "49099004ee3fb3d219785fb0409307e8223ea88817edfaf85eb160812393c3eb",
+    "light-1440-0-delay_750ms.png": "49099004ee3fb3d219785fb0409307e8223ea88817edfaf85eb160812393c3eb",
+    "light-1440-1-immediate.png": "c13dbe10eb9171a9a03d3c1344eb302c4f8abaed3faa79992505fa3bff20aa9c",
+    "light-1440-1-two_frames.png": "c13dbe10eb9171a9a03d3c1344eb302c4f8abaed3faa79992505fa3bff20aa9c",
+    "light-1440-1-delay_750ms.png": "c13dbe10eb9171a9a03d3c1344eb302c4f8abaed3faa79992505fa3bff20aa9c",
+    "light-1440-2-immediate.png": "6f3cf2351211485261f6d0b357be0a412761a177cf3cc5912dbaab70c9e8f698",
+    "light-1440-2-two_frames.png": "6f3cf2351211485261f6d0b357be0a412761a177cf3cc5912dbaab70c9e8f698",
+    "light-1440-2-delay_750ms.png": "6f3cf2351211485261f6d0b357be0a412761a177cf3cc5912dbaab70c9e8f698",
+    "dark-390-0-immediate.png": "71d69f0194043e21cf9506d01e505f83f265f91331644c83499487a13b184c61",
+    "dark-390-0-two_frames.png": "71d69f0194043e21cf9506d01e505f83f265f91331644c83499487a13b184c61",
+    "dark-390-0-delay_750ms.png": "71d69f0194043e21cf9506d01e505f83f265f91331644c83499487a13b184c61",
+    "dark-390-1-immediate.png": "a75ee6a17fe677724afcee937f4b7d58b48cce2bd114216de6cf3f5de2774744",
+    "dark-390-1-two_frames.png": "a75ee6a17fe677724afcee937f4b7d58b48cce2bd114216de6cf3f5de2774744",
+    "dark-390-1-delay_750ms.png": "a75ee6a17fe677724afcee937f4b7d58b48cce2bd114216de6cf3f5de2774744",
+    "dark-390-2-immediate.png": "e2726c641a50e4c23e885ac7e8db2d9981e387890f45c376867a1ae0acb1563c",
+    "dark-390-2-two_frames.png": "e2726c641a50e4c23e885ac7e8db2d9981e387890f45c376867a1ae0acb1563c",
+    "dark-390-2-delay_750ms.png": "e2726c641a50e4c23e885ac7e8db2d9981e387890f45c376867a1ae0acb1563c",
+    "dark-1440-0-immediate.png": "5647d8b427f0d218f807fdaccc7129b5ff9808e170021b708385b346a2ebea64",
+    "dark-1440-0-two_frames.png": "5647d8b427f0d218f807fdaccc7129b5ff9808e170021b708385b346a2ebea64",
+    "dark-1440-0-delay_750ms.png": "5647d8b427f0d218f807fdaccc7129b5ff9808e170021b708385b346a2ebea64",
+    "dark-1440-1-immediate.png": "bdf26c8b1c6e1f90ca237ea2a71e937b276ec644f7aca5c07e6e84ee3b9575e3",
+    "dark-1440-1-two_frames.png": "bdf26c8b1c6e1f90ca237ea2a71e937b276ec644f7aca5c07e6e84ee3b9575e3",
+    "dark-1440-1-delay_750ms.png": "bdf26c8b1c6e1f90ca237ea2a71e937b276ec644f7aca5c07e6e84ee3b9575e3",
+    "dark-1440-2-immediate.png": "24e1d227052896f1292ccb8a86b19fe4549f5d9370b710a9ccf7102c06abf00e",
+    "dark-1440-2-two_frames.png": "24e1d227052896f1292ccb8a86b19fe4549f5d9370b710a9ccf7102c06abf00e",
+    "dark-1440-2-delay_750ms.png": "24e1d227052896f1292ccb8a86b19fe4549f5d9370b710a9ccf7102c06abf00e"
+  },
+  "all_generated_images_sha256": {
+    "dark-1440-0-delay_750ms.png": "5647d8b427f0d218f807fdaccc7129b5ff9808e170021b708385b346a2ebea64",
+    "dark-1440-0-evidence.png": "e5bab344b48747224a9c5ce6c597b81b70b31f126a1ba1e09f1006b260589164",
+    "dark-1440-0-immediate.png": "5647d8b427f0d218f807fdaccc7129b5ff9808e170021b708385b346a2ebea64",
+    "dark-1440-0-two_frames.png": "5647d8b427f0d218f807fdaccc7129b5ff9808e170021b708385b346a2ebea64",
+    "dark-1440-1-delay_750ms.png": "bdf26c8b1c6e1f90ca237ea2a71e937b276ec644f7aca5c07e6e84ee3b9575e3",
+    "dark-1440-1-evidence.png": "ed60d55f39e5fcb00253bc7be46ead4bfb84d8661d7ec4e529e6106832841343",
+    "dark-1440-1-immediate.png": "bdf26c8b1c6e1f90ca237ea2a71e937b276ec644f7aca5c07e6e84ee3b9575e3",
+    "dark-1440-1-two_frames.png": "bdf26c8b1c6e1f90ca237ea2a71e937b276ec644f7aca5c07e6e84ee3b9575e3",
+    "dark-1440-2-delay_750ms.png": "24e1d227052896f1292ccb8a86b19fe4549f5d9370b710a9ccf7102c06abf00e",
+    "dark-1440-2-evidence.png": "baaf689bc29f0c551f8e80e7158bc8bf98f92b93cf9cde696067cd6caa83429a",
+    "dark-1440-2-immediate.png": "24e1d227052896f1292ccb8a86b19fe4549f5d9370b710a9ccf7102c06abf00e",
+    "dark-1440-2-two_frames.png": "24e1d227052896f1292ccb8a86b19fe4549f5d9370b710a9ccf7102c06abf00e",
+    "dark-390-0-delay_750ms.png": "71d69f0194043e21cf9506d01e505f83f265f91331644c83499487a13b184c61",
+    "dark-390-0-evidence.png": "5d6c14ad02480a2c7c4e0ef48c266001c184708e8d8f300904221352002bd6b3",
+    "dark-390-0-immediate.png": "71d69f0194043e21cf9506d01e505f83f265f91331644c83499487a13b184c61",
+    "dark-390-0-two_frames.png": "71d69f0194043e21cf9506d01e505f83f265f91331644c83499487a13b184c61",
+    "dark-390-1-delay_750ms.png": "a75ee6a17fe677724afcee937f4b7d58b48cce2bd114216de6cf3f5de2774744",
+    "dark-390-1-evidence.png": "0af6cd597d08fba9d46a7fc5aed6990560a214432b4e67e760ddafdc7cd2b4a3",
+    "dark-390-1-immediate.png": "a75ee6a17fe677724afcee937f4b7d58b48cce2bd114216de6cf3f5de2774744",
+    "dark-390-1-two_frames.png": "a75ee6a17fe677724afcee937f4b7d58b48cce2bd114216de6cf3f5de2774744",
+    "dark-390-2-delay_750ms.png": "e2726c641a50e4c23e885ac7e8db2d9981e387890f45c376867a1ae0acb1563c",
+    "dark-390-2-evidence.png": "c93bb1a6dde45b4643cbc692abe8adcfdefb4716a6c6662a9c4255eed9f74933",
+    "dark-390-2-immediate.png": "e2726c641a50e4c23e885ac7e8db2d9981e387890f45c376867a1ae0acb1563c",
+    "dark-390-2-two_frames.png": "e2726c641a50e4c23e885ac7e8db2d9981e387890f45c376867a1ae0acb1563c",
+    "light-1440-0-delay_750ms.png": "49099004ee3fb3d219785fb0409307e8223ea88817edfaf85eb160812393c3eb",
+    "light-1440-0-evidence.png": "220969511a89602f8eeed278871fc87ff4ae1cb0f621fd7fc4c20bedd3c7215f",
+    "light-1440-0-immediate.png": "49099004ee3fb3d219785fb0409307e8223ea88817edfaf85eb160812393c3eb",
+    "light-1440-0-two_frames.png": "49099004ee3fb3d219785fb0409307e8223ea88817edfaf85eb160812393c3eb",
+    "light-1440-1-delay_750ms.png": "c13dbe10eb9171a9a03d3c1344eb302c4f8abaed3faa79992505fa3bff20aa9c",
+    "light-1440-1-evidence.png": "1c4127603486beed86192f9bcfd1ca2da2a8d1e418186188368b693cfada0e6b",
+    "light-1440-1-immediate.png": "c13dbe10eb9171a9a03d3c1344eb302c4f8abaed3faa79992505fa3bff20aa9c",
+    "light-1440-1-two_frames.png": "c13dbe10eb9171a9a03d3c1344eb302c4f8abaed3faa79992505fa3bff20aa9c",
+    "light-1440-2-delay_750ms.png": "6f3cf2351211485261f6d0b357be0a412761a177cf3cc5912dbaab70c9e8f698",
+    "light-1440-2-evidence.png": "40709c05ebba6b1dd18327cca70a4f2323331b276e4de39450042a63129d747f",
+    "light-1440-2-immediate.png": "6f3cf2351211485261f6d0b357be0a412761a177cf3cc5912dbaab70c9e8f698",
+    "light-1440-2-two_frames.png": "6f3cf2351211485261f6d0b357be0a412761a177cf3cc5912dbaab70c9e8f698",
+    "light-390-0-delay_750ms.png": "203622d7b1d394df325e8c6b0be0a4c7f48eb56a02aacf55b9c7f3268a63432a",
+    "light-390-0-evidence.png": "d517301e10af7f47d18c23caec9b21cfe215d39af4cbf706b222ad0f3c17e107",
+    "light-390-0-immediate.png": "203622d7b1d394df325e8c6b0be0a4c7f48eb56a02aacf55b9c7f3268a63432a",
+    "light-390-0-two_frames.png": "203622d7b1d394df325e8c6b0be0a4c7f48eb56a02aacf55b9c7f3268a63432a",
+    "light-390-1-delay_750ms.png": "d46574aebd205a600c5d69b247bc03f1efc3a08014834438e10d814c58664ce0",
+    "light-390-1-evidence.png": "a781caf42be223dfb2cbe8d4f551ecc93e01be83273a3821b40adfb932032c48",
+    "light-390-1-immediate.png": "d46574aebd205a600c5d69b247bc03f1efc3a08014834438e10d814c58664ce0",
+    "light-390-1-two_frames.png": "d46574aebd205a600c5d69b247bc03f1efc3a08014834438e10d814c58664ce0",
+    "light-390-2-delay_750ms.png": "5f8b171ba73764eeba220d78f33c7491322430e428aae2f9489f1936261b3332",
+    "light-390-2-evidence.png": "1aae3c044a5160f328803b7d8ab6ac2f60dd52ec26f06188c3b439e45d6e7653",
+    "light-390-2-immediate.png": "5f8b171ba73764eeba220d78f33c7491322430e428aae2f9489f1936261b3332",
+    "light-390-2-two_frames.png": "5f8b171ba73764eeba220d78f33c7491322430e428aae2f9489f1936261b3332"
+  },
+  "generated_images": 48,
+  "published_review_images": 36,
+  "private_evidence_images": 12,
+  "paired_historical_panels_equal": 2,
+  "former_blank_panel_product_gate": "WITHDRAWN: contradictory to stored pixel data",
+  "root_cause_of_prior_preview_or_interpretation": "NOT_ESTABLISHED;no browser/product defect demonstrated",
+  "visual_scope": "Two new example views and both historical pairs were inspected;not all36newviews visually reviewed. Heading pixel counter is not OCR,correct-copy proof,whole-panel,contrast,AT or full visual acceptance. Two historically misread panels match accepted counterparts byte-for-byte. Sequential screenshot/DOM instrumentation can perturb rendering;no representative failure rate or wait efficacy.",
+  "measured_suite_seconds": 63.107,
+  "runner_seconds": 65.027,
+  "raw_pixel_reader": "Pillow decoded RGB;no image edits",
+  "product_change": false,
+  "both_images": "HOLD"
+}

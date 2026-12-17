@@ -1,0 +1,13 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "a06f466907f95a20a06fd680fd98b69afae5acb3217b1acff185262befc3e13d",
+    "probe.py": "41cde572526334d0af5deb2467f3767f530d1184ad2959ad63e4fd86aa39c8b5",
+    "README.md": "65b67dd51adc1ed8c43cf13b4461a6c2cd0c59152239fa91a2255ea2e7b72974",
+    "validation.json": "deb6c300e9253b12adc66c28033e2f2647af9db8adc0b1de8f5a64aafe2a63f5",
+    "verified.xml": "69b18e5d785154a3c96b01147e6f01798b45916176520ba25905398a01a935b5"
+  },
+  "scope": "Three bounded current-source synthetic recovery cases; no independent/production acceptance."
+}

@@ -1,0 +1,7 @@
+{
+  "shell_assembly_attempt": "Failed quoting before either runner file existed;both attempted runner invocations reported file missing.",
+  "model_or_setup_dispatches_from_failed_preparation": 0,
+  "output_directories_existed_before_correction": false,
+  "correction": "File-based preparation,AST checked before first actual execution.",
+  "scope": "Runner assembly error,not a model/control/installation test result or a retried campaign."
+}

@@ -1,0 +1,12 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "relative_fixture_root": "work/opa-http-7309990-20261217/fixtures",
+  "relative_binary": "work/opa-http-7309990-20261217/opa_windows_amd64.exe",
+  "fixture_files": 12,
+  "binary_bytes": 98898268,
+  "binary_sha256": "100c670c28844018c8f5ed90e9fed4866f39eb03c79be59426dfd54ad79c9fc3",
+  "owned_processes_exited": 3,
+  "reparse_points": 0,
+  "removed": true,
+  "scope": "Only exact new task-owned fixtures and executable removed,including generated keys/session/state/databases. No global install,primary state/service/setting or older fixture changes."
+}

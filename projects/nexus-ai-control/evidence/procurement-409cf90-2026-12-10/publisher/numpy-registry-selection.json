@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "numpy",
+    "version": "2.3.5",
+    "project_urls": {
+      "documentation": "https://numpy.org/doc/",
+      "download": "https://pypi.org/project/numpy/#files",
+      "homepage": "https://numpy.org",
+      "release notes": "https://numpy.org/doc/stable/release",
+      "source": "https://github.com/numpy/numpy",
+      "tracker": "https://github.com/numpy/numpy/issues"
+    }
+  },
+  "selected_asset": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "6002f29765e5bc1a3be4a1b92ed56b64968a0fecba73e7f81cd536d0c40f4fa3"
+    },
+    "digests": {
+      "blake2b_256": "c8f607ec185b90ec9d7217a00eeeed7383b73d7e709dae2a9a021b051542a708",
+      "md5": "803c3d5129f921adb31fde0ecba4c865",
+      "sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520"
+    },
+    "downloads": -1,
+    "filename": "numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "803c3d5129f921adb31fde0ecba4c865",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 16597350,
+    "upload_time": "2025-11-16T22:51:32",
+    "upload_time_iso_8601": "2025-11-16T22:51:32.167953Z",
+    "url": "https://files.pythonhosted.org/packages/c8/f6/07ec185b90ec9d7217a00eeeed7383b73d7e709dae2a9a021b051542a708/numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "raw_metadata_sha256": "dc96580590c5f59a7c1486f46ec022d31340d8d6ae64870670d7e16d885f99fc",
+  "scope": "Selected technical registry fields; long descriptions and contact fields omitted."
+}

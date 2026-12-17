@@ -1,0 +1,26 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "advisory": "CVE-2026-148716",
+  "selected_binary_packages": [
+    "libc-bin",
+    "libc6"
+  ],
+  "installed_binary_comparison_version": "2.41-12+deb13u6",
+  "source_package": "glibc",
+  "url": "https://security-tracker.debian.org/tracker/CVE-2026-148716",
+  "retrieved_at_utc": "2026-12-14T05:48:57.072472+00:00",
+  "http_status": 200,
+  "response_sha256": "8c730952d67f5562668c7934ec9f8e850a5755b2615298d64887d045452f503d",
+  "selected_release": "trixie (security)",
+  "vendor_row_status": "vulnerable",
+  "parsed_selected_row": [
+    "",
+    "trixie (security)",
+    "2.41-12+deb13u6",
+    "vulnerable"
+  ],
+  "configured_apt_query": "NOT_RUN",
+  "supported_fix_verified": false,
+  "raw_matches_status": "OPEN",
+  "scope": "Fresh factual vendor source-package table comparison for two added Low raw matches. No advisory payload, exploit reproduction, native reachability/resolver-configuration verdict, suppression or accepted VEX/risk. A no-dsa/minor vendor policy is not adoption acceptance. Both image paths HOLD."
+}

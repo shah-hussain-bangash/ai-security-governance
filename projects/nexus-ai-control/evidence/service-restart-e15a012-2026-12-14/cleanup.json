@@ -1,0 +1,8 @@
+{
+  "verified_launcher_lifetimes": 4,
+  "target": "work/service-restart-e15a012-20261214/fixtures",
+  "held_survivors_each": 0,
+  "verified_cases": 2,
+  "owned_fixture_tree_removed": true,
+  "scope": "Only this task-owned disposable fixture tree removed after successful owned-process teardown; no primary state changed."
+}

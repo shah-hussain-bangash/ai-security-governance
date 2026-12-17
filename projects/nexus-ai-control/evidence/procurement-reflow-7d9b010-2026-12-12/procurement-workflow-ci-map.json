@@ -1,0 +1,771 @@
+{
+  "application_source": "7d9b010ccf1f366c03af475cf9291d08a00dfe60",
+  "actual_checkout": "e226bd7d9f16a07a907b707f507bb01cfdc35dc3",
+  "tree": "8ee27cecc34df203710a6bf3d8c19bfbb3936122",
+  "run": 48946709803,
+  "groups": {
+    "authenticated_requester_authorized_retrieval_independent_approval_and_reopened_reconciliation": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_purchase_authorized_evidence_review_and_reopened_reconciliation",
+        "time_seconds": 0.787
+      }
+    ],
+    "dispatch_payload_policy_grant_tool_registration_expiry_current_reviewer_revalidation": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[expiry]",
+        "time_seconds": 0.388
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[payload]",
+        "time_seconds": 0.385
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[policy]",
+        "time_seconds": 1.055
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[grant]",
+        "time_seconds": 0.385
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_status]",
+        "time_seconds": 0.383
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[tool_version]",
+        "time_seconds": 0.382
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_inactive]",
+        "time_seconds": 0.388
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_permission]",
+        "time_seconds": 0.385
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_membership]",
+        "time_seconds": 0.384
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[reviewer_missing]",
+        "time_seconds": 1.088
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_dispatch_revalidation_never_reaches_reference_effect[self_review]",
+        "time_seconds": 0.385
+      }
+    ],
+    "uncertain_connection_no_blind_replay": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_flagship_connection_loss_never_automatically_retries_or_fabricates_success",
+        "time_seconds": 0.395
+      }
+    ],
+    "real_loopback_tls_commit_then_lost_response": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_sandbox",
+        "name": "test_governed_purchase_recovers_lost_https_response_without_duplicate",
+        "time_seconds": 0.957
+      }
+    ],
+    "receiver_durable_replay_changed_payload_and_read_only_lookup": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_reference",
+        "name": "test_atomic_purchase_replay_changed_body_and_read_only_reconciliation",
+        "time_seconds": 0.016
+      }
+    ],
+    "receiver_concurrent_duplicate_effect_count": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_reference",
+        "name": "test_concurrent_duplicate_requests_create_one_synthetic_purchase",
+        "time_seconds": 0.033
+      }
+    ],
+    "receiver_receipts_survive_component_restart": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_reference",
+        "name": "test_receipts_survive_store_reopen_and_app_recreation",
+        "time_seconds": 0.015
+      }
+    ],
+    "approval_rejection_no_execution": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_control_plane",
+        "name": "test_rejection_has_no_execution",
+        "time_seconds": 0.265
+      }
+    ],
+    "queued_cancellation_no_effect": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_durable",
+        "name": "test_cancel_queued_action_cancels_pending_approval_without_effect",
+        "time_seconds": 0.305
+      }
+    ],
+    "cancellation_preserves_uncertain_effect_until_reconciliation": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_durable",
+        "name": "test_cancel_unknown_preserves_effect_until_reconciliation",
+        "time_seconds": 0.473
+      }
+    ],
+    "stale_worker_completion_cannot_erase_reconciliation": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-success]",
+        "time_seconds": 0.268
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-timeout]",
+        "time_seconds": 0.267
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[True-rejection]",
+        "time_seconds": 0.281
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-success]",
+        "time_seconds": 0.953
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-timeout]",
+        "time_seconds": 0.275
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_execution_completion_fence",
+        "name": "test_expired_worker_cannot_overwrite_reconciliation_or_resolve_unknown[False-rejection]",
+        "time_seconds": 0.274
+      }
+    ],
+    "postgresql_competing_workers_one_observed_effect": [
+      {
+        "report": "postgresql-tests/postgresql-ci-results.xml",
+        "class": "tests.test_postgresql_concurrency",
+        "name": "test_parallel_workers_have_one_external_effect",
+        "time_seconds": 0.62
+      }
+    ],
+    "postgresql_same_key_competition": [
+      {
+        "report": "postgresql-tests/postgresql-ci-results.xml",
+        "class": "tests.test_postgresql_concurrency",
+        "name": "test_parallel_same_key_resolves_same_action",
+        "time_seconds": 2.512
+      }
+    ],
+    "postgresql_revocation_lock_before_dispatch": [
+      {
+        "report": "postgresql-tests/postgresql-ci-results.xml",
+        "class": "tests.test_postgresql_concurrency",
+        "name": "test_revocation_lock_prevents_later_dispatch",
+        "time_seconds": 0.632
+      }
+    ],
+    "production_built_ui_and_owned_worker_restart": [
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_governed_purchase",
+        "name": "test_independently_approved_purchase_reaches_verified_execution[normal-Verified]",
+        "time_seconds": 5.422
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_governed_purchase",
+        "name": "test_independently_approved_purchase_reaches_verified_execution[timeout_after_commit-Outcome Unknown]",
+        "time_seconds": 5.819
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_governed_purchase",
+        "name": "test_independently_approved_purchase_reaches_verified_execution[fail_before_commit-Failed]",
+        "time_seconds": 5.822
+      }
+    ],
+    "ambiguous_acknowledgement_committed_effect_and_authoritative_recovery": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_flagship_purchase_workflow",
+        "name": "test_committed_purchase_with_ambiguous_json_waits_for_unambiguous_receipt",
+        "time_seconds": 0.425
+      }
+    ],
+    "strict_receipt_post_and_get_reject_ambiguous_json": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-invoke]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_scope-lookup]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-invoke]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[duplicate_result-lookup]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-invoke]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf16-lookup]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-invoke]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[utf32-lookup]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-invoke]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[overflow-lookup]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-invoke]",
+        "time_seconds": 0.005
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_ambiguous_receipt_json_is_not_authoritative_and_never_retries[deep_ignored_field-lookup]",
+        "time_seconds": 0.005
+      }
+    ],
+    "valid_utf8_receipt_and_quoted_brackets": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[invoke]",
+        "time_seconds": 0.004
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_business_connector",
+        "name": "test_unambiguous_utf8_receipt_preserves_arabic_and_quoted_brackets[lookup]",
+        "time_seconds": 0.005
+      }
+    ],
+    "supplier_value_width_theme_keyboard_and_narrow_requester_reviewer_execution": [
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[320-light]",
+        "time_seconds": 1.779
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[320-dark]",
+        "time_seconds": 2.321
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[390-light]",
+        "time_seconds": 1.769
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[390-dark]",
+        "time_seconds": 1.775
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[650-light]",
+        "time_seconds": 1.778
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[650-dark]",
+        "time_seconds": 1.771
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[1440-light]",
+        "time_seconds": 1.769
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_purchase_supplier_value_fits_and_keyboard_selection_is_preserved[1440-dark]",
+        "time_seconds": 2.409
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_supplier_value",
+        "name": "test_narrow_purchase_preserves_independent_review_and_execution",
+        "time_seconds": 5.114
+      }
+    ],
+    "rejection_expiry_and_revoked_reviewer_ui_two_widths_two_themes": [
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[light-rejected-390]",
+        "time_seconds": 3.51
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[light-rejected-1440]",
+        "time_seconds": 3.31
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[light-expired-390]",
+        "time_seconds": 3.689
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[light-expired-1440]",
+        "time_seconds": 4.223
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[light-reviewer_revoked-390]",
+        "time_seconds": 4.292
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[light-reviewer_revoked-1440]",
+        "time_seconds": 4.109
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[dark-rejected-390]",
+        "time_seconds": 3.407
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[dark-rejected-1440]",
+        "time_seconds": 3.95
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[dark-expired-390]",
+        "time_seconds": 3.727
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[dark-expired-1440]",
+        "time_seconds": 3.61
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[dark-reviewer_revoked-390]",
+        "time_seconds": 4.291
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_purchase_controls",
+        "name": "test_negative_purchase_outcome[dark-reviewer_revoked-1440]",
+        "time_seconds": 4.117
+      }
+    ],
+    "durable_cancellation_ui_queued_pending_and_uncertain_effect_reconciliation": [
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[queued-390-light]",
+        "time_seconds": 2.479
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[queued-390-dark]",
+        "time_seconds": 2.483
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[queued-1440-light]",
+        "time_seconds": 2.285
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[queued-1440-dark]",
+        "time_seconds": 2.368
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[pending_approval-390-light]",
+        "time_seconds": 2.961
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[pending_approval-390-dark]",
+        "time_seconds": 2.479
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[pending_approval-1440-light]",
+        "time_seconds": 2.277
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[pending_approval-1440-dark]",
+        "time_seconds": 2.277
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[uncertain-390-light]",
+        "time_seconds": 5.561
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[uncertain-390-dark]",
+        "time_seconds": 5.103
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[uncertain-1440-light]",
+        "time_seconds": 3.821
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_durable_cancellation",
+        "name": "test_durable_purchase_cancellation[uncertain-1440-dark]",
+        "time_seconds": 4.413
+      }
+    ],
+    "default_five_step_ui_workflow_and_purchase_rejection_explanations_and_stored_effects": [
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_workflow-320-light]",
+        "time_seconds": 13.015
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_workflow-320-dark]",
+        "time_seconds": 13.091
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_workflow-390-light]",
+        "time_seconds": 13.014
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_workflow-390-dark]",
+        "time_seconds": 12.955
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_workflow-1440-light]",
+        "time_seconds": 12.572
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_workflow-1440-dark]",
+        "time_seconds": 12.318
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_purchase-320-light]",
+        "time_seconds": 15.835
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_purchase-320-dark]",
+        "time_seconds": 16.306
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_purchase-390-light]",
+        "time_seconds": 15.744
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_purchase-390-dark]",
+        "time_seconds": 15.84
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_purchase-1440-light]",
+        "time_seconds": 15.541
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_default_procurement_rejection",
+        "name": "test_default_supervised_rejection[reject_purchase-1440-dark]",
+        "time_seconds": 15.986
+      }
+    ],
+    "exact_image_collection_input_identity_privacy_and_owned_cleanup_controls": [
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_refuses_inconsistent_or_option_like_package_input[version]",
+        "time_seconds": 0.002
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_refuses_inconsistent_or_option_like_package_input[artifact_id]",
+        "time_seconds": 0.0
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_refuses_inconsistent_or_option_like_package_input[package_argument]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_non_dpkg_high_matches_stay_explicit_and_duplicates_do_not_repeat_package_queries",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_foreign_sbom_image_is_rejected_before_starting_a_container",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[success]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[repo_digest_binding]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[timeout]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[probe_failure]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[foreign]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[daemon_unavailable]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[cleanup_failure]",
+        "time_seconds": 0.001
+      },
+      {
+        "report": "backend-tests-3.12/test-results.xml",
+        "class": "tests.test_image_applicability_collection",
+        "name": "test_collection_never_removes_foreign_containers_or_writes_a_false_receipt[package_mismatch]",
+        "time_seconds": 0.001
+      }
+    ],
+    "supplier_condition_checkbox_named_keyboard_toggle_reflow_and_focus_return": [
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_procurement_condition_checkbox",
+        "name": "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[320-light]",
+        "time_seconds": 1.969
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_procurement_condition_checkbox",
+        "name": "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[320-dark]",
+        "time_seconds": 1.884
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_procurement_condition_checkbox",
+        "name": "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[390-light]",
+        "time_seconds": 1.869
+      },
+      {
+        "report": "browser-tests/browser-results.xml",
+        "class": "browser_tests.test_procurement_condition_checkbox",
+        "name": "test_supplier_condition_checkbox_reflows_and_toggles_by_keyboard[390-dark]",
+        "time_seconds": 1.877
+      }
+    ]
+  },
+  "observed_flagship_properties": {
+    "flagship.reference_effect_count": "1",
+    "flagship.dispatch_attempts": "1",
+    "flagship.reference_transport_methods": "POST,GET",
+    "flagship.audit_events": "policy.require_approval,approval.required,approval.approved,execution.started,execution.outcome_unknown,execution.reconciled",
+    "flagship.scope": "synthetic reference; component reopen; no external network"
+  },
+  "source_reports_sha256": {
+    "backend-tests-3.12/test-results.xml": "80f554609bc3baebe77f8493f58d3ad3a3e080d12b8e07895a20c5e2067619fc",
+    "postgresql-tests/postgresql-ci-results.xml": "c26d709834254d6365a263f49d72f73ec65f2cec7d0f4cfd868a1a702c93f565",
+    "browser-tests/browser-results.xml": "f6d48f9a1ddae37f15e4815fcc3171abf3a4baadd59a75026f9604612ee12c6d"
+  },
+  "scope": "Observed passing JUnit entries mapped to reviewed source assertions. Full flagship flow uses an in-process synthetic reference with stored-effect/audit assertions and component recreation, separate from real loopback TLS and PostgreSQL competition. Neither universal exactly-once execution nor OS-process crash/customer/production acceptance. Cases overlap; counts are not unique coverage.",
+  "observed_browser_properties": [
+    {
+      "name": "flagship.browser_effect_count",
+      "value": "1"
+    },
+    {
+      "name": "flagship.worker_replaced",
+      "value": "different OS PID; stopped before submission, restarted after approval"
+    },
+    {
+      "name": "flagship.approval_text_contrast_ratios",
+      "value": "13.513,11.378"
+    },
+    {
+      "name": "flagship.browser_effect_count",
+      "value": "1"
+    },
+    {
+      "name": "flagship.worker_replaced",
+      "value": "different OS PID; stopped before submission, restarted after approval"
+    },
+    {
+      "name": "flagship.approval_text_contrast_ratios",
+      "value": "13.513,11.378"
+    },
+    {
+      "name": "flagship.browser_effect_count",
+      "value": "1"
+    },
+    {
+      "name": "flagship.worker_replaced",
+      "value": "different OS PID; stopped before submission, restarted after approval"
+    },
+    {
+      "name": "flagship.approval_text_contrast_ratios",
+      "value": "13.513,11.378"
+    },
+    {
+      "name": "flagship.narrow_requester_and_reviewer_width",
+      "value": "390"
+    }
+  ],
+  "browser_scope": "Normal and timeout/reconciliation UI cases replace an owned worker with a different OS PID after controlled stop/approval. Failure-before-commit is separately checked. This is not an abrupt in-flight OS crash or production cutover.",
+  "narrow_scope": "Eight width/theme cases and one complete 390px requester/reviewer/worker journey, bounded synthetic data only; no actual device/screen-reader/RTL acceptance.",
+  "cancellation_scope": "Twelve production-built UI cases use API-admitted three-step fixtures, independent business approval, UI cancel/reconciliation, in-process worker functions and fixture-only next_poll changes. MockBusiness calls/results rows, not an independent receiver or full UI creation/default supplier/workflow-review sequence/OS restart/console-purchase cancellation acceptance.",
+  "default_rejection_scope": "Twelve UI-admitted default five-step scenarios, separate workflow/business reviewer and natural OS worker, read-only SQL and actual MockBusiness calls/results/audit; prior supplier lookup retained and no purchase dispatch/result. Clear outcome explanations asserted. Not an independent external receiver, forced clock, worker-function call or production acceptance.",
+  "collector_control_scope": "Synthetic host subprocess/input tests do not measure native/image facts; fresh runtime-applicability artifact is a separate exact-image measurement, with bounded paths/import profile and imposed CI context, not VEX or risk acceptance.",
+  "current_reflow_scope": "Four checkbox cases at320/390px light/dark toggle both states by Space, show/hide the allowlist, keep form/document widths bounded and restore focus after Escape, with zero run admissions/business calls. Twelve default rejection cases at320/390/1440px assert creation/workflow/business dialog reflow along applicable paths and actual stored mock effects/audit. This is not real browser zoom/device/screen-reader/full accessibility or production acceptance."
+}

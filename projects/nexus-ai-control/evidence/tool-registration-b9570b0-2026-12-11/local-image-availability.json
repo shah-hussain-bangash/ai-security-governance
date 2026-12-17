@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b9570b05651f92b33231c5969d42b7cf3a996cdc",
+  "probe": "docker image inspect exact build-receipt identifier, read-only",
+  "initial_restricted_attempt": "Docker configuration/API access denied; no image availability conclusion.",
+  "followup_configuration": "Fresh empty task-owned Docker configuration; existing Docker credentials/settings not read or changed.",
+  "results": [
+    {
+      "image": "sha256:c2c95918e8746e892a32f3b89827b66f3efee2b06af7c9df8aaeea168842167e",
+      "exit_code": 1,
+      "daemon_result": "No such image"
+    },
+    {
+      "image": "sha256:cb021c41f945f336afe24cad37937378f51d6fc7a240eb263c4fee6925e01b20",
+      "exit_code": 1,
+      "daemon_result": "No such image"
+    }
+  ],
+  "exact_ci_images_available_locally": false,
+  "fresh_local_filesystem_module_alternatives_applicability_checks": "skipped_exact_images_unavailable",
+  "new_image_pulls_builds_containers_service_changes": 0,
+  "scope": "Exact CI image availability only. No substitute local image, inferred module absence, finding closure or fresh filesystem proof."
+}

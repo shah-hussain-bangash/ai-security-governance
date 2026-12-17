@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-11",
+  "positive_offline_replay_matches": true,
+  "negative_controls": [
+    {
+      "case": "changed_signed_release",
+      "observed_code": "release_signature_invalid",
+      "expected_rejection": true
+    },
+    {
+      "case": "changed_keyring",
+      "observed_code": "keyring_pin_mismatch",
+      "expected_rejection": true
+    },
+    {
+      "case": "changed_compressed_index",
+      "observed_code": "index_hash_mismatch",
+      "expected_rejection": true
+    },
+    {
+      "case": "changed_expected_archive",
+      "observed_code": "expected_archive_pin_mismatch",
+      "expected_rejection": true
+    },
+    {
+      "case": "changed_binary_archive",
+      "observed_code": "binary_archive_hash_mismatch",
+      "expected_rejection": true
+    }
+  ],
+  "negative_controls_rejected": 5,
+  "new_application_model_image_runs": 0,
+  "scope": "Offline verifier integrity controls, not customer/production acceptance."
+}

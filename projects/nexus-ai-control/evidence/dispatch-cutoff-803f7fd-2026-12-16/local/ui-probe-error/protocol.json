@@ -1,0 +1,34 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "source_tree": "7fc5472b7020d93692a9b6ffcaddd23055f27f83",
+  "probe_files_sha256": {
+    "conftest.py": "e4cee066f79bc7284d556ec912fdcb95a9d6cf5e88b2e4759edd24c251b32330",
+    "keyboard_current_complete_narrow.py": "7c9a67a54eb5274e1937a831a2023da1d05465238944476032695c6ef0845bcc",
+    "keyboard_current_complete_wide.py": "f778c77d7d4de21fa5f999dfe9060e6633352e0fe6b7568e3f7e3a93240ebbd5",
+    "keyboard_current_stop.py": "d67dcb4786d966bc42dccf680d7d25b74a5e604cf1569bf67b1850341af49984",
+    "test_current_keyboard_operator.py": "e051fb390ead213b830f343eb136569028dbcb2ba3e17adb36d8eac73e4f388d",
+    "test_guard_control.py": "c47aee0dd5f2eae5b8a8395404bbee20e0e6a79bf5fde7158281a45c96f79e63"
+  },
+  "prior_probe_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "production_assets_sha256": {
+    "index.html": "1aae80790020e004e2796274fb8607795bf23baaffa14bf6800c4d0a159b6db9",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-ClE2bjKO.js": "938c973e983902bbabdcc8db8939c903b0591e04772853905fc57a0d8133aca3",
+    "assets/EnvironmentSetupPanel-BH-DWzUS.js": "de90206d2f189876f0fdb4f98462cc12cb9fb75a0581c5765aff79737715d6ae",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-BfsKZEjm.css": "a2daf3756b2497d0cae948d08ff25edb18b2bd3c10e46cb177a7f780e114c39c",
+    "assets/index-CcFTU85c.js": "49ccd73ea516801b1f0c3d87560b697cc9e14c3daaa039061dd19efc849ae990",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/IntakeQueue-mm9Mgqua.js": "cafeea0f5626212044e9ab271434aa5b22c6a76a7d420f587e90034dceb205dc",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-DuYcBEcQ.js": "71ddf18ed5bda1a56cdb817b6c748f294662bf4ca7fb8b8e533a0146193a26d6",
+    "assets/RetrievalQuality-yE1uVzf0.js": "9afa4fcf9b8bf67d75cee07dcbac2e58dc1e63f4b6a6bb23ee750d95815f2424",
+    "assets/RuntimeOperations-BQtOwNxW.js": "86c7ab5fb4d79cc19913131a42c7810fcd661624934ec5c8fa6165201470d1ed"
+  },
+  "protocol_written_before_ui_execution": true,
+  "build_elapsed_seconds": 7.215,
+  "build_warning": "Existing >500kB chunk warning retained in build log;no dependency/source change.",
+  "expected_workflow_cases": 14,
+  "scope": "Revised bounded cancellation plus otherwise frozen keyboard-only browser probes replayed on new backend/worker with freshly built unchanged frontend source. Natural owned OS worker/disposable API/SQLite;static/runtime keyboard helper guards. Not human/AT/full accessibility or customer acceptance."
+}

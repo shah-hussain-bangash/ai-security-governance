@@ -1,0 +1,31 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "source_tree": "dd1be9dd261075da40a6afb80a95bb00fbb5b287",
+  "documentation_checkout": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "security_base": "107b11e2009350eed0a0218ca1614b1931a583e5",
+  "checked_at_utc": "2026-12-16T07:55:27.465953+00:00",
+  "runner_sha256": "e333b782ef0ef196026e0a23c79c16db6d9a319caab0d8f7a9359b9b8cb27df8",
+  "runtime_subtrees": {
+    "backend": "2956f83644cbc87a73c48859c73ab73e2c1ae023",
+    "frontend": "c7c2ea844e43cb0eca105adc9e97da195d12e101",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "dependencies_sha256": {
+    "package.json": "fb68cc33f1480fb166a6f71391ae56fb1f7e193e49fe24a454b8d341af655906",
+    "scripts/cursor.ps1": "da312f6c74ef023bd18cbd961c22aea9d52d4a4e83c98eddbf4bbe778e871d5b",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
+    "frontend/package.json": "a6cc920b9bdebe7763c0e68470ad73f8c9013a00fa94c78e21300204647a5086",
+    "frontend/package-lock.json": "7cd5f93b21b9fc331d9269b34a306107d4ea384a1447a0f8a4581375a4b04708",
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "8bcaaa15fefa4b64759ad22ff6ee8eb78dfc1bb4fe6eec0cfe32d82d9f8a49b4",
+    "backend/nexus/config.py": "676ef58c481877d6e2bbb015044a37757a585af07fe215d510a11de2faa292b7",
+    "backend/nexus/db.py": "2e83213a927489f48af23ba4e0971574a5c3875e9c692ea290b24dbe895c1b77",
+    "backend/nexus/cli.py": "147ca10033f65e4ff27d1bc487c1bec43d644cfc547f72f9a1f9032036e8de5d"
+  },
+  "free_bytes_before": 44130504704,
+  "protocol_written_before_execution": true,
+  "scope": "New local clone --no-local of exact source,not GitHub network download;new venv/public-registry dependency installation and production build/schema12 disposable init,in-process governance smoke. No primary schema/state/settings/service change,image/model or production acceptance."
+}

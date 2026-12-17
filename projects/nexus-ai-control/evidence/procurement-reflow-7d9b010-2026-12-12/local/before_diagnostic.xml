@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="7.500" timestamp="2026-12-12T11:12:24.893799+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="work.test_narrow_procurement_focus" name="test_default_procurement_dialog_keyboard[complete-320-light]" time="6.554"><failure message="AssertionError: ('form/control surface horizontal overflow', 'creation', {'viewport': 320, 'documentWidth': 320, 'dialog': {'left': 19...lientWidth': 244, 'scrollWidth': 248}, {'tag': 'FOOTER', 'classes': '', 'clientWidth': 244, 'scrollWidth': 244}], ...})&#10;assert False&#10; +  where False = all(&lt;generator object narrow_layout.&lt;locals&gt;.&lt;genexpr&gt; at MEMORY_ADDRESS&gt;)">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 320
+theme = 'light', outcome = 'complete'
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at MEMORY_ADDRESS&gt;&gt;
+
+    @pytest.mark.parametrize('theme',['light','dark'])
+    @pytest.mark.parametrize('width',[320])
+    @pytest.mark.parametrize('outcome',['complete'])
+    def test_default_procurement_dialog_keyboard(workspace,width,theme,outcome,record_testsuite_property):
+        origin,password,ledger,_,_=workspace
+        prefix=f'narrow-{width}-{theme}';keyboard_checks=[];keyboard_choices=[];semantic_checks=[];layout_checks=[];native_samples=[]
+        purpose='Synthetic current-candidate keyboard and browser semantics acceptance'
+        with sync_playwright() as p:
+            browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None)
+            owner=browser.new_page(viewport={'width':width,'height':800})
+            reviewer=browser.new_page(viewport={'width':width,'height':800})
+            errors=[]
+            for page in [owner,reviewer]:
+                page.add_init_script("localStorage.setItem('nexus.appearance','"+theme+"')")
+                page.on('pageerror',lambda e:errors.append(str(e)))
+            sign_in(owner,origin,'owner@nexus.local',password)
+            navigate(owner,'Agent execution')
+            owner.get_by_role('button',name='Start durable run',exact=True).focus()
+            expect(owner.get_by_role('button',name='Start durable run',exact=True)).to_be_focused()
+            owner.get_by_role('button',name='Start durable run',exact=True).press('Enter')
+            form=owner.get_by_role('dialog',name='Start a persisted agent run',exact=True)
+            check_dialog(owner,form,owner.get_by_role('button',name='Start durable run',exact=True),'creation',keyboard_checks)
+            native_focus_samples(owner,form,prefix,native_samples)
+            keyboard_choices.append(native_choice(owner,form.get_by_role('combobox',name='Workflow',exact=True),'Supervised procurement'))
+            keyboard_choices.append(native_choice(owner,form.get_by_role('combobox',name='Active requesting agent',exact=True),'Procurement Atlas'))
+            keyboard_choices.append(native_choice(owner,form.get_by_role('combobox',name='Supplier reference',exact=True),'SUP-DEMO-104'))
+            type_keyboard(owner,form.get_by_label('Amount USD',exact=True),'12500.00')
+            type_keyboard(owner,form.get_by_role('textbox',name='Purchase purpose',exact=True),purpose)
+            expect(form).to_contain_text('Supplier lookup → independent workflow review')
+            semantic_controls(owner,'creation',[('dialog','Start a persisted agent run',False),('combobox','Workflow',False),('combobox','Active requesting agent',False),('combobox','Supplier reference',False),('textbox','Amount USD',True),('textbox','Purchase purpose',True),('button','Create and queue run',False)],semantic_checks)
+&gt;           narrow_layout(owner,form,'creation',layout_checks)
+
+..\..\..\work\test_narrow_procurement_focus.py:153: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+page = &lt;Page url='http://127.0.0.1:57183/#agentRuns'&gt;
+dialog = &lt;Locator frame=&lt;Frame name= url='http://127.0.0.1:57183/#agentRuns'&gt; selector='internal:role=dialog[name="Start a persisted agent run"s]'&gt;
+label = 'creation'
+checks = [{'stage': 'creation', 'viewport': 320, 'documentWidth': 320, 'dialog': {'left': 19, 'right': 301, 'width': 282, 'clientWidth': 280, ...}, ...}]
+
+    def narrow_layout(page,dialog,label,checks):
+        state=dialog.evaluate("""el=&gt;{const r=el.getBoundingClientRect();return {viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,dialog:{left:r.left,right:r.right,width:r.width,clientWidth:el.clientWidth,scrollWidth:el.scrollWidth},surfaces:[...el.querySelectorAll('.ops-dialog-body,.dialog-body,form,footer,.review-controls,.hash')].filter(x=&gt;x.clientWidth&gt;0).map(x=&gt;({tag:x.tagName,classes:x.className,clientWidth:x.clientWidth,scrollWidth:x.scrollWidth}))}}""")
+        state['children']=dialog.evaluate("""el=&gt;[...el.querySelectorAll('form *')].filter(x=&gt;x.clientWidth&gt;0).map(x=&gt;{const s=getComputedStyle(x),r=x.getBoundingClientRect();return {tag:x.tagName,type:x.getAttribute('type'),classes:x.className,width:r.width,left:r.left,right:r.right,clientWidth:x.clientWidth,scrollWidth:x.scrollWidth,minWidth:s.minWidth,boxSizing:s.boxSizing,marginLeft:s.marginLeft,marginRight:s.marginRight}})""")
+        from pathlib import Path
+        dest=Path(os.environ['NEXUS_BROWSER_EVIDENCE_DIR']);(dest/('diagnostic-'+label+'.json')).write_bytes((json.dumps(state,indent=2)+'\n').encode())
+        capture_evidence(page,'diagnostic-'+label+'.png')
+        checks.append({'stage':label,**state})
+        assert state['documentWidth']&lt;=state['viewport']+1,('document horizontal overflow',label,state)
+        assert state['dialog']['left']&gt;=-1 and state['dialog']['right']&lt;=state['viewport']+1,('dialog outside narrow viewport',label,state)
+        assert state['dialog']['scrollWidth']&lt;=state['dialog']['clientWidth']+1,('dialog horizontal overflow',label,state)
+&gt;       assert all(x['scrollWidth']&lt;=x['clientWidth']+1 for x in state['surfaces']),('form/control surface horizontal overflow',label,state)
+E       AssertionError: ('form/control surface horizontal overflow', 'creation', {'viewport': 320, 'documentWidth': 320, 'dialog': {'left': 19...lientWidth': 244, 'scrollWidth': 248}, {'tag': 'FOOTER', 'classes': '', 'clientWidth': 244, 'scrollWidth': 244}], ...})
+E       assert False
+E        +  where False = all(&lt;generator object narrow_layout.&lt;locals&gt;.&lt;genexpr&gt; at MEMORY_ADDRESS&gt;)
+
+..\..\..\work\test_narrow_procurement_focus.py:76: AssertionError</failure></testcase></testsuite></testsuites>

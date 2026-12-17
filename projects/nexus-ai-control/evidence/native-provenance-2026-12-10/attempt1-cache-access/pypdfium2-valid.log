@@ -1,0 +1,63 @@
+Traceback (most recent call last):
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\sigstore\_internal\tuf.py", line 119, in __init__
+    self._updater = Updater(
+                    ~~~~~~~^
+        metadata_dir=str(self._metadata_dir),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        bootstrap=root_json,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\tuf\ngclient\updater.py", line 147, in __init__
+    self._persist_root(self._trusted_set.root.version, bootstrap)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\tuf\ngclient\updater.py", line 344, in _persist_root
+    self._persist_file(str(rootdir / f"{version}.root.json"), data)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\tuf\ngclient\updater.py", line 363, in _persist_file
+    raise e
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\tuf\ngclient\updater.py", line 351, in _persist_file
+    with tempfile.NamedTemporaryFile(
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dir=self._dir, delete=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as temp_file:
+    ^
+  File "C:\Python314\Lib\tempfile.py", line 603, in NamedTemporaryFile
+    file = _io.open(dir, mode, buffering=buffering,
+                    newline=newline, encoding=encoding, errors=errors,
+                    opener=opener)
+  File "C:\Python314\Lib\tempfile.py", line 600, in opener
+    fd, name = _mkstemp_inner(dir, prefix, suffix, flags, output_type)
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\tempfile.py", line 255, in _mkstemp_inner
+    fd = _os.open(file, flags, 0o600)
+PermissionError: [Errno 13] Permission denied: '<USER_LOCAL_APPDATA>\\sigstore\\sigstore-python\\tuf\\https%3A%2F%2Ftuf-repo-cdn.sigstore.dev\\tmp9ihfh9yh'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\pypi_attestations\__main__.py", line 6, in <module>
+    main()
+    ~~~~^^
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\pypi_attestations\_cli.py", line 687, in main
+    _verify_pypi(args)
+    ~~~~~~~~~~~~^^^^^^
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\pypi_attestations\_cli.py", line 640, in _verify_pypi
+    attestation.verify(policy, dist, staging=args.staging, offline=args.offline)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\pypi_attestations\_impl.py", line 265, in verify
+    verifier = Verifier.production(offline=offline)
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\sigstore\verify\verifier.py", line 113, in production
+    config = ClientTrustConfig.production(offline=offline)
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\sigstore\models.py", line 937, in production
+    return cls.from_tuf(DEFAULT_TUF_URL, offline)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\sigstore\models.py", line 963, in from_tuf
+    updater = TrustUpdater(url, offline, bootstrap_root)
+  File "<VERIFIER_WORKSPACE>\verify-env\Lib\site-packages\sigstore\_internal\tuf.py", line 131, in __init__
+    raise TUFError("Failed to refresh TUF metadata") from e
+sigstore.errors.TUFError: Failed to refresh TUF metadata

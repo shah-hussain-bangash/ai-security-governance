@@ -1,0 +1,79 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "source_tree": "48827df713590ec6e738fc9545c48f24f37e7300",
+  "documentation_checkout": "28b8f30994e55049354acdb10e186aa96957f126",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "initial": {
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_sha256": "7bd02c5f3efb50c2d6ee9c9024af5b184cf28198defbe4f09ffeed9f3019ac1c",
+      "sanitized_sha256": "e3b3e90831ac7f6274ca838756dd065018b8920834f2024613368cd2b9533f87"
+    },
+    "intermediate": {
+      "counts": {
+        "tests": 4,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 3
+      },
+      "raw_private_sha256": "84ed3ca5feb0a453d4321a2b0a0b2b8827dce865ae0c95ad47d8146ce553c408",
+      "sanitized_sha256": "a4f51e5fab1bbfe5bf86f0d3262e0b98f5d4e87355318c2debb619035505d2a4"
+    },
+    "navigation_wait": {
+      "counts": {
+        "tests": 4,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 3
+      },
+      "raw_private_sha256": "399308a7e9835eebef34ae7493944b4afdface4e81b1627c3e67349b84838020",
+      "sanitized_sha256": "16b0e6057f8296b87ece1293cacf4b94ae64b65a06272107ae1333502cd965fa"
+    },
+    "verified": {
+      "counts": {
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "raw_private_sha256": "2c959738a6fdaa0d73d05ff294179c28aea493fcf1e025ca66725de15026368d",
+      "sanitized_sha256": "0cd39fa7a770fbb05e987cbaf99f92ac86e60aecfbd8aa9013270a67aa5b2016"
+    }
+  },
+  "worker_fixture_path": "backend/browser_tests/test_governed_purchase.py",
+  "worker_fixture_source_sha256": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88",
+  "runtime_subtrees_unchanged": 5,
+  "production_assets_sha256": {
+    "index.html": "5098f1a50e85ba56abc1b81444f51ca1a165b9acde43224a6dc1a0031996b186",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-qmEQ8jzT.js": "bb233a587432b18becbc406011de07632dd320a06616c9bf3e65b5156c1fccf4",
+    "assets/EnvironmentSetupPanel-D59ggQl6.js": "fdbb17f35328da1767f7028082c86578dcbcb31b79872e47ce9c59bb13773741",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-DkyeYFAv.js": "c340b141629debfebbf6b152f110aaa9c713ea32f889e0870a816f8ff0df1073",
+    "assets/IntakeQueue-BQQRuF_M.js": "231ff0805717b99d44cf54ad8f638b373d0b590ac50206bc6aecf807cf9644e2",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-DdAjBzEi.js": "00b83cd73b9290ce10320059f727d8ea32f501f7209092236c6e3e41085571d4",
+    "assets/RetrievalQuality-Kv2wo7aO.js": "52b11fe21de5f4d317ebaccf8b7b31878b9a0d0bf042aca7c28fd3bf992c2211",
+    "assets/RuntimeOperations-CQh_SwiX.js": "2c365b6beb8a11973a010e0db003d88de584882b8f02c38260f744d4b557362a"
+  },
+  "build_scope": "Existing production build/dependencies reused; 14 assets match prior default UI receipt. No clean install or new build.",
+  "initial_assertion_correction": "Initial strict inside-dialog assertion rejected BODY/document.hasFocus=false native browser-chrome boundary before run admission. Minimal unmodified native-dialog control reproduces this boundary, with next same-direction Tab returning inside and no outside button focus. Corrected probe permits only this boundary, rejects background-control focus and checks return. Initial stop-after-first-failure left3 combinations unexecuted, not skipped. No product change.",
+  "intermediate_selection_observation": "Intermediate3 cases pass and1 stops before run admission: Home/index-count native selection yields Supplier Scout instead of Procurement Atlas. Final probe reads and records live selected labels after each ArrowDown and confirms label after Tab. Runtime unchanged; exact underlying cause not independently established. Initial/intermediate/final reports are retained separately; suites overlap.",
+  "navigation_wait_observation": "Next3 cases pass and1 stops before initial creation dialog exists after keyboard activation. Stable probe waits for the existing destination-main-focus contract before moving focus to the trigger, then confirms trigger focus before Enter. No product change or independently established root cause; all reports retained separately.",
+  "fixture_cleanup_passed": true,
+  "ci_scope": "Existing source7649459 run48773652230 retains all11 successful jobs and60 hosted browser cases. These4 local cases are additional, not added to hosted CI. No new runtime/image scan/model/load/backup run.",
+  "scope": "Additional local bounded dialog keyboard checks. Sign-in/navigation and initial trigger focus use existing helpers; not an entirely keyboard-only journey. Within creation and workflow-review dialogs: native select/field input, Tab/Shift+Tab containment, browser chrome boundary, Escape/focus return and keyboard submission; inline business review submitted by keyboard. Read-only SQL and actual stored MockBusiness effects/audit. No full keyboard, actual screen-reader/device/RTL, external receiver or production acceptance."
+}

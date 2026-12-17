@@ -1,0 +1,9 @@
+{
+  "exact_owned_fixture_removed": true,
+  "resolved_task_root_bound": true,
+  "reparse_points": 0,
+  "fixture_files_removed": 11,
+  "primary_state_changed": false,
+  "private_keys_or_whole_databases_published": false,
+  "fixture_teardown": "Original fixture closes only owned loopback TLS listener/thread and disposable API/DB context;no broad process or port cleanup."
+}

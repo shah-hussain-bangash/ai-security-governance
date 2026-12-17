@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="3" time="2.268" timestamp="2026-12-16T15:33:18.444406+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="docs.evidence.dispatch-envelope-integrity-protocol-2026-12-16.test_dispatch_envelope_integrity" name="test_malformed_envelope_blocks_and_next_purchase_progresses[missing_action]" time="0.624"><failure message="KeyError: 'action'">..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py:37: in test_malformed_envelope_blocks_and_next_purchase_progresses
+    assert run_once(ctx['db'],ctx['settings'],ctx['connector'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+nexus\worker.py:56: in run_once
+    Grant.scope == candidate.envelope['action']))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'action'</failure></testcase><testcase classname="docs.evidence.dispatch-envelope-integrity-protocol-2026-12-16.test_dispatch_envelope_integrity" name="test_malformed_envelope_blocks_and_next_purchase_progresses[array]" time="0.535"><failure message="TypeError: list indices must be integers or slices, not str">..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py:37: in test_malformed_envelope_blocks_and_next_purchase_progresses
+    assert run_once(ctx['db'],ctx['settings'],ctx['connector'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+nexus\worker.py:56: in run_once
+    Grant.scope == candidate.envelope['action']))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: list indices must be integers or slices, not str</failure></testcase><testcase classname="docs.evidence.dispatch-envelope-integrity-protocol-2026-12-16.test_dispatch_envelope_integrity" name="test_malformed_envelope_blocks_and_next_purchase_progresses[null]" time="0.440"><failure message="TypeError: 'NoneType' object is not subscriptable">..\docs\evidence\dispatch-envelope-integrity-protocol-2026-12-16\test_dispatch_envelope_integrity.py:37: in test_malformed_envelope_blocks_and_next_purchase_progresses
+    assert run_once(ctx['db'],ctx['settings'],ctx['connector'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+nexus\worker.py:56: in run_once
+    Grant.scope == candidate.envelope['action']))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not subscriptable</failure></testcase></testsuite></testsuites>

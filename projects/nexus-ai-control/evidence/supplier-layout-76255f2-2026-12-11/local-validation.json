@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "application_source": "76255f28b16475fdd494cb01539d8ca243ada7ce",
+  "tree": "f84be822fdb5d2cffc1d420ce86705b894124a50",
+  "schema": 12,
+  "console_version": "0.16.2",
+  "source_sha256": {
+    "frontend/src/main.tsx": "a611cb06c3a6e3cf4eee541e6c75bc2b80664cdc315d005ba8dceeff0172b0a4",
+    "frontend/src/styles.css": "59202db371b61811f9767240f04d2fc118c2ce11c4219fcc1f5c0ad8a4f09f0b",
+    "backend/browser_tests/test_purchase_supplier_value.py": "02c6f1de755de4ff0c71cb984b139ca3c2a15a1079ea5a0f96f59e6bfaafaefd",
+    "backend/browser_tests/test_governed_purchase.py": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88"
+  },
+  "reports": {
+    "before": {
+      "report": "local-before.xml",
+      "counts": {
+        "tests": 2,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0
+      },
+      "raw_private_sha256": "a942a04658204517c2a3d24a50130b67d20147a207fd1a1bb82475463a67668c",
+      "published_sanitized_sha256": "e7b643cca821f50f3b188e471f6cdb165ebd7b6686326631b30734f159a3e30c",
+      "sanitization": "Local user/workspace/temp/hostname labels only; assertion values/counts unchanged."
+    },
+    "focused": {
+      "report": "local-focused.xml",
+      "counts": {
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "raw_private_sha256": "d9121979ca57e56fdc4840862b7e662c82e089095e61a162956cb27505c03411",
+      "published_sanitized_sha256": "84569446eef6a615b25b3871a1f6c1c1acd182bf9d770d1330289c2a94e71287",
+      "sanitization": "Local user/workspace/temp/hostname labels only; assertion values/counts unchanged."
+    },
+    "committed_capture": {
+      "report": "local-committed_capture.xml",
+      "counts": {
+        "tests": 20,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "raw_private_sha256": "c92a43b5792c6a181a4dd221281baafa3c3197ec0e9b93c93f3c55d69b070166",
+      "published_sanitized_sha256": "324a8a4227ecd0a536653f906becfd31f60add820d2fc5e2a3e4b164cb2aef96",
+      "sanitization": "Local user/workspace/temp/hostname labels only; assertion values/counts unchanged."
+    }
+  },
+  "before_scope": "Added geometry tests against unchanged frontend from b9570b0/00de590, rebuilt before testing. Test harness was not yet committed. Corrected semantic combobox lookup used for the two counted regression failures.",
+  "preparatory_probe_failures_not_counted_as_geometry_regressions": [
+    "Initial label lookup did not match Playwright native-select lookup; replaced by semantic combobox name.",
+    "First narrow journey tried the desktop-only global refresh control; helper now uses accessible Refresh action history for both layouts."
+  ],
+  "fix": "Only procurement dialog supplier/amount grid stacks at existing <=650px breakpoint; other grids and wider layout remain.",
+  "observed_390px": {
+    "before_control_px": 147,
+    "before_available_text_px": 89,
+    "after_control_px": 308,
+    "after_available_text_px": 250,
+    "option_text_px": 112.8671875
+  },
+  "new_cases": {
+    "width_theme_geometry_and_keyboard": 8,
+    "complete_narrow_requester_reviewer_execution": 1
+  },
+  "narrow_journey_assertions": "390px requester and independent reviewer; requester self-approval disabled; zero effects before approval; controlled different-PID worker restart; one verified synthetic purchase at original USD amount; ledger/audit and zero page errors.",
+  "backend_runtime_unchanged_from": "b9570b05651f92b33231c5969d42b7cf3a996cdc",
+  "unchanged": [
+    "schema",
+    "runtime dependency pins",
+    "business contract and prior dispatch/receipt fixes",
+    "primary credentials/data/settings/services"
+  ],
+  "hosted_ci": {
+    "id": 48755729891,
+    "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/48755729891",
+    "status_when_local_record_prepared": "in_progress"
+  },
+  "scope": "Production UI build with existing dependencies, disposable local fixtures and no customer/provider calls. Independent English-Arabic review remains pending per user instruction; actual screen-reader/device/RTL and external/production acceptance remain pending. Both images HOLD."
+}

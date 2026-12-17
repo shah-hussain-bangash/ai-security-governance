@@ -1,0 +1,107 @@
+{
+  "application_source": "409cf909b45505c3028e57ade63c28e815c6a32c",
+  "actual_checkout": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+  "tree": "fce31db6167a306ee01e591927ba5c735f70657b",
+  "schema_version": 12,
+  "console_version": "0.16.2",
+  "requirements_sha256": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+  "direct_runtime_pins": [
+    "fastapi==0.141.1",
+    "uvicorn==0.52.1",
+    "pydantic==2.13.4",
+    "SQLAlchemy==2.0.57",
+    "httpx[socks]==0.28.1",
+    "PyJWT[crypto]==2.15.0",
+    "psycopg[binary]==3.3.9",
+    "pypdfium2==5.13.0",
+    "Pillow==13.0.0",
+    "numpy==2.3.5"
+  ],
+  "experimental_observed_application_versions": {
+    "fastapi": "0.141.1",
+    "uvicorn": "0.52.1",
+    "pydantic": "2.13.4",
+    "SQLAlchemy": "2.0.57",
+    "httpx": "0.28.1",
+    "PyJWT": "2.15.0",
+    "psycopg": "3.3.9",
+    "pypdfium2": "5.13.0",
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5"
+  },
+  "images": {
+    "default": {
+      "local_image_id": "sha256:8d591d4bed0c739704ccbda72723ff4e6254180109bc6cd96809620db4a75315",
+      "inventory_identity": {
+        "imageID": "sha256:c4ae5004489ad59e1563d7a1d0102a964f728ac0464e577db661df24371e69f5",
+        "manifestDigest": "sha256:f6abad2c79556ec3589b4808d77ba162024cf7a14f4df7c3d01472e275db552f",
+        "repoDigests": [
+          "nexus-pilot-smoke@sha256:8d591d4bed0c739704ccbda72723ff4e6254180109bc6cd96809620db4a75315"
+        ]
+      },
+      "python": "3.12.16",
+      "openssl": "OpenSSL 3.5.10 1 Dec 2026",
+      "sqlite": "3.46.1",
+      "source_revision": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "built": "2026-12-10T06:26:23Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "valid": true
+      },
+      "findings": {
+        "High": 57,
+        "Low": 12,
+        "Medium": 68,
+        "Negligible": 55
+      }
+    },
+    "experimental": {
+      "local_image_id": "sha256:2acaecbfa31180cf3bf62501e7b9c14af870b589efe2a94e50ee4b3f51345d19",
+      "inventory_identity": {
+        "imageID": "sha256:a0c92837e741d3885ffc017cfb27d59016d34d66e67c3862e26a94de28c331f9",
+        "manifestDigest": "sha256:8b4c1328d851bf890a8e730ac9c14f7500860f8931224095a52e56b9f0150d57",
+        "repoDigests": [
+          "nexus-candidate-ci@sha256:2acaecbfa31180cf3bf62501e7b9c14af870b589efe2a94e50ee4b3f51345d19"
+        ]
+      },
+      "python": "3.14.4",
+      "openssl": "OpenSSL 3.5.5 27 Jan 2026",
+      "sqlite": "3.46.1",
+      "source_revision": "952e2d825e3da0154e4bebfb84565f2139e61e07",
+      "scanner": {
+        "name": "grype",
+        "version": "0.122.1"
+      },
+      "inventory_tool": {
+        "name": "syft",
+        "version": "1.57.2"
+      },
+      "scanner_database": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
+        "built": "2026-12-10T06:26:23Z",
+        "path": "/home/runner/work/_temp/nexus-candidate-image-evidence/private-scan-cache/6/vulnerability.db",
+        "valid": true
+      },
+      "findings": {
+        "Low": 6,
+        "Medium": 180
+      }
+    }
+  },
+  "frontend_capture_source": "409cf909b45505c3028e57ade63c28e815c6a32c",
+  "frontend_tree": "310b135a52b6a7a25b2a9fcc50ed65299914e890",
+  "backend_runtime_tree": "5aa2c046e39a1416294b26d9692bedf11ae282ce",
+  "capture_receipt_sha256": "2033145ffb84e3fbcdde37ab79fb41716b28ce8dbde49b374ccc7bba8240f6f2",
+  "capture_receipt_review_head": "8bb5eb6c98b49df2d6abfbb61ece2abc15c10dd9",
+  "scope": "Identity record, not image adoption or deployment. Fresh captures bind the final source and production build. Historical model/load measurements keep their own source. Backend runtime/pins remain equivalent to 1b8ea07; native verification and reviewer CSS/browser checks changed."
+}

@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-11",
+  "application_source": "b676f65654c2c2e881230622f9043b797e005767",
+  "experimental_image": "sha256:b19ba298aea256e395436a5a63499b505331468d5a2c4bebcb18c3b5af4ddfd4",
+  "sbom_sha256": "3c4096f8c10905e4e00a91c7861713182c5a1e1953f5589fa1def35fb9b69e34",
+  "packages": [
+    {
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "source": "coreutils-from (0.0.0~ubuntu25)",
+      "architecture": "all",
+      "artifact_id": "3241626449a80bf7",
+      "json_pointer": "/artifacts/12",
+      "control_selected_fields": {
+        "Package": "coreutils",
+        "Source": "coreutils-from (0.0.0~ubuntu25)",
+        "Version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+        "Architecture": "all",
+        "Pre-Depends": "coreutils-from-uutils | coreutils-from-gnu",
+        "Essential": "yes"
+      },
+      "archive": {
+        "name": "coreutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.544670+00:00",
+        "http_status": 200,
+        "size": 3060,
+        "sha256": "048eed9011f2dab8260beec1246994118e5406b740c81020e4d7f556ea32fcdf",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb"
+      },
+      "ar_member_sha256": {
+        "debian-binary": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402",
+        "control.tar.zst": "9ea56d5e66aad05a9ed02c918e6a1acd4be18d89230571623f1b77760c7bd7cf",
+        "data.tar.zst": "a2ee16100d23e10ad5a11cae5c49aa88567b8549414aae76ef804320644a1884"
+      },
+      "regular_payload_file_count": 2,
+      "package_file_metadata_count": 2,
+      "selected_payload_matches": [
+        {
+          "path": "/usr/share/doc/coreutils/changelog.gz",
+          "size": 1546,
+          "sha256": "d5716237adce0c64560904970d1e445a3b0a0a410b6753757b4fba2836ec083e",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3384",
+              "sha256": "d5716237adce0c64560904970d1e445a3b0a0a410b6753757b4fba2836ec083e",
+              "size": 1546
+            }
+          ]
+        },
+        {
+          "path": "/usr/share/doc/coreutils/copyright",
+          "size": 869,
+          "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3385",
+              "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+              "size": 869
+            }
+          ]
+        }
+      ],
+      "maintainer_script_hashes": [],
+      "scope": "Retained image catalog hash versus current HTTPS archive payload/control correlation only. No archive-key signature, configured APT candidate query, runtime resolution, binary version execution or source-to-binary rebuild proof."
+    },
+    {
+      "package": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "source": "coreutils-from",
+      "architecture": "all",
+      "artifact_id": "d279c982703148c3",
+      "json_pointer": "/artifacts/13",
+      "control_selected_fields": {
+        "Package": "coreutils-from-uutils",
+        "Source": "coreutils-from",
+        "Version": "0.0.0~ubuntu25",
+        "Architecture": "all",
+        "Pre-Depends": "rust-coreutils (>> 0.1.0+git20250813), gnu-coreutils",
+        "Provides": "coreutils, coreutils-from",
+        "Protected": "yes"
+      },
+      "archive": {
+        "name": "coreutils-from-uutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils-from-uutils_0.0.0~ubuntu25_all.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.545061+00:00",
+        "http_status": 200,
+        "size": 7124,
+        "sha256": "fd89943a93fdb3e2746faff8fe1bb23106dbdd6c891df0f50fe2f8b42d6f089d",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils-from/coreutils-from-uutils_0.0.0~ubuntu25_all.deb"
+      },
+      "ar_member_sha256": {
+        "debian-binary": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402",
+        "control.tar.zst": "4c2cb4d50c15af606e2a357291d6f49475f1052483822386a15a8306b1ce7b3e",
+        "data.tar.zst": "df3facbbfe228e25ca01342b9ac6ceaf689182202f09bd0a19ecf1893ee03eee"
+      },
+      "regular_payload_file_count": 2,
+      "package_file_metadata_count": 2,
+      "selected_payload_matches": [
+        {
+          "path": "/usr/share/doc/coreutils-from-uutils/changelog.gz",
+          "size": 1547,
+          "sha256": "12080975f325017943901a626250824d84becbd9da4737b0f75dae102f6094ba",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3382",
+              "sha256": "12080975f325017943901a626250824d84becbd9da4737b0f75dae102f6094ba",
+              "size": 1547
+            }
+          ]
+        },
+        {
+          "path": "/usr/share/doc/coreutils-from-uutils/copyright",
+          "size": 869,
+          "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/3383",
+              "sha256": "bda8a4de6138582f106953ce1f57cdfee3b880823080d1a5f656d5b9b2ff977c",
+              "size": 869
+            }
+          ]
+        }
+      ],
+      "maintainer_script_hashes": [
+        {
+          "name": "/postinst",
+          "sha256": "5d7a6ee98b02e4ba603257a5312528c51ac555a1af2d5d20b7b59eb90a914ce3",
+          "size": 923,
+          "executed": false
+        },
+        {
+          "name": "/preinst",
+          "sha256": "aa919c470212c81d41974a194292538743169c5286730d3702d9cb8f8170240f",
+          "size": 5052,
+          "executed": false
+        },
+        {
+          "name": "/prerm",
+          "sha256": "b447013742fcf5716619cdb7bcef5741578b2b53bbb466d468e555a8b729272a",
+          "size": 5048,
+          "executed": false
+        }
+      ],
+      "scope": "Retained image catalog hash versus current HTTPS archive payload/control correlation only. No archive-key signature, configured APT candidate query, runtime resolution, binary version execution or source-to-binary rebuild proof."
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "source": "coreutils",
+      "architecture": "amd64",
+      "artifact_id": "0a4c414ed0f3ddc6",
+      "json_pointer": "/artifacts/24",
+      "control_selected_fields": {
+        "Package": "gnu-coreutils",
+        "Source": "coreutils",
+        "Version": "9.7-3ubuntu2.1",
+        "Architecture": "amd64",
+        "Pre-Depends": "libacl1 (>= 2.2.23), libattr1 (>= 1:2.4.48), libc6 (>= 2.42), libgmp10 (>= 2:6.3.0+dfsg), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0), libsystemd0 (>= 254)"
+      },
+      "archive": {
+        "name": "gnu-coreutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.544374+00:00",
+        "http_status": 200,
+        "size": 1338766,
+        "sha256": "d9a6724f507759ac06d8b0214e4d31d67a4e6647be4d770a70a1d43041be5fa3",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/c/coreutils/gnu-coreutils_9.7-3ubuntu2.1_amd64.deb"
+      },
+      "ar_member_sha256": {
+        "debian-binary": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402",
+        "control.tar.zst": "b9e4eecdf89f0738ca33f455ca744b255fa1da206d2903cd49ed9457b145e7ed",
+        "data.tar.zst": "470dcd98e26615fd8978cfb0a36e1ccd2d782a4801c0f214dc05e896b89287ef"
+      },
+      "regular_payload_file_count": 214,
+      "package_file_metadata_count": 214,
+      "selected_payload_matches": [
+        {
+          "path": "/usr/bin/gnuid",
+          "size": 43616,
+          "sha256": "85bc7368ba0463e8dff0312965ffd8fc0e43cdb9f25e4210e11842465a4a6e3c",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/135",
+              "sha256": "85bc7368ba0463e8dff0312965ffd8fc0e43cdb9f25e4210e11842465a4a6e3c",
+              "size": 43616
+            }
+          ]
+        },
+        {
+          "path": "/usr/bin/gnusort",
+          "size": 105360,
+          "sha256": "b0f4d5cfb6075cdc51962cb3abc93fa76cb842e9bbeeec44189992749af8c4ea",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/176",
+              "sha256": "b0f4d5cfb6075cdc51962cb3abc93fa76cb842e9bbeeec44189992749af8c4ea",
+              "size": 105360
+            }
+          ]
+        },
+        {
+          "path": "/usr/bin/gnuuniq",
+          "size": 47728,
+          "sha256": "e894b68944a7a807a09effb0299b40971e31e4f9ce7a28acf17bb57a7b5b0aa5",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/196",
+              "sha256": "e894b68944a7a807a09effb0299b40971e31e4f9ce7a28acf17bb57a7b5b0aa5",
+              "size": 47728
+            }
+          ]
+        }
+      ],
+      "maintainer_script_hashes": [],
+      "scope": "Retained image catalog hash versus current HTTPS archive payload/control correlation only. No archive-key signature, configured APT candidate query, runtime resolution, binary version execution or source-to-binary rebuild proof."
+    },
+    {
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "source": "rust-coreutils",
+      "architecture": "amd64",
+      "artifact_id": "48fc41f2df97abc4",
+      "json_pointer": "/artifacts/117",
+      "control_selected_fields": {
+        "Package": "rust-coreutils",
+        "Version": "0.10.0-1ubuntu2~26.04.1",
+        "Architecture": "amd64",
+        "Depends": "libc6 (>= 2.43), libgcc-s1 (>= 4.2), libselinux1 (>= 3.1~), libsystemd0 (>= 254)"
+      },
+      "archive": {
+        "name": "rust-coreutils",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb",
+        "retrieved_at_utc": "2026-12-11T07:25:00.544022+00:00",
+        "http_status": 200,
+        "size": 4515460,
+        "sha256": "963dbc5efa92141e7056a9e9f3431ec7f352f2a7c762f2b3242443df39be9115",
+        "final_url": "https://archive.ubuntu.com/ubuntu/pool/main/r/rust-coreutils/rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb"
+      },
+      "ar_member_sha256": {
+        "debian-binary": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402",
+        "control.tar.zst": "b81cdb59523d83f72962c1c6b41101b2c0183cd87f8a625b8d9e2de95f226345",
+        "data.tar.zst": "b02aee4ba30c05628e81a263eb289d50ec0c5118a0073b40570f204940609e97"
+      },
+      "regular_payload_file_count": 3131,
+      "package_file_metadata_count": 3246,
+      "selected_payload_matches": [
+        {
+          "path": "/usr/bin/coreutils",
+          "size": 11807104,
+          "sha256": "f84e76ea4da1e0c4e92254bd0d7dccdabe2c8b3098e734f27997dae3ee5d8e02",
+          "matches_retained_catalog_sha256": true,
+          "package_md5_matches": true,
+          "catalog_observations": [
+            {
+              "json_pointer": "/files/74",
+              "sha256": "f84e76ea4da1e0c4e92254bd0d7dccdabe2c8b3098e734f27997dae3ee5d8e02",
+              "size": 11807104
+            }
+          ]
+        }
+      ],
+      "maintainer_script_hashes": [],
+      "scope": "Retained image catalog hash versus current HTTPS archive payload/control correlation only. No archive-key signature, configured APT candidate query, runtime resolution, binary version execution or source-to-binary rebuild proof."
+    }
+  ],
+  "selected_payload_hash_matches": 8,
+  "boundary": "All archive contents treated as data; no extraction by archive path, maintainer script/program execution, install, setpriv/useradd or UID/GID change. HTTPS/payload hashes are not authenticated InRelease/Packages/deb-signature or effective compiler/header provenance. Raw findings remain unchanged."
+}

@@ -1,0 +1,114 @@
+{
+  "application_source": "b1446b761433e6b5e4e0bcd75f51127e37aa7c4b",
+  "new_experimental_scan_matches": [
+    {
+      "advisory": "CVE-2026-147483",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "package": "libpython3.14-minimal",
+      "version": "3.14.4-1ubuntu0.2",
+      "severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      }
+    },
+    {
+      "advisory": "CVE-2026-147483",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "package": "libpython3.14-stdlib",
+      "version": "3.14.4-1ubuntu0.2",
+      "severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      }
+    },
+    {
+      "advisory": "CVE-2026-147483",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "package": "python3.14",
+      "version": "3.14.4-1ubuntu0.2",
+      "severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      }
+    },
+    {
+      "advisory": "CVE-2026-147483",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "package": "python3.14-minimal",
+      "version": "3.14.4-1ubuntu0.2",
+      "severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      }
+    },
+    {
+      "advisory": "CVE-2026-148716",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "package": "libc-bin",
+      "version": "2.43-2ubuntu2.8",
+      "severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      }
+    },
+    {
+      "advisory": "CVE-2026-148716",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "package": "libc-gconv-modules-extra",
+      "version": "2.43-2ubuntu2.8",
+      "severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      }
+    },
+    {
+      "advisory": "CVE-2026-148716",
+      "namespace": "ubuntu:distro:ubuntu:26.04",
+      "package": "libc6",
+      "version": "2.43-2ubuntu2.8",
+      "severity": "Medium",
+      "fix": {
+        "versions": [],
+        "state": "not-fixed"
+      }
+    }
+  ],
+  "records": [
+    {
+      "cve": "CVE-2026-147483",
+      "url": "https://ubuntu.com/security/CVE-2026-147483",
+      "checked_at_utc": "2026-12-16T08:19:54.972789+00:00",
+      "retrieved_html_sha256": "352ff74b8de82dd2fbe057f82fe0629b46a6fbc09441afc4977604ae6991019a",
+      "selected_rows": [
+        {
+          "source_package": "python3.14",
+          "release": "26.04 LTS resolute",
+          "status": "Needs evaluation"
+        }
+      ],
+      "disposition": "OPEN;vendor evaluation pending,not an unaffected or remediation verdict"
+    },
+    {
+      "cve": "CVE-2026-148716",
+      "url": "https://ubuntu.com/security/CVE-2026-148716",
+      "checked_at_utc": "2026-12-16T08:19:55.756961+00:00",
+      "retrieved_html_sha256": "7cd4b9dc8429cf15e7b1035fc91398d91230b7b025671e5e892fad91b0481879",
+      "selected_rows": [
+        {
+          "source_package": "glibc",
+          "release": "26.04 LTS resolute",
+          "status": "Needs evaluation"
+        }
+      ],
+      "disposition": "OPEN;vendor evaluation pending,not an unaffected or remediation verdict"
+    }
+  ],
+  "adoption": "HOLD",
+  "scope": "Only two advisories covering seven newly added experimental scan matches,not all190 Medium findings. Ubuntu26.04 source rows need evaluation;scanner fixes remain not-fixed. No installed/native version ordering,reachability,provenance or supported remediation accepted. Prior removed rust-coreutils match is not a remediation claim. No suppression,VEX,risk acceptance or package change."
+}

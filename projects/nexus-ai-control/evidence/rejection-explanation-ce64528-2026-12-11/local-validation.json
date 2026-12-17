@@ -1,0 +1,59 @@
+{
+  "application_source": "ce645280d3252b027fe0e067264292825175ac88",
+  "source_tree": "6b5138756ef5315be8cf5a64c94dd62f3cd05ec5",
+  "schema": 12,
+  "console": "0.16.2",
+  "reports": {
+    "before": {
+      "counts": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      },
+      "raw_private_sha256": "bdc501bcd81db28eb8ca506ba4b11d870e0a983d36b5a4e5fcd51e789a67c04b",
+      "sanitized_sha256": "d8e74b7e1dadd0929d04d33becc206a98ef7fcc285c873242a1a802bfc921b73"
+    },
+    "final": {
+      "counts": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 8
+      },
+      "raw_private_sha256": "f16e80ff54049ed51b6ae8c57a441395fd0286050d4fd8a2184628d80cca7ce7",
+      "sanitized_sha256": "799ddfee3501b204641138ed142ad1d5bbbe9f62618cc8347b989f037ba4ccc7"
+    }
+  },
+  "before_scope": "One expected explanation regression failure on existing7649459 assets at91ac1ff documentation checkout. Seven deselected combinations are not skips. Failure stops before final stored-effect assertions; historical8 baseline cases cover their own complete state assertions.",
+  "probe_path": "backend/browser_tests/test_default_procurement_rejection.py",
+  "probe_sha256": "dd5b85d47504a0feae4354ead3301bea03ba1b3166886a2ff5898a55b652d008",
+  "production_assets_sha256": {
+    "index.html": "c4513e2e402935703b5235e380d7efaf37bba04378ed36f5287840ce8c738200",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-CXJuEDSf.js": "0977a630038904bbdb9a3a729460720f485cd029766f7094306de39f5efda831",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/EnvironmentSetupPanel-D_ZuacLd.js": "1be7f1473a1b8c7efb367457c0e8f5a18bca41ac47b96d4b33db370b971de564",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-CWYlvv8X.js": "09c4f27984e50776de96d60995c02d676cc6f42747cb2e281abc4eda18ba0782",
+    "assets/IntakeQueue-B3inHSyn.js": "739780c309de00971e28e82fdb0b7f24a2d81168e0e56e075b1e0069a630aca3",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CthBMqLR.js": "aee6163deb625f464e437f8a867ac36d81b8f2af651d52a8b20e000d12e4ade7",
+    "assets/RetrievalQuality-CPGhbDkh.js": "b3543d59a0acf6b773247c21412ae969ccc7769a721bd5a53346ba570a46f0db",
+    "assets/RuntimeOperations-DkzH0Tfw.js": "b133597fcace3bf6f1e2ba7c9fa5a1c707db291a0c63d9d76150575646524c84"
+  },
+  "build_scope": "Fresh local production build reusing existing dependencies, after frontend219 tests passed. No clean installation.",
+  "local_frontend_tests": {
+    "passed": 219,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "Observed local Node test output before fresh production build; full hosted Node22/24 jobs have separate current-source logs."
+  },
+  "backend_runtime_unchanged_from": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "fixture_cleanup_passed": true,
+  "scope": "Default production-UI admission/review, natural OS worker, read-only SQL and actual MockBusiness effects/audit. No external/customer/production acceptance; no new actual model/load/backup/realIdP or screen-reader/contrast/RTL run."
+}

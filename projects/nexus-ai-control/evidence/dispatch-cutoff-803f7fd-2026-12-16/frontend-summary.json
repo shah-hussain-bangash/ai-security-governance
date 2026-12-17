@@ -1,0 +1,37 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "run_id": 49728489635,
+  "checked_at_utc": "2026-12-16T06:08:45.770543+00:00",
+  "records": [
+    {
+      "name": "frontend (24)",
+      "job_id": 153188676583,
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676583",
+      "counts": {
+        "tests": 219,
+        "pass": 219,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "raw_private_log_sha256": "64c18074806cb9addffb373d1eb24e139c7d3e6958c782dec9843c9faccd06d0",
+      "scope": "Node built-in runner summary from exact successful job log;job npm ci/test/build stage success,not a unique cross-version test total. Build chunk warning remains;no arbitrary warning absence claim."
+    },
+    {
+      "name": "frontend (22)",
+      "job_id": 153188676613,
+      "url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49728489635/job/153188676613",
+      "counts": {
+        "tests": 219,
+        "pass": 219,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "raw_private_log_sha256": "4676039085786a66ec8ffc62bc7fb88b36c8f3ecc6dac7b358c1cbfe4baed217",
+      "scope": "Node built-in runner summary from exact successful job log;job npm ci/test/build stage success,not a unique cross-version test total. Build chunk warning remains;no arbitrary warning absence claim."
+    }
+  ]
+}

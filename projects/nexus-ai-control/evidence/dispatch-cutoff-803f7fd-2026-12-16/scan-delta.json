@@ -1,0 +1,501 @@
+{
+  "default": {
+    "old_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+    "new_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+    "old_scan_sha256": "9635b45c9bfde618cfe8fd27d16a87e4230cc5137fbfe55ed0b0881770e69873",
+    "new_scan_sha256": "8643f8e12a1dadc51b106a06008c7951b8f106617843b434bca6130461f5e06c",
+    "added": [
+      {
+        "vulnerability": "CVE-2024-56433",
+        "namespace": "debian:distro:debian:13",
+        "package": "login.defs",
+        "version": "1:4.17.5-0+deb13u1",
+        "type": "deb",
+        "severity": "Low",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2024-56433",
+        "namespace": "debian:distro:debian:13",
+        "package": "passwd",
+        "version": "1:4.17.5-0+deb13u1",
+        "type": "deb",
+        "severity": "Low",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2007-5686",
+        "namespace": "debian:distro:debian:13",
+        "package": "login.defs",
+        "version": "1:4.17.5-0+deb13u1",
+        "type": "deb",
+        "severity": "Negligible",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2007-5686",
+        "namespace": "debian:distro:debian:13",
+        "package": "passwd",
+        "version": "1:4.17.5-0+deb13u1",
+        "type": "deb",
+        "severity": "Negligible",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-151128",
+        "namespace": "debian:distro:debian:13",
+        "package": "perl-base",
+        "version": "5.40.1-6+deb13u1",
+        "type": "deb",
+        "severity": "Unknown",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-151129",
+        "namespace": "debian:distro:debian:13",
+        "package": "perl-base",
+        "version": "5.40.1-6+deb13u1",
+        "type": "deb",
+        "severity": "Unknown",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      }
+    ],
+    "removed": [
+      {
+        "vulnerability": "CVE-2024-56433",
+        "namespace": "debian:distro:debian:13",
+        "package": "login.defs",
+        "version": "1:4.17.4-2+deb13u1",
+        "type": "deb",
+        "severity": "Low",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2024-56433",
+        "namespace": "debian:distro:debian:13",
+        "package": "passwd",
+        "version": "1:4.17.4-2+deb13u1",
+        "type": "deb",
+        "severity": "Low",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2007-5686",
+        "namespace": "debian:distro:debian:13",
+        "package": "login.defs",
+        "version": "1:4.17.4-2+deb13u1",
+        "type": "deb",
+        "severity": "Negligible",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2007-5686",
+        "namespace": "debian:distro:debian:13",
+        "package": "passwd",
+        "version": "1:4.17.4-2+deb13u1",
+        "type": "deb",
+        "severity": "Negligible",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      }
+    ],
+    "unknown_matches": [
+      {
+        "vulnerability": {
+          "id": "CVE-2026-151128",
+          "dataSource": "https://security-tracker.debian.org/tracker/CVE-2026-151128",
+          "namespace": "debian:distro:debian:13",
+          "severity": "Unknown",
+          "urls": [],
+          "cvss": [],
+          "cwes": [
+            {
+              "cve": "CVE-2026-151128",
+              "cwe": "CWE-95",
+              "source": "9b29abf9-4ab0-4765-b253-1875cd9b441e",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "artifact": {
+          "id": "1ed310f43f3fc66d",
+          "name": "perl-base",
+          "version": "5.40.1-6+deb13u1",
+          "type": "deb",
+          "locations": [
+            {
+              "path": "/var/lib/dpkg/status",
+              "layerID": "sha256:8e3ed8f47afe60ff8cfe30c87f33015e3f7503ae62da67d5f959f1bc2ecc37db",
+              "accessPath": "/var/lib/dpkg/status",
+              "annotations": {
+                "evidence": "primary"
+              }
+            },
+            {
+              "path": "/usr/share/doc/perl-base/copyright",
+              "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+              "accessPath": "/usr/share/doc/perl-base/copyright",
+              "annotations": {
+                "evidence": "supporting"
+              }
+            },
+            {
+              "path": "/var/lib/dpkg/info/perl-base.md5sums",
+              "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+              "accessPath": "/var/lib/dpkg/info/perl-base.md5sums",
+              "annotations": {
+                "evidence": "supporting"
+              }
+            },
+            {
+              "path": "/var/lib/dpkg/info/perl-base.list",
+              "layerID": "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+              "accessPath": "/var/lib/dpkg/info/perl-base.list"
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "Artistic",
+            "Artistic-2",
+            "Artistic-dist",
+            "BSD-3-clause",
+            "BSD-3-clause-GENERIC",
+            "BSD-3-clause-with-weird-numbering",
+            "BSD-4-clause-POWERDOG",
+            "BZIP",
+            "DONT-CHANGE-THE-GPL",
+            "Expat",
+            "FSFAP",
+            "GPL-1",
+            "GPL-1+",
+            "GPL-2",
+            "GPL-2+",
+            "GPL-3+-WITH-BISON-EXCEPTION",
+            "LGPL-2.1",
+            "REGCOMP",
+            "REGCOMP,",
+            "SDBM-PUBLIC-DOMAIN",
+            "TEXT-TABS",
+            "Unicode",
+            "ZLIB"
+          ],
+          "cpes": [
+            "cpe:2.3:a:perl-base:perl-base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl-base:perl_base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl_base:perl-base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl_base:perl_base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl:perl-base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl:perl_base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl",
+          "upstreams": [
+            {
+              "name": "perl"
+            }
+          ]
+        },
+        "matchDetails": [
+          {
+            "type": "exact-indirect-match",
+            "matcher": "dpkg-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "debian",
+                "version": "13.8"
+              },
+              "package": {
+                "name": "perl",
+                "version": "5.40.1-6+deb13u1"
+              },
+              "namespace": "debian:distro:debian:13"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-151128",
+              "versionConstraint": "none (unknown)"
+            }
+          }
+        ]
+      },
+      {
+        "vulnerability": {
+          "id": "CVE-2026-151129",
+          "dataSource": "https://security-tracker.debian.org/tracker/CVE-2026-151129",
+          "namespace": "debian:distro:debian:13",
+          "severity": "Unknown",
+          "urls": [],
+          "cvss": [],
+          "cwes": [
+            {
+              "cve": "CVE-2026-151129",
+              "cwe": "CWE-22",
+              "source": "9b29abf9-4ab0-4765-b253-1875cd9b441e",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": "not-fixed"
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "artifact": {
+          "id": "1ed310f43f3fc66d",
+          "name": "perl-base",
+          "version": "5.40.1-6+deb13u1",
+          "type": "deb",
+          "locations": [
+            {
+              "path": "/var/lib/dpkg/status",
+              "layerID": "sha256:8e3ed8f47afe60ff8cfe30c87f33015e3f7503ae62da67d5f959f1bc2ecc37db",
+              "accessPath": "/var/lib/dpkg/status",
+              "annotations": {
+                "evidence": "primary"
+              }
+            },
+            {
+              "path": "/usr/share/doc/perl-base/copyright",
+              "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+              "accessPath": "/usr/share/doc/perl-base/copyright",
+              "annotations": {
+                "evidence": "supporting"
+              }
+            },
+            {
+              "path": "/var/lib/dpkg/info/perl-base.md5sums",
+              "layerID": "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+              "accessPath": "/var/lib/dpkg/info/perl-base.md5sums",
+              "annotations": {
+                "evidence": "supporting"
+              }
+            },
+            {
+              "path": "/var/lib/dpkg/info/perl-base.list",
+              "layerID": "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+              "accessPath": "/var/lib/dpkg/info/perl-base.list"
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "Artistic",
+            "Artistic-2",
+            "Artistic-dist",
+            "BSD-3-clause",
+            "BSD-3-clause-GENERIC",
+            "BSD-3-clause-with-weird-numbering",
+            "BSD-4-clause-POWERDOG",
+            "BZIP",
+            "DONT-CHANGE-THE-GPL",
+            "Expat",
+            "FSFAP",
+            "GPL-1",
+            "GPL-1+",
+            "GPL-2",
+            "GPL-2+",
+            "GPL-3+-WITH-BISON-EXCEPTION",
+            "LGPL-2.1",
+            "REGCOMP",
+            "REGCOMP,",
+            "SDBM-PUBLIC-DOMAIN",
+            "TEXT-TABS",
+            "Unicode",
+            "ZLIB"
+          ],
+          "cpes": [
+            "cpe:2.3:a:perl-base:perl-base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl-base:perl_base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl_base:perl-base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl_base:perl_base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl:perl-base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:perl:perl_base:5.40.1-6\\+deb13u1:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl",
+          "upstreams": [
+            {
+              "name": "perl"
+            }
+          ]
+        },
+        "matchDetails": [
+          {
+            "type": "exact-indirect-match",
+            "matcher": "dpkg-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "debian",
+                "version": "13.8"
+              },
+              "package": {
+                "name": "perl",
+                "version": "5.40.1-6+deb13u1"
+              },
+              "namespace": "debian:distro:debian:13"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-151129",
+              "versionConstraint": "none (unknown)"
+            }
+          }
+        ]
+      }
+    ],
+    "scope": "Match-key comparison across two different source/image builds and scanner database snapshots; counts can change through image inventory/database matching. Removed matches do not establish supported remediation, exploitability or risk acceptance. All findings OPEN; both image adoption HOLD."
+  },
+  "experimental": {
+    "old_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+    "new_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+    "old_scan_sha256": "382cb03cc015ac7f9172ffb6516cddfe5a8f373603d7c4e2b3abc4ed3fe474a3",
+    "new_scan_sha256": "9d363b3775783c8f45e1298ba73836646ee75bb12cbb172c8e6e535068079299",
+    "added": [
+      {
+        "vulnerability": "CVE-2026-148636",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.6",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-40558",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.6",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-91094",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "dpkg",
+        "version": "1.23.7ubuntu1.1",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2025-15649",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.6",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-35370",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "rust-coreutils",
+        "version": "0.10.0-1ubuntu2~26.04.2",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      }
+    ],
+    "removed": [
+      {
+        "vulnerability": "CVE-2026-148636",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.5",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-40558",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.5",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-102010",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "gcc-16-base",
+        "version": "16-20260322-1ubuntu1.1",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-102010",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "libgcc-s1",
+        "version": "16-20260322-1ubuntu1.1",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-102010",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "libstdc++6",
+        "version": "16-20260322-1ubuntu1.1",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-91094",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "dpkg",
+        "version": "1.23.7ubuntu1",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2025-15649",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "perl-base",
+        "version": "5.40.1-7ubuntu0.5",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      },
+      {
+        "vulnerability": "CVE-2026-35370",
+        "namespace": "ubuntu:distro:ubuntu:26.04",
+        "package": "rust-coreutils",
+        "version": "0.10.0-1ubuntu2~26.04.1",
+        "type": "deb",
+        "severity": "Medium",
+        "match_count": 1,
+        "status": "OPEN; no applicability/risk disposition"
+      }
+    ],
+    "unknown_matches": [],
+    "scope": "Match-key comparison across two different source/image builds and scanner database snapshots; counts can change through image inventory/database matching. Removed matches do not establish supported remediation, exploitability or risk acceptance. All findings OPEN; both image adoption HOLD."
+  }
+}

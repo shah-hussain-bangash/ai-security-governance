@@ -1,0 +1,16 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "selected_images": [
+    {
+      "file": "keyboard-390-light-create.png",
+      "sha256": "ed56da86004876b20eeed99ceaf2bd5ce00b1e0751a91bdf2ac27f83c32d9d95",
+      "observation": "Narrow creation form shows native selects, exact USD amount and purpose with a visible cyan focus outline around the purpose textarea. Header/date control is above the scrolled viewport; this does not review date subfield focus or all controls."
+    },
+    {
+      "file": "keyboard-1440-dark-workflow-review.png",
+      "sha256": "c5f20f945c6a5d3c919680a2cb590d196657f8162270739fd0d8b84bdcefb98b",
+      "observation": "Desktop independent workflow-review dialog shows the entered decision note with a visible cyan textarea focus outline, plus state/stale-request explanation and decision buttons. This is a selected visual observation, not measured focus-ring contrast or screen-reader acceptance."
+    }
+  ],
+  "scope": "Two selected final screenshots inspected; not all20, actual device/screen-reader/RTL, native date subfields or complete accessibility acceptance."
+}

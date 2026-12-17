@@ -1,0 +1,5 @@
+{
+  "owned_fixture_root_removed": true,
+  "removed_owned_root": "unknown-restart-803f7fd-20261216/fixtures",
+  "scope": "Exact disposable fixture root removed after two owned launcher/API/worker lifetimes stopped,ports closed and held process identities had no survivors. No primary state/schema/settings/credentials/services/ACL change or broad process targeting."
+}

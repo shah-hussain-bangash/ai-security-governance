@@ -1,0 +1,9 @@
+{
+  "owned_fixture_tree_removed": true,
+  "target": "work/service-restart-6a9e50b-20261215/fixtures",
+  "cases": 2,
+  "owned_console_lifetimes": 4,
+  "held_processes_per_lifetime": 4,
+  "retained_survivors": 0,
+  "scope": "Only named task-owned fixture tree removed after all four owned consoles stopped,held process handles reported no survivors and ports closed. Synthetic databases,stub frontend,bootstrap/controllers and private logs removed. No primary state,settings,credentials or existing services changed."
+}

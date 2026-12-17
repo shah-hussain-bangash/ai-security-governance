@@ -1,0 +1,15 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "high-match-review.csv": "82bc38c225e764ca34a8575a2574caa48c076c1d9f7630a814a7be70f48e35e4",
+    "README.md": "e516a42d9562320ba4667a908be89caeff06f09b85777d9b26023738f5d00924",
+    "source-image-binding.json": "8d440604d408bb3a7ec91b1799a87af856c6582eba3084e413ebd1bc1b9cbba5",
+    "table_parser.py": "5235d4173b94adb618e8886df53d5199fdbcca5d7cb5bb2281f32c302e7625d2",
+    "vendor-delta.json": "72459c5f59bd0527a53c6c493db030600841ba4a56e9dd9e52d6e966c0f61653",
+    "vendor-review.json": "2248bdf3ca502d9b0f29096a0645fca6b4f9aac946890abfb0235589131d03e8",
+    "verify.py": "00b982aedec3010b92570ad0c14af02d4d84d0ae23d4cbda0dbea0ee370ec976"
+  },
+  "scope": "Fresh vendor tables bind current-image frozen High matches;no rebuild/rescan/runtime/applicability/waiver/adoption."
+}

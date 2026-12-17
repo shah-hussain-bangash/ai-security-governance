@@ -1,0 +1,19 @@
+{
+  "package": "numpy",
+  "version": "2.3.5",
+  "url": "https://pypi.org/pypi/numpy/2.3.5/json",
+  "raw_response_sha256": "dc96580590c5f59a7c1486f46ec022d31340d8d6ae64870670d7e16d885f99fc",
+  "selected_asset": {
+    "filename": "numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/c8/f6/07ec185b90ec9d7217a00eeeed7383b73d7e709dae2a9a021b051542a708/numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "size": 16597350,
+    "digests": {
+      "blake2b_256": "c8f607ec185b90ec9d7217a00eeeed7383b73d7e709dae2a9a021b051542a708",
+      "md5": "803c3d5129f921adb31fde0ecba4c865",
+      "sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520"
+    },
+    "upload_time_iso_8601": "2025-11-16T22:51:32.167953Z",
+    "packagetype": "bdist_wheel"
+  },
+  "scope": "Selected registry facts only; project description omitted."
+}

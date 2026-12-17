@@ -1,0 +1,18 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "exit_code": 0,
+  "elapsed_seconds": 9.722,
+  "ended_at_utc": "2026-12-17T08:57:43.530431+00:00",
+  "protocol_sha256": "453ce1e85798a2c4016cdb5f0b5ca39c86e57042c544adb22a537714c7e129e4",
+  "counts": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "properties": {
+    "rehearsal.observations": "[{\"scenario\": \"normal\", \"status\": \"verified\", \"attempts\": 1, \"stored_result_rows\": 1, \"stored_call_rows\": 1, \"independent_approver\": true, \"approval_binding_matches\": true, \"audit_events\": [\"policy.require_approval\", \"approval.required\", \"approval.approved\", \"execution.started\", \"execution.verified\"], \"elapsed_seconds\": 3.609}, {\"scenario\": \"timeout_after_commit\", \"status\": \"verified\", \"attempts\": 1, \"stored_result_rows\": 1, \"stored_call_rows\": 1, \"independent_approver\": true, \"approval_binding_matches\": true, \"audit_events\": [\"policy.require_approval\", \"approval.required\", \"approval.approved\", \"execution.started\", \"execution.outcome_unknown\", \"execution.reconciled\"], \"elapsed_seconds\": 3.207}]",
+    "rehearsal.browser_version": "159.0.8154.59",
+    "rehearsal.scope": "One browser context; real sign-out/account switches; live original worker never paused/restarted; reference policy and separate MockBusiness SQLite result/call rows; no external HTTPS receiver, model or human acceptance."
+  }
+}

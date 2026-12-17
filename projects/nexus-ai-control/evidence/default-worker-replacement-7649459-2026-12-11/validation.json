@@ -1,0 +1,42 @@
+{
+  "application_source": "76494590b6fcb68de83003d1f895b21a9e9e1c8a",
+  "source_tree": "48827df713590ec6e738fc9545c48f24f37e7300",
+  "documentation_checkout": "a54543484af1c1344f4994f73667d312204f5958",
+  "schema": 12,
+  "console": "0.16.2",
+  "counts": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 4
+  },
+  "raw_private_junit_sha256": "78c524e8f77b24b3aa7d59f2fc196eef08a68fc96de6aa9989b690f6905f9a02",
+  "sanitized_junit_sha256": "a03d463c0d3cba6d03f4afe58e880d86416c0e37aee0310761a89ef6c0b6db5a",
+  "probe_sha256": "ca7ff244939c91f32ebebc9f6311725022f933a49f569467f3a7a1fe31afe142",
+  "worker_fixture_path": "backend/browser_tests/test_governed_purchase.py",
+  "worker_fixture_source_sha256": "7de17cbc309dd6a431b64b443b5aea9c6a94495ef78276fdffc578615d4e1a88",
+  "runtime_subtrees_unchanged": 5,
+  "production_assets_sha256": {
+    "index.html": "5098f1a50e85ba56abc1b81444f51ca1a165b9acde43224a6dc1a0031996b186",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a",
+    "assets/EnterpriseRuntime-qmEQ8jzT.js": "bb233a587432b18becbc406011de07632dd320a06616c9bf3e65b5156c1fccf4",
+    "assets/EnvironmentSetupPanel-D59ggQl6.js": "fdbb17f35328da1767f7028082c86578dcbcb31b79872e47ce9c59bb13773741",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-B3I5fNua.css": "c84c077fca29e3cf3796878039977f43ed108bc7d5888e154a2a2cf88b8afddc",
+    "assets/index-DkyeYFAv.js": "c340b141629debfebbf6b152f110aaa9c713ea32f889e0870a816f8ff0df1073",
+    "assets/IntakeQueue-BQQRuF_M.js": "231ff0805717b99d44cf54ad8f638b373d0b590ac50206bc6aecf807cf9644e2",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-DdAjBzEi.js": "00b83cd73b9290ce10320059f727d8ea32f501f7209092236c6e3e41085571d4",
+    "assets/RetrievalQuality-Kv2wo7aO.js": "52b11fe21de5f4d317ebaccf8b7b31878b9a0d0bf042aca7c28fd3bf992c2211",
+    "assets/RuntimeOperations-CQh_SwiX.js": "2c365b6beb8a11973a010e0db003d88de584882b8f02c38260f744d4b557362a"
+  },
+  "build_scope": "Existing production build/dependencies reused; 14 assets match prior default UI receipt. No clean install or new build.",
+  "worker_process_scope": "Existing fixture stop_worker calls terminate()/wait(); restart_worker asserts old process exited, new PID differs and replacement is alive. Shutdown at awaiting_approval before purchase dispatch, not in-flight crash or node failure.",
+  "measurement_scope": "Four sequential cases on a shared developer Windows host. Stopped-observation and replacement-to-observed-final intervals include UI/poll/screenshot overhead, not representative latency, recovery SLO or capacity.",
+  "fixture_cleanup_passed": true,
+  "ci_scope": "Existing source7649459 run48773652230 retains all11 successful jobs and60 hosted browser cases. These4 additional local cases are not hosted or added to CI. No new runtime/image scan, model, backup or load run.",
+  "scope": "Additional local default five-step procurement through production UI, independent workflow/business approval, controlled worker termination before business approval and distinct replacement after approved queue observation. Actual stored MockBusiness supplier/purchase effects and audit, not external customer purchases. Read-only SQL observation; no API fixture admission, direct worker calls, forced poll/clock writes or abrupt in-flight crash. No uncertain-effect/reconciliation or production acceptance claim."
+}

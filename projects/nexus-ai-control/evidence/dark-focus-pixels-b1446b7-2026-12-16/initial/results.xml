@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="7.484" timestamp="2026-12-16T13:01:18.759971+04:00" hostname="LOCAL_TEST_HOST"><testcase classname="docs.evidence.dark-focus-pixels-b1446b7-protocol-2026-12-16.test_dark_focus_pixels" name="test_selected_dark_runtime_focus_pixels[320]" time="3.740"><failure message="AssertionError: ('bottom', (112, 227, 252, 255), (117, 233, 252))&#10;assert (255 == 255 and (112, 227, 252) == (117, 233, 252)&#10;  &#10;  At index 0 diff: 112 != 117&#10;  Use -v to get more diff)">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 320
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x0000018362B5B770&gt;&gt;
+
+    @pytest.mark.parametrize('width',[320,1440])
+    def test_selected_dark_runtime_focus_pixels(workspace,width,record_testsuite_property):
+     origin,password,ledger,stop_worker,_=workspace;stop_worker()
+     with sync_playwright() as p:
+      browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None);page=browser.new_page(viewport=dict(width=width,height=1000),device_scale_factor=1);page.add_init_script("localStorage.setItem('nexus.appearance','dark')");admissions=[];errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda q:admissions.append(q.url) if q.method=='POST' and q.url==origin+'/v1/agent-runs' else None)
+      keyboard_sign_in(page,origin,password);menu=page.get_by_role('button',name='Open navigation',exact=True)
+      if menu.is_visible():tab_to(page,menu);page.keyboard.press('Enter')
+      tab_to(page,page.get_by_role('link',name='Agent execution',exact=True));page.keyboard.press('Enter');opener=page.get_by_role('button',name='Start durable run',exact=True);tab_to(page,opener);page.keyboard.press('Enter');dialog=page.get_by_role('dialog',name='Start a persisted agent run',exact=True);observations=[]
+      for name,target in [('close',dialog.get_by_role('button',name='Close runtime dialog',exact=True)),('cancel',dialog.get_by_role('button',name='Cancel',exact=True))]:
+&gt;      tab_to(page,target);expect(target).to_be_focused();observations.append(measure_pair(page,target,name,width))
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+..\docs\evidence\dark-focus-pixels-b1446b7-protocol-2026-12-16\test_dark_focus_pixels.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+page = &lt;Page url='http://127.0.0.1:49581/#agentRuns'&gt;
+target = &lt;Locator frame=&lt;Frame name= url='http://127.0.0.1:49581/#agentRuns'&gt; selector='internal:role=dialog[name="Start a persisted agent run"s] &gt;&gt; internal:role=button[name="Cancel"s]'&gt;
+name = 'cancel', width = 320
+
+    def measure_pair(page,target,name,width):
+     before=snapshot(target);assert before['focused'] and before['focusVisible'] and before['style']=='solid' and before['width']&gt;=3 and before['offset']&gt;=0 and before['dpr']==1 and before['opacity']=='1'
+     assert all(x['opacity']=='1' and x['filter']=='none' and x['mix']=='normal' for x in before['stack']) and any(x['image'].startswith('linear-gradient(') for x in before['stack'])
+     numbers=[float(x) for x in re.findall(r'[\d.]+',before['color'])];assert len(numbers) in [3,4] and (len(numbers)==3 or numbers[3]==1);rgb=tuple(int(x) for x in numbers[:3]);assert all(x==int(x) for x in numbers[:3])
+     captures=Path(os.environ['NEXUS_BROWSER_EVIDENCE_DIR']);stem=f'dark-focus-{width}-{name}';focused=page.screenshot(path=str(captures/(stem+'-focused.png')),animations='disabled');reference=None
+     tag=page.add_style_tag(content='.ops-dialog :focus-visible { outline-color: transparent !important; box-shadow: none !important; }')
+     try:
+      hidden=snapshot(target);assert hidden['focused'] and hidden['focusVisible'] and hidden['rect']==before['rect'] and hidden['viewport']==before['viewport']
+      reference=page.screenshot(path=str(captures/(stem+'-reference-cue-hidden.png')),animations='disabled')
+     finally:tag.evaluate('el=&gt;el.remove()')
+     after=snapshot(target);assert after==before
+     actual=Image.open(io.BytesIO(focused)).convert('RGBA');baseline=Image.open(io.BytesIO(reference)).convert('RGBA');assert actual.size==baseline.size==tuple(before['viewport'])
+     r=before['rect'];off=before['offset'];stroke=before['width'];mx=(r['left']+r['right'])/2;my=(r['top']+r['bottom'])/2
+     points=[('left',(r['left']-off-stroke/2,my),(r['left']-off-stroke-2,my)),('right',(r['right']+off+stroke/2,my),(r['right']+off+stroke+2,my)),('top',(mx,r['top']-off-stroke/2),(mx,r['top']-off-stroke-2)),('bottom',(mx,r['bottom']+off+stroke/2),(mx,r['bottom']+off+stroke+2))]
+     samples=[]
+     for side,cue,adjacent in points:
+      cue=tuple(math.floor(x) for x in cue);adjacent=tuple(math.floor(x) for x in adjacent)
+      assert all(0&lt;=x&lt;actual.width and 0&lt;=y&lt;actual.height for x,y in [cue,adjacent])
+&gt;     fg=actual.getpixel(cue);bg=actual.getpixel(adjacent);ref=baseline.getpixel(cue);assert fg[3]==bg[3]==ref[3]==255 and fg[:3]==rgb,(side,fg,rgb)
+                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E     AssertionError: ('bottom', (112, 227, 252, 255), (117, 233, 252))
+E     assert (255 == 255 and (112, 227, 252) == (117, 233, 252)
+E       
+E       At index 0 diff: 112 != 117
+E       Use -v to get more diff)
+
+..\docs\evidence\dark-focus-pixels-b1446b7-protocol-2026-12-16\test_dark_focus_pixels.py:34: AssertionError</failure></testcase><testcase classname="docs.evidence.dark-focus-pixels-b1446b7-protocol-2026-12-16.test_dark_focus_pixels" name="test_selected_dark_runtime_focus_pixels[1440]" time="2.905"><failure message="AssertionError: ('right', (112, 229, 252, 255), (117, 233, 252))&#10;assert (255 == 255 and (112, 229, 252) == (117, 233, 252)&#10;  &#10;  At index 0 diff: 112 != 117&#10;  Use -v to get more diff)">workspace = &lt;disposable browser workspace; credentials redacted&gt;, width = 1440
+record_testsuite_property = &lt;bound method LogXML.add_global_property of &lt;_pytest.junitxml.LogXML object at 0x0000018362B5B770&gt;&gt;
+
+    @pytest.mark.parametrize('width',[320,1440])
+    def test_selected_dark_runtime_focus_pixels(workspace,width,record_testsuite_property):
+     origin,password,ledger,stop_worker,_=workspace;stop_worker()
+     with sync_playwright() as p:
+      browser=p.chromium.launch(executable_path=os.environ.get('NEXUS_TEST_CHROMIUM') or None);page=browser.new_page(viewport=dict(width=width,height=1000),device_scale_factor=1);page.add_init_script("localStorage.setItem('nexus.appearance','dark')");admissions=[];errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda q:admissions.append(q.url) if q.method=='POST' and q.url==origin+'/v1/agent-runs' else None)
+      keyboard_sign_in(page,origin,password);menu=page.get_by_role('button',name='Open navigation',exact=True)
+      if menu.is_visible():tab_to(page,menu);page.keyboard.press('Enter')
+      tab_to(page,page.get_by_role('link',name='Agent execution',exact=True));page.keyboard.press('Enter');opener=page.get_by_role('button',name='Start durable run',exact=True);tab_to(page,opener);page.keyboard.press('Enter');dialog=page.get_by_role('dialog',name='Start a persisted agent run',exact=True);observations=[]
+      for name,target in [('close',dialog.get_by_role('button',name='Close runtime dialog',exact=True)),('cancel',dialog.get_by_role('button',name='Cancel',exact=True))]:
+&gt;      tab_to(page,target);expect(target).to_be_focused();observations.append(measure_pair(page,target,name,width))
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+..\docs\evidence\dark-focus-pixels-b1446b7-protocol-2026-12-16\test_dark_focus_pixels.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+page = &lt;Page url='http://127.0.0.1:63462/#agentRuns'&gt;
+target = &lt;Locator frame=&lt;Frame name= url='http://127.0.0.1:63462/#agentRuns'&gt; selector='internal:role=dialog[name="Start a persisted agent run"s] &gt;&gt; internal:role=button[name="Cancel"s]'&gt;
+name = 'cancel', width = 1440
+
+    def measure_pair(page,target,name,width):
+     before=snapshot(target);assert before['focused'] and before['focusVisible'] and before['style']=='solid' and before['width']&gt;=3 and before['offset']&gt;=0 and before['dpr']==1 and before['opacity']=='1'
+     assert all(x['opacity']=='1' and x['filter']=='none' and x['mix']=='normal' for x in before['stack']) and any(x['image'].startswith('linear-gradient(') for x in before['stack'])
+     numbers=[float(x) for x in re.findall(r'[\d.]+',before['color'])];assert len(numbers) in [3,4] and (len(numbers)==3 or numbers[3]==1);rgb=tuple(int(x) for x in numbers[:3]);assert all(x==int(x) for x in numbers[:3])
+     captures=Path(os.environ['NEXUS_BROWSER_EVIDENCE_DIR']);stem=f'dark-focus-{width}-{name}';focused=page.screenshot(path=str(captures/(stem+'-focused.png')),animations='disabled');reference=None
+     tag=page.add_style_tag(content='.ops-dialog :focus-visible { outline-color: transparent !important; box-shadow: none !important; }')
+     try:
+      hidden=snapshot(target);assert hidden['focused'] and hidden['focusVisible'] and hidden['rect']==before['rect'] and hidden['viewport']==before['viewport']
+      reference=page.screenshot(path=str(captures/(stem+'-reference-cue-hidden.png')),animations='disabled')
+     finally:tag.evaluate('el=&gt;el.remove()')
+     after=snapshot(target);assert after==before
+     actual=Image.open(io.BytesIO(focused)).convert('RGBA');baseline=Image.open(io.BytesIO(reference)).convert('RGBA');assert actual.size==baseline.size==tuple(before['viewport'])
+     r=before['rect'];off=before['offset'];stroke=before['width'];mx=(r['left']+r['right'])/2;my=(r['top']+r['bottom'])/2
+     points=[('left',(r['left']-off-stroke/2,my),(r['left']-off-stroke-2,my)),('right',(r['right']+off+stroke/2,my),(r['right']+off+stroke+2,my)),('top',(mx,r['top']-off-stroke/2),(mx,r['top']-off-stroke-2)),('bottom',(mx,r['bottom']+off+stroke/2),(mx,r['bottom']+off+stroke+2))]
+     samples=[]
+     for side,cue,adjacent in points:
+      cue=tuple(math.floor(x) for x in cue);adjacent=tuple(math.floor(x) for x in adjacent)
+      assert all(0&lt;=x&lt;actual.width and 0&lt;=y&lt;actual.height for x,y in [cue,adjacent])
+&gt;     fg=actual.getpixel(cue);bg=actual.getpixel(adjacent);ref=baseline.getpixel(cue);assert fg[3]==bg[3]==ref[3]==255 and fg[:3]==rgb,(side,fg,rgb)
+                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E     AssertionError: ('right', (112, 229, 252, 255), (117, 233, 252))
+E     assert (255 == 255 and (112, 229, 252) == (117, 233, 252)
+E       
+E       At index 0 diff: 112 != 117
+E       Use -v to get more diff)
+
+..\docs\evidence\dark-focus-pixels-b1446b7-protocol-2026-12-16\test_dark_focus_pixels.py:34: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,34 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "source_tree": "64aa045abbedf0624efa37441db7382c0135002f",
+  "documentation_checkout": "1bf8d5e834c297f9ad51a684cad5137a19aefad7",
+  "security_base": "6ccd9d252a83108722f1ae2d2c86e0c8a008d0e5",
+  "probe_sha256": "fccad9a27e63373ce25a25ede0001aac87da222ff06b786b73e7be6c4a34c3f9",
+  "stale_claim_sha256": "52877d5300decffcf465146b47eb97fd590e2daac5d4027d84afc6b28ae8ce00",
+  "runtime_subtrees": {
+    "backend": "abb045be05b60dffe04ed41651463c43f1e09117",
+    "frontend": "6256885ca9fceac3b72b67a5959b36f9e657010a",
+    "scripts": "495f0535bb7458bb86548f3cc1b3a69356133e05",
+    ".github/workflows": "809b8d89aef764f2c08996f1987e34fed017e965",
+    "infra": "297b2a3e6ac2b5a24e38efffc413aa99be08da64"
+  },
+  "source_dependencies_sha256": {
+    "backend/nexus/app.py": "6499a42029ec4417b1d3de6e86b5e803451272c60b31cea7eaae7c95d2f1ec32",
+    "backend/nexus/worker.py": "d164865ca951a3bedb143b090ca76de8d2e6f11bd308126c059e4e01de46c6ce",
+    "backend/nexus/business_connector.py": "4796e232e306a2a4f5f1c001eca3a8e635346e7134bd5d4a28b8a2e89f586e7d",
+    "backend/nexus/mock_connector.py": "4b37c00be39818445fe624e7fb885cac9e12adfb01acb849bd781fd855d5282d",
+    "backend/nexus/security.py": "86c236500435eb2d140774f83d5a6debc1345e57808b21fa8c3d863193c22360",
+    "backend/tests/conftest.py": "a402c9f2d4c36064df5e21426f408d0faff30d729c42ff8c373093c8de46e510",
+    "backend/tests/test_business_sandbox.py": "48d699019be8b4ec807ecfbc49ffbea1141da313dfc53cd0d48bd9248516f39a",
+    "backend/tests/test_keycloak_integration.py": "edb8c772ce9f824cb7320fe340cdde7dc5440bca618958df0c2facd36591e1fe",
+    "backend/tests/test_execution_completion_fence.py": "52877d5300decffcf465146b47eb97fd590e2daac5d4027d84afc6b28ae8ce00",
+    "backend/tests/test_flagship_purchase_workflow.py": "c8d675542e31ba546964781244ea6028abd3a89c4d607734a6293e2c6c88d146",
+    "backend/requirements.txt": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+    "backend/requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "prior_probe_security_revision": "61ab5a8be262bb96290cf7e308deb9ec05e601bf",
+  "prior_probe_folder": "projects/nexus-ai-control/evidence/tls-procurement-e2835ac-2026-12-14/",
+  "expected_tests": 8,
+  "protocol_written_before_execution": true,
+  "scope": "Two unchanged enriched real loopback TLS cases plus six unchanged deterministic in-process stale-claim cases. Disposable SQLite and certificates; no primary configuration,external/customer/IdP,OS restart,production,image or model acceptance."
+}

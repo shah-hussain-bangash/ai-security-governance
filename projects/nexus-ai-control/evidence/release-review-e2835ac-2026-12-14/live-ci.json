@@ -1,0 +1,144 @@
+{
+  "checked_at_utc": "2026-12-14T10:50:17.355874+00:00",
+  "runs": [
+    {
+      "run": {
+        "id": 47774681432,
+        "head_sha": "624c4108751a5996d9b862e213bf625ebe1294a1",
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/47774681432",
+        "created_at": "2026-12-07T07:47:18Z",
+        "updated_at": "2026-12-07T08:18:37Z"
+      },
+      "jobs": [
+        {
+          "id": 146479018260,
+          "name": "windows-local",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018567,
+          "name": "backend (3.12)",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018617,
+          "name": "backend (3.14)",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018633,
+          "name": "frontend (24)",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018667,
+          "name": "candidate-image",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018691,
+          "name": "browser",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018692,
+          "name": "pilot-compose",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018721,
+          "name": "postgresql",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018766,
+          "name": "opa",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018785,
+          "name": "pilot-image",
+          "conclusion": "success"
+        },
+        {
+          "id": 146479018849,
+          "name": "frontend (22)",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "run": {
+        "id": 49247258094,
+        "head_sha": "e2835acc22cedd68d0dd5addcfc11785fc08da57",
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/49247258094",
+        "created_at": "2026-12-14T08:45:48Z",
+        "updated_at": "2026-12-14T09:24:51Z"
+      },
+      "jobs": [
+        {
+          "id": 151508161861,
+          "name": "browser",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162362,
+          "name": "pilot-compose",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162411,
+          "name": "candidate-image",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162418,
+          "name": "opa",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162427,
+          "name": "postgresql",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162455,
+          "name": "windows-local",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162492,
+          "name": "frontend (22)",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162503,
+          "name": "frontend (24)",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162567,
+          "name": "backend (3.14)",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162604,
+          "name": "pilot-image",
+          "conclusion": "success"
+        },
+        {
+          "id": 151508162678,
+          "name": "backend (3.12)",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "scope": "Fresh read-only status/head/job metadata for two distinct historical source runs; no rerun,log/archive redownload,image assessment or transferred acceptance. Original checkout/tree/source guards remain bound to their own retained records."
+}

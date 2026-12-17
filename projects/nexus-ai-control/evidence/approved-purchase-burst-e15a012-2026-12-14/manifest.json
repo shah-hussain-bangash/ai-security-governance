@@ -1,0 +1,14 @@
+{
+  "application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "date": "2026-12-14",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "1b09a37a86f040a5aa2097ab728dae827bc9d55af1671c32b7a2435faeca9d45",
+    "observed-facts.json": "9e21b03fb2911d7b6ae5ad8d44dec03d46fe5b6b541fb00b319be63f10c322d3",
+    "probe.py": "02359c33b95ba5b87b79dc383595116278cc5dff78c6c157b4aaf3c311b1d4f7",
+    "README.md": "6ba5be4b31082036de3b71854ef8fafc54f29996482691ef07c2e874234702c3",
+    "validation.json": "e171a36718dffc825d46b4f34faefacfdc84202f2b67ccf891a7ac501a3f5e62",
+    "verified.xml": "16ed750ba6ea1b3fcdff55eb3970d852360199a784cc1425797d14ddf9be225c"
+  },
+  "scope": "Two frozen current-source local approved-purchase bursts,24 synthetic receiver effects,not representative performance or production acceptance."
+}

@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-11",
+  "source": "b9570b05651f92b33231c5969d42b7cf3a996cdc",
+  "runs": [
+    {
+      "actions": 32,
+      "workers": 4,
+      "report": "bounded-workload-32.json",
+      "sha256": "90571739359a3e8afcd40fe1af3ccbd18cce1ce406b8b9dc826d9adddcf0552c",
+      "measurement": {
+        "elapsed_seconds": 1.467,
+        "dispatch_seconds": 0.718,
+        "throughput_actions_per_second": 21.819,
+        "dispatch_actions_per_second": 44.551,
+        "submission_ms": {
+          "p50": 22.714,
+          "p95": 484.637,
+          "p99": 594.961
+        },
+        "end_to_end_ms": {
+          "p50": 917.692,
+          "p95": 977.061,
+          "p99": 1050.235
+        },
+        "queue_wait_ms": {
+          "p50": 877.109,
+          "p95": 953.973,
+          "p99": 954.09
+        },
+        "max_sampled_queue_age_seconds": 0.95,
+        "process_cpu_seconds": 0.969,
+        "process_cpu_percent_one_core": 66.05,
+        "sampled_peak_process_rss_bytes": 111210496,
+        "sample_count": 24,
+        "action_errors": 0,
+        "action_error_rate": 0,
+        "sampling_errors": [],
+        "worker_claim_counts": [
+          9,
+          18,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "actions": 64,
+      "workers": 8,
+      "report": "bounded-workload-64.json",
+      "sha256": "d57f90ec04c77b361f6ecb6dcc7b5f68de226479fa149ef29617db1fe5e98ea7",
+      "measurement": {
+        "elapsed_seconds": 3.051,
+        "dispatch_seconds": 1.432,
+        "throughput_actions_per_second": 20.98,
+        "dispatch_actions_per_second": 44.698,
+        "submission_ms": {
+          "p50": 24.3,
+          "p95": 1146.791,
+          "p99": 1456.855
+        },
+        "end_to_end_ms": {
+          "p50": 1792.138,
+          "p95": 1924.726,
+          "p99": 1932.361
+        },
+        "queue_wait_ms": {
+          "p50": 1781.443,
+          "p95": 1915.055,
+          "p99": 1922.102
+        },
+        "max_sampled_queue_age_seconds": 1.92,
+        "process_cpu_seconds": 2.203,
+        "process_cpu_percent_one_core": 72.22,
+        "sampled_peak_process_rss_bytes": 113127424,
+        "sample_count": 48,
+        "action_errors": 0,
+        "action_error_rate": 0,
+        "sampling_errors": [],
+        "worker_claim_counts": [
+          13,
+          0,
+          21,
+          21,
+          5,
+          4,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "scope": "Two single-run in-process TestClient/SQLite mock-purchase points below independent-approval threshold, API admission then queue hold/drain. Setup/auth/fault probes outside timing; CPU/RSS process scope with threads. Local UI verification overlapped the first measurement; host was not isolated. No causal scaling, safe capacity limit, representative arrival/network/reviewer latency or production acceptance."
+}

@@ -1,0 +1,21 @@
+{
+  "application_source": "6a9e50b14fcffe078f38d75bd3813ed90d6a4b44",
+  "date": "2026-12-15",
+  "files_sha256": {
+    ".gitattributes": "85e48d232edc7b02f6cecf8fbbf905f3b126c467b594d8dd16c4f8fa283a8320",
+    "cleanup.json": "24c2517368587afba8a0f33e980996ffdee2deea08521d91b939e91203bb8d06",
+    "probe.py": "02359c33b95ba5b87b79dc383595116278cc5dff78c6c157b4aaf3c311b1d4f7",
+    "protocol.json": "f597f5807053a5ce1b344575f7f5d569796292b5ab09d06f8d5a7e5c5b79f274",
+    "README.md": "f64567293dfb8b829bab55e3bcd684f75d60daaa3b33bfd9d5d511bcd9a7f989",
+    "validation.json": "7efa8d8a5430718467448d75ea832796970482dbc346b48a3c90ff46fa2f37df",
+    "verified.xml": "70de0dd2f1cd96f0e7093b91581cbde5955f9800463689a8f8ae6b6059d16cca",
+    "verify.py": "4477df4ff1b8a8849605f32bc256af9a1729a5216f2d3239771e3b36615f4df9"
+  },
+  "production_acceptance": false,
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "risk_acceptance": null,
+  "scope": "Two frozen bounded in-process approved-purchase batches,8/2 and16/4; not sustained load,network/OS workers,capacity/SLO/RPO/RTO or production acceptance."
+}

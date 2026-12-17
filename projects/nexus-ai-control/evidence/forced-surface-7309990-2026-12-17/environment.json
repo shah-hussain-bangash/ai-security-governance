@@ -1,0 +1,16 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sqlite": "3.50.4",
+  "packages": {
+    "fastapi": "0.141.1",
+    "starlette": "1.10.0",
+    "SQLAlchemy": "2.0.57",
+    "httpx": "0.28.1",
+    "pytest": "9.2.0",
+    "playwright": "1.62.0",
+    "cryptography": "51.0.1"
+  },
+  "scope": "Existing prepared local runtime,no new package installation/upgrade. Hosted runtime/build/scan versions are independently retained per fresh job/image. Browser versions are measured in each local XML property."
+}

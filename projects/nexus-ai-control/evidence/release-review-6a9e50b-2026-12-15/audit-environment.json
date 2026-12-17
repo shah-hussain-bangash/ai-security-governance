@@ -1,0 +1,7 @@
+{
+  "roadmap_initial_host_check": "Could not run:SQLAlchemy missing in bare host Python. Existing prepared environment --check passed;no install/upgrade.",
+  "git_initial_lookup": "Windows long revision/path stat failed. Command-local core.longpaths=true used on retry;no persisted config change.",
+  "product_tests_run": 0,
+  "ci_image_model_runs": 0,
+  "scope": "Tool-environment observations;not product test failures or acceptance."
+}

@@ -1,0 +1,104 @@
+{
+  "application_source": "803f7fdd43eeca3b5c345f15d3b7f9fc6a8750be",
+  "documentation_checkout": "44afdd17f3c50be90c77753a1ed4824ef4094fdc",
+  "counts": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 1
+  },
+  "case": {
+    "approval_version_unchanged": true,
+    "audit_events": [
+      "policy.require_approval",
+      "approval.required",
+      "approval.approved",
+      "execution.started",
+      "execution.lease_expired",
+      "execution.reconciled"
+    ],
+    "clock_database_lease_worker_auth_patched": false,
+    "exact_original_receipt_verified": true,
+    "execution_attempts": 1,
+    "final_status": "verified",
+    "first_termination_seconds": 0.001358,
+    "first_worker_exit_code": 1,
+    "natural_lease_observations": [
+      {
+        "elapsed_seconds": 0.001,
+        "status": "executing",
+        "wall_epoch": 1797404201.57703
+      },
+      {
+        "elapsed_seconds": 59.24,
+        "status": "outcome_unknown",
+        "wall_epoch": 1797404260.819457
+      }
+    ],
+    "natural_lease_wait_seconds": 59.24,
+    "original_audit_ids_preserved": true,
+    "original_lease_epoch": 1797404260.2882595,
+    "owned_processes_reaped": true,
+    "owner_reconcile_status": 200,
+    "private_ca_generated": true,
+    "receiver_committed_call_rows": 1,
+    "receiver_effect_rows": 1,
+    "receiver_http_requests": [
+      {
+        "method": "POST",
+        "path": "/api/v1/purchase-requests"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/operations/1a16bcb9-948a-4720-9307-995182a9e7a4"
+      }
+    ],
+    "receiver_rows_after_sha256": "7f3b430de237c074a761b432dacab54a29573d8c011d3aebc453f0bf10459ba2",
+    "receiver_rows_before_sha256": "7f3b430de237c074a761b432dacab54a29573d8c011d3aebc453f0bf10459ba2",
+    "receiver_rows_byte_for_row_unchanged": true,
+    "reconciliation_api_seconds": 0.086975,
+    "repeated_verified_reconcile_status": 409,
+    "replacement_worker_exit_code": 1,
+    "request_and_approval_fingerprint_unchanged": true,
+    "reviewer_reconcile_status": 403,
+    "schema": 12,
+    "scope": "One abrupt Windows Popen.terminate of an exact owned worker after separate receiver SQLite commit while real TLS response is held. Replacement runs unmodified worker.main on same disposable control state,observes original60second lease naturally,never requeues/purchase-replays,and reconciles with real HTTPS GET. Process-local localhost:443 resolver maps only owned ephemeral listener in parent/bootstrap;private CA/hostname checks intact. Control API is in-process TestClient,receiver is threaded in test parent,worker is separate OS process. Not full launcher/API restart,power loss,multi-host durability,customer receiver,network partition tolerance,universal exactly-once,SLO/RTO or production acceptance.",
+    "self_approval_status": 403,
+    "sequence": [
+      "receiver_effect_committed",
+      "first_worker_terminated_before_response",
+      "receiver_hold_released",
+      "replacement_worker_recorded_natural_lease_expiry",
+      "owner_reconciled_original_receipt"
+    ],
+    "source_worker_main_unmodified": true,
+    "state_after_natural_lease_expiry": "outcome_unknown",
+    "state_before_lease_expiry": "executing",
+    "state_when_terminated": "executing",
+    "tls_certificate_verification": true,
+    "total_case_seconds": 62.66,
+    "worker_pids": [
+      764,
+      51676
+    ]
+  },
+  "raw_private_junit_sha256": "ea2e3fd842c1c5ae4b06574e20164c40cae446e7f8fa8cdb1205c4ea8252ffe2",
+  "sanitized_junit_sha256": "d324a8deb8856cb660e253101264d1c723edc57f0190bac170858a17c9e9e493",
+  "protocol_sha256": "7b5d20e6c1bb70023a7c4783274e7fa6c89ce770c2ec37655c1c3208c54e9661",
+  "suite_seconds": 64.132,
+  "runner_seconds": 64.963,
+  "warnings": {
+    "count": 1,
+    "scope": "Count parsed from pytest summary. Existing installed Starlette/httpx TestClient deprecation remains if reported;no dependency change."
+  },
+  "new_product_changes": 0,
+  "new_ci_image_scan_model_runs": 0,
+  "scope": "One abrupt exact-owned-worker termination while synthetic TLS response held after receiver commit,then unmodified replacement worker/natural60second lease expiry/authoritative HTTPS GET. In-process control API and threaded parent receiver,separate worker process;not power loss,multi-host,customer deployment,universal exactly-once or production acceptance.",
+  "independent_bilingual_review": "PENDING_BY_USER_DECISION",
+  "image_adoption": {
+    "default": "HOLD",
+    "experimental": "HOLD"
+  },
+  "production_acceptance": false
+}

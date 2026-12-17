@@ -1,0 +1,238 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "source_setup_packet": "621de83978ef57051ec38cdc80fd72793358930c",
+  "source_setup_report": "projects/nexus-ai-control/evidence/fresh-local-setup-7309990-2026-12-17/setup-report.json",
+  "source_report_sha256": "55b6a03df9222b8f68867d305cd06d58fa1a569ffa1bf2a8c4c98ff864c76813",
+  "requirements_sha256_lf": "4dbb299be2c4b6c153e348d6746812b5c08f63667100b051c56b70df1c9e5752",
+  "measured_runtime_python": "Python 3.14.8",
+  "prepared_at_utc": "2026-12-17T07:47:09.935233+00:00",
+  "coordinates": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "installed_name_version": "annotated-doc==0.0.7",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "installed_name_version": "annotated-types==0.8.0",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "installed_name_version": "anyio==4.16.0",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "installed_name_version": "certifi==2026.11.20",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "installed_name_version": "cffi==2.1.1",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "installed_name_version": "click==8.5.1",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "cryptography",
+      "version": "51.0.1",
+      "installed_name_version": "cryptography==51.0.1",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "fastapi",
+      "version": "0.141.1",
+      "installed_name_version": "fastapi==0.141.1",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.6",
+      "installed_name_version": "greenlet==3.5.6",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "installed_name_version": "h11==0.16.0",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "installed_name_version": "httpcore==1.0.9",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "installed_name_version": "httpx==0.28.1",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "installed_name_version": "idna==3.22",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5",
+      "installed_name_version": "numpy==2.3.5",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "installed_name_version": "pillow==13.0.0",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "pip",
+      "version": "26.2.1",
+      "installed_name_version": "pip==26.2.1",
+      "role": "installer",
+      "installed": true
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.9",
+      "installed_name_version": "psycopg==3.3.9",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "psycopg-binary",
+      "version": "3.3.9",
+      "installed_name_version": "psycopg-binary==3.3.9",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "installed_name_version": "pycparser==3.12",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "pydantic",
+      "version": "2.13.4",
+      "installed_name_version": "pydantic==2.13.4",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.46.4",
+      "installed_name_version": "pydantic_core==2.46.4",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.15.0",
+      "installed_name_version": "PyJWT==2.15.0",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "pypdfium2",
+      "version": "5.13.0",
+      "installed_name_version": "pypdfium2==5.13.0",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "socksio",
+      "version": "1.0.0",
+      "installed_name_version": "socksio==1.0.0",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.0.57",
+      "installed_name_version": "SQLAlchemy==2.0.57",
+      "role": "direct",
+      "installed": true
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "installed_name_version": "starlette==1.10.0",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "installed_name_version": "typing-inspection==0.4.5",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "installed_name_version": "typing_extensions==4.16.0",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "installed_name_version": "tzdata==2026.6",
+      "role": "transitive",
+      "installed": true
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.52.1",
+      "installed_name_version": "uvicorn==0.52.1",
+      "role": "direct",
+      "installed": true
+    }
+  ],
+  "separate_positive_control": {
+    "name": "pip",
+    "version": "25.0.1",
+    "role": "positive-control",
+    "installed": false,
+    "expected_advisory": "GHSA-4xh5-x5gv-qwph",
+    "purpose": "Known affected package coordinate from a published advisory;not installed by this task and not attributed to the fresh Windows runtime."
+  },
+  "query_count": 31,
+  "protocol_frozen_before_network": true,
+  "bounds": {
+    "request_timeout_seconds": 30,
+    "response_bytes": 4194304,
+    "pagination_rounds": 5,
+    "max_advisory_details": 150
+  },
+  "scope": "Public package name/version queries only,from actual fresh Windows runtime inventory. Not a new install,pip consistency check,image/runtime/native library scan,exploitability,OS/CPython/wheel provenance or accepted risk. Dev dependencies outside this measured environment are excluded."
+}

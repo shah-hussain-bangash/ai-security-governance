@@ -1,0 +1,54 @@
+{
+  "previous_application_source": "cf1ff882b316232a6066233a75f8246ba6114fcc",
+  "current_application_source": "e15a012bf47a52e615ccb10ca7828acea7be7f2e",
+  "images": {
+    "default": {
+      "previous_scan_sha256": "6a44744337db565796a64b0a4b880a0b681ee7857034b343edb8bdd2e11cb1af",
+      "current_scan_sha256": "2da8af65d2f19407cfa07e65448a4eb53d8fa0cd5be403b444e1d06c3bdcc4d0",
+      "added_match_rows": [
+        {
+          "row": {
+            "advisory": "CVE-2026-148716",
+            "fix": {
+              "state": "wont-fix",
+              "versions": []
+            },
+            "namespace": "debian:distro:debian:13",
+            "package": "libc-bin",
+            "severity": "Low",
+            "type": "deb",
+            "version": "2.41-12+deb13u6"
+          },
+          "count": 1
+        },
+        {
+          "row": {
+            "advisory": "CVE-2026-148716",
+            "fix": {
+              "state": "wont-fix",
+              "versions": []
+            },
+            "namespace": "debian:distro:debian:13",
+            "package": "libc6",
+            "severity": "Low",
+            "type": "deb",
+            "version": "2.41-12+deb13u6"
+          },
+          "count": 1
+        }
+      ],
+      "removed_match_rows": [],
+      "added_package_identities": [],
+      "removed_package_identities": []
+    },
+    "experimental": {
+      "previous_scan_sha256": "f87ff107c242111e4355987e48a124cd8ee2d927a6a940fea31380915558c923",
+      "current_scan_sha256": "2c061e6be1a9537f1125e1be44eb7c29572efc756afa8711277f2f78b0a7769c",
+      "added_match_rows": [],
+      "removed_match_rows": [],
+      "added_package_identities": [],
+      "removed_package_identities": []
+    }
+  },
+  "scope": "Stable package/advisory row comparison only. Both scans retain distinct source/image/scanner-database/date/hash identities. A feed/match delta is not binary remediation, native applicability or risk acceptance."
+}
