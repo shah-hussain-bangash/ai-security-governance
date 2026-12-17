@@ -1,0 +1,46 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "prepared_at_utc": "2026-12-17T08:02:01.535706+00:00",
+  "frozen_before_verification": true,
+  "package": "cryptography",
+  "version": "51.0.1",
+  "selected_filename": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+  "selected_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+  "selected_bytes": 3968981,
+  "selection": "One explicit CPython ABI3 Windows amd64 release artifact;not inferred as the earlier installed wheel.",
+  "expected_repository": "https://github.com/pyca/cryptography",
+  "wrong_repository_control": "https://github.com/pyca/cryptography-unexpected-control",
+  "target_runtime_installed_artifact_binding": false,
+  "target_runtime_installed_artifact_binding_reason": "Frozen fresh-setup inventory recorded cryptography51.0.1 but no pip install report,wheel filename/digest or installed-artifact attestation.",
+  "release_metadata_sha256": "53f651e6247078b4b1588591b02e090fb6c1155ddbfd29e8c128228af9cec30b",
+  "provenance_sha256": "c7f58dbc68422e655c60272ed1cd5869bf1471386dfba0de5637a11f3eb47de5",
+  "verifier_version": "0.0.32",
+  "sigstore_version": "4.6.0",
+  "tests": [
+    "matching repository and original wheel",
+    "wrong expected repository rejected",
+    "one-byte changed wheel rejected"
+  ],
+  "trust_scope": "Official verifier --offline using its bundled production Sigstore root,whose bytes will be retained. Cache/data directory calls redirected to exact task paths only;no identity,digest,signature or trust-root verification patched. No fresh TUF update or independent trust-root/tool security review.",
+  "native_build_gate": "PENDING; publication identity is not complete compiler/header/OpenSSL source-to-binary provenance,installed NEXUS wheel binding or security acceptance.",
+  "network_receipts": [
+    {
+      "file": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/18/83/bf4889a36372945397435ab22b9129de03c8c3c6ae5f511fdb160e97797f/cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+      "started_at_utc": "2026-12-17T08:02:00.217185+00:00",
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 08:02:00 GMT",
+      "sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+      "bytes": 3968981
+    },
+    {
+      "file": "provenance.json",
+      "url": "https://pypi.org/integrity/cryptography/51.0.1/cryptography-51.0.1-cp311-abi3-win_amd64.whl/provenance",
+      "started_at_utc": "2026-12-17T08:02:00.777289+00:00",
+      "http_status": 200,
+      "response_date": "Thu, 17 Dec 2026 08:02:01 GMT",
+      "sha256": "c7f58dbc68422e655c60272ed1cd5869bf1471386dfba0de5637a11f3eb47de5",
+      "bytes": 9691
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "cases": {
+    "changed-wheel": [
+      "verification-state-v2/changed-wheel/cache",
+      "verification-state-v2/changed-wheel/cache/tuf",
+      "verification-state-v2/changed-wheel/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev",
+      "verification-state-v2/changed-wheel/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/signing_config.v0.2.json",
+      "verification-state-v2/changed-wheel/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json"
+    ],
+    "original": [
+      "verification-state-v2/original/cache",
+      "verification-state-v2/original/cache/tuf",
+      "verification-state-v2/original/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev",
+      "verification-state-v2/original/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/signing_config.v0.2.json",
+      "verification-state-v2/original/cache/tuf/https%3A%2F%2Ftuf-repo-cdn.sigstore.dev/trusted_root.json"
+    ],
+    "wrong-repository": []
+  },
+  "scope": "Python-level write audit after bootstrap directory creation;only task-relative paths observed. Not an OS security boundary or independent attestation."
+}

@@ -1,0 +1,69 @@
+{
+  "roots": [
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/verifier-env",
+      "files": 3450,
+      "bytes": 68151112,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/pip-cache",
+      "files": 176,
+      "bytes": 16529757,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/artifacts",
+      "files": 1,
+      "bytes": 3968981,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/tampered",
+      "files": 1,
+      "bytes": 3968982,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/tampered-v2",
+      "files": 1,
+      "bytes": 3968982,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/verification-state",
+      "files": 3,
+      "bytes": 12,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/verification-state-v2",
+      "files": 7,
+      "bytes": 16469,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/pypi_attestations-0.0.32-py3-none-any.whl",
+      "files": 1,
+      "bytes": 22703,
+      "reparse_points": 0,
+      "removed": true
+    },
+    {
+      "relative_root": "work/native-wheel-provenance-7309990-20261217/sigstore-4.6.0-py3-none-any.whl",
+      "files": 1,
+      "bytes": 116700,
+      "reparse_points": 0,
+      "removed": true
+    }
+  ],
+  "removed": true,
+  "scope": "Nine exact new task-owned environment/cache/artifact/state/wheel roots removed. Metadata/readers/logs retained. No primary app/schema/settings/service or unrelated state changed."
+}

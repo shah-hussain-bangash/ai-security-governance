@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "LOCAL_WORKSPACE\work\native-wheel-provenance-7309990-20261217\offline-bootstrap.py", line 23, in <module>
+    try:runpy.run_module('pypi_attestations',run_name='__main__')
+        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 227, in run_module
+  File "<frozen runpy>", line 151, in _get_module_details
+  File "<frozen runpy>", line 114, in _get_module_details
+  File "LOCAL_WORKSPACE\work\native-wheel-provenance-7309990-20261217\verifier-env\Lib\site-packages\pypi_attestations\__init__.py", line 5, in <module>
+    from ._impl import (
+    ...<16 lines>...
+    )
+  File "LOCAL_WORKSPACE\work\native-wheel-provenance-7309990-20261217\verifier-env\Lib\site-packages\pypi_attestations\_impl.py", line 30, in <module>
+    from sigstore.models import Bundle
+  File "LOCAL_WORKSPACE\work\native-wheel-provenance-7309990-20261217\verifier-env\Lib\site-packages\sigstore\models.py", line 52, in <module>
+    from sigstore._internal.fulcio.client import FulcioClient
+  File "LOCAL_WORKSPACE\work\native-wheel-provenance-7309990-20261217\verifier-env\Lib\site-packages\sigstore\_internal\__init__.py", line 22, in <module>
+    import urllib3
+  File "LOCAL_WORKSPACE\work\native-wheel-provenance-7309990-20261217\verifier-env\Lib\site-packages\urllib3\__init__.py", line 14, in <module>
+    from . import exceptions
+  File "LOCAL_WORKSPACE\work\native-wheel-provenance-7309990-20261217\verifier-env\Lib\site-packages\urllib3\exceptions.py", line 7, in <module>
+    from http.client import IncompleteRead as httplib_IncompleteRead
+  File "C:\Python314\Lib\http\client.py", line 1498, in <module>
+    import ssl
+  File "C:\Python314\Lib\ssl.py", line 996, in <module>
+    class SSLSocket(socket):
+    ...<454 lines>...
+                return None
+TypeError: function() argument 'code' must be code, not str

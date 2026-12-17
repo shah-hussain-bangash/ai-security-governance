@@ -1,0 +1,37 @@
+# Downloaded Windows wheel publication check
+
+Assessed NEXUS product **7309990cb39bea01586ea3fa5651871504814d56**, tree **fadf8fcc7ac5d3411619328f1faee2bf5fbbb0b9**, schema 12 / console 0.16.2. On 17 December 2026, one selected public PyPI artifact was checked with the official `pypi-attestations` CLI in a disposable verifier environment. **Three final checks met their criteria: one matching publication check and two intended rejections; zero unexpected final failures/skips.** This is not a new NEXUS application test/build/scan/model run, installed-application artifact binding, complete native build provenance or independent security acceptance.
+
+| Case | Observed result |
+| --- | --- |
+| Original wheel and expected repository | Exit 0; official verifier accepted publication for `https://github.com/pyca/cryptography` |
+| Wrong expected repository | Exit 1; rejected repository identity mismatch |
+| One LF byte appended, same wheel filename | Exit 1; rejected subject/distribution digest mismatch |
+
+## What was checked
+
+Artifact **cryptography-51.0.1-cp311-abi3-win_amd64.whl**, size **3,968,981 bytes**, SHA-256 **4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854**. Download bytes matched the PyPI release digest and the attestation subject. [Protocol](protocol.json), [final observations](verification-v2.json), [execution freeze](execution-freeze-v2.json), PyPI release metadata, [provenance bundle](provenance.json) and raw/sanitized log hashes retain the exact selection, expected repository, commands, tool versions and response dates. The protocol/execution hashes were written locally before their respective invocations; they are not independent timestamps or external prior-publication proof.
+
+The bundle identifies GitHub publisher **pyca/cryptography**, workflow **pypi-publish.yml**, and predicate **https://docs.pypi.org/attestations/publish/v1**. It is a **publication attestation**, not a SLSA build recipe or proof of compiler flags, headers, linked OpenSSL source, reproducible builds, code safety or qualified trust in the publisher. [PyPI explains the distinction](https://docs.pypi.org/attestations/security-model/).
+
+Verifier **pypi-attestations 0.0.32**, Sigstore **4.6.0**, Python **3.14.8**. The official CLI ran `verify pypi --offline --repository ... --provenance-file ...` with a local wheel. Its production trust-root snapshot was bundled with the recorded Sigstore distribution; its retained SHA-256 is **6494e21ea73fa7ee769f85f57d5a3e6a08725eae1e38c755fc3517c9e6bc0b66**. The offline/TUF warning is preserved: **no fresh TUF update occurred**. This does not establish current trust-root freshness or independent root/toolchain approval. Signature/identity/digest verifier code was unchanged; four installed verification modules matched their downloaded tool-wheel source bytes. Only cache/data directory selection was redirected to task-owned paths, with an outbound connection/DNS audit guard and Python-level write confinement. These guards are not an operating-system security boundary.
+
+The verifier environment itself installed cryptography 51.0.1 as a tool dependency, with the same selected wheel digest in its [installation report](verifier-install-report.json). [Tool/module binding](tool-module-binding.json) makes that bootstrap dependency explicit. This is **not an independently audited verifier toolchain** or an independent assurance that the target code is safe; the results are conditional on that recorded toolchain/trust-root context. No application package or primary environment was upgraded, and no wheel was activated in NEXUS by this task.
+
+## The installed NEXUS wheel remains unbound
+
+The immutable [fresh NEXUS setup report](source-setup-report.json) recorded cryptography 51.0.1, but no pip installation report, wheel filename/digest or installed-artifact attestation. Therefore this selected file is **not proved to be the wheel used in that earlier NEXUS run**. Nothing here establishes provenance of the Linux image's different wheel/native libraries. Both native-build/installed-artifact and organizational trust decisions remain pending. A future authorized disposable install would need to capture exact wheel/digest/install linkage and the relevant build/native materials; these results must not be relabeled as that evidence.
+
+## Retained initial harness failure
+
+The [initial attempt](initial-attempt/classification.json) made three invocations that all failed during import because the first network guard replaced the socket class before `ssl` defined its subclass. **Zero signature checks and zero intended negative controls ran in that attempt.** Raw numerical exit-code comparisons in its retained `verification.json` are not successful security controls; the classification file states this explicitly. The corrected guard blocks outbound audit events without changing socket types. All three final invocations reached the intended CLI checks and their specific success/identity/digest messages are retained. No initial failure was rewritten as a pass or an application defect. One-byte modification and wrong-repository rejection are bounded controls, not comprehensive malicious-artifact analysis.
+
+## Reproduction and cleanup
+
+The original/mutated wheels, verifier environment, package cache and verification state were removed from **nine exact owned roots**; [cleanup](cleanup.json). Metadata, source/readers and logs remain. No global install, certificate/root setting, primary service, NEXUS schema/database/credential or unrelated state changed. Logs replace local workspace/home paths; raw/public hashes are in [transform receipts](log-transforms.json). Public verification certificates/root keys are not private signing keys. No private credential, key, session or application database is included.
+
+The wheel/tool binaries are **not bundled**. Repeating cryptographic verification requires retrieving the exact public wheel/tool versions and checking the recorded hashes; external artifact availability is separate. [PyPI's documented verifier command](https://docs.pypi.org/attestations/consuming-attestations/) and actual readers/bootstrap are retained. They use explicit audit-workspace paths and require review/setup before reuse. Do not run a verifier with ambient credentials or use its default cache paths without understanding its behavior.
+
+Run `python -B verify.py --security <security-checkout> --application <matching-app-checkout>` here for **offline retained-record consistency only**: file hashes, metadata/attestation subject, tool/root/module/install receipts, final-control messages, explicit failed history, source inventory/bindings and cleanup observations. It does not reverify signatures, execute a wheel/tool/SQL/application/model, install anything, fetch trust data or contact a network. Its manifest is unsigned; file counts are not test counts or independent provenance.
+
+Both images **HOLD**, findings **OPEN**, all 14 gates unaccepted; independent English–Arabic review **PENDING BY USER DECISION**. No reviewer appointed/contacted or model resampling. Qualified native/installed-artifact/security/human accessibility, representative operations/custody/off-host and authorized customer/IdP/managed-secret/cloud/production acceptance remain pending. Next: maintainer preservation/scope/overlapping-PR review and supported image/native remediation review. No merge, primary upgrade, paid resource or deployment. Synthetic local evidence is not production acceptance.

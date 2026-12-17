@@ -1,0 +1,7 @@
+{
+  "scope": "All three CLI invocations failed at import because the harness replaced socket.socket before ssl defined its subclass. No signature or intended identity/digest rejection ran.",
+  "actual_signature_checks_completed": 0,
+  "valid_negative_control_rejections": 0,
+  "startup_errors": 3,
+  "warning": "The original verification.json expectation_met/expected_rejections fields were numerical exit-code comparisons only and must not be interpreted as successful security controls. Raw attempts/logs unchanged."
+}
