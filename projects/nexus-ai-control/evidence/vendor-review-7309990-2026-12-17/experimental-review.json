@@ -1,0 +1,157 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "experimental_image": "sha256:54dfa4e2c83c483858e3a372ef60d41c6daccec7d2c0cf96134dcedf6242436f",
+  "scan_sha256": "efd2f2fcdc4220615c980b1f0e41ab7a48c4630c3439cc030dd33527556e0604",
+  "sbom_sha256": "dc253d08605c14d69cfbddada5e407b34989fa8164290791f2a7ad6c00ea0f9d",
+  "rows": [
+    {
+      "cve": "CVE-2025-5278",
+      "url": "https://ubuntu.com/security/CVE-2025-5278",
+      "checked_at_utc": "2026-12-17T07:03:29.804576+00:00",
+      "scanner_severity": "Low",
+      "scanner_fix": {
+        "versions": [
+          "9.7-3ubuntu2.1"
+        ],
+        "state": "fixed",
+        "available": [
+          {
+            "version": "9.7-3ubuntu2.1",
+            "date": "2026-08-31",
+            "kind": "advisory"
+          }
+        ]
+      },
+      "sbom_artifact": {
+        "id": "3241626449a80bf7",
+        "name": "coreutils",
+        "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+        "metadata": {
+          "package": "coreutils",
+          "source": "coreutils-from",
+          "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+          "sourceVersion": "0.0.0~ubuntu25",
+          "architecture": "all",
+          "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+          "installedSize": 10,
+          "preDepends": [
+            "coreutils-from-uutils | coreutils-from-gnu"
+          ],
+          "files": [
+            {
+              "path": "/usr/share/doc/coreutils/changelog.gz",
+              "digest": {
+                "algorithm": "md5",
+                "value": "35bffc2134207a22591b40843d78602d"
+              },
+              "isConfigFile": false
+            },
+            {
+              "path": "/usr/share/doc/coreutils/copyright",
+              "digest": {
+                "algorithm": "md5",
+                "value": "0afd86d97f20c14cce6c76d1d20f054a"
+              },
+              "isConfigFile": false
+            }
+          ]
+        }
+      },
+      "disposition": "OPEN; vendor coreutils fix is not proof for installed coreutils-from transition package or effective executable/native build.",
+      "status": "parsed",
+      "failure_category": "TimeoutError",
+      "initial_attempt_status": "blocked",
+      "initial_failure_category": "TimeoutError",
+      "corrected_at_utc": "2026-12-17T07:04:53.895466+00:00",
+      "http_status": 200,
+      "response_etag": null,
+      "response_last_modified": null,
+      "retrieved_html_sha256": "33ccdc74e6c8cccafc2a053439e7e38371099fe83767b17093d1d4fb886583c7",
+      "raw_file": "retry-CVE-2025-5278.html",
+      "retry_status": "http_received",
+      "target_release_rows": [
+        {
+          "source_package": "coreutils",
+          "release": "26.04 LTS resolute",
+          "status": "Fixed in 9.7-3ubuntu2.1"
+        }
+      ],
+      "parser_correction": "Support two-cell continuation rows under the preceding source-package cell; initial attempt retained unchanged."
+    },
+    {
+      "cve": "CVE-2026-56391",
+      "url": "https://ubuntu.com/security/CVE-2026-56391",
+      "checked_at_utc": "2026-12-17T07:03:29.805121+00:00",
+      "scanner_severity": "Medium",
+      "scanner_fix": {
+        "versions": [
+          "9.7-3ubuntu2.1"
+        ],
+        "state": "fixed",
+        "available": [
+          {
+            "version": "9.7-3ubuntu2.1",
+            "date": "2026-08-31",
+            "kind": "advisory"
+          }
+        ]
+      },
+      "sbom_artifact": {
+        "id": "3241626449a80bf7",
+        "name": "coreutils",
+        "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+        "metadata": {
+          "package": "coreutils",
+          "source": "coreutils-from",
+          "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+          "sourceVersion": "0.0.0~ubuntu25",
+          "architecture": "all",
+          "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+          "installedSize": 10,
+          "preDepends": [
+            "coreutils-from-uutils | coreutils-from-gnu"
+          ],
+          "files": [
+            {
+              "path": "/usr/share/doc/coreutils/changelog.gz",
+              "digest": {
+                "algorithm": "md5",
+                "value": "35bffc2134207a22591b40843d78602d"
+              },
+              "isConfigFile": false
+            },
+            {
+              "path": "/usr/share/doc/coreutils/copyright",
+              "digest": {
+                "algorithm": "md5",
+                "value": "0afd86d97f20c14cce6c76d1d20f054a"
+              },
+              "isConfigFile": false
+            }
+          ]
+        }
+      },
+      "disposition": "OPEN; vendor coreutils fix is not proof for installed coreutils-from transition package or effective executable/native build.",
+      "http_status": 200,
+      "response_etag": null,
+      "response_last_modified": null,
+      "retrieved_html_sha256": "712e2555c4a2ac513af093caf1b24fba50fc1aa7bd25ba87a16eadae7e9c8182",
+      "status": "parsed",
+      "target_release_rows": [
+        {
+          "source_package": "coreutils",
+          "release": "26.04 LTS resolute",
+          "status": "Fixed in 9.7-3ubuntu2.1"
+        }
+      ],
+      "initial_attempt_status": "missing_target_release_row",
+      "initial_failure_category": null,
+      "corrected_at_utc": "2026-12-17T07:04:54.729227+00:00",
+      "raw_file": "CVE-2026-56391.html",
+      "retry_status": "not_needed_retained_response_reparsed",
+      "parser_correction": "Support two-cell continuation rows under the preceding source-package cell; initial attempt retained unchanged."
+    }
+  ],
+  "scope": "Two scanner-fixed experimental matches only; remaining experimental findings,Python/pip findings and package-index candidate availability are not refreshed. Vendor page facts are not installed fixes,version-order comparison,ABI/executable/source-build provenance or risk acceptance. No install/build/scan/runtime/acceptance. Original timeout/extraction results retained; one bounded timeout retry and one reparse of the saved response. No application test retry or finding disposition change.",
+  "initial_attempt_receipt": "experimental-vendor-review.json"
+}
