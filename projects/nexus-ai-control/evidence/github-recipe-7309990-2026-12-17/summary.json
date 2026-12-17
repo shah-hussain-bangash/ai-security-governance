@@ -1,0 +1,21 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "recipe_successful_runs": 1,
+  "preflight_failures_before_recipe_execution": 1,
+  "initial_metadata_access_failures": 1,
+  "metadata_repeat_passed": true,
+  "recipe_exit_code": 0,
+  "elapsed_seconds": 132.579,
+  "schema": 12,
+  "python": "3.14.8",
+  "matching_production_assets": 14,
+  "held_processes": 6,
+  "survivors": 0,
+  "port_closed": true,
+  "stored_synthetic_result_rows": 1,
+  "stored_synthetic_call_rows": 1,
+  "attempts": 1,
+  "raw_output_retained": false,
+  "new_browser_model_image_runs": 0,
+  "production_acceptance": false
+}

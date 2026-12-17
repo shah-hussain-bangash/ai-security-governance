@@ -1,0 +1,14 @@
+{
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "documentation_checkout": "3cbc0b8549c956b76e908091826565644049f277",
+  "prepared_at_utc": "2026-12-17T09:15:19.133527+00:00",
+  "recipe_sha256_lf": "bed9f3b3631fe2c29ad525490399f3a1f80a35ae6311dc6bd2c3fb1c75ccb90e",
+  "driver_sha256": "f7754918707ec6051c1705df6c6a9c0d0dc058eb01d5a1e6fa06a57ddfd00eb0",
+  "git_remote": "https://github.com/shah-hussain-bangash/nexus-ai-control.git",
+  "bounds_seconds": {
+    "setup": 600,
+    "ready": 30,
+    "stop": 20
+  },
+  "scope": "Exact original guarded PowerShell recipe, fresh GitHub network clone, new venv/public registries/cache and default disposable SQLite. Generated credentials/raw output held in memory only. Real hidden console and held ancestry/creation-time handles; no primary service/global config changes. No new browser/model/image/capacity/production acceptance."
+}

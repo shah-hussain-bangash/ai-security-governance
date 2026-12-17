@@ -1,0 +1,7 @@
+{
+  "initial_metadata_attempt_exit_code": 103,
+  "classification": "Restricted invocation could not execute the newly selected user-local Python base; Access is denied.",
+  "repeat": "Same read-only metadata driver succeeded with approved execution access. No installation, path change or package upgrade.",
+  "recipe_result_affected": false,
+  "automatic_approval_rejection": false
+}

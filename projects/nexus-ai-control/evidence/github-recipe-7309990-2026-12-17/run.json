@@ -1,0 +1,136 @@
+{
+  "purchase": {
+    "status": "verified",
+    "attempts": 1,
+    "stored_result_rows": 1,
+    "stored_call_rows": 1,
+    "self_approval_denied": true,
+    "independent_approval": true,
+    "exact_arguments_verified": true,
+    "audit_events": [
+      "policy.require_approval",
+      "approval.required",
+      "approval.approved",
+      "execution.started",
+      "execution.verified"
+    ]
+  },
+  "owned_processes": [
+    {
+      "pid": 39220,
+      "image": "powershell.exe",
+      "created": 134419725191351381
+    },
+    {
+      "pid": 17400,
+      "image": "conhost.exe",
+      "created": 134419725191483984
+    },
+    {
+      "pid": 44640,
+      "image": "powershell.exe",
+      "created": 134419725350497108
+    },
+    {
+      "pid": 59380,
+      "image": "python.exe",
+      "created": 134419726468024094
+    },
+    {
+      "pid": 54472,
+      "image": "python.exe",
+      "created": 134419726468094587
+    },
+    {
+      "pid": 55888,
+      "image": "python.exe",
+      "created": 134419726473255447
+    }
+  ],
+  "console_exit_code": 0,
+  "owned_survivors": 0,
+  "port_closed": true,
+  "production_assets_sha256": {
+    "assets/EnterpriseRuntime-Dwp43U8P.js": "7bd31ad29ca08ac25ab0280f587fdafa836e11cea4163c3577a94b220865efcf",
+    "assets/EnvironmentSetupPanel-DKqZc3k_.js": "48aa577bb945b867394a3cda0de1a124a09414d54d883a50f9e4f374e55a7290",
+    "assets/EnvironmentSetupPanel-DSI36roY.css": "14c02c2cd5e0879ef9a4a3b117adc822da5d0d285d40dd5179f36822d46ca690",
+    "assets/index-B1I3jQUA.css": "57281a193269f42b2ddc50122c119752626a092e0518e2b5278a5e4d94d8ae3d",
+    "assets/index-CFqvvNTU.js": "bc934b2f676b0bdb62aaec94999860a0d6c0ba4858f784b8b67e34dac31f70ce",
+    "assets/IntakeQueue-CnUFZ-2P.css": "d55c331f7b88ea6928a749d74cd809a4ca50584564f2c834fa30610dd614b400",
+    "assets/IntakeQueue-RVULaz1Z.js": "489adc95250a874fe9d39255e8c139543411ae161f04f3775d40c86ba8905be1",
+    "assets/ProductExperienceView-B148EnM5.css": "f7a64de840b861be57b3a4c86641fccddb9a95fc4d166ee02d67df2230f3709d",
+    "assets/ProductExperienceView-CgHE7vlh.js": "8820cba47584ccb6009db47be17241d56fd8ddf8a1725fed42381efc5cc3de42",
+    "assets/RetrievalQuality-DsArsu8I.js": "e02a24b6ef75270fde82e0bc568e6c448699a1cc7dbb921128dfd843149c8a16",
+    "assets/RuntimeOperations-CD8jKwZA.js": "47270223d18f92a0e95be7cca4a9b57751cc600c693c1d56ed32959fb4140f8e",
+    "index.html": "796baa457b222c109f4e0291ec7ccece85369bc8c489e379dc40e69720db9a46",
+    "nexus-agent-neon.png": "90d627f9fbda2599c3a0c667827e3145c683bf3c12eca1296a29088229ee3c98",
+    "nexus-governance.svg": "421bb4dbf1b36ced227127cbaa06b0563232aa6595839850d9d80c2ad029057a"
+  },
+  "tracked_source_clean": true,
+  "fresh_clone_head": "7309990cb39bea01586ea3fa5651871504814d56",
+  "application_source": "7309990cb39bea01586ea3fa5651871504814d56",
+  "passed": true,
+  "events": [
+    {
+      "stage": "network-clone-started",
+      "elapsed_seconds": 1.322
+    },
+    {
+      "stage": "pinned-checkout",
+      "elapsed_seconds": 15.884
+    },
+    {
+      "stage": "runtime-dependencies-installed",
+      "elapsed_seconds": 95.59
+    },
+    {
+      "stage": "npm-install-output",
+      "elapsed_seconds": 117.789
+    },
+    {
+      "stage": "production-build-output",
+      "elapsed_seconds": 126.525
+    },
+    {
+      "stage": "new-schema-initialized",
+      "elapsed_seconds": 127.367
+    },
+    {
+      "stage": "setup-complete",
+      "elapsed_seconds": 127.603
+    },
+    {
+      "stage": "launcher-started",
+      "elapsed_seconds": 128.189
+    },
+    {
+      "stage": "launcher-announcement-observed",
+      "elapsed_seconds": 128.189
+    },
+    {
+      "stage": "schema-12-ready",
+      "elapsed_seconds": 128.883
+    },
+    {
+      "stage": "independently-approved-purchase-verified",
+      "elapsed_seconds": 129.953
+    },
+    {
+      "stage": "owned-console-stopped-port-closed",
+      "elapsed_seconds": 132.519
+    }
+  ],
+  "warnings": [
+    "npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:",
+    "npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)",
+    "npm warn install-scripts",
+    "npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.",
+    "- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit."
+  ],
+  "raw_setup_output_retained": false,
+  "credential_published": false,
+  "elapsed_seconds": 132.579,
+  "ended_at_utc": "2026-12-17T09:17:31.714638+00:00",
+  "protocol_sha256": "4487bf462635198807f510d3be2dbae6f26d08a07e3677e612d7951c923ae4dd",
+  "production_acceptance": false
+}
