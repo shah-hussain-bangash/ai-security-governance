@@ -55,3 +55,9 @@ Current local operational evidence at this product revision:
 The three pytest groups retain one existing TestClient warning each and zero failures/errors/skips. These are separate bounded local protocols; their timings do not establish representative capacity, network/full-workflow throughput or accepted SLO/RPO/RTO. All new owned state was removed. Older model/load/native/setup records retain their original sources. Both image holds and all 14 unaccepted release gates remain; synthetic local evidence is not production acceptance.
 
 Current application documentation: **90b5e763b12587285b57c567bd7632923720241e**. The new packet has **12 payload-file hashes** plus its manifest, not 12 tests. Earlier core, portability and fresh-setup packets remain unchanged.
+
+## Final-image vendor status
+
+**Final-image vendor status:** [17 December source-bound vendor review and retained responses](https://github.com/shah-hussain-bangash/ai-security-governance/blob/6d1a63b7cd799b8c4dfeb564d88a1d7f0b639935/projects/nexus-ai-control/evidence/vendor-review-7309990-2026-12-17/README.md) covers all 59 default High matches across 18 Debian advisories and the experimental image’s two scanner-fixed findings. Selected Trixie rows list matching version strings as vulnerable; none reports a fixed version at this observation. Ubuntu’s coreutils fix does not resolve the installed coreutils-from mapping or prove an installed/native executable fix. One initial timeout and one extraction failure are retained; final 20 pages parsed. No new build/scan/DB/installed-package or applicability verdict. Both image holds and all findings OPEN remain.
+
+Current application documentation: **c801e02e5914c36e2ff8bca86a4b0e7f87148d1c**. The supplemental packet has31 payload-file hashes plus manifest, not31 tests. Earlier raw image/scan/runtime/model and operational packets remain unchanged.
